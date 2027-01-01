@@ -1,0 +1,149 @@
+[
+ {
+  "q": "When is pulmonary stenosis severe, and how is it treated?",
+  "a": "- Peak velocity **>4 m/s**, peak gradient **>64 mmHg**, mean **>35 to 40 mmHg**\n- **Balloon valvuloplasty first** if the anatomy suits\n- **Replace** for marked dysplasia, a small annulus or a failed balloon",
+  "sec": "Thresholds",
+  "src": "ACC/AHA ACHD 2025, as read for Congenital 3",
+  "tag": "number"
+ },
+ {
+  "q": "The older Fallot triggers were RVEDVi 160 mL/m² and RV pressure over 80 mmHg. What replaced them in the 2025 US guideline?",
+  "a": "At least moderate valve dysfunction and **two or more** of:\n- RVESVi **>80 mL/m²**\n- RVEDV **2 or more times** LVEDV\n- RVEF **46% or less**, LVEF **50% or less**\n- falling exercise capacity\nESC 2020 still lists RVEDVi 160 or RVESVi 80",
+  "sec": "Thresholds",
+  "src": "ACC/AHA ACHD 2025, as read for Congenital 3",
+  "tag": "guideline"
+ },
+ {
+  "q": "In the 2025 US adult congenital guideline, how is \"pulmonary valve dysfunction\" defined after Fallot repair?",
+  "a": "- **Moderate PR**: CMR regurgitant fraction **25% or more** (guideline prints both \">25%\" and \"≥25%\")\n- or **RVSP over two-thirds systemic** from RVOT obstruction",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "2025 ACC/AHA/HRS/ISACHD/SCAI ACHD guideline (Gurvitz, Circulation 2026) s4.3.5, checked",
+  "tag": "guideline"
+ },
+ {
+  "q": "What does the 2025 US ACHD guideline recommend for a symptomatic repaired-Fallot patient with at least moderate pulmonary valve dysfunction?",
+  "a": "Pulmonary valve replacement (surgical or transcatheter) for symptom relief: **Class 1, B-NR**",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "2025 ACC/AHA/HRS/ISACHD/SCAI ACHD guideline (Gurvitz, Circulation 2026) s4.3.5, checked",
+  "tag": "guideline"
+ },
+ {
+  "q": "Which criteria make PVR reasonable in an asymptomatic repaired-Fallot patient with at least moderate valve dysfunction (2025 US ACHD guideline)?",
+  "a": "Needs **at least two** of:\n- RVESVi **over 80 mL/m²**\n- RVEDV **2 or more times** LVEDV\n- RVEF **46% or less**\n- LVEF **50% or less**\n- progressive fall in exercise capacity\nReplacement reasonable to lower risk of ventricular arrhythmia and death: **2a, B-NR**",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "2025 ACC/AHA/HRS/ISACHD/SCAI ACHD guideline (Gurvitz, Circulation 2026) s4.3.5, checked",
+  "tag": "guideline"
+ },
+ {
+  "q": "In the 2025 US ACHD guideline, what class is pulmonary valve intervention for progressive ventricular dysfunction or progressive functional TR in repaired Fallot?",
+  "a": "- At least moderate valve dysfunction + **progressive ventricular systolic dysfunction**: replacement reasonable to preserve function, **2a, C-LD**\n- At least moderate valve dysfunction + **progressive functional TR (moderate or worse) and RV dilatation**: intervention may be reasonable, **2b, C-LD**",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "2025 ACC/AHA/HRS/ISACHD/SCAI ACHD guideline (Gurvitz, Circulation 2026) s4.3.5, checked",
+  "tag": "guideline"
+ },
+ {
+  "q": "What must be assessed before conduit stenting or a balloon-expandable transcatheter pulmonary valve, and with what imaging for a native RVOT?",
+  "a": "- Before conduit stenting or balloon-expandable valve: assess risk of **coronary artery compression** (1, B-NR)\n- Native RVOT considered for transcatheter valve: **cardiac CT** for anatomical suitability (1, B-NR)",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "2025 ACC/AHA/HRS/ISACHD/SCAI ACHD guideline (Gurvitz, Circulation 2026) s4.3.5, checked",
+  "tag": "guideline"
+ },
+ {
+  "q": "What EP assessment does the 2025 US ACHD guideline suggest before any planned pulmonary valve replacement in Fallot?",
+  "a": "Pre-procedural **EP study with programmed stimulation and 3D mapping** may be considered to find and treat latent monomorphic VT substrate: **2b, C-LD**",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "2025 ACC/AHA/HRS/ISACHD/SCAI ACHD guideline (Gurvitz, Circulation 2026) s4.3.5, checked",
+  "tag": "guideline"
+ },
+ {
+  "q": "How do the 2025 US PVR criteria after Fallot repair differ from the ESC 2020 adult congenital criteria?",
+  "a": "- ESC 2020: RVESVi **80** or RVEDVi **160 mL/m²**, TR progressing to moderate\n- US 2025: RVEDVi 160 is **no longer a stand-alone trigger**; uses RVESVi, RV:LV volume ratio and biventricular function, and needs **two criteria**\n- RV pressure criterion is relative (**over two-thirds systemic**), not an absolute 80 mmHg\n- In a viva, say which guideline you are quoting",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "2025 ACC/AHA/HRS/ISACHD/SCAI ACHD guideline (Gurvitz, Circulation 2026) s4.3.5, checked",
+  "tag": "guideline"
+ },
+ {
+  "q": "Why map and ablate VT substrate before implanting a pulmonary valve in repaired Fallot?",
+  "a": "- Slow-conducting **RVOT VT isthmuses** lie under the future valve frame or ring\n- Once the valve is in, it **blocks catheter access**\n- So map and ablate first (catheter or intraoperative cryoablation)",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "Cardiac 3; ACC/AHA 2025 adult congenital guideline, checked 28 Dec 2026",
+  "tag": "viva"
+ },
+ {
+  "q": "Why is a wide native transannular-patch RVOT a problem for transcatheter PVR, and what has helped?",
+  "a": "- Often **no rigid landing zone** for a balloon-expandable valve\n- **Harmony**, and the **Alterra prestent with a SAPIEN 3**, were made for large native or patched outflow tracts (FDA approval 2021)\n- Surgical replacement still allows tricuspid annuloplasty, RVOT plication and cryoablation at the same operation",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "Cardiac 3; ACC expert analysis 2023, checked in part 28 Dec 2026; Venus-P: no source found",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the rate of sudden death after Fallot repair, and which ECG features mark arrhythmic risk?",
+  "a": "- About **1.5 per 1,000 patient-years**, rising in the third and fourth decades\n- **QRS 180 ms or more** and **fragmented QRS**",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "Cardiac 3; ACC/AHA 2025 adult congenital guideline, checked 28 Dec 2026",
+  "tag": "number"
+ },
+ {
+  "q": "A 27-year-old asymptomatic man with transannular patch repair has PR fraction 42%, RVESVi 88, RVEDV:LVEDV 2.3, RVEF 44%, LVEF 56%. What is your recommendation on PVR and what do you check first?",
+  "a": "- Meets **three criteria** (RVESVi, volume ratio, RVEF), so replacement is **reasonable (2a)**\n- Before procedure: map coronary course (exclude **LAD crossing the RVOT**; compression testing before balloon-expandable valve)\n- Consider EP study with ablation of any VT isthmus (QRS 184 ms, fragmented)",
+  "sec": "Pulmonary valve: additions from the FRCS Atlas HTML builds",
+  "src": "Cardiac 3; Atlas worked case, checked against ACC/AHA 2025",
+  "tag": "viva"
+ },
+ {
+  "q": "Asymptomatic adult with moderate or severe pulmonary stenosis: when do you intervene?",
+  "a": "- With at least **moderate TR** or **any RV dysfunction**: Class 1, C-LD\n- **Severe** stenosis alone: reasonable, 2a, C-EO",
+  "sec": "Adult pulmonary stenosis and regurgitation: what to do",
+  "src": "ACC/AHA ACHD 2025, as read for Congenital 3",
+  "tag": "guideline"
+ },
+ {
+  "q": "After carcinoid valve surgery, which prosthesis tends to fail, and how was octreotide given in the MD Anderson series?",
+  "a": "- The **pulmonary** one: velocity rose over 20% in **6 of 22 (27.3%)**; echo every 3 months suggested\n- Octreotide 50 to 100 micrograms IV, then **50 micrograms/h**, from at least 24 h before to 48 to 72 h after\n- One centre's protocol",
+  "sec": "Adult pulmonary stenosis and regurgitation: what to do",
+  "src": "Honan, Front Cardiovasc Med 2023 (web extract)",
+  "tag": "drug"
+ },
+ {
+  "q": "Homograft or bioprosthesis for pulmonary valve replacement in repaired Fallot: what did the Bristol series show?",
+  "a": "- Free of deterioration or reintervention at 9 years: **81.6% homograft, 43.4% bioprosthesis**\n- Adjusted HR **0.27** (0.13 to 0.55); survival not different\n- Bioprostheses followed for a median of only 4 years against 10",
+  "sec": "Choosing a pulmonary prosthesis: homograft, bioprosthesis or mechanical",
+  "src": "Cocomello, JAHA 2019 (web extract)",
+  "tag": "trial"
+ },
+ {
+  "q": "Which prosthesis do UK and Ireland surgeons prefer for adult pulmonary valve replacement?",
+  "a": "- **Bovine pericardial 70%**, homograft 22%, Hancock II 7%\n- Adolescents: those who change practice all choose a **homograft**\n- 78% weigh suitability for a later valve-in-valve",
+  "sec": "Choosing a pulmonary prosthesis: homograft, bioprosthesis or mechanical",
+  "src": "Bond, 2025 survey, 27 of 39 surgeons (web extract)",
+  "tag": "decision"
+ },
+ {
+  "q": "What are the thrombosis figures for a mechanical valve in the pulmonary position?",
+  "a": "- **9.6%** (35 of 364), about **1.7% per patient-year**\n- Thrombolysis worked in **22 of 26**\n- Avoid if pregnancy is possible or warfarin will not be taken reliably",
+  "sec": "Choosing a pulmonary prosthesis: homograft, bioprosthesis or mechanical",
+  "src": "Pragt, JTCVS 2017 (web extract)",
+  "tag": "complication"
+ },
+ {
+  "q": "What is the mortality of isolated surgical pulmonary valve replacement in a large UK adult congenital centre?",
+  "a": "- 30-day mortality **1.4%** (7 of 490)\n- Two early deaths followed **coronary injury**\n- Reintervention **3.4%, 9.8%, 19.0%** at 5, 10 and 15 years",
+  "sec": "Choosing a pulmonary prosthesis: homograft, bioprosthesis or mechanical",
+  "src": "Kubota, Royal Brompton 2022 (web extract)",
+  "tag": "number"
+ },
+ {
+  "q": "When must you arrest the heart rather than replace the pulmonary valve beating?",
+  "a": "When there is an **atrial or ventricular septal communication**: air can reach the left side. Exclude one before you start",
+  "sec": "Pulmonary valve replacement: the operation, transcatheter valves and the autograft",
+  "src": "TSRA Clinical Scenarios ch. 87, as read for Congenital 3",
+  "tag": "technique"
+ },
+ {
+  "q": "New gradient or leak in a transcatheter pulmonary valve: what three things do you look for?",
+  "a": "- **Endocarditis**\n- **Thrombus**\n- **Stent fracture**\nEach is a Class 1 indication to investigate",
+  "sec": "Pulmonary valve replacement: the operation, transcatheter valves and the autograft",
+  "src": "ACC/AHA ACHD 2025, as read for Congenital 3",
+  "tag": "complication"
+ }
+]

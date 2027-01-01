@@ -1,0 +1,25 @@
+# Cardiothoracics: one app from four build kits
+The site joins the ST4 notes, the cardiac suite (critical care, pacing), Angio and Hilum (3D), with one bar, one search, topic pages and links between them.
+
+## Rebuild
+1. Unpack the four build kits so that `kits/st4-build-kit`, `kits/angio-build-kit` and `kits/cardiac-suite-build-kit` exist, and run each kit's own `make.py` (needs `pip install markdown pillow playwright`).
+2. Get the Hilum app with its 3D models: `git clone https://github.com/tm2525/hilum` (the Hilum kit has no models). Read only, never push.
+3. `python3 src/build.py kits <hilum folder> out` (about 12 seconds). It stops if any topic link is dead.
+
+## Two apps
+The build writes `out` (main app) and `out-cards` (the flashcards, their own app since 31 December 2026). Both share `shell.js`; `urls.json` holds each app's address so they can link to each other.
+
+## Files
+- `topics.txt`: the 40 topics and their 492 links. Edit this to change what is connected.
+- `shell.js`, `shell.css`, `index.html`: the bar, home, topics, cards, search and link panel.
+- `link.js`: runs first inside every app; passes links, positions, outside links, downloads and Claude calls to the shell.
+- `phone-sizes.json`: the lighter phone models in `hilum/data-phone/`, copied from Hilum's iPhone app `data/` (not in this kit). A missing one falls back to the full model.
+- `sw.js`, `manifest.webmanifest`: only for hosting outside Claude.
+
+## Limits
+- One Claude app holds 256 MB in one version (files at most 32 MB, 256 files and 64 MB a call). The main app uses about 237 of 256 MiB, so new content needs space: drop names from `phone-sizes.json` or compress `st4/p/figures.json` and `st4/p/_search.json`.
+- Saved progress is kept per app address, so progress in the four older apps is not carried over.
+
+## Web version (GitHub Pages) and the edited notes
+- `python3 src/build.py kits <hilum clone> web --web` makes a copy whose two apps link to each other by relative address; put `web-cards` inside it as `cards/`. It holds no claude.ai links.
+- `st4-changes/` holds the ST4 kit files changed or added on 31 December 2026 (pulmonary valve page, cards, chart, out-of-date lines). Copy them over the ST4 kit and run its `make.py` before building.
