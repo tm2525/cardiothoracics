@@ -29,8 +29,8 @@ h1,h2,h3,p{margin:0}
 .big{display:flex;align-items:center;gap:10px;width:100%;min-height:52px;padding:0 16px;border:2px solid var(--ink);border-radius:26px;color:var(--mute);font-size:17px;grid-column:1/-1}
 .big svg{flex:none;width:22px;height:22px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round}
 .crash{background:var(--artF);color:#fff;padding-block:18px 20px}
-.crash h1{font-size:clamp(30px,6vw,46px);line-height:1.05;letter-spacing:-.02em}.crash p{margin-top:4px}
-.crash div.g{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.crash h1{font-size:clamp(30px,6vw,46px);line-height:1.05;letter-spacing:-.02em}.crash p{margin-top:4px}.crash h2{font-size:19px;line-height:1.2;margin-top:18px}
+.crash div.g{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .crash a{border:1.5px solid #ffffff90;border-radius:22px;padding:9px 14px;font-weight:600;font-size:15px;min-height:44px;display:flex;align-items:center}
 @media(hover:hover){.crash a:hover{background:#ffffff1f}}
 .sec{padding-block:26px 6px}.sec h2{font-size:24px;line-height:1.15;letter-spacing:-.01em}
