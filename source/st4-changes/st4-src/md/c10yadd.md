@@ -547,6 +547,8 @@ Source: Royal College of Surgeons of England. Caring for patients who refuse blo
 
 Added 1 January 2027 from Budd AN, Kertai MD, et al. Management of direct oral anticoagulants in adult patients undergoing cardiac surgery: a joint consensus statement by the Society of Cardiovascular Anesthesiologists and The Society of Thoracic Surgeons. Ann Thorac Surg 2026;121(4), doi:10.1016/j.athoracsur.2026.01.005. Read from the journal preview page, which shows shortened summary statements. The full paper is closed, so some qualifiers may be missing.
 
+!fig c10_doac_urgent | Planned and urgent heart surgery in a patient on a direct oral anticoagulant. Original drawing for these notes from SCA/STS 2026 and EACTS 2024.
+
 | Question | SCA/STS 2026 (strength) | EACTS 2024 (this tab) |
 |---|---|---|
 | Elective: how long off? | At least **2 days** may be enough with no risk factor for a raised level; longer for factor Xa inhibitors by shared decision | 48 to 96 hours by drug and renal function (I B) |
@@ -563,6 +565,8 @@ Source: Budd AN, et al. Ann Thorac Surg 2026;121(4) (journal preview page, web e
 ## Flying after cardiothoracic surgery: EACTS 2026
 
 Added 1 January 2027 from EACTS Expert Consensus Document on Civil Aviation Following Cardiothoracic Surgery and Transcatheter Procedures. Interdiscip Cardiovasc Thorac Surg 2026;41(10):ivag217, doi:10.1093/icvts/ivag217. Open page read by web extraction. **Its separate sections on thoracic surgery, TAVI and pacemakers were not in the text that could be read.**
+
+!fig c10_flying | When a passenger may fly after surgery or an infarct, and the separate rule for pneumothorax. Original drawing for these notes from EACTS 2026 and BTS 2023.
 
 | Who | Advice |
 |---|---|

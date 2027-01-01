@@ -237,6 +237,8 @@ Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), 
 
 Added 1 January 2027 from EACTS Expert Consensus Document on Robotic Cardiac Surgery: Minimum Standards for Programme Implementation, Training and Quality Assurance, developed with EACTAIC and EBCP. Eur J Cardiothorac Surg 2026;68(10):ezag187, doi:10.1093/ejcts/ezag187. Open page read by web extraction; the conclusion was not reached. Statements needed 75% agreement. No classes or levels.
 
+!fig c20_robot | What a unit and a surgeon need before the first robotic heart operation, and the results the document quotes. Original drawing for these notes from EACTS 2026.
+
 ### Who can start
 | Requirement | Number |
 |---|---|

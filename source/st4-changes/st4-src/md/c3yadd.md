@@ -4,6 +4,8 @@ Added 31 December 2026. The guideline figures were read in full for Congenital 3
 
 ### Stenosis
 
+!fig d56_pr_after_ps | Decision pathways for valvular pulmonary stenosis, and for regurgitation after it has been treated (existing figure from Congenital 3).
+
 - Valve stenosis affects about 1 in 2,000 live births. A dilated main pulmonary artery and dysplastic cusps are common. Think of Noonan syndrome.
 - Grade by peak gradient: mild under 36 mmHg, moderate 36 to 64, severe over 64. A failing right ventricle can make the gradient look smaller than the disease.
 
@@ -75,6 +77,8 @@ Added 31 December 2026. This gathers what is already sourced elsewhere in these 
 4. Prepare the groins. Consider femoral bypass before opening a redo sternum.
 
 ### The operation
+
+!fig c3_pvr_steps | Pulmonary valve replacement in three steps, with a coronary artery crossing the outflow tract, and the four dangers. Original drawing for these notes from the text of this section; not to scale.
 
 1. Bypass, bicaval if the right heart will be opened. Exclude an atrial or ventricular communication: **with one, arrest the heart**, because air can reach the left side. Without one, a beating-heart replacement is possible.
 2. Open the outflow tract through the old patch. Cut out the old leaflets and obstructing muscle.

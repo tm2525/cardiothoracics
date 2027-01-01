@@ -1045,6 +1045,8 @@ Source: Daley CL, Iaccarino JM, Lange C, et al. Treatment of nontuberculous myco
 
 Added 1 January 2027 from Lemoine A, Alber A, Joshi GP, et al; PROSPECT Working Group. Pain management after open thoracotomy 2025: procedure-specific postoperative pain management (PROSPECT) recommendations. Anaesthesia 2026;81(4):541-555, doi:10.1111/anae.70123. Open access, read by web extraction (most of the page). No grade is printed against each recommendation in the text read.
 
+!fig t17_pain_prospect | The first-choice block for VATS, open thoracotomy and oesophagectomy. Original drawing for these notes from the three PROSPECT documents (Thoracic 17 and 18).
+
 | Order | Recommendation |
 |---|---|
 | Everyone | Paracetamol plus an NSAID or COX-2 inhibitor, before or during surgery and continued afterwards |
@@ -1059,6 +1061,8 @@ Source: Lemoine A, et al. Anaesthesia 2026;81(4):541-555 (web extraction). https
 ## Early blood pleurodesis for an air leak after VATS: a randomised trial (2026)
 
 Added 1 January 2027 from Dittberner FA, Christensen TD, Licht PB. Autologous blood pleurodesis for postoperative air leakage following video-assisted thoracoscopic surgery: a randomized controlled trial. Eur J Cardiothorac Surg 2026;68(11-12):ezag235, doi:10.1093/ejcts/ezag235. Abstract only.
+
+!fig t17_blood_rct | Early blood pleurodesis against standard drain care, bars from zero. Original drawing for these notes from Dittberner 2026.
 
 | Item | Detail |
 |---|---|
