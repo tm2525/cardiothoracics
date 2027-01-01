@@ -2,11 +2,11 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<title>CT flashcards</title>
-<meta name="claude:search" content="Cardiothoracic surgery flashcards: spaced-repetition decks from surgical notes, angiogram and ECG cards with timed viva cases, critical care cards and pacing cards. One search finds any question. Plain white pages.">
+<title>CT practice</title>
+<meta name="claude:search" content="Cardiothoracic surgery exam practice: FRCS (C-Th) written papers and clinical stations, with flashcards beside them: spaced-repetition decks from surgical notes, angiogram and ECG cards with timed viva cases, critical care cards and pacing cards. One search finds any question. Plain white pages.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="CT cards">
+<meta name="apple-mobile-web-app-title" content="CT practice">
 <link rel="icon" href="suite/icon-192.png">
 <link rel="apple-touch-icon" href="suite/apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..800&display=swap">
@@ -16,24 +16,26 @@
 <nav id="bar" aria-label="Parts of the suite">
   <a class="ib" href="#home" data-tab="home" aria-label="Home"><svg viewBox="0 0 24 24"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg></a>
   <div id="tabs">
-    <a href="#cards-notes" data-tab="st4cards">Notes</a>
+    <a href="#exam" data-tab="exam">Exam</a>
+    <a href="#cards-notes" data-tab="st4cards">Notes cards</a>
     <a href="#cards-angio" data-tab="angiocards">Angio</a>
     <a href="#cards-icu" data-tab="icucards">ICU</a>
     <a href="#cards-pacing" data-tab="pacing">Pacing</a>
   </div>
   <button class="ib" id="linksB" type="button" aria-label="Linked pages in the other apps" hidden><svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.500"/><circle cx="18" cy="5.500" r="2.500"/><circle cx="18" cy="18.500" r="2.500"/><path d="M8.200 10.800l7.600-4.100M8.200 13.200l7.600 4.100"/></svg></button>
-  <button class="ib" id="findB" type="button" aria-label="Search the cards"><svg viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500L21 21"/></svg></button>
+  <button class="ib" id="findB" type="button" aria-label="Search exam and cards"><svg viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500L21 21"/></svg></button>
 </nav>
 <main id="page" tabindex="-1"></main>
 <div id="frames"></div>
 <div id="wait" role="status" hidden></div>
 
-<dialog id="find" aria-label="Search the cards">
-  <form method="dialog"><input id="q" type="search" placeholder="Search the cards" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Search the cards"><button id="qx" type="submit">Close</button></form>
+<dialog id="find" aria-label="Search exam and cards">
+  <form method="dialog"><input id="q" type="search" placeholder="Search exam and cards" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="Search exam and cards"><button id="qx" type="submit">Close</button></form>
   <div id="hits"></div>
 </dialog>
 <dialog id="links" aria-label="Linked pages"><header><h2 id="lt"></h2><button id="lx" type="button">Close</button></header><div id="ll"></div></dialog>
 <script>window.SUITE={app:"cards",other:"MAIN_URL"}</script>
+<script src="suite/exam.js"></script>
 <script src="suite/shell.js"></script>
 </body>
 </html>

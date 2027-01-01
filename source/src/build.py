@@ -234,8 +234,8 @@ for ln in rd(HERE, 'topics.txt').splitlines():
         L.append([a_, t])
     cur['l'].append([k, app, L])
 assert not bad, bad
-CARDS = ('st4cards', 'angiocards', 'icucards', 'pacing')
-# the Exam tab: src/exam/make_exam.py writes exam.json. Its stations join the search, and each topic page links to the questions on it
+CARDS = ('exam', 'st4cards', 'angiocards', 'icucards', 'pacing')  # what the practice app searches
+# exam practice: src/exam/make_exam.py writes exam.json. Its stations join the search, and each topic page links to the questions on it
 EXAM = json.loads(rd(HERE, 'exam.json'))
 for s in EXAM['s']: add('exam', 'exam-s-' + s['i'], s['t'], 'Section 2 station')
 for s in EXAM['q'] + EXAM['s']: assert s['n'][0].split('/')[1] in NOTES[s['n'][0].split('/')[0]], s['n']
@@ -248,29 +248,27 @@ js(topics, 'suite', 'topics.json'); js([r for r in IX if r[0] not in CARDS], 'su
 for t in topics: assert t['g'] in ('Cardiac', 'ICU', 'Thoracic', 'Congenital')
 
 # ---------------------------------------------------------------- shell
-for f in ('shell.js', 'shell.css', 'link.js', 'papers.js', 'papers.json', 'exam.js', 'exam.json'): cp(os.path.join(HERE, f), 'suite', f)
+for f in ('shell.js', 'shell.css', 'link.js', 'papers.js', 'papers.json'): cp(os.path.join(HERE, f), 'suite', f)
 for f in ('heart.webp', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'): cp(os.path.join(HERE, f), 'suite', f)
 URLS = {'main': '../', 'cards': 'cards/'} if '--web' in sys.argv else json.loads(rd(HERE, 'urls.json')); wr(rep(rd(HERE, 'index.html'), 'CARDS_URL', URLS['cards']), 'index.html'); cp(os.path.join(HERE, 'sw.js'), 'sw.js'); cp(os.path.join(HERE, 'manifest.webmanifest'), 'manifest.webmanifest')
-if '--web' not in sys.argv:  # the 512-file limit again: exam.js rides at the end of papers.js, and the private page loads one script fewer
-    wr(rd(HERE, 'papers.js') + '\n;' + rd(HERE, 'exam.js'), 'suite', 'papers.js'); os.remove(OUT + '/suite/exam.js')
-    h = rd(OUT, 'index.html'); t = '<script src="suite/exam.js"></script>\n'; assert h.count(t) == 1; wr(h.replace(t, ''), 'index.html')
 # ---------------------------------------------------------------- the Emergency tab: every emergency section of the notes, by page
 EM = [[t, [[r[1], re.sub(r'^\d+\. ', '', r[2])] for r in IX if r[0] == 'st4' and r[1].startswith(k + '/') and not re.search('Sources and what|Gaps filled|Guideline updates', r[2])]] for k, t in (('em3', 'Heart, aorta and bypass'), ('em1', 'Airway'), ('em2', 'Chest'))]
 EM.append(['Children', [[r[1], r[2]] for r in IX if r[0] == 'st4' and r[1].startswith('g13/') and re.match('(?i)cardiac arrest after paed|neonatal cardiac emerg', r[2])]])
 assert [len(l) for _, l in EM] == [18, 19, 18, 2], [len(l) for _, l in EM]
 assert sum(r[0] == 'st4' and "'" + r[1] + "'" in rd(HERE, 'shell.js') for r in IX if r[1].startswith('em4/')) == 5  # the five em4 buttons point at real sections
 open(OUT + '/suite/emergency.json', 'w').write(json.dumps(EM, ensure_ascii=False, separators=(',', ':')))
-# ---------------------------------------------------------------- the flashcards app, in its own folder next to OUT
+# ---------------------------------------------------------------- the practice app (exam questions and flashcards), in its own folder next to OUT
 OC = OUT + '-cards'; shutil.rmtree(OC, ignore_errors=True); os.makedirs(OC + '/suite'); os.makedirs(OC + '/icu')
 for d in ('st4cards', 'angiocards'): shutil.move(os.path.join(OUT, d), os.path.join(OC, d))
 shutil.move(OUT + '/icu/flashcards.html', OC + '/icu/flashcards.html'); shutil.move(OUT + '/suite/cards.json', OC + '/suite/cards.json')
 os.makedirs(OC + '/icu/pacing'); shutil.move(OUT + '/icu/pacing/index.html', OC + '/icu/pacing/index.html')
 for f in ('apple-touch-icon.png', 'favicon-32.png', 'LICENSE.txt'): shutil.copy(OUT + '/icu/' + f, OC + '/icu/' + f)
 for f in ('shell.js', 'shell.css', 'link.js', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'): shutil.copy(OUT + '/suite/' + f, OC + '/suite/' + f)
+for f in ('exam.js', 'exam.json'): shutil.copy(os.path.join(HERE, f), OC + '/suite/' + f)
 shutil.copy(OUT + '/hilum/LICENSE-3DSlicer-sample-scan.txt', OC + '/LICENSE-3DSlicer-sample-scan.txt')  # the label-the-picture cards use slices of these scans
 open(OC + '/suite/index.json', 'w').write(json.dumps([r for r in IX if r[0] in CARDS], ensure_ascii=False))
 open(OC + '/index.html', 'w').write(rep(rd(HERE, 'cards.html'), 'MAIN_URL', URLS['main'])); shutil.copy(OUT + '/sw.js', OC + '/sw.js')
-open(OC + '/manifest.webmanifest', 'w').write(rd(HERE, 'manifest.webmanifest').replace('Cardiothoracics', 'CT flashcards'))
+open(OC + '/manifest.webmanifest', 'w').write(rd(HERE, 'manifest.webmanifest').replace('Cardiothoracics', 'CT practice').replace('CT suite', 'CT practice'))
 print('topics', len(topics), 'links', sum(len(x[2]) for t in topics for x in t['l']), '| index', len(IX), collections.Counter(r[0] for r in IX))
 tot = [(os.path.getsize(os.path.join(r, f)), os.path.relpath(os.path.join(r, f), OUT)) for r, _, fs in os.walk(OUT) for f in fs]
 print('files', len(tot), 'MB', sum(t[0] for t in tot) // 1000000, 'largest', max(tot))
