@@ -1,0 +1,86 @@
+[
+ {
+  "q": "Heart CT: which phase for the annulus, which for the coronaries?",
+  "a": "- Annulus: **systole**, 30 to 40%\n- Coronaries: **mid diastole**, 70 to 75% at slow rates",
+  "sec": "Heart CT in one minute: the same order every time",
+  "src": "Cardiac 9; Cheat sheet 24",
+  "tag": "technique"
+ },
+ {
+  "q": "Heart CT top to bottom: name seven levels.",
+  "a": "- **Arch**\n- **Carina**\n- **Pulmonary artery** split\n- **Left main** and appendage\n- **Aortic valve** and left atrium\n- **Four chambers**\n- **Underside**: coronary sinus, IVC",
+  "sec": "Seven levels from arch to liver",
+  "src": "Read from a scan",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What runs behind the ascending aorta and superior vena cava on CT?",
+  "a": "- The **right pulmonary artery**",
+  "sec": "Seven levels from arch to liver",
+  "src": "Read from a scan",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Why not measure the aortic root on an axial slice?",
+  "a": "- The root **leans**\n- A flat slice cuts it at an angle: looks **oval and too big**\n- Use a plane **at right angles** to the root",
+  "sec": "The root: why one flat slice is not enough",
+  "src": "Cardiac 9; Cheat sheet 24",
+  "tag": "viva"
+ },
+ {
+  "q": "CAD-RADS 2.0: give the narrowing for 0 to 5.",
+  "a": "- 0: **none**\n- 1: **1 to 24%**\n- 2: **25 to 49%**\n- 3: **50 to 69%**\n- 4A: **70 to 99%**, one or two vessels\n- 4B: **left main 50%+** or three at 70%+\n- 5: **blocked**",
+  "sec": "Coronary CT: from picture to number",
+  "src": "CAD-RADS 2.0, 2022",
+  "tag": "classification"
+ },
+ {
+  "q": "High-risk plaque on coronary CT: the four features, and how many count?",
+  "a": "- Any **two** of:\n- Spotty calcium\n- Dark core **under 30 HU**\n- Outward bulging **over 1.1**\n- **Napkin-ring** sign",
+  "sec": "Coronary CT: from picture to number",
+  "src": "CAD-RADS 2.0, 2022",
+  "tag": "classification"
+ },
+ {
+  "q": "CT flow reserve: abnormal and normal?",
+  "a": "- Abnormal **0.75 or less**\n- Normal **over 0.80**",
+  "sec": "Coronary CT: from picture to number",
+  "src": "CAD-RADS 2.0, 2022",
+  "tag": "number"
+ },
+ {
+  "q": "Root line on an ungated CT: flap or movement?",
+  "a": "- Movement: one or two slices, line **carries on outside** the aorta\n- Repeat with **gating**, or TOE",
+  "sec": "Artefact or disease?",
+  "src": "Taguchi 2009; general teaching",
+  "tag": "decision"
+ },
+ {
+  "q": "Dark tip in the left atrial appendage on an early scan: what next?",
+  "a": "- Scan again **late** (up to 6 min) or TOE\n- Slow flow **fills in**, clot does not\n- A **full** appendage early rules clot out",
+  "sec": "Artefact or disease?",
+  "src": "Spagnolo 2020",
+  "tag": "decision"
+ },
+ {
+  "q": "After sternotomy: how long is air behind the sternum normal? Swelling? A 4 mm gap?",
+  "a": "- Air: **1 to 2 weeks**\n- Swelling, small pockets: **2 to 3 weeks**\n- Gap of 4 mm or less: **up to 12 months**",
+  "sec": "CT after sternotomy: what is allowed, and when",
+  "src": "Reifegerste 2025",
+  "tag": "number"
+ },
+ {
+  "q": "When does CT become more specific for mediastinitis?",
+  "a": "- **After 21 days**",
+  "sec": "CT after sternotomy: what is allowed, and when",
+  "src": "Reifegerste 2025",
+  "tag": "number"
+ },
+ {
+  "q": "CT signs of a sternum coming apart?",
+  "a": "- **Two or more** wires moved\n- Dark stripe **over 3 mm**",
+  "sec": "CT after sternotomy: what is allowed, and when",
+  "src": "Reifegerste 2025",
+  "tag": "complication"
+ }
+]

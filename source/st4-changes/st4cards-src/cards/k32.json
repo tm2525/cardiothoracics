@@ -1,0 +1,58 @@
+[
+ {
+  "q": "TOE: what is at the top of the screen, and why?",
+  "a": "- Whatever touches the probe: the **left atrium**\n- Left and right stay the same as TTE at 0°",
+  "sec": "From TTE to TOE: turn the picture over",
+  "src": "Cardiac 9",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Mid-oesophageal TOE angles: four chamber, AV short axis, RV inflow-outflow, two chamber, bicaval, long axis?",
+  "a": "- Four chamber **0 to 20°**\n- AV short axis **25 to 45°**\n- RV inflow-outflow **50 to 70°**\n- Two chamber **80 to 100°**\n- Bicaval **90 to 110°**\n- Long axis **120 to 140°**",
+  "sec": "From TTE to TOE: turn the picture over",
+  "src": "Cardiac 9",
+  "tag": "number"
+ },
+ {
+  "q": "TOE long axis: which mitral scallops are cut?",
+  "a": "- **A2 and P2**\n- The leaflet beside the **aorta** is always anterior",
+  "sec": "Mitral valve views: four chamber, two chamber, long axis",
+  "src": "Cardiac 9",
+  "tag": "anatomy"
+ },
+ {
+  "q": "TOE two chamber: what normal structure is often called appendage clot?",
+  "a": "- The **ridge** between the appendage and the **left upper pulmonary vein**",
+  "sec": "Mitral valve views: four chamber, two chamber, long axis",
+  "src": "Cardiac 9",
+  "tag": "decision"
+ },
+ {
+  "q": "TOE aortic short axis: name each cusp by its neighbour.",
+  "a": "- Non-coronary: **atrial septum**\n- Left: screen right, **left main**\n- Right: bottom, nearest **RV outflow** and sternum",
+  "sec": "Aortic valve and right heart views",
+  "src": "Cardiac 9",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Which TOE view for guidewires and venous cannulae, and which cava is where?",
+  "a": "- **Bicaval**\n- Inferior cava **left** of screen, superior cava **right**",
+  "sec": "Aortic valve and right heart views",
+  "src": "Cardiac 9",
+  "tag": "technique"
+ },
+ {
+  "q": "Why can TOE not clear the cannulation site?",
+  "a": "- **Trachea and left main bronchus** lie between probe and upper ascending aorta\n- Air blocks ultrasound\n- Use an **epiaortic** scan",
+  "sec": "Aorta and transgastric views",
+  "src": "Cardiac 9",
+  "tag": "viva"
+ },
+ {
+  "q": "Short axis: which wall is at the top on TTE, and on TOE?",
+  "a": "- TTE: **anterior**\n- TOE (transgastric): **inferior**",
+  "sec": "Aorta and transgastric views",
+  "src": "Cardiac 9",
+  "tag": "anatomy"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "q": "Chest CT: what does each window show best?",
+  "a": "- Lung: nodules, fissures, airways, air\n- Soft tissue: vessels, nodes, pleura\n- Bone: ribs, sternum, spine, calcium",
+  "sec": "Chest CT in one minute: the same order every time",
+  "src": "General teaching",
+  "tag": "technique"
+ },
+ {
+  "q": "CT density: simple fluid, liquid blood, clot?",
+  "a": "- Fluid **15 HU or less**\n- Liquid blood **30 to 45**\n- Clot **50 to 90**",
+  "sec": "Chest CT in one minute: the same order every time",
+  "src": "Oikonomou 2011",
+  "tag": "number"
+ },
+ {
+  "q": "Stations 5 and 4L: what separates them, and which can EBUS reach?",
+  "a": "- The **ligament** line: 5 is outside, 4L inside\n- EBUS reaches **4L**, not 5",
+  "sec": "Middle of the chest: seven levels",
+  "src": "Thoracic 1",
+  "tag": "anatomy"
+ },
+ {
+  "q": "CT just above the arch, front to back?",
+  "a": "- **Veins, arteries, airway, gullet**",
+  "sec": "Middle of the chest: seven levels",
+  "src": "Read from a scan",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How do you find a fissure on CT?",
+  "a": "- A **thin white line**, or\n- A **band with no vessels**",
+  "sec": "Lungs: lobes, fissures and segments",
+  "src": "General teaching",
+  "tag": "anatomy"
+ },
+ {
+  "q": "At arch level, what may already be at the back of the left chest?",
+  "a": "- **Segment 6**, left lower lobe",
+  "sec": "Lungs: lobes, fissures and segments",
+  "src": "Read from a scan",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Ground glass or consolidation?",
+  "a": "- Ground glass: vessels **still seen**\n- Consolidation: vessels **hidden**",
+  "sec": "Lung patterns in pictures",
+  "src": "Fleischner 2024",
+  "tag": "classification"
+ },
+ {
+  "q": "Micronodule, nodule, mass: sizes?",
+  "a": "- Micronodule **under 6 mm**\n- Nodule **30 mm or less**\n- Mass **over 30 mm**",
+  "sec": "Lung patterns in pictures",
+  "src": "Fleischner 2024",
+  "tag": "number"
+ },
+ {
+  "q": "Smooth or beaded septal thickening?",
+  "a": "- Smooth: **oedema**\n- Beaded: **lymphatic spread**, sarcoid",
+  "sec": "Lung patterns in pictures",
+  "src": "Fleischner 2024; general teaching",
+  "tag": "decision"
+ },
+ {
+  "q": "CT: empyema or lung abscess?",
+  "a": "- Empyema: lens, blunt angle, thin smooth wall, **split pleura**, lung pushed away\n- Abscess: round, sharp angle, **thick ragged wall**",
+  "sec": "Pleura: fluid, pus and air",
+  "src": "Stark 1983; Imburgio 2022",
+  "tag": "decision"
+ },
+ {
+  "q": "Can CT density tell exudate from transudate?",
+  "a": "- **No**: about 12 against 5 HU, with wide overlap\n- Put a **needle** in",
+  "sec": "Pleura: fluid, pus and air",
+  "src": "Çullu 2014",
+  "tag": "viva"
+ },
+ {
+  "q": "CT: how does chronic clot differ from acute?",
+  "a": "- On the **wall**, webs and bands\n- Vessel **small**, clot may be calcified\n- **Mosaic** lung, big bronchial arteries\n- RV **thick**, not just big",
+  "sec": "Clot in the lung arteries: new or old?",
+  "src": "Muscogiuri 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "CT signs of right heart strain and pulmonary hypertension?",
+  "a": "- RV/LV **over 1.0**, septum bowed left\n- Main PA **over 29 mm** men, **27 mm** women\n- PA/aorta **over 0.9**",
+  "sec": "Clot in the lung arteries: new or old?",
+  "src": "Muscogiuri 2024",
+  "tag": "number"
+ },
+ {
+  "q": "Lung contusion: when does it show, and when should it clear?",
+  "a": "- May be hidden on a film for **6 hours**\n- Starts to clear at **24 to 48 h**\n- Gone by **3 to 14 days**",
+  "sec": "Chest trauma on CT",
+  "src": "Oikonomou 2011",
+  "tag": "number"
+ },
+ {
+  "q": "What does the fallen lung sign mean?",
+  "a": "- **Torn main airway**: the lung drops away from the hilum",
+  "sec": "Chest trauma on CT",
+  "src": "Oikonomou 2011",
+  "tag": "complication"
+ },
+ {
+  "q": "Lobar torsion: which lobe, and what does CT show?",
+  "a": "- **Middle lobe** after right upper lobectomy\n- Vessels **taper** at the hilum\n- Lobe swollen, poorly enhancing",
+  "sec": "CT after lung surgery",
+  "src": "Murota 2025",
+  "tag": "complication"
+ },
+ {
+  "q": "After left upper lobectomy, where do you look for clot, and why?",
+  "a": "- The **pulmonary vein stump**\n- Risk of **stroke**",
+  "sec": "CT after lung surgery",
+  "src": "Murota 2025",
+  "tag": "complication"
+ },
+ {
+  "q": "FDG uptake after lung surgery: how long is healing a fair explanation?",
+  "a": "- Fades by **3 months**\n- Rare beyond **6 months**",
+  "sec": "CT after lung surgery",
+  "src": "Murota 2025",
+  "tag": "number"
+ }
+]
