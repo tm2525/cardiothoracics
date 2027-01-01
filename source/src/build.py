@@ -183,6 +183,26 @@ for k, c in enumerate(json.loads(rd(HILUM, 'data', 'cases.json'))): add('hilum',
 
 # ---------------------------------------------------------------- the lab: modules ported from the owner's Ostium app, kept in lab/ of this repository (they read the models in hilum/data)
 LABD = os.path.abspath(os.path.join(HERE, '..', '..', 'lab')); cp(LABD, 'lab')
+if '--web' not in sys.argv:  # a Claude app holds at most 512 files: the lab's pictures go in one file, and go.js puts them back
+    import base64, glob
+    pics = sorted(glob.glob(OUT + '/lab/*/*.webp')); js({os.path.relpath(f, OUT + '/lab'): base64.b64encode(open(f, 'rb').read()).decode() for f in pics}, 'lab', 'img.json')
+    for d in ('spot', 'stages'): shutil.rmtree(f'{OUT}/lab/{d}')
+    for f in glob.glob(OUT + '/lab/plates/*.webp'): os.remove(f)
+    ent = ['lab', 'anatomy', 'field', 'reconstruction', 'round', 'skills', 'solid-worker']  # the modules are joined too (needs: npm i esbuild, and ESBUILD set to its path)
+    subprocess.run([os.environ.get('ESBUILD', 'esbuild'), *[f'{LABD}/{e}.mjs' for e in ent], '--bundle', '--splitting', '--format=esm', '--minify', '--charset=utf8', '--out-extension:.js=.mjs', '--log-level=error', '--outdir=' + OUT + '/lab', '--allow-overwrite'], check=True)
+    for f in glob.glob(OUT + '/lab/*.mjs') + [OUT + '/lab/ct.js', OUT + '/lab/states.js']:
+        b = os.path.basename(f)
+        if os.path.exists(os.path.join(LABD, b)) and b[:-4] not in ent: os.remove(f)
+    dat = [f for f in glob.glob(OUT + '/lab/*.json') if not f.endswith('img.json')] + [OUT + '/lab/plates/index.json']
+    js({os.path.relpath(f, OUT + '/lab'): json.load(open(f, encoding='utf-8')) for f in dat}, 'lab', 'data.json')
+    for f in dat: os.remove(f)
+    os.rmdir(OUT + '/lab/plates')
+    wr(rd(LABD, 'go.js') + """
+
+{const f=window.fetch;let D;window.fetch=(u,o)=>{const k=String(u?.url||u).replace(/^\\.\\//,'');return/^[\\w/-]+\\.json$/.test(k)&&k!=='img.json'&&k!=='data.json'?(D=D||f('data.json').then(r=>r.json())).then(d=>k in d?new Response(JSON.stringify(d[k]),{headers:{'Content-Type':'application/json'}}):f(u,o)):f(u,o)}}
+{let J;const put=i=>{const k=i.getAttribute('src');if(/^(plates|spot|stages)\\//.test(k||''))(J=J||fetch('img.json').then(r=>r.json())).then(d=>{if(d[k]&&i.getAttribute('src')===k)i.src='data:image/webp;base64,'+d[k]})};
+new MutationObserver(L=>{for(const m of L){if(m.type==='attributes')put(m.target);else for(const n of m.addedNodes)if(n.nodeType===1){if(n.tagName==='IMG')put(n);n.querySelectorAll('img').forEach(put)}}}).observe(document,{childList:true,subtree:true,attributes:true,attributeFilter:['src']})}
+""", 'lab', 'go.js')
 LAB = json.loads(re.search(r'^const LAB=(.*?\]\]\]\]);$', rd(HERE, 'shell.js'), re.M | re.S)[1]); LABS = {}
 def lab(h, t, w): LABS[h] = t; add('lab', h, t, w)
 for g, l in LAB:
