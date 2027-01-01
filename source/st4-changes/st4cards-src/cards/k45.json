@@ -1,0 +1,163 @@
+[
+ {
+  "q": "Which signs rule in severe aortic stenosis, and which one rules stenosis out?",
+  "a": "- In: **slow-rising carotid**, late-peaking murmur, soft second sound\n- Out: **no murmur over the right carotid**",
+  "sec": "Examining a heart patient",
+  "src": "Etchells 1997 (abstract)",
+  "tag": "examination"
+ },
+ {
+  "q": "What makes a cannon a wave?",
+  "a": "- The atrium beats against a **shut tricuspid valve**\n- Think of **complete heart block** or VT",
+  "sec": "Examining a heart patient",
+  "src": "Stanford Medicine 25",
+  "tag": "examination"
+ },
+ {
+  "q": "Can a normal stethoscope examination rule out valve disease?",
+  "a": "- **No**: GPs heard only 44% of significant disease in people over 65 without symptoms\n- Ask for an echo",
+  "sec": "Examining a heart patient",
+  "src": "Gardezi 2018 (abstract)",
+  "tag": "examination"
+ },
+ {
+  "q": "How do you test for clubbing with two fingers?",
+  "a": "- Put the same fingers **back to back**\n- The diamond window **disappears**",
+  "sec": "Examining a chest patient",
+  "src": "Sarkar 2012",
+  "tag": "examination"
+ },
+ {
+  "q": "Which sign best rules in a pleural effusion, and which rules it out?",
+  "a": "- In: **dull percussion** (LR 8.7)\n- Out: **normal tactile fremitus** (LR 0.21)",
+  "sec": "Examining a chest patient",
+  "src": "Wong 2009 (abstract)",
+  "tag": "examination"
+ },
+ {
+  "q": "Painful wrists and ankles with clubbing: what is it and what must you look for?",
+  "a": "- **Hypertrophic osteoarthropathy**\n- **Lung cancer**, above all non-small cell",
+  "sec": "Lungs and whole-body disease",
+  "src": "Yap 2017 (abstract)",
+  "tag": "examination"
+ },
+ {
+  "q": "Name five ways rheumatoid arthritis affects the chest.",
+  "a": "- Lung fibrosis\n- Nodules\n- Effusion\n- Bronchiectasis and small airway disease\n- Stiff cricoarytenoid joints, so warn the anaesthetist",
+  "sec": "Lungs and whole-body disease",
+  "src": "Kadura 2021",
+  "tag": "pathology"
+ },
+ {
+  "q": "Costochondritis or Tietze syndrome?",
+  "a": "- **Tietze swells**, usually one joint (second or third), younger patient\n- Costochondritis does not swell and affects several joints",
+  "sec": "Chest wall pain, infection and Poland syndrome",
+  "src": "Rokicki 2018",
+  "tag": "pathology"
+ },
+ {
+  "q": "When do antibiotics alone suit an infected sternoclavicular joint?",
+  "a": "- No **abscess** and no **bone destruction**\n- Otherwise resect and cover with muscle",
+  "sec": "Chest wall pain, infection and Poland syndrome",
+  "src": "Ali 2020",
+  "tag": "management"
+ },
+ {
+  "q": "Which gene marks a solitary fibrous tumour, and what goes into the risk score?",
+  "a": "- **NAB2-STAT6**\n- Age, size, mitoses, necrosis (modified Demicco)",
+  "sec": "Solitary fibrous tumour of the pleura",
+  "src": "Demicco 2017 (abstract)",
+  "tag": "pathology"
+ },
+ {
+  "q": "Give the MGFA classes of myasthenia.",
+  "a": "- **I** eyes only\n- **II, III, IV** mild, moderate, severe\n- **V** intubated\n- **a** limbs, **b** swallowing and breathing",
+  "sec": "Myasthenia: grading and tests",
+  "src": "StatPearls myasthenia",
+  "tag": "classification"
+ },
+ {
+  "q": "Ice test and single-fibre EMG are both negative. What does it mean?",
+  "a": "- Look for **another cause**\n- Negative predictive value 94%",
+  "sec": "Myasthenia: grading and tests",
+  "src": "Giannoccaro 2020 (abstract)",
+  "tag": "investigation"
+ },
+ {
+  "q": "How do you rule out a bruised heart?",
+  "a": "- **ECG and troponin both normal**\n- Echo only for low pressure or arrhythmia",
+  "sec": "Chest injuries that are easy to miss",
+  "src": "Clancy 2012 (abstract)",
+  "tag": "emergency"
+ },
+ {
+  "q": "Purple swollen face, pinpoint bleeding and red eyes after a crush. Diagnosis?",
+  "a": "- **Traumatic asphyxia**\n- Support oxygen and circulation, find the other injuries",
+  "sec": "Chest injuries that are easy to miss",
+  "src": "Sertaridou 2012",
+  "tag": "emergency"
+ },
+ {
+  "q": "Does a broken first rib mean a torn aorta?",
+  "a": "- **No, not by itself**\n- It marks high energy, so look for other injuries",
+  "sec": "Chest injuries that are easy to miss",
+  "src": "Poole 1989; Luceri 2018 (abstracts)",
+  "tag": "emergency"
+ },
+ {
+  "q": "Who needs steroid cover, and what do you give?",
+  "a": "- Prednisolone **5 mg or more a day for a month or more**, or adrenal failure\n- **Hydrocortisone 100 mg IV**, then **200 mg over 24 hours**",
+  "sec": "Steroid cover for surgery",
+  "src": "Woodcock 2020",
+  "tag": "dose"
+ },
+ {
+  "q": "How long is a car driver off the road after CABG, valve surgery, valve by catheter and a pacemaker?",
+  "a": "- CABG **4 weeks**\n- Valve surgery **4 weeks**\n- By catheter **2 weeks**\n- Pacemaker **1 week**, and tell DVLA",
+  "sec": "Going home: driving and lifting",
+  "src": "DVLA 2025",
+  "tag": "numbers"
+ },
+ {
+  "q": "At what size of aortic aneurysm must a car driver stop?",
+  "a": "- **6.5 cm** or more\n- 6 to 6.4 cm: may drive, but must tell DVLA",
+  "sec": "Going home: driving and lifting",
+  "src": "DVLA 2025",
+  "tag": "numbers"
+ },
+ {
+  "q": "What do the letters of SPIKES stand for?",
+  "a": "- **S**etting, **P**erception, **I**nvitation\n- **K**nowledge, **E**mpathy, **S**trategy and summary",
+  "sec": "Bad news, interpreters and complaints",
+  "src": "Baile 2000 (abstract)",
+  "tag": "professional"
+ },
+ {
+  "q": "What are the two time limits in an NHS complaint (England)?",
+  "a": "- Patient: **12 months** to complain\n- Trust: **3 working days** to acknowledge",
+  "sec": "Bad news, interpreters and complaints",
+  "src": "NHS England complaints policy",
+  "tag": "professional"
+ },
+ {
+  "q": "A patient dies after an operation. Who must you think of telling?",
+  "a": "- The **coroner**, in writing, if the operation or treatment may have caused it\n- Otherwise the **medical examiner** checks the certificate",
+  "sec": "When a patient dies (England and Wales)",
+  "src": "Notification of Deaths Regulations 2019; death certification 2024",
+  "tag": "professional"
+ },
+ {
+  "q": "What turns an audit into a complete cycle?",
+  "a": "- **Measuring again** after the change",
+  "sec": "Audit, improvement and feedback",
+  "src": "Standard teaching",
+  "tag": "professional"
+ },
+ {
+  "q": "What are the two main sources of carbon in an operation?",
+  "a": "- Theatre **electricity**\n- **Single-use** items",
+  "sec": "Computers, AI and greener surgery",
+  "src": "Rizan 2020 (abstract)",
+  "tag": "professional"
+ }
+]

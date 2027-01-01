@@ -1,0 +1,453 @@
+1 c14/the-circuit c14/types-of-bypass-and-extracorporeal-support-1 ~bypass
+2 c19/determinants-of-cardiac k3/output-resistance k3/derived ~output
+3 c19/haemostasis-on-bypass k4/post-op-bleeding ~clot|fibrin
+4 c14/pharmacokinetics k13/heparin k4/heparin-and-act ~heparin
+5 k13/inotropes c17/drugs ~noradrenaline
+6 k4/tranexamic k13/haemostatic ~tranexamic
+7 k13/antiplatelets k13/anticoagulants-stopping k13/thrombolysis ~ticagrelor|rivaroxaban
+8 c14/the-circuit c14/cpb-guideline-2024-part-1 ~flow
+9 c14/the-circuit c14/cpb-guideline-2024-part-2 ~oxygenator
+10 c14/cpb-guideline-2024-part-3 ~pressure
+11 c14/systemic-inflammatory ~complement|cytokine
+12 c10/cardiopulmonary-bypass-the-2024 k4/pump-flow ~pulsat
+13 c14/pharmacokinetics ~volume of distribution|protein
+14 k4/haemodilution c14/cpb-guideline-2024-eacts-eactaic-ebcp-sections-7-8 ~prim|haematocrit
+15 k4/cooling c19/hypothermia k44/reading-acid ~alpha
+16 c14/cpb-guideline-2024-part-6 c17/complications ~stroke|delirium|neuro
+17 c10/patient-blood-management-the c10/patients-who-refuse ~cell sal|cell sav
+18,21 c20/minimally-invasive k37/how-to-read c14/cannulation-for-bypass-6 ~mini
+20 k21/1-isolated-first-time-cabg-indications c17/sternal-dehiscence c17/deep-sternal-wound-infection-and ~stern
+22 c14/cannulation-for-bypass-1 c14/cannulation-for-bypass-2 k37/how-to-read ~cannul
+23 c14/troubleshooting c14/pump-emergencies-on-bypass-1 em4/air-in ~air|drill
+24 k28/separation k28/difficult c14/coming-off ~wean|separat
+25 c14/cannulation-for-bypass-4 k21/gaps-filled ~femoral
+26 c11/re-entry c11/before-theatre k38/opening-the-chest em3/5-injury ~stern|saw
+27 c14/cardioplegia-in-depth-1 k36/choosing ~potassium|arrest
+28 c14/myocardial-protection k36/choosing ~cardioplegia
+29 k36/the-solutions c14/cardioplegia-in-depth-4 ~retrograde|del Nido
+30 c14/myocardial-protection-without ~fibrillat
+31 c14/cpb-guideline-2024-part-5 c10/perioperative-myocardial ~cardioplegia|injury
+32 k36/by-operation-coronary k36/by-operation-valves k36/by-operation-redo ~cardioplegia
+33 c14/cannulation-for-bypass-5 k36/the-solutions ~cardioplegia
+34 k13/inotropes c17/drugs k3/vasoactive-and ~milrinone
+35 c15/mechanical-circulatory c15/protected-cardiac c15/post-cardiotomy ~ECMO|ECLS|Impella
+36 c15/intra-aortic k3/intra-aortic ~aortic regurg|contraind
+37 c15/intra-aortic c19/reading-pressure-traces-part-4 ~diastol
+38 c15/mechanical-circulatory k3/impella ~Impella
+39 c15/durable-ventricular c15/temporary-ventricular k9/lvad-candidacy ~LVAD|bridge
+40 c15/temporary-mcs-guideline-2025-eacts-sts-aats-part-1 k9/lvad-candidacy ~shock
+41 c19/reading-pressure-traces-part-4 em3/16-balloon ~timing|early
+42 em3/16-balloon c15/intra-aortic ~limb|leg
+43 c15/intra-aortic k21/gaps-filled ~femoral|insert
+44 c19/coronary-arteries k22/coronary-arteries g12/coronary-artery-anomalies ~circumflex
+45 c5/2024-esc-chronic-coronary-syndromes-guideline-part-2 k10/coronary-which ~FFR|ischaemia
+46 k25/* k12/adult-cardiac c10/risk-models ~EuroSCORE
+47 c5/coronary-surgery-indications k21/1-isolated-first-time-cabg-indications ~off-pump|off pump
+48 k21/1-isolated-first-time-cabg-complications k10/coronary-conduit ~patency
+49 c5/coronary-surgery-indications c5/conduit-harvest-and ~radial|mammary
+50 c5/composite k38/coronary-surgery ~mammary|radial|composite
+51 c11/alternatives c11/myocardial-protection-with c11/frcs-atlas ~graft
+52 c5/esc-2024-chronic-coronary-syndromes-revascularisation k10/coronary-syntax ~PCI
+53 c5/esc-2024-chronic-coronary-syndromes-lipid c5/cardiac-rehabilitation-and ~LDL
+54 c5/post-infarction-septal c5/free-wall em3/8-post ~rupture
+55 c18/left-ventricular-aneurysm k19/* c5/post-infarction-septal ~aneurysm
+56 c5/cardiac-rehabilitation-in c5/cardiac-rehabilitation-and ~rehabilitation
+57,69 c5/conduit-harvest-in-drawings-4 c5/conduit-harvest-and ~endoscopic
+58,70 c20/minimally-invasive k37/coronary-surgery ~MIDCAB|thoracotomy
+59 k45/examining-a-heart c10/who-is-high-risk c5/conduit-harvest-in-drawings-1 ~murmur|Allen
+60 c5/reading-a-coronary-angiogram-part-1 k27/coronary-angiogram c5/catheter-laboratory ~FFR|view
+61 c19/reading-pressure-traces-part-3 k3/normal-pressures ~wedge|pressure
+62 k31/tte c9/reading-a-toe-study-in-theatre-part-1 k33/* c9/echocardiography-views ~view
+63 c5/nuclear ~SPECT
+64 c17/the-first-hours c17/complications ~hour
+65 k21/1-isolated-first-time-cabg-complications em3/12-new k20/9- ~graft|infarction
+66 c5/conduit-harvest-in-drawings-3 ~saphenous
+67 c5/conduit-harvest-in-drawings-5 c5/conduit-harvest-and ~mammary
+68 c5/radial-artery-harvest c5/conduit-harvest-in-drawings-2 ~radial
+71 k21/1-isolated-first-time-cabg-indications c5/composite ~proximal
+72 k38/coronary-surgery k21/1-isolated-first-time-cabg-indications ~distal|arteriotomy|anastomosis
+73 k21/1-isolated-first-time-cabg-indications k37/coronary-surgery ~clamp|graft
+74 c5/coronary-surgery-indications k37/operations-without ~off-pump|off pump
+75 c20/minimally-invasive ~MIDCAB|minimally
+76 c11/course-notes c11/myocardial-protection-with k37/coronary-surgery ~graft
+77 c5/post-infarction-septal c5/free-wall ~papillary|septal
+78 c18/left-ventricular-aneurysm k19/* ~aneurysm
+79 c19/fibrous-skeleton k22/conduction k38/the-aortic-root ~valve
+80 c19/cardiac-cycle c19/determinants ~volume
+81 c19/myocyte k22/conduction c18/pacing-basics ~node|potential
+82 c1/mitral-valve-disease-causes k1/* c4/left-ventricular-size ~stenosis|regurg
+83 c4/left-ventricular-size ~LV
+84 c4/combined c4/esc-eacts-2025-valvular-heart-disease-guidelines-multiple ~mixed|combined
+85 c5/combined-valve k21/3-combined ~CABG
+86 k44/why-atrial c7/surgical-treatment k16/postoperative-af-after-cardiac-surgery-treatment ~fibrillation
+87 k20/7- c8/endocarditis-2023-esc-guideline c8/surgical-management-of-endocarditis ~vegetation|endocarditis
+88 c9/imaging-and-invasive k1/* ~echo
+89 c4/aortic-valve-surgery-tavi c1/thresholds-mitral-regurg c4/esc-eacts-2025-valve-guideline-all ~class|LVEF|symptom
+90 k25/* k12/adult-cardiac c2/tri-score ~EuroSCORE|score
+91 c4/types-of-aortic c4/prosthesis-choice c4/ross-procedure-in-adults-eacts-expert-consensus-part-1 ~bioprosthes|autograft
+92 k44/what-valves c4/types-of-aortic ~carbon|hinge
+93 c4/prosthetic-valve-deterioration k21/2-isolated em3/17-valve ~thrombosis|mortality
+94 c18/pacing-basics k16/pacing-after-cardiac ~pacing
+95 c7/the-cox-maze k16/concomitant ~maze
+96 k45/examining-a-heart ~murmur
+97 c5/reading-a-coronary-angiogram-part-1 k27/coronary-angiogram ~view|vessel
+98 c19/reading-pressure-traces-part-3 k3/normal ~gradient|pressure
+99 c9/all-28 k32/* k33/* c9/grading-aortic ~view
+100 c8/endocarditis-antimicrobial-therapy-part-1 k15/antibiotic ~weeks
+101 c17/complications em4/av-groove em3/17-valve ~rupture|block|valve
+102 k13/anticoagulation-after k13/anticoagulant-reversal ~INR|vitamin K
+103 c20/minimally-invasive c1/minimally-invasive ~mini
+104 k21/2-isolated k37/aortic-valve ~clamp|annulus|valve
+105 k21/4-isolated c1/isolated-mitral k38/mitral ~chord
+106 c2/operative-technique-step c2/resection k37/mitral-tricuspid ~ring|annulopl
+107 k21/3-combined c5/combined-valve ~CABG
+108 c5/combined-valve k36/by-operation-valves ~mitral
+109 c4/the-small-aortic-root k38/root-enlargement c4/root-enlargement ~enlarge
+110 c11/reoperative-aortic c11/reoperative-mitral c11/alternatives ~redo|reoperat|sternotomy
+111 c8/surgical-management-of-infective-endocarditis-part-2 c8/commando k38/the-aortic-root ~abscess|debrid
+112 c7/the-cox-maze k16/left-atrial c7/laaos ~appendage|maze
+113 c1/mitral-repair-techniques k38/mitral ~ring|chord
+114 c4/sutureless ~sutureless
+115 c20/minimally-invasive k37/aortic-valve ~ministernotomy|mini
+116 c1/minimally-invasive k38/the-clamp ~mini|thoracotomy
+117 c20/transcatheter-aortic k34/the-root ~femoral|TAVI|TAVR
+118 c20/transcatheter-mitral c20/transcatheter-valve-therapy c2/transcatheter ~TEER|edge
+119 c19/hypothermia c14/deep-hypothermic-circulatory-arrest-in-diagrams-1 ~metabolic
+120 c19/surface c19/pericardium k22/aortic-arch ~aorta|arch
+121 c10/lower-limb k21/gaps-filled c14/cannulation-for-bypass-3 ~femoral|axillary
+122 k44/blood-supply k2/spinal-cord-protection ~spinal
+123 c6/american-guideline-acc-aha-2022-aortic-disease-part-2 k2/heritable ~Marfan|media|gene
+124 k2/growth k2/root-and-ascending ~growth|mm
+125 c9/ct-angiography-of-the-aorta k2/definitions c6/aortic-imaging ~measure
+126 k2/spinal-cord-protection k36/protecting c14/cpb-guideline-2024-eacts-eactaic-ebcp-section-10 ~cerebral|CSF|brain
+127 k20/1- em3/6-acute c6/acute-aortic-syndromes-frcs ~dissection
+128 k18/blunt-thoracic t15/the-widened ~isthmus|grade
+129 k2/descending c6/american-guideline-2022-acc-aha-thoracoabdominal k37/aorta-descending ~thoracoabdominal
+130 k2/dissection-classification c6/type-a-dissection-how-far c6/eacts-sts-2024-aortic-guideline-4 ~non-A
+131 c6/type-a-dissection-how-far k37/aorta-arch ~frozen|FET
+132 c6/endoleak c6/eacts-sts-2024-aortic-guideline-part-3 k2/tevar ~debranch
+133 c6/aortic-root-and-ascending-aorta-in-diagrams-3 c6/descending-thoracic ~mortality|survival
+134 k2/tevar k2/type-b c6/endoleak ~TEVAR|stent
+135 c10/secondary-prevention c6/esc-2024-aortic-guideline-aortic-atheroma ~blood pressure|statin
+136 k45/examining-a-heart c10/who-is-high-risk ~pulse|risk
+137 k45/aortic-mri ~aortogram
+138 c9/reading-a-toe-study-in-theatre-part-2 k31/* k32/* ~aort
+139 k34/seven-levels k27/type-a c6/reading-the-ct-in-acute-type-a-dissection-part-2 ~flap|aort
+140 k45/aortic-mri c9/american-guideline-acc-aha-2022-aortic-disease ~MRI|MR
+141 c17/the-first-hours k2/spinal-cord-protection ~pressure
+142 c6/descending-thoracic c6/endoleak k36/when-it-goes ~leak|paraplegia|brain
+143 c14/types-of-bypass-and-extracorporeal-support-2 k37/aorta-descending ~left heart
+144 k36/running k36/safe-arrest c14/gaps-filled-13-december-2026-retrograde ~antegrade|minutes
+145 c14/cannulation-for-bypass-3 ~axillary
+146 k20/1- k37/aorta-arch c6/type-a-dissection-textbook ~hemiarch|open distal|arch
+147 c6/aortic-root-and-ascending-aorta-in-diagrams-2 k37/aorta-root k38/the-aortic-root ~Bentall|button
+148 c6/arch-replacement k37/aorta-arch c6/american-guideline-2022-acc-aha-thoracoabdominal ~arch
+149 c6/aortic-root-and-ascending-aorta-in-diagrams-2 k37/aorta-root ~ascending
+150 c4/aortic-valve-repair-and-valve-sparing-root-replacement ~David|reimplant
+151,157 c16/cardiac-tumours ~myxoma
+152,158 c16/acute-pulmonary-embolism c16/nice-ng158 em3/7- ~thrombolysis|anticoag
+153 c16/chronic-thromboembolic c16/cteph-esc ~endarterectomy
+154 c18/alternatives k16/device-implant ~leadless|epicardial
+155,160 c18/hypertrophic-obstructive-cardiomyopathy-part-1 c18/hypertrophic-obstructive-cardiomyopathy-part-4 ~gradient
+156 k44/why-atrial ~pulmonary vein
+159 k16/device-implant k16/lead-extraction ~infection|extract
+161 c16/cardiac-tumours k37/other-adult ~atrial
+162 c16/pulmonary-embolectomy k37/other-adult ~embolectomy
+163 c18/surgical-epicardial c18/alternatives ~epicardial
+164 c18/transvenous-lead k16/lead-extraction ~extract
+165 c18/hypertrophic-obstructive-cardiomyopathy-part-5 c18/transaortic ~myectomy
+166 c7/af-surgery-2024 c7/sts-2023-guideline-the k16/concomitant ~stand-alone|standalone
+167 k44/matching k44/how-blood k44/control ~zone|curve|carbon
+168 c19/haemostasis-on-bypass k13/haemostatic ~platelet
+169 k44/reading-acid k3/blood-gas ~pH|anion
+170 t17/metabolic ~cortisol
+171 c17/renal-physiology c17/hepatic t18/oesophageal-anatomy ~kidney|renal|liver|hepatic
+172 c17/nutrition t7/enhanced ~protein|nutrition
+173 k22/lungs t9/thoracic-anatomy k35/lungs-lobes ~segment
+174 t12/anatomy k22/nerves t5/itmig ~nerve|compartment|trachea
+175 t18/oesophageal-anatomy ~sphincter
+176 t13/diaphragm-anatomy t13/chest-wall-tumours ~phrenic|chest wall
+177 t17/wound-healing ~prolifer
+178 t17/lung-abscess t17/tuberculosis t17/non-tuberculous ~abscess|TB
+179 c17/respiratory-failure k3/ventilation ~ARDS
+180 t14/why ~recoil|hyperinfl
+181 t19/interstitial-lung-disease-tsra t19/interstitial-lung-disease-for ~fibrosis
+182,183 k45/lungs-and t5/paraneoplastic ~rheumatoid|paraneoplastic|clubbing
+184,238 t19/benign-tumours t12/tracheal-tumours t1/lung-cancer-histology ~hamartoma|adeno
+185 t17/bronchodilator ~beta
+186 t18/acid-suppression ~omeprazole
+187 k13/haemostatic ~tranexamic
+188 k13/analgesia k44/anaesthetic ~morphine|opioid
+189 k44/antibiotics k13/antibiotic ~vancomycin
+190 t17/local-anaesthetics k44/anaesthetic ~lidocaine|etomidate
+191 t17/tuberculosis t17/lung-abscess k44/antibiotics ~mycobact|MRSA
+192 t17/surgical-site c17/deep-sternal-wound-infection-and ~Staph|infection
+193 k13/antibiotic c10/eacts-2024-perioperative-medication-guideline-part-6 ~cef
+194 t17/surgical-site ~chlorhexidine
+195,266 t11/empyema k7/empyema-drainage t7/pleural-infection ~drain
+196 t9/surgical-approach t9/surgical-access t7/t7-open k18/which ~thoracotomy
+197,235 k21/1-isolated-first-time-cabg-indications c17/sternal-dehiscence ~sternotomy
+198,234 t9/surgical-access t15/which-incision t9/superior-sulcus ~clamshell|hemiclamshell
+199 t17/chronic-pain t17/lung-hernia ~hernia|chronic
+200,222 k13/analgesia t17/pain-relief t17/regional ~paravertebral|paracetamol
+201 t17/regional t17/paravertebral k44/anaesthetic ~paravertebral
+202,236,251 t1/bronchoscopic t12/bronchoscopy t12/endoscopic ~bronchoscop
+203 t12/ventilation ~jet|apnoe
+204,253 t1/mediastinal-staging k6/staging-test t5/mediastinum ~EBUS
+205,237 t1/mediastinal-staging em1/bleeding-at t5/mediastinum ~mediastinoscop
+206,211 t5/itmig k35/middle t1/reading-the-staging-ct-and-pet-ct-in-lung-cancer-part-3 ~compartment|node
+207,247 k45/examining-a-chest k26/performance t2/fitness-for-lung-resection-the ~clubbing|performance|ECOG
+208 k5/work-up c10/patient-blood-management-2024-eacts-eactaic-ebcp-part-2 k3/blood-gas ~haemoglobin|anaemia
+209 k27/the-chest-x-ray k27/ecg c10/reading-the-chest-x-ray ~film|ECG|X-ray
+210 k35/chest-ct k35/lung-patterns t1/reading-the-staging-ct ~CT
+212 t1/reading-the-staging-ct-and-pet-ct-in-lung-cancer-part-3 k6/staging-test ~PET
+213 k5/spirometry t17/pulmonary-function t2/flow-volume ~FEV1
+214 t17/v-q ~perfusion
+215,520 k44/reading-acid k3/blood-gas k30/* ~lactate|anion
+216 t18/oesophageal-motility k8/achalasia ~manometry
+217 k14/arrest em4/cardiac-arrest ~adrenaline|arrest
+218 k5/predicted t7/enhanced k26/lung-resection-risk-global ~risk|ppo
+219 k20/8- t17/complication-rates em2/bleeding-after ~after
+220 k20/8- t17/respiratory-failure k26/icu-organ ~sputum|failure
+221 k16/postoperative-af-after-thoracic-surgery-treatment t7/atrial ~fibrillation
+223 t17/lung-hernia c17/deep-sternal-wound-infection-debridement t17/surgical-site ~wound
+224 k44/transfusion k4/haemodilution c10/patient-blood-management-the ~transfus
+225 t7/enhanced k5/high-risk c5/cardiac-rehabilitation-in ~physio|rehabilitation|exercise
+226,243 t12/endobronchial k8/airway-and t11/malignant ~stent|palliat|symptom
+227,508 em1/blocked ! t12/post-intubation ~tracheostomy
+228,509 t12/endoscopic t12/bronchoscopy ~bronchoscop
+229,510 t11/bts-pleural-disease-guideline-2023-investigation k30/pleural ~aspirat
+230,511,525 t11/chest-drain-insertion k7/chest-drains ~triangle
+231,275,512 em2/the-chest-drain k7/chest-drains t7/t11-pleural ~drain
+232 k21/5- t9/surgical-access ~position|lateral
+233 t9/surgical-access t9/uniportal t9/robotic ~port|rib
+239 k6/tnm-9-stage t1/nice-ng122-diagnosis-and-staging t16/tnm-9th ~stage
+240 k6/perioperative-systemic t4/perioperative-systemic ~chemo
+241 t16/surgical-trials t3/definitive k23/* ~survival|trial
+242 t16/follow-up t16/surgical-trials ~recurr
+244,261 em2/bronchopleural t17/air-leak t17/pneumonectomy-the ~fistula
+245,259 t7/t9-metastasectomy t9/pulmonary-metastasectomy t1/multiple-primary ~metast|second
+246 t9/sleeve-resection-complications t17/pneumonectomy-the ~fistula|dehisc
+248 t1/reading-the-staging-ct k5/* t1/lung-cancer-histology ~CT|stain|TTF
+249 t12/endoscopic ~appear|lesion|tumour
+250 k5/guideline t2/fitness-for-lung-resection-the k5/cardiac ~VO|ppo|risk
+252 t1/bronchoscopic t1/work-up t19/interstitial-lung-disease-tsra ~biops
+254 k6/complete t9/resection-margin k38/lymph ~node|margin
+255 t12/endobronchial k8/airway-and ~laser|stent
+256,258 k21/5- t9/lobectomy t9/segmentectomy k38/segmentectomy ~lobectomy|segment
+257 k21/5- t9/uniportal t9/robotic ~VATS
+260 t9/sleeve-resection t9/superior-sulcus t9/locally k37/operations-without ~sleeve|chest wall
+262 t11/pleural-anatomy ~fluid
+263 t11/pleural-mesothelioma t11/empyema t11/malignant ~pleur
+264 k20/3- t11/pneumothorax k7/pneumothorax-bts-2023-pathway ~pneumothorax
+265 t11/malignant k7/pleural-fluid k45/examining-a-chest ~Light|effusion
+267 t11/pleural-mesothelioma t11/mars ~MARS|mesothelioma
+268 k20/5- em2/massive-haemothorax ~haemothorax
+269 t11/chylothorax k7/chylothorax ~triglyceride|chyl
+270 em2/oesophageal t18/oesophageal-perforation t7/descending ~perforation|mediastin
+271 t11/bts-pleural-disease-guideline-2023-pleural-malignancy t7/spontaneous ~indwelling|VATS|pleurodesis
+272 k7/pneumothorax-indications t7/t11-pleural t13/* ~recurr|prolonged
+273,281 em2/bronchopleural t17/pneumonectomy-the ~thoracoplasty|muscle|flap|window
+274 k35/pleura k30/pleural k30/pneumothorax ~pleur
+276 k21/6- k21/7- ~drain|complication
+277,278 k21/7- t11/pneumothorax t11/malignant ~VATS
+279 k21/6- t11/fibrothorax ~decortication
+280 t11/fibrothorax t17/massive ~decortication|aspergilloma
+282 t13/chest-wall-tumours t17/paravertebral t9/thoracic-anatomy ~rib|intercostal
+283 t13/chest-wall-tumours k45/chest-wall t13/pectus-carinatum k39/slipping ~chondrosarcoma|infect
+284,292 t13/chest-wall-tumours t13/soft-tissue-sarcoma-uk-guidelines-2024-part-1 ~MRI|CT
+285,294 t13/soft-tissue-sarcoma-uk-guidelines-2024-part-1 t13/chest-wall-tumours ~core|biopsy
+286,298 t13/pectus-excavatum t13/pectus-carinatum ~Nuss|Haller
+287 t13/sternal t13/st4-course ~stern|resect
+288,297 t13/chest-wall-reconstruction-materials ~mesh
+289,299 t13/repeat t13/sternal ~recurr
+290,300 t13/chest-wall-reconstruction-decision ~flap
+291 k45/chest-wall k45/examining-a-chest ~swelling|percussion
+293 t13/chest-wall-reconstruction-decision k5/guideline ~risk|defect|VO
+295 t13/chest-wall-tumours t13/st4-course ~margin|resect
+296 t9/superior-sulcus t13/st4-course ~chest wall
+301 t13/diaphragm-anatomy k30/diaphragm ~phrenic
+302 t13/diaphragmatic-hernia t13/diaphragm-tumours-and ~hernia|tumour
+303,310 t13/paralysis k30/diaphragm ~sniff|ultrasound
+304 t13/paralysis t13/diaphragmatic-hernia ~breath|lung|hernia
+305,313 t13/diaphragm-tumours-resection t13/opening ~resect
+306 t13/diaphragm-tumours-and t13/diaphragm-tumours-resection ~patch|mesh|PTFE
+307,312,314 t13/after-diaphragm ~drain|complication
+308 t13/diaphragm-pacing ~pacing
+309 k45/examining-a-chest t13/paralysis ~breath|percussion
+311 t13/diaphragm-pacing t13/paralysis ~select|indicat|symptom
+315 t15/diaphragm em2/diaphragmatic k18/oesophageal ~diaphragm
+316 t14/why ! t17/inhaled ~recoil|COPD
+317 t14/copd ~preval|death
+318 k5/smoking frcs/smoking ~varenicline|nicotine
+319,327 k5/spirometry t14/selection ~DLCO|CT|TLC
+320 t17/inhaled t14/lung-volume-reduction-in ~LAMA|valve
+321,328 t14/selection t14/lung-volume-reduction-eacts ~FEV1
+322 t14/the-operation t16/nett ~NETT
+323,333 t14/the-operation t14/lung-volume-reduction-eacts ~air leak|staple
+324 t14/endobronchial t14/bronchoscopic ~valve
+325 t14/bronchoscopic ~coil|vapour
+326 k45/examining-a-chest t14/selection ~breath|FEV1
+329,330 t14/the-operation em2/surgical ~air leak
+331,332 t14/emphysema-bullae t11/bts-pleural-disease-guideline-2023-spontaneous k21/7- ~bulla|bullectomy
+334 c19/pericardium k22/pericardium ~sinus
+335 c16/pericarditis-by c16/pericardium-the ~pericard
+336,345 k20/4- c16/tamponade k17/constriction ~tamponade|constriction
+337,344 k17/tamponade k17/constriction c9/* ~echo
+338,346 c16/pericardiocentesis-approaches k17/pericardiocentesis ~needle
+339,349,350 c16/pericardial-window k17/window ~subxiphoid
+340,351 c16/constriction-and-pericardiectomy k17/pericardiectomy ~phrenic|pericardiectomy
+341 c16/pericardial-substitutes c16/pericardial-closure ~patch
+342,347 em2/cardiac-herniation c16/pericardial-closure ~hernia
+343 k45/examining-a-heart k17/tamponade ~Kussmaul|pulsus
+348 k17/drainage k17/triage ~score|drain
+352 c16/pericardial-closure t9/locally em2/cardiac-herniation ~patch|pericard
+353 t5/itmig k35/middle ~compartment
+354 k8/mediastinal t5/mediastinum k39/rare ~cyst|thym
+355 t5/paraneoplastic t1/tuberculosis t5/myasthenia ~sarcoid|myasthen|syndrome
+356 k45/myasthenia k8/anterior ~EMG|AFP
+357 k8/myasthenia t5/myasthenia ~thymectomy
+358 k8/thymoma k45/myasthenia ~Masaoka|MGFA
+359 k8/anterior t5/anterior ~lymphoma|germ|biops
+360 t5/thymic-epithelial-tumours-esmo-2015-guideline-part-2 t5/small-cell-lung-cancer-treatment ~radiother
+361,368 t5/subxiphoid k21/8- t5/thymic-epithelial-tumours-esmo-2015-guideline-part-1 ~thym
+362 t19/retrosternal ~goitre
+363 k45/myasthenia k45/examining-a-chest ~weak|trachea
+364 t5/itmig k35/middle k8/anterior ~CT
+365 k45/myasthenia k21/8- ~grad|select|indicat|optimis|steps
+366 k21/8- k8/myasthenia ~crisis|phrenic|post
+367 k8/anterior t1/mediastinal-staging ~biops|mediastin
+369 k21/8- ~cyst|resect
+370 k21/8- t5/thymic-epithelial-tumours-esmo-2015-guideline-part-1 t9/locally ~phrenic|SVC|vena|resect
+371 t12/anatomy k22/nerves ~trachea|recurrent
+372 k44/airway ~mucus
+373 t2/flow-volume t12/stridor ~flow|stridor
+374,391 t12/endoscopic ~bronchoscop|appear
+375 t12/causes t12/recurrent k39/airway-collapse g10/vascular-rings ~stenosis|papill
+376,385,387 k20/2- t12/stridor em1/acute-stridor ~stridor
+377,386 t2/flow-volume t12/stridor ~flow|CT
+378,392,395 t12/tracheal-resection k8/tracheal ~release
+379,393 t9/sleeve-resection t9/sleeve-resection-points ~sleeve
+380 t12/endobronchial t12/recurrent-respiratory-papillomatosis-part-3 ~radio|bevacizumab|stent
+381,394 t12/endobronchial k8/airway-and em1/central ~stent
+382,390 t12/tracheal-resection t9/tracheal-resection ~dehisc|granul|anastom
+383,397 em1/tracheo-oesophageal k8/oesophageal-perforation ~fistula|perforation
+384 t12/chest-2025 t12/endobronchial ~bronchoscop|stent
+388 t12/tracheal-resection t12/tracheal-stenosis ~resect
+389 t12/tracheal-resection t9/tracheal-resection ~chin|extubat|neck
+396 t12/tracheal-stenosis t9/tracheal-resection ~re-resect|redo|reoperat|recurr|previous
+398 c18/advanced k19/* ~failure
+399 t17/respiratory-failure k3/ventilation ~failure
+400 c15/sensitisation ~HLA
+401 c18/esc-2026-heart-failure-guideline-full-text-part-2a t17/bronchodilator ~sacubitril|SGLT2|beta
+402,415 k13/immunosuppression k9/heart-rejection k9/lung-rejection ~tacrolimus|grade
+403,412 k9/heart-listing-exercise k9/heart-listing-comorbidities ~VO
+404 t14/lung-transplantation-who k9/lung-candidates k9/lung-when ~list|refer
+405 k3/ecmo-and c15/ecmo ~VV|veno
+406 k9/lvad-candidacy c15/durable ~INTERMACS|LVAD
+407,411 k9/brain-stem-death-who c15/donor k9/donor-optimisation ~brain|donor
+408,413 k9/heart-primary c15/ishlt-2022-heart-transplant-recipient-guideline-part-1 t14/donor-operation ~graft|recipient
+409 c15/heart-transplant-outcomes t14/lung-and ~survival
+410 k16/cardiac-resync ~QRS
+414 k9/heart-primary k9/lung-primary t14/rejection ~graft
+416 c15/endomyocardial ~bioptome|biopsy
+417 c15/cardiac-procurement t14/lung-procurement k9/donor-heart ~donor
+418 c15/dcd-hearts t14/ex-vivo ~perfusion
+419 c15/bicaval c15/heart-transplantation k37/other-adult ~bicaval
+420 t14/lung-implantation-technique-part-1 ~bronch
+421 t14/lung-and ~heart-lung
+422 c5/esc-2026 k19/* ~STICH|LVEF|revascular
+423 c18/left-ventricular-aneurysm ~aneurysm
+424 c1/coapt k19/* c1/esc-2026 ~ring|COAPT
+425 c14/cannulation-for-bypass-4 c15/ecmo k38/va-ecmo ~femoral
+426 c18/surgical-epicardial ~epicardial
+427 c15/temporary-ventricular ~VAD|CentriMag|Impella
+428 c15/ishlt-2023-durable-mcs-guidelines-part-5 c15/durable k37/other-adult ~LVAD
+429 g5/neonatal g6/physiology g13/paediatric-reference ~neonat|infant
+430 g5/fetal ~duct
+431 g5/shunts k10/congenital-qp k3/derived ~Qp
+432 g5/pulmonary-vascular-resistance c19/pulmonary ~resistance
+433 g6/bypass ~immature|calcium
+434 k36/circulatory-arrest-in k36/by-operation-children g6/bypass ~child|neonat|infant
+435 g6/embryology k22/cardiac-embryology ~week|loop
+436 g6/coronary-anatomy g12/coronary-artery ~coronary
+437 g8/blalock c14/cannulation-for-bypass-4 ~subclavian|femoral
+438 g8/cardiac-embryology g5/morphology ~situs
+439 g3/esc-2025 c4/valve-disease-in ~pregnan
+440 k13/prostaglandin g13/paediatric-cardiac-intensive-care-tsra ~prostaglandin|milrinone
+441 g5/general g5/approach g2/programme ~duct|cyanos|lesion
+442 g1/uk-national k10/congenital-stat ~surviv|mortality|PRAiS
+443 g3/what g3/american-achd-guideline-2025-tetralogy-of-fallot-part-1 g5/fontan ~late|adult|regurg
+444 g8/interventional ~balloon|device
+445 g13/paediatric-mechanical ~ECMO
+446 g13/heart-transplantation ~transplant
+447 k10/congenital-stat g5/risk ~RACHS|STAT
+448,456 k14/paediatric g13/cardiac-arrest ~arrest
+449 g5/general g8/congenital-cardiac k45/examining-a-heart ~murmur|cyanos|examin
+450 g13/paediatric-reference k10/congenital-normal ~haemoglobin|normal
+451 g5/shunts k10/congenital-qp ~Qp
+452 g5/echocardiography ~view|subcostal
+453 g13/paediatric-cardiac-intensive-care-tsra ~ventilat
+454 g13/paediatric-cardiac-intensive-care-tsra g3/adult ~output|adult
+455 g13/paediatric-cardiac-intensive-care-additions g13/neonatal ~pulmonary hypert|low cardiac|crisis
+457 g13/paediatric-cardiac-intensive-care-additions k16/* g3/american-achd-guideline-2025-tetralogy-of-fallot-part-2 ~arrhythm|tachy
+459,460 g10/coarctation-of g9/patent t9/surgical-access ~thoracotomy|sternotomy
+461 k37/children-holes g6/bypass ~cannul
+462 g13/paediatric-mechanical ~cannul|ECMO
+464 g9/patent g5/operative-steps ~duct
+465 g9/atrial-septal k37/children-holes ~secundum
+466 g9/ventricular-septal k37/children-holes ~perimemb
+467 g10/coarctation-of k37/children-great ~end-to-end
+468 g8/pulmonary-artery-banding g8/palliative ~band
+469 g9/aortopulmonary-window g6/aortopulmonary ~window
+470 g10/vascular-rings g6/vascular-rings ~ring
+471 g8/blalock g8/palliative ~shunt
+473 g9/atrioventricular ~partial|primum
+474 g10/aortic-stenosis g10/ross-konno g10/congenital-mitral ~Ross|mitral
+475 g10/aortic-stenosis ~valvotomy|commissurotomy
+476 k37/children-holes g8/interventional c3/adult ~pulmonary
+477 g11/ebstein g4/g5 ~Ebstein
+478 g11/tetralogy g11/pulmonary-atresia-with-vsd ~infundib|patch
+479 g12/single-ventricle-and-fontan-physiology-part-1 k10/congenital-single ~Fontan
+480 c3/choosing g6/double-outlet ~conduit|homograft
+481 g9/complete g9/atrioventricular ~patch
+483 g10/interrupted k37/children-great ~interrupt
+484 g12/anomalous k37/children-great ~vein|venous
+485 g11/transposition k37/children-great ~switch
+486 g6/double-outlet ~Rastelli
+487 g2/norwood g10/norwood k37/children-great ~Norwood
+488 g11/truncus k37/children-great ~trunc
+489 g11/double-outlet g6/double-outlet ~subaortic
+490 g11/pulmonary-atresia-with-vsd g6/pulmonary-atresia ~MAPCA|collateral
+492 k3/output k44/matching c19/haemostasis-on-bypass c17/renal t17/metabolic c17/nutrition ~output
+493 c19/surface k22/lungs t13/diaphragm-anatomy t12/anatomy ~anatom|segment|lobe|heart
+494 t17/wound c17/fifth c17/respiratory-failure c14/systemic ~infarct|ARDS|heal
+495 k13/inotropes k13/antiarrhythmics k13/haemostatic k13/analgesia t17/bronchodilator c18/esc-2026-heart-failure-guideline-full-text-part-2a ~mcg|mg
+496 k44/antibiotics k13/antibiotic ~MRSA
+497 k20/7- k15/* ~endocarditis
+498,501 c17/complications k20/6- k20/8- ~output|failure
+499 k14/bleeding-after-cardiac em3/3- k4/post-op ~mL
+500 k14/arrest c17/cardiac-surgical-unit ~resternotomy
+503,504 c17/arterial ~ultrasound
+505 c17/pulmonary-artery-catheter c19/reading-pressure-traces-part-2 ~wedge
+506 c15/intra-aortic k21/gaps-filled ~femoral
+507 c19/reading-pressure-traces-part-4 em3/16- ~inflat
+513,524 em1/can em1/acute-stridor k14/airway-emergencies ~scalpel|cannula|front
+514 k14/emergency-resternotomy c17/sts-expert ~massage
+515 em3/3- k14/emergency-resternotomy k14/tamponade ~resternotomy|reopen|re-explor
+516 k45/examining-a-chest k18/immediately ~percussion|airway
+517 k18/immediately t15/immediately k20/3- ~tension
+518 k45/chest-injuries t15/lung k18/tracheobronchial k18/oesophageal ~contusion|bruis|trache
+519 k18/cardiac t15/cardiac-injury t15/diaphragm ~penetrat|box
+521 em3/13- k14/peri-arrest ~cardioversion
+522 t15/the-widened k18/blunt-thoracic ~mediastin
+526 c17/arterial ~ultrasound
+528 t15/which k18/which ~thoracotomy
+529 t15/which k18/resuscitative ~clamshell
+530 t15/which t9/surgical-access ~sternotomy
+531 t15/cardiac-injury k18/cardiac ~sutur|pledget
+532 t15/lung k18/lung ~tractotomy|hilum
+533 t15/rib-fixation k18/rib k7/flail ~flail
+534 t15/haemothorax t15/thoracic-trauma-further ~retained|haemothorax
+535 t15/airway k18/oesophageal t15/oesophageal ~oesoph
+536 t15/blunt-thoracic k18/blunt-aortic ~TEVAR
