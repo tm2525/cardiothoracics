@@ -206,7 +206,7 @@ js(topics, 'suite', 'topics.json'); js([r for r in IX if r[0] not in CARDS], 'su
 for t in topics: assert t['g'] in ('Cardiac', 'ICU', 'Thoracic', 'Congenital')
 
 # ---------------------------------------------------------------- shell
-for f in ('shell.js', 'shell.css', 'link.js'): cp(os.path.join(HERE, f), 'suite', f)
+for f in ('shell.js', 'shell.css', 'link.js', 'papers.js', 'papers.json'): cp(os.path.join(HERE, f), 'suite', f)
 for f in ('heart.webp', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'): cp(os.path.join(HERE, f), 'suite', f)
 URLS = {'main': '../', 'cards': 'cards/'} if '--web' in sys.argv else json.loads(rd(HERE, 'urls.json')); wr(rep(rd(HERE, 'index.html'), 'CARDS_URL', URLS['cards']), 'index.html'); cp(os.path.join(HERE, 'sw.js'), 'sw.js'); cp(os.path.join(HERE, 'manifest.webmanifest'), 'manifest.webmanifest')
 # ---------------------------------------------------------------- the Emergency tab: every emergency section of the notes, by page
