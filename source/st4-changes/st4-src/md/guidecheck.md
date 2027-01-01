@@ -390,6 +390,15 @@ This was a targeted search, not a full review. No consultant has checked these c
 
 Source: each document is cited in the section named.
 
+## ICU tab check, 1 January 2027
+The ICU tab was compared with the ACTACC documents and with newer intensive care and cardiac anaesthesia guidance. The full list of changes, with links, is in the ICU tab, Module 25, section 3. The notes carry the same points in Cardiac 17, "Intensive care update, 1 January 2027".
+
+- **ACTACC** ([guidelines page](https://actacc.org/publications/guidelines-and-best-practices)) lists three documents: UK ECMO emergencies, UK Impella emergencies and the Impella algorithm. The ICU tab already followed all three.
+- **Changed most:** potassium targets, anticoagulation for new AF, heparin and HIT on ECMO, PCC before plasma, bicarbonate, and steroids in septic shock.
+- **Abstract only:** STS 2026 postoperative AF, delirium consensus 2026, ISHLT 2026 graft dysfunction, ACVC 2026 cardiogenic shock criteria. The KDIGO kidney injury update is still a draft ([KDIGO](https://kdigo.org/guidelines/acute-kidney-injury/)).
+
+A targeted search, not a full review. No consultant has checked these changes.
+
 ## FRCS Atlas lines checked on 28 December 2026
 
 The Atlas drafts put many statements into the cardiac tabs with the label "not checked against a primary source". This round settled 55 of them. "Read as" says how each source was read.

@@ -72,7 +72,7 @@ af | AF surgery and the conduction system | Cardiac
  c: c7, k16, k38, k39, k42, k44
  a: Atrial fibrillation surgery; Cox-Maze IV, line by line; Conduction system; Shapes of the left appendage; Arrhythmia circuits
  l: skills.html#echo/14
- i: arr/2, arr/3
+ i: arr/2, arr/3, arr/8
  x: xc--cha2ds2-va-esc-2024, xc--has-bled
  k: rhythm
 endocarditis | Endocarditis | Cardiac
@@ -111,7 +111,7 @@ lowoutput | Low cardiac output and shock | ICU
  n: c17, k3, k20, k42--iabp-shock-ii-the-balloon-pump-in-infarct-shock, k42--danger-shock-the-microaxial-pump, k42--ecls-shock-early-va-ecmo-in-infarct-shock
  c: c17, k3, k20, k42
  a: One heartbeat; Balloon, axial pump and venting
- i: lcos, algo, hemo, shock, prof, nop, vis, stemi
+ i: lcos, algo, hemo, shock, shock/5, shock/6, hemo/10, prof, nop, vis, stemi
 rvfailure | Right ventricular failure | ICU
  n: c17, c15, c16--acute-pulmonary-embolism
  c: c17, c15
@@ -124,7 +124,7 @@ mcs | ECMO, Impella, balloon pump and VAD | ICU
  c: c15, k9, k38, k39, k42
  a: ECMO cannulae; ECMO circuits compared; Balloon, axial pump and venting; Left ventricular assist device; LVAD, RVAD or BiVAD; Total artificial heart
  l: dissect.html#field/34; dissect.html#field/35; lab.html#support
- i: mcs, ecmo, circ, crash/10, crash/4, wean/3
+ i: mcs, ecmo, circ, circ/7, ecmo/17, crash/10, crash/4, wean/3
 transplant | Heart transplantation | ICU
  n: c15--heart-transplantation, k9, k37--other-adult-operations, k39--shock-donor-hearts-and-replacing-the-heart, k42--dcd-heart-transplant-trial
  c: c15, k9, k39, k42
@@ -134,7 +134,7 @@ tamponade | Tamponade, bleeding and pericardium | ICU
  n: c16, k17, c17--bleeding, k42--titre2-and-trics-iii-when-to-transfuse, k42--bart-why-aprotinin-was-withdrawn, k42--atacas-and-optimal-tranexamic-acid
  c: c16, k17, k42
  a: Pericardial window and drain; Pericardiectomy; Pericardial reflections; Redo sternotomy
- i: tamp, crash/2, crash/6
+ i: tamp, crash/2, crash/6, tamp/9
 arrest | Arrest after cardiac surgery | ICU
  n: k14, c10--cardiac-arrest-after-cardiac-surgery-frcs-critical-condition, em3, em4--cardiac-arrest-on-the-ward-after-heart-surgery
  c: k14, em3, em4
@@ -151,7 +151,7 @@ ventilation | Ventilation and blood gases | ICU
  n: c17--ards-and-ventilator-settings-the-evidence-an-examiner-expects, c17--respiratory-failure-and-ards, k3, k30, k44--control-of-breathing, k44--matching-air-to-blood-and-why-oxygen-falls, k44--how-blood-carries-oxygen, k44--reading-acid-and-base-in-five-steps, k44--acid-and-base-the-harder-questions, k44--closing-capacity-and-the-chemoreceptors, k44--ventilator-modes-in-plain-words
  c: k3, k30, k44
  a: Lung ultrasound: where to put the probe
- i: resp, abg, crash/11
+ i: resp, abg, crash/11, wean/8
  x: xi--p-f-ratio-berlin-ards-and-oxygenation-index
 drugs | Drugs and doses | ICU
  n: k13, c17--inotropes-and-pressors-receptors-trials-and-a-way-to-choose, c17--drugs, k44--anaesthetic-and-painkilling-drugs, k44--antibiotics-resistance-and-pneumonia-on-the-ventilator, k45--steroid-cover-for-surgery
