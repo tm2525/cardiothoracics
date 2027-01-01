@@ -1,0 +1,156 @@
+[
+ {
+  "q": "Where do most atrial fibrillation triggers arise?",
+  "a": "- **Pulmonary veins**: 65 of 69 foci (94%)\n- Left superior most often",
+  "sec": "Why atrial fibrillation starts and why it stays",
+  "src": "Haïssaguerre 1998 (abstract)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What does \"AF begets AF\" mean?",
+  "a": "- AF **shortens the atrial refractory period** (35% in goats), so it lasts longer\n- That change **reverses** within a week of sinus rhythm\n- Later fibrosis is much less reversible",
+  "sec": "Why atrial fibrillation starts and why it stays",
+  "src": "Wijffels 1995 (abstract); Goette 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "How common is AF after heart and after lung surgery, and when?",
+  "a": "- Heart: **20 to 40%**\n- Non-cardiac chest: **10 to 20%**\n- Usually **day 2 to 4**",
+  "sec": "Why atrial fibrillation starts and why it stays",
+  "src": "Dobrev 2019 (abstract)",
+  "tag": "numbers"
+ },
+ {
+  "q": "Where does the artery of Adamkiewicz arise?",
+  "a": "- **T8 to L1** in 89%\n- **Left** in 77%\n- Found in about 85% of people",
+  "sec": "Blood supply of the spinal cord",
+  "src": "Taterra 2019 (abstract)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What is the collateral network idea, and which vessels feed its two ends?",
+  "a": "- The cord is fed by a wide network, not one artery\n- Above: **subclavian**\n- Below: **internal iliac**",
+  "sec": "Blood supply of the spinal cord",
+  "src": "Ohira 2023; Etz 2011",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Why stage a long thoracoabdominal repair?",
+  "a": "- Vessels widen in **24 hours** and rebuild over about **5 days** (pigs)\n- Staged repair had less and milder cord injury",
+  "sec": "Blood supply of the spinal cord",
+  "src": "Etz 2011; Ohira 2023",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do you work out spinal cord perfusion pressure?",
+  "a": "- Network pressure **minus** spinal fluid pressure, or venous pressure if higher\n- So raise arterial pressure, drain fluid, keep venous pressure low",
+  "sec": "Blood supply of the spinal cord",
+  "src": "Ohira 2023",
+  "tag": "physiology"
+ },
+ {
+  "q": "Which receptors sense carbon dioxide and which sense low oxygen?",
+  "a": "- CO₂: **central**, on the medulla, about 80% of the response\n- Low O₂: **carotid bodies**, sharply below about 55 mmHg (7 kPa)",
+  "sec": "Control of breathing",
+  "src": "Virginia Tech textbook, chapter 17",
+  "tag": "physiology"
+ },
+ {
+  "q": "Name the three zones of the lung by pressure.",
+  "a": "- Zone 1: alveolar above arterial and venous\n- Zone 2: alveolar above venous only\n- Zone 3: alveolar below both, where a **wedge pressure** is valid",
+  "sec": "Matching air to blood, and why oxygen falls",
+  "src": "Bootsma 2022",
+  "tag": "physiology"
+ },
+ {
+  "q": "Hypoxic pulmonary vasoconstriction: what does it do and what weakens it?",
+  "a": "- Sends blood away from lung short of oxygen\n- Helps on **one lung**\n- **Inhaled** anaesthetics weaken it; intravenous ones hardly do",
+  "sec": "Matching air to blood, and why oxygen falls",
+  "src": "Lumb 2015 (abstract)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What moves the oxygen curve to the right?",
+  "a": "- High CO₂, acid, warmth, more **2,3-DPG**\n- Oxygen is given up more easily",
+  "sec": "How blood carries oxygen",
+  "src": "Collins 2015",
+  "tag": "physiology"
+ },
+ {
+  "q": "How do you correct the anion gap for low albumin?",
+  "a": "- Add **0.25 for every 1 g/L** below normal\n- Gap 12 with albumin 20 (normal 40) is really 17",
+  "sec": "Reading acid and base in five steps",
+  "src": "Figge 1998 (abstract)",
+  "tag": "numbers"
+ },
+ {
+  "q": "Why does core temperature fall just after induction?",
+  "a": "- Heat **moves from core to limbs** as vessels open\n- Typical fall 1 to 2°C if not warmed",
+  "sec": "Body temperature around an operation",
+  "src": "Sessler 2016 (abstract)",
+  "tag": "physiology"
+ },
+ {
+  "q": "What did the Kurz warming trial show?",
+  "a": "- Wound infection **19% cold, 6% warm**\n- 200 **bowel** operations, not chest",
+  "sec": "Body temperature around an operation",
+  "src": "Kurz 1996 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "Sudden collapse in a ventilated patient with COPD: what is trapped air and what do you do?",
+  "a": "- Cannot finish breathing out, so venous return falls\n- **Disconnect** and press gently on the chest\n- Reconnect with longer time to breathe out",
+  "sec": "Ventilator modes in plain words",
+  "src": "Szafran 2024",
+  "tag": "emergency"
+ },
+ {
+  "q": "Inhaled or intravenous anaesthesia for CABG?",
+  "a": "- **No difference** in deaths at one year: 2.8% against 3.0%\n- 5,400 patients",
+  "sec": "Anaesthetic and painkilling drugs",
+  "src": "Landoni 2019 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "Why do penicillins fail against MRSA?",
+  "a": "- **mecA** gene makes **PBP2a**\n- Penicillins cannot bind it",
+  "sec": "Antibiotics, resistance and pneumonia on the ventilator",
+  "src": "Kapoor 2017",
+  "tag": "physiology"
+ },
+ {
+  "q": "How long do you treat ventilator pneumonia that responds?",
+  "a": "- **7 to 8 days**\n- Longer for empyema, abscess, cavities or necrotising pneumonia",
+  "sec": "Antibiotics, resistance and pneumonia on the ventilator",
+  "src": "Torres 2017",
+  "tag": "guideline"
+ },
+ {
+  "q": "TACO or TRALI: how do you tell them apart?",
+  "a": "- **TACO**: overload, high pressure, BNP up over 1.5 times, up to 12 hours\n- **TRALI**: within 6 hours, no left atrial pressure as the main cause",
+  "sec": "Transfusion reactions",
+  "src": "SHOT 2026; Vlaar 2019",
+  "tag": "emergency"
+ },
+ {
+  "q": "What was the commonest cause of transfusion-related death in the UK in 2025?",
+  "a": "- **Overload (TACO)**: 24 of 54\n- Then delay in giving blood: 15",
+  "sec": "Transfusion reactions",
+  "src": "SHOT 2026",
+  "tag": "numbers"
+ },
+ {
+  "q": "Why does a bileaflet valve leak a little by design?",
+  "a": "- Jets **wash the hinges**\n- Slow flow there is where clot starts",
+  "sec": "What valves are made of and how they fail",
+  "src": "Chakraborty 2024",
+  "tag": "physiology"
+ },
+ {
+  "q": "How does a tissue valve calcify, and who is at risk?",
+  "a": "- Calcium settles in **dead cells** left by glutaraldehyde\n- Faster in the **young** and under high stress",
+  "sec": "What valves are made of and how they fail",
+  "src": "Schoen 2005 (abstract)",
+  "tag": "physiology"
+ }
+]

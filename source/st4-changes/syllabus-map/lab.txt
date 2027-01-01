@@ -1,0 +1,456 @@
+1 How bypass works
+2 Haemodynamics and how to measure them
+3 Clotting, thrombosis and bleeding
+4 Drugs on bypass
+5 Inotropes, dilators and constrictors
+6 Drugs that reduce bleeding
+7 Antiplatelets, anticoagulants, thrombolysis
+8 Running bypass: principles
+9 The equipment
+10 Monitoring on bypass
+11 Inflammatory response to bypass
+12 Pulsatile against steady flow
+13 How bypass changes drug levels
+14 Prime and haemodilution
+15 Alpha-stat and pH-stat
+16 Brain effects of bypass
+17 Cell salvage and saving blood
+18 Small incisions for coronary and valve surgery
+20 Median sternotomy, opening and closing
+22 Cannulating and going on bypass
+23 Problems on bypass
+24 Weaning and decannulation
+25 Femoral cannulation
+26 Redo sternotomy
+27 The science of protecting the heart
+28 Protecting the heart in practice
+29 Cardioplegia solutions and routes
+30 Protection without cardioplegia
+31 Protection before, during and after
+32 Changing the plan to fit the case
+33 Cardioplegia cannulas and delivery
+34 Inotropes, dilators and constrictors
+35 Mechanical support before, during and after surgery
+36 Balloon pump: who, who not, complications
+37 Balloon pump: how it works
+38 The devices
+39 Ventricular assist devices: who and complications
+40 Choosing patients for support
+41 Balloon timing and troubleshooting
+42 Looking after a balloon pump patient
+43 Putting in a balloon pump
+44 Heart and coronary anatomy, and anomalies
+45 Diagnosing and assessing coronary disease
+46 Risk scores for coronary surgery
+47 On pump or off pump
+48 Results: survival, patency, complications
+49 Choosing conduits
+50 Arterial grafting
+51 Redo coronary surgery
+52 PCI and medical treatment
+53 Risk factors
+54 Acute complications of infarction
+55 Chronic complications: VSD, mitral leak, aneurysm
+56 Cardiac rehabilitation
+57 Endoscopic vein harvest
+58 Small-incision coronary surgery
+59 History, examination, conduit check, risk
+60 Reading angiograms, FFR and IVUS
+61 Reading catheter data
+62 Reading TTE, TOE, Doppler, 3D and stress echo
+63 Nuclear scans
+64 Care after cardiac surgery
+65 Complications of coronary surgery
+66 Saphenous vein harvest
+67 Mammary artery harvest
+68 Radial artery harvest
+71 Top-end anastomosis
+72 Distal anastomosis
+73 First-time CABG on pump
+74 Off-pump CABG
+75 MIDCAB and other small-incision CABG
+76 Redo CABG
+77 Surgery for acute infarct complications
+78 Surgery for ischaemic mitral leak and LV aneurysm
+79 Chambers, valves and anomalies
+80 Valve physiology
+81 Conduction and its disorders
+82 Why valves leak or narrow
+83 What valve disease does to the heart
+84 Mixed and multiple valve disease
+85 Valve plus coronary disease
+86 Atrial fibrillation and other arrhythmias
+87 Endocarditis, native and prosthetic
+88 Assessing valve disease
+89 When to operate
+90 Risk scores for valve surgery
+91 Replace or repair, and with what
+92 What valves are made of and how they work
+93 Results: survival, thrombosis, infection, bleeding
+94 Pacing and conduction surgery
+95 Surgery for arrhythmias
+96 History, examination and risk
+97 Reading the coronary angiogram
+98 Reading right and left heart catheter data
+99 Reading echo before and during valve surgery
+100 Treating endocarditis without surgery
+101 Complications of valve surgery
+102 Anticoagulation and its complications
+103 Small incisions for valve surgery
+104 First-time aortic valve replacement
+105 First-time mitral valve replacement
+106 Tricuspid surgery
+107 Aortic valve plus grafts
+108 Mitral valve plus grafts
+109 The small aortic root
+110 Redo valve surgery
+111 Valve surgery for endocarditis
+112 Ablation and the left atrial appendage
+113 Mitral repair
+114 Sutureless valves
+115 Small-incision aortic valve surgery
+116 Small-incision mitral surgery
+117 TAVI, including other access routes
+118 Other transcatheter valve treatment
+119 Hypothermia: blood, metabolism and pH
+120 Heart, pericardium and great vessels
+121 Peripheral vessels
+122 Blood supply of the spinal cord
+123 Pathology of aortic disease
+124 Natural history and growth
+125 Assessing the aorta
+126 Operations, and protecting brain and cord
+127 Acute aortic syndromes
+128 Traumatic aortic rupture
+129 Thoracoabdominal aneurysm
+130 Non-A non-B dissection
+131 Frozen elephant trunk
+132 Debranching the arch vessels
+133 Results and complications
+134 Stents and other non-surgical treatment
+135 Risk factors
+136 History, examination and risk
+137 Reading aortography
+138 Reading echo of the aorta
+139 Reading CT of the aorta
+140 Reading MRI of the aorta
+141 Care after major aortic surgery
+142 Complications of aortic surgery
+143 Bypass, left heart bypass and clamp-and-sew
+144 Circulatory arrest and brain perfusion
+145 Axillary cannulation
+146 Surgery for type A dissection
+147 Root replacement
+148 Arch, descending and thoracoabdominal surgery
+149 Ascending aorta replacement
+150 Valve-sparing root replacement
+151 Cardiac tumours
+152 Acute pulmonary embolism
+153 Chronic thromboembolic disease
+154 Other ways to pace, and device complications
+155 Hypertrophic obstructive cardiomyopathy
+156 Why atrial fibrillation starts and stays
+159 Managing pacing complications
+161 Removing a cardiac tumour
+162 Pulmonary embolectomy
+163 Epicardial pacing leads
+164 Removing an infected pacing system
+165 Septal myectomy
+166 Stand-alone surgery for AF
+167 Breathing, gas exchange and blood gases carried
+168 Haemostasis
+169 Acid and base
+170 Metabolic response to surgery
+171 Kidney, liver and gut physiology
+172 Nutrition
+173 Airway tree and lungs
+174 Thoracic inlet, neck and mediastinum
+175 Oesophagus
+176 Chest wall and diaphragm
+177 Inflammation and healing
+178 Lung infections
+179 ARDS
+180 Emphysema
+181 Lung fibrosis
+182 Lung disease and whole-body disease, both ways
+184 Benign and malignant airway and lung tumours
+185 Bronchodilators
+186 Acid suppression
+187 Drugs that reduce bleeding
+188 Painkillers
+189 Antibiotics
+190 Local and general anaesthetics
+191 Organisms in chest disease
+192 Wound infection organisms
+193 Antibiotic prophylaxis
+194 Skin preparation and asepsis
+195 Empyema
+196 Thoracotomy
+197 Sternotomy
+198 Clamshell, hemiclamshell and other incisions
+199 Late problems from incisions
+200 Pain relief: drugs and combinations
+201 Epidural, PCA and paravertebral
+202 Bronchoscopy
+203 Ventilating during rigid bronchoscopy
+204 Choosing how to sample the mediastinum
+205 Mediastinoscopy
+206 Mediastinal anatomy and node stations
+207 History, examination and fitness
+208 Blood tests
+209 Chest X-ray and ECG
+210 Chest CT
+212 PET-CT
+213 Lung function
+214 Ventilation-perfusion scans
+215 Blood gases
+216 Oesophageal function tests
+217 Cardiac arrest
+218 Predicting risk
+219 Complications after lung surgery
+220 Sputum retention and respiratory failure
+221 Arrhythmias after thoracic surgery
+223 Wound problems
+224 Transfusion
+225 Physiotherapy and rehabilitation
+226 Palliative care
+227 Tracheostomy
+228 Flexible bronchoscopy
+229 Chest aspiration
+230 Chest drain insertion
+231 Chest drain care
+232 Positioning and thoracotomy
+233 VATS and robotic ports
+239 Lung cancer: presentation, staging, treatment
+240 Treatment before and after surgery
+241 Results of surgery and oncology
+242 Relapse and follow-up
+244 Empyema and bronchopleural fistula after resection
+245 Repeat surgery: second primaries and metastases
+246 Difficult complications of resection
+247 History and examination
+248 Reading bloods, lung function and imaging
+249 What you see at bronchoscopy
+250 Fitness and risk
+252 Lung biopsy
+254 Staging and diagnosis in theatre
+255 Laser and stents
+256 Lobectomy and segmentectomy
+257 VATS and robotic resection
+260 Sleeve, pneumonectomy and extended resection
+262 Pleural anatomy and physiology
+263 Inflammation, infection and cancer of the pleura
+264 Pneumothorax
+265 Pleural effusion
+266 Empyema
+267 Mesothelioma
+268 Haemothorax
+269 Chylothorax
+270 Nearby organs that affect the pleura
+271 Medical and surgical treatment
+272 When first treatment fails
+273 Thoracoplasty and muscle flaps
+274 Reading pleural imaging
+275 Chest drains
+276 Recovery after pleural surgery
+277 Open and VATS surgery for simple problems
+279 Empyema surgery and decortication
+280 Complex pleural surgery
+282 Chest wall anatomy
+283 Congenital, inflammatory, infected and malignant disease
+284 Tests and imaging
+285 Needle, core and open biopsy
+286 Pectus deformity and its correction
+287 Resecting the sternum and chest wall
+288 Meshes and other materials
+289 Recurrence and repeat surgery
+290 Complex reconstruction and flaps
+291 History and examination
+293 Fitness, risk and choosing patients
+295 Chest wall resection
+296 Chest wall with lung resection
+301 Anatomy and physiology
+302 Pathology
+303 Tests and imaging
+304 What paralysis or a hernia does to breathing
+305 Resecting diaphragm tumours
+306 Replacing the diaphragm
+307 After resection: recovery and complications
+308 Pacing the diaphragm
+309 History and examination
+311 Choosing patients
+315 Diaphragm injury
+316 Causes and physiology of COPD
+317 How common it is, and public health
+318 Stopping smoking
+319 Tests and imaging
+320 Medical and surgical treatment
+321 Choosing and preparing patients
+322 Operations and trials
+323 Lung volume reduction surgery
+324 Endobronchial valves
+325 Coils, vapour and newer methods
+326 History and examination
+329 Care after surgery, simple or complicated
+331 Bullae and pneumothorax, open or VATS
+334 Anatomy
+335 Pathology
+336 Tamponade and constriction
+337 Echo and other imaging
+338 Needle drainage
+339 Surgical drainage and windows
+340 Pericardiectomy
+341 Patch materials
+342 Herniation and strangulation of the heart
+343 History and examination
+348 Who needs drainage, and when
+352 Resecting and replacing pericardium
+353 Anatomy
+354 Cysts, infection and tumours
+355 Linked whole-body conditions
+356 Blood tests, EMG and imaging
+357 Myasthenia gravis
+358 Staging thymoma, grading myasthenia
+359 Masses that need no biopsy or resection
+360 Oncology and the MDT
+361 Thymectomy: techniques and results
+362 Retrosternal goitre
+363 History and examination
+364 Reading mediastinal imaging
+365 Choosing patients
+366 Care and complications after surgery
+367 Biopsy of a mediastinal mass
+369 Removing a simple cyst or tumour
+370 Extended resection
+371 Larynx, trachea and bronchi
+372 How the normal airway works
+373 What airway disease does to lung function
+374 What you see at bronchoscopy
+375 Diseases of the airway
+376 Recognising airway obstruction
+377 Tests and imaging
+378 Tracheal resection and reconstruction
+379 Bronchoplasty and sleeve resection
+380 Medical and oncological treatment
+381 Clearing and stenting the airway
+382 Problems with the anastomosis
+383 Airway to oesophagus fistula
+384 Open or endoscopic
+388 Choosing patients
+389 Care after airway surgery
+396 Repeat resection
+398 Causes of heart failure
+399 Causes of respiratory failure
+400 Transplant immunology
+401 Drugs for heart and respiratory failure
+402 Immunosuppression and rejection
+403 Who should have a heart transplant
+404 Who should have a lung or heart-lung transplant
+405 Who should have ECMO
+406 Who should have a VAD
+407 The brain-dead donor and matching
+408 Care after transplant
+409 Results
+410 Resynchronisation
+414 Complications of transplant surgery
+416 Heart muscle biopsy
+417 Donor retrieval
+418 Ex vivo organ care
+419 Heart implantation
+420 Lung implantation
+421 Heart-lung implantation
+422 Grafting for ischaemic cardiomyopathy
+423 Ventricular reshaping
+424 Mitral repair in heart failure
+425 ECMO cannulation
+426 Epicardial leads for resynchronisation
+427 Temporary VAD
+428 Durable VAD
+429 Child physiology
+430 Fetal circulation and birth
+431 Shunt calculations
+432 Pulmonary vessels and resistance
+433 Immature heart muscle
+434 Bypass and circulatory arrest in children
+435 Embryology
+436 Coronary variants
+437 Peripheral vessels and systemic to pulmonary shunts
+438 Sequential analysis and naming
+439 Growth and pregnancy
+440 Drugs
+441 Diagnosis and treatment: general approach
+442 Results in the UK
+443 Late complications
+444 Catheter treatment
+445 Mechanical support
+446 Referral for transplant
+447 Risk scores
+448 Resuscitation
+449 History and examination
+450 Normal blood results in children
+451 Catheter data
+452 Echo
+453 Paediatric intensive care
+454 Care after surgery, child and adult
+455 Complications after surgery
+457 Arrhythmias
+459 Sternotomy and thoracotomy
+461 Bypass in children
+462 ECMO in children
+464 Patent duct
+465 Atrial septal defect
+466 Ventricular septal defect
+467 Coarctation
+468 Pulmonary artery banding
+469 Aortopulmonary window
+470 Vascular ring
+471 Systemic and venous shunts
+473 Partial AVSD
+474 Aortic and mitral surgery, Ross
+475 Open aortic valvotomy
+476 Open pulmonary valvotomy
+477 Ebstein and tricuspid surgery
+478 Fallot, and pulmonary atresia with VSD
+479 Fontan
+480 Conduits and changing them
+481 Complete AVSD
+483 Interrupted arch
+484 Total anomalous pulmonary venous drainage
+485 Arterial switch
+486 Rastelli
+487 Norwood
+488 Truncus
+489 Double outlet right ventricle
+490 Pulmonary atresia with MAPCAs
+492 Physiology
+493 Anatomy
+494 Pathology
+495 Drugs
+496 Microbiology
+497 Endocarditis
+498 Complications of surgery
+499 Bleeding after surgery
+500 Cardiac arrest
+503 Arterial and central venous lines
+505 Pulmonary artery catheter
+506 Balloon pump insertion
+507 Balloon pump timing
+513 Emergency airway
+514 Internal cardiac massage
+515 Reopening for bleeding or tamponade
+516 Examining the injured chest
+517 Injuries that kill in minutes
+518 Injuries that can kill later
+519 Penetrating injuries
+521 Arrhythmias
+522 The widened mediastinum
+526 Access and monitoring
+528 Thoracotomy and thoracolaparotomy
+529 Clamshell
+530 Sternotomy
+531 Repair of the heart
+532 Repair of lung and bronchus
+533 Rib fixation and flail chest
+534 Late problems: retained haemothorax, empyema
+535 Repair of the oesophagus
+536 Aortic transection

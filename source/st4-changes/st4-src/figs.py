@@ -680,6 +680,7 @@ except ImportError:
 
 try:
     from figs_k36 import *  # noqa: F401,F403  cardioplegia by operation and circulatory arrest, 1 January 2027
+    from figs_k44 import *  # noqa: F401,F403  spinal cord supply, 1 January 2027
 except ImportError:
     pass
 

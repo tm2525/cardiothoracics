@@ -4,8 +4,8 @@
 #   g: angiogram pages   k: angiogram card pages   x: calculators (notes ids)
 # Every reference is checked by build.py.
 mitral | Mitral valve | Cardiac
- n: c1, k1, c19--fibrous-skeleton-and-the-valves, em4--av-groove-rupture-after-mitral-valve-replacement, k37--mitral-tricuspid-pulmonary-and-combined-valves, k38--mitral-valve-the-circumflex-and-the-node, k39--transcatheter-mitral-valve-in-a-calcified-annulus, k41--ctsn-severe-ischaemic-mitral-regurgitation-repair-or-replace, k41--ctsn-moderate-ischaemic-mitral-regurgitation-leave-it-or-mend-it, k41--coapt-and-mitra-fr-same-clip-opposite-results, k41--matterhorn-clip-or-surgery-for-secondary-mitral-regurgitation, k41--uk-mini-mitral-small-incision-or-sternotomy
- c: c1, k1, em4, k38, k39, k41
+ n: c1, k1, c19--fibrous-skeleton-and-the-valves, em4--av-groove-rupture-after-mitral-valve-replacement, k37--mitral-tricuspid-pulmonary-and-combined-valves, k38--mitral-valve-the-circumflex-and-the-node, k39--transcatheter-mitral-valve-in-a-calcified-annulus, k41--ctsn-severe-ischaemic-mitral-regurgitation-repair-or-replace, k41--ctsn-moderate-ischaemic-mitral-regurgitation-leave-it-or-mend-it, k41--coapt-and-mitra-fr-same-clip-opposite-results, k41--matterhorn-clip-or-surgery-for-secondary-mitral-regurgitation, k41--uk-mini-mitral-small-incision-or-sternotomy, k45--examining-a-heart-patient
+ c: c1, k1, em4, k38, k39, k41, k45
  a: Emergency: AV groove rupture; Mitral repair; Mitral prolapse: triangular resection; Mitral prolapse: sliding repair; Edge-to-edge mitral repair; Calcified annulus and replacement; Ways into the left atrium; Around the mitral annulus; Rheumatic mitral valve; Papillary muscles and cords
  l: dissect.html#field/27; dissect.html#field/28; dissect.html#field/29; dissect.html#field/38; dissect.html#field/36; dissect.html#field/37; skills.html#echo/2; skills.html#echo/3; skills.html#echo/4; skills.html#motion; reconstruction.html#mitral; lab.html#mitral
  i: lvoto, vsd/5
@@ -23,8 +23,8 @@ pulmonaryvalve | Pulmonary valve | Cardiac
  a: Tetralogy repair; Ross procedure; Tetralogy of Fallot; Pulmonary atresia and unifocalisation
  l: skills.html#echo/10; skills.html#echo/19
 aorticvalve | Aortic valve and root | Cardiac
- n: c4, fc2, k1, k37--aortic-valve, k38--the-aortic-root-sinus-by-sinus, k38--root-enlargement-four-cuts-four-hazards, k39--leaflet-cutting-before-a-transcatheter-valve, k41--partner-3-balloon-expandable-tavi-in-low-risk-patients, k41--evolut-low-risk-self-expanding-tavi-and-the-seven-year-signal, k41--notion-and-notion-2-ten-year-data-and-bicuspid-valves, k41--dedicate-and-uk-tavi-trials-not-run-by-valve-makers, k41--recovery-and-early-tavr-severe-aortic-stenosis-without-symptoms, k41--re-align-no-dabigatran-with-a-mechanical-valve
- c: c4, fc2, k38, k39, k41
+ n: c4, fc2, k1, k37--aortic-valve, k38--the-aortic-root-sinus-by-sinus, k38--root-enlargement-four-cuts-four-hazards, k39--leaflet-cutting-before-a-transcatheter-valve, k41--partner-3-balloon-expandable-tavi-in-low-risk-patients, k41--evolut-low-risk-self-expanding-tavi-and-the-seven-year-signal, k41--notion-and-notion-2-ten-year-data-and-bicuspid-valves, k41--dedicate-and-uk-tavi-trials-not-run-by-valve-makers, k41--recovery-and-early-tavr-severe-aortic-stenosis-without-symptoms, k41--re-align-no-dabigatran-with-a-mechanical-valve, k44--what-valves-are-made-of-and-how-they-fail, k45--examining-a-heart-patient
+ c: c4, fc2, k38, k39, k41, k44, k45
  a: Aortic valve replacement; Root enlargement compared; Y-incision, step by step; Ross procedure; Root replacement; Valve-sparing root: David; Transcatheter aortic valve: what CT measures; Aortic root and fibrous skeleton; Bicuspid, unicuspid, quadricuspid
  l: dissect.html#field/22; dissect.html#field/23; dissect.html#field/24; dissect.html#field/25; dissect.html#field/26; dissect.html#field/30; skills.html#echo/9; skills.html#echo/5; reconstruction.html#root; lab.html#root
  i: lvoto
@@ -61,15 +61,15 @@ mechanical | Rupture, VSD and shock after infarction | Cardiac
  g: culprit, lvgram
  k: mi
 aorta | Aorta and dissection | Cardiac
- n: c6, c6--type-a-dissection-how-far-to-go-in-the-arch-hemiarch-amds-frozen-eleph, k36--circulatory-arrest-which-operations-how-cold-how-long, k2, fc2, em4--aortic-dissection-at-cannulation, k37--aorta-root-and-ascending, k37--aorta-arch-and-type-a-dissection, k37--aorta-descending-and-thoracoabdominal, k42--instead-xl-and-adsorb-stent-a-quiet-type-b-dissection, k42--got-ice-how-cold-for-the-arch
- c: c6, k2, k36, k37, fc2, em4, k42
+ n: c6, c6--type-a-dissection-how-far-to-go-in-the-arch-hemiarch-amds-frozen-eleph, k36--circulatory-arrest-which-operations-how-cold-how-long, k2, fc2, em4--aortic-dissection-at-cannulation, k37--aorta-root-and-ascending, k37--aorta-arch-and-type-a-dissection, k37--aorta-descending-and-thoracoabdominal, k42--instead-xl-and-adsorb-stent-a-quiet-type-b-dissection, k42--got-ice-how-cold-for-the-arch, k44--blood-supply-of-the-spinal-cord, k45--aortic-mri-and-catheter-aortography
+ c: c6, k2, k36, k37, fc2, em4, k42, k44, k45
  a: Emergency: dissection at cannulation; Aortic dissection, root to iliacs; Naming a dissection; Dissected root and malperfusion; Type A repair: hemiarch and root; Total arch and elephant trunk; Arterial inflow and brain perfusion; Thoracoabdominal repair; Aortic zones 0 to 4; Aortic zones 5 to 11; Blood supply of the spinal cord
  l: dissect.html#field/40; skills.html#echo/6; skills.html#echo/24; skills.html#echo/26
  i: tamp
  x: xc--add-rs-aortic-dissection-detection
 af | AF surgery and the conduction system | Cardiac
- n: c7, k16, k37--mitral-tricuspid-pulmonary-and-combined-valves, k38--heart-block-the-membranous-septum, k39--rhythm-surgery-what-not-to-add-and-when-to-cut-the-nerves, k42--laaos-iii-close-the-appendage-during-cardiac-surgery, k42--ctsn-ablation-treat-atrial-fibrillation-at-mitral-surgery, k42--palacs-open-the-back-of-the-pericardium
- c: c7, k16, k38, k39, k42
+ n: c7, k16, k37--mitral-tricuspid-pulmonary-and-combined-valves, k38--heart-block-the-membranous-septum, k39--rhythm-surgery-what-not-to-add-and-when-to-cut-the-nerves, k42--laaos-iii-close-the-appendage-during-cardiac-surgery, k42--ctsn-ablation-treat-atrial-fibrillation-at-mitral-surgery, k42--palacs-open-the-back-of-the-pericardium, k44--why-atrial-fibrillation-starts-and-why-it-stays
+ c: c7, k16, k38, k39, k42, k44
  a: Atrial fibrillation surgery; Cox-Maze IV, line by line; Conduction system; Shapes of the left appendage; Arrhythmia circuits
  l: skills.html#echo/14
  i: arr/2, arr/3
@@ -81,8 +81,8 @@ endocarditis | Endocarditis | Cardiac
  a: Root abscess: where it goes; Rebuilding the root and curtain; Root replacement
  l: dissect.html#field/39; skills.html#echo/9; skills.html#echo/5
 echo | Echo and CT | Cardiac
- n: k31, k32, k33, k34, k35, c9, k24, k1, archecho
- c: k31, k32, k33, k34, k35, c9, k24
+ n: k31, k32, k33, k34, k35, c9, k24, k1, archecho, k45--aortic-mri-and-catheter-aortography
+ c: k31, k32, k33, k34, k35, c9, k24, k45
  a: CT levels; Measuring the left ventricle; One heartbeat
  l: skills.html#echo; lab.html#heart; lab.html#lung; lab.html#volume
  i: nop, vsd/4
@@ -96,8 +96,8 @@ redo | Redo surgery and access | Cardiac
  g: redo
  k: rare
 bypass | Bypass and myocardial protection | Cardiac
- n: c14, k36, k36--circulatory-arrest-which-operations-how-cold-how-long, k4, k28, k29, em4--air-in-the-bypass-circuit, k37, k39--blood-and-metabolic-disorders-on-bypass, k42--sirs-and-decs-steroids-on-bypass, k42--got-ice-how-cold-for-the-arch
- c: c14, k36, k37, k4, k29, em4, k39, k42
+ n: c14, k36, k36--circulatory-arrest-which-operations-how-cold-how-long, k4, k28, k29, em4--air-in-the-bypass-circuit, k37, k39--blood-and-metabolic-disorders-on-bypass, k42--sirs-and-decs-steroids-on-bypass, k42--got-ice-how-cold-for-the-arch, k44--transfusion-reactions, k44--body-temperature-around-an-operation
+ c: c14, k36, k37, k4, k29, em4, k39, k42, k44
  a: Emergency: air in the bypass circuit; Bypass set-up; Needle routes; Pericardial reflections; Arterial inflow and brain perfusion
  l: lab.html#support
  i: wean, tamp/5
@@ -148,14 +148,14 @@ rhythmicu | Pacing and arrhythmias | ICU
  g: ecg
  k: rhythm, postop
 ventilation | Ventilation and blood gases | ICU
- n: c17--respiratory-failure-and-ards, k3, k30
- c: k3, k30
+ n: c17--respiratory-failure-and-ards, k3, k30, k44--control-of-breathing, k44--matching-air-to-blood-and-why-oxygen-falls, k44--how-blood-carries-oxygen, k44--reading-acid-and-base-in-five-steps, k44--ventilator-modes-in-plain-words
+ c: k3, k30, k44
  a: Lung ultrasound: where to put the probe
  i: resp, abg, crash/11
  x: xi--p-f-ratio-berlin-ards-and-oxygenation-index
 drugs | Drugs and doses | ICU
- n: k13, c17--drugs
- c: k13
+ n: k13, c17--drugs, k44--anaesthetic-and-painkilling-drugs, k44--antibiotics-resistance-and-pneumonia-on-the-ventilator, k45--steroid-cover-for-surgery
+ c: k13, k44, k45
  i: drugs, conv, shock/1, shock/2
 pe | Pulmonary embolism and CTEPH | ICU
  n: c16--acute-pulmonary-embolism, k17, k35--clot-in-the-lung-arteries-new-or-old, k37--other-adult-operations
@@ -169,8 +169,8 @@ nodules | Nodules, lung cancer and staging | Thoracic
  l: dissect.html#field/63; dissect.html#field/64; dissect.html#field/65; dissect.html#field/66; dissect.html#field/67; dissect.html#field/68
  x: xt--brock-pancan-nodule-model, xt--herder-model-mayo-plus-pet
 fitness | Fitness for lung resection | Thoracic
- n: t2, k5, t17
- c: t2, k5
+ n: t2, k5, t17, k45--examining-a-chest-patient, k45--lungs-and-whole-body-disease
+ c: t2, k5, k45
  a: Right pneumonectomy; Left pneumonectomy
  x: xt--predicted-postoperative-fev1-and-dlco, xt--thrcri-thoracic-revised-cardiac-risk-index
 lungresection | Lung resection | Thoracic
@@ -184,32 +184,32 @@ segments | Segmentectomy and lung anatomy | Thoracic
  a: Right S6 segmentectomy; Left S6 segmentectomy; Lingulectomy; Subsegments: right upper lobe; Subsegments: left upper lobe; Pulmonary vein patterns; Segmental branch variants
  l: dissect.html#field/41; dissect.html#field/46; dissect.html#field/51; dissect.html#field/55; dissect.html#field/16; dissect.html#field/18
 pleura | Pleura, drains and empyema | Thoracic
- n: t11, k7, em2, k30, k39--two-thoracic-trials-to-know, k43--mist1-mist2-and-mist3-clot-busters-for-empyema, k43--time2-pleural-catheter-or-talc, k43--leave-the-pneumothorax-alone-the-australasian-trial, k43--mars-2-pleurectomy-decortication-for-mesothelioma
- c: t11, k7, em2, k30, k39, k43
+ n: t11, k7, em2, k30, k39--two-thoracic-trials-to-know, k43--mist1-mist2-and-mist3-clot-busters-for-empyema, k43--time2-pleural-catheter-or-talc, k43--leave-the-pneumothorax-alone-the-australasian-trial, k43--mars-2-pleurectomy-decortication-for-mesothelioma, k45--solitary-fibrous-tumour-of-the-pleura
+ c: t11, k7, em2, k30, k39, k43, k45
  a: Lung ultrasound: where to put the probe; Decortication and chest drains; Chest incisions and drains; Extrapleural pneumonectomy
  x: xt--light-s-criteria, xt--rapid-score, xt--lent-score
 airway | Airway | Thoracic
- n: t12, em1, k39--airway-collapse-and-rare-lung-disease
- c: t12, em1, k39
+ n: t12, em1, k39--airway-collapse-and-rare-lung-disease, k44--airway-lining-and-mucus
+ c: t12, em1, k39, k44
  a: Trachea and larynx; Tracheal resection; Carinal resection; Tracheostomy
  l: lab.html#scope; dissect.html#field/59
  i: crash/11
 mediastinum | Mediastinum and thymus | Thoracic
- n: t5, k8, k39--rare-things-in-the-mediastinum-and-great-vessels, k43--mgtx-thymectomy-for-myasthenia-without-thymoma
- c: t5, k8, k39, k43
+ n: t5, k8, k39--rare-things-in-the-mediastinum-and-great-vessels, k43--mgtx-thymectomy-for-myasthenia-without-thymoma, k45--myasthenia-grading-and-tests
+ c: t5, k8, k39, k43, k45
  a: Extended thymectomy; Thymectomy from the left; Posterior and anterior mediastinal masses; Nerves at risk; Brachiocephalic and thymic veins; Finding your way: right mediastinum; Finding your way: left mediastinum
  l: dissect.html#field/10; dissect.html#field/11; dissect.html#field/12; dissect.html#field/13; skills.html#pathology
 chestwall | Chest wall and diaphragm | Thoracic
- n: t13, k39--slipping-rib
- c: t13, k39
+ n: t13, k39--slipping-rib, k45--chest-wall-pain-infection-and-poland-syndrome
+ c: t13, k39, k45
  a: Funnel chest; Chest wall resection and rib plates; Superior sulcus tumours; Thoracic outlet and first rib; Muscle and omental flaps; Diaphragm: plication and hernias
 emphysema | Emphysema and lung transplantation | Thoracic
  n: t14, k43--nett-lung-volume-reduction-surgery, k43--celeb-surgery-or-valves-for-emphysema
  c: t14, k43
  a: Lung volume reduction and bullae; Lung transplantation
 trauma | Chest trauma | Thoracic
- n: t15, k18, k35--chest-trauma-on-ct
- c: t15, k18
+ n: t15, k18, k35--chest-trauma-on-ct, k45--chest-injuries-that-are-easy-to-miss
+ c: t15, k18, k45
  a: Resuscitative thoracotomy; Cardiac wound beside a coronary artery; Flail chest; Isthmus rupture, haematoma and ulcer; Thoracic inlet
  x: xt--stumbl-score
 oesophagus | Oesophagus | Thoracic
