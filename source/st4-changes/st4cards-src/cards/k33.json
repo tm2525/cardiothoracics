@@ -1,0 +1,107 @@
+[
+ {
+  "q": "Pulsed or continuous wave: what can each do?",
+  "a": "- Pulsed: **one spot**, but not fast flow\n- Continuous: **fastest flow on the line**, but not where",
+  "sec": "Five questions for every trace",
+  "src": "BSE minimum dataset 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "Turn velocity into gradient: 2, 3, 4 and 5 m/s?",
+  "a": "- 4 × v²\n- **16, 36, 64, 100 mmHg**",
+  "sec": "Five questions for every trace",
+  "src": "BSE 2021",
+  "tag": "number"
+ },
+ {
+  "q": "Apical CW: mitral regurgitation or aortic stenosis?",
+  "a": "- Mitral jet is **longer**: starts at the QRS, runs past the T wave\n- Aortic flow only while the valve is open",
+  "sec": "Shapes on continuous wave: name the lesion",
+  "src": "BSE 2021; cardioserv.net",
+  "tag": "decision"
+ },
+ {
+  "q": "What does a dagger-shaped outflow trace mean?",
+  "a": "- **Dynamic outflow obstruction**\n- Slow start, **late** spike",
+  "sec": "Shapes on continuous wave: name the lesion",
+  "src": "cardioserv.net",
+  "tag": "decision"
+ },
+ {
+  "q": "Aortic stenosis trace: early peak or late peak?",
+  "a": "- Early: **milder**\n- Late, rounded: **severe**",
+  "sec": "Shapes on continuous wave: name the lesion",
+  "src": "BSE 2021",
+  "tag": "decision"
+ },
+ {
+  "q": "Pressure half-time: severe aortic regurgitation against severe mitral stenosis?",
+  "a": "- Aortic regurgitation: **under 200 ms** (steep is bad)\n- Mitral stenosis: **150 ms or more** (flat is bad)\n- Mitral area = **220 ÷ half-time**",
+  "sec": "Shapes on continuous wave: name the lesion",
+  "src": "Cheat sheet 1; Cardiac 9",
+  "tag": "number"
+ },
+ {
+  "q": "What does the CW trace of very severe tricuspid regurgitation look like?",
+  "a": "- **Dense triangle, early peak**",
+  "sec": "Shapes on continuous wave: name the lesion",
+  "src": "ESC/EACTS 2021",
+  "tag": "decision"
+ },
+ {
+  "q": "Write the continuity equation for aortic valve area.",
+  "a": "- (0.785 × outflow diameter² × outflow VTI) **÷** valve VTI",
+  "sec": "Aortic stenosis: do the sum yourself",
+  "src": "BSE 2021",
+  "tag": "technique"
+ },
+ {
+  "q": "Aortic valve area: which measurement error matters most?",
+  "a": "- Outflow **diameter**: the error is **squared**\n- Too small a diameter makes stenosis look **worse**",
+  "sec": "Aortic stenosis: do the sum yourself",
+  "src": "BSE 2021",
+  "tag": "decision"
+ },
+ {
+  "q": "Dimensionless index: how is it worked out, and what is severe?",
+  "a": "- Outflow VTI ÷ valve VTI\n- **Under 0.25** is severe\n- Needs **no diameter**",
+  "sec": "Aortic stenosis: do the sum yourself",
+  "src": "BSE 2021",
+  "tag": "number"
+ },
+ {
+  "q": "ASE 2025: the three first checks for raised left atrial pressure?",
+  "a": "- Low **e′**: septal 6 or less, lateral 7 or less, mean 6.5 or less\n- High **E/e′**: septal 15, lateral 13, mean 14 or more\n- **TR 2.8 m/s** or more, or PASP 35 or more",
+  "sec": "Filling: mitral inflow and the moving ring",
+  "src": "ASE 2025",
+  "tag": "number"
+ },
+ {
+  "q": "All three filling checks abnormal: grade 2 or grade 3?",
+  "a": "- E/A **under 2**: grade 2\n- E/A **2 or more**: grade 3",
+  "sec": "Filling: mitral inflow and the moving ring",
+  "src": "ASE 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "Why can E/A look normal when filling pressure is high?",
+  "a": "- High pressure pushes E back up\n- **e′ stays low**, and gives it away",
+  "sec": "Filling: mitral inflow and the moving ring",
+  "src": "ASE 2025",
+  "tag": "physiology"
+ },
+ {
+  "q": "What do reversed S waves mean in the pulmonary vein and in the hepatic vein?",
+  "a": "- Pulmonary vein: **severe mitral regurgitation**\n- Hepatic vein: **severe tricuspid regurgitation**\n- Specific but **often absent**",
+  "sec": "Vein traces: the back door",
+  "src": "ASE 2017",
+  "tag": "decision"
+ },
+ {
+  "q": "Outflow obstruction and aortic stenosis together: what goes wrong with 4v²?",
+  "a": "- It **overstates** the valve gradient\n- The outflow speed cannot be ignored",
+  "sec": "Traps that change the operation",
+  "src": "Cardiac 18",
+  "tag": "viva"
+ }
+]

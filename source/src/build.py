@@ -222,6 +222,7 @@ shutil.move(OUT + '/icu/flashcards.html', OC + '/icu/flashcards.html'); shutil.m
 os.makedirs(OC + '/icu/pacing'); shutil.move(OUT + '/icu/pacing/index.html', OC + '/icu/pacing/index.html')
 for f in ('apple-touch-icon.png', 'favicon-32.png', 'LICENSE.txt'): shutil.copy(OUT + '/icu/' + f, OC + '/icu/' + f)
 for f in ('shell.js', 'shell.css', 'link.js', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'): shutil.copy(OUT + '/suite/' + f, OC + '/suite/' + f)
+shutil.copy(OUT + '/hilum/LICENSE-3DSlicer-sample-scan.txt', OC + '/LICENSE-3DSlicer-sample-scan.txt')  # the label-the-picture cards use slices of these scans
 open(OC + '/suite/index.json', 'w').write(json.dumps([r for r in IX if r[0] in CARDS], ensure_ascii=False))
 open(OC + '/index.html', 'w').write(rep(rd(HERE, 'cards.html'), 'MAIN_URL', URLS['main'])); shutil.copy(OUT + '/sw.js', OC + '/sw.js')
 open(OC + '/manifest.webmanifest', 'w').write(rd(HERE, 'manifest.webmanifest').replace('Cardiothoracics', 'CT flashcards'))

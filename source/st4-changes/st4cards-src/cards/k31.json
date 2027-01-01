@@ -1,0 +1,114 @@
+[
+ {
+  "q": "TTE: what order do you read it in?",
+  "a": "- Name the **view**\n- **Left ventricle**, then its neighbours\n- **Squeeze**: whole, then wall by wall\n- Chamber **sizes**\n- Each **valve**\n- **Doppler** numbers\n- Round the **edge**: fluid, aorta, vena cava",
+  "sec": "TTE in one minute: the same order every time",
+  "src": "BSE minimum dataset 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "Atrial fibrillation on echo: how many beats do you average?",
+  "a": "- **5 to 10**",
+  "sec": "TTE in one minute: the same order every time",
+  "src": "BSE minimum dataset 2020",
+  "tag": "number"
+ },
+ {
+  "q": "TTE: where and when is the LV outflow tract measured?",
+  "a": "- Parasternal long axis, **mid-systole**\n- **Inner edge to inner edge**, close to the annulus",
+  "sec": "Where to measure, and what is normal",
+  "src": "BSE minimum dataset 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "TTE: where and when is the left ventricular cavity measured?",
+  "a": "- Just past the **mitral tips**, at right angles to the long axis\n- End of **diastole** and end of **systole**",
+  "sec": "Where to measure, and what is normal",
+  "src": "BSE minimum dataset 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "BSE 2020: grade LVEF. Normal, borderline, impaired, severe?",
+  "a": "- Normal **55% or more**\n- Borderline **50 to 54**\n- Impaired **36 to 49**\n- Severe **35 or less**",
+  "sec": "Where to measure, and what is normal",
+  "src": "Harkness 2020 (BSE)",
+  "tag": "number"
+ },
+ {
+  "q": "BSE 2020: normal LV end-diastolic diameter in men and women?",
+  "a": "- Men **37 to 56 mm**\n- Women **35 to 51 mm**",
+  "sec": "Where to measure, and what is normal",
+  "src": "Harkness 2020 (BSE)",
+  "tag": "number"
+ },
+ {
+  "q": "Left atrial volume index: normal and dilated?",
+  "a": "- Normal **under 34 mL/m²**\n- Borderline 34 to 38\n- Dilated **over 38**",
+  "sec": "Where to measure, and what is normal",
+  "src": "Harkness 2020 (BSE)",
+  "tag": "number"
+ },
+ {
+  "q": "Mid-papillary short axis: which artery feeds which wall?",
+  "a": "- Anterior, anteroseptal: **LAD**\n- Inferoseptal, inferior: **right coronary**\n- Inferolateral, anterolateral: **circumflex**",
+  "sec": "Parasternal short axis: slide from base to apex",
+  "src": "General teaching",
+  "tag": "anatomy"
+ },
+ {
+  "q": "D-shaped left ventricle: flat in diastole only, or flat in systole too?",
+  "a": "- Diastole only: RV **volume** overload\n- Systole too: RV **pressure** overload",
+  "sec": "Parasternal short axis: slide from base to apex",
+  "src": "ASE 2025 right heart",
+  "tag": "decision"
+ },
+ {
+  "q": "After bypass the septum moves oddly. How do you tell harmless from ischaemic?",
+  "a": "- Look at **thickening**, not movement\n- Thickens: probably harmless\n- Does not thicken: suspect ischaemia",
+  "sec": "Parasternal short axis: slide from base to apex",
+  "src": "General teaching",
+  "tag": "viva"
+ },
+ {
+  "q": "How do you spot a foreshortened apical view, and why does it matter?",
+  "a": "- Apex looks **round** and squeezes hard\n- True apex is pointed and hardly moves\n- It makes LVEF read **too high**",
+  "sec": "Apical views: one spot, turned",
+  "src": "BSE minimum dataset 2020",
+  "tag": "technique"
+ },
+ {
+  "q": "Apical four chamber: how do you tell which ventricle is which?",
+  "a": "- The **tricuspid** valve sits **nearer the apex** than the mitral",
+  "sec": "Apical views: one spot, turned",
+  "src": "General teaching",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Inferior vena cava: turn size and collapse into right atrial pressure.",
+  "a": "- 21 mm or less, collapses 50% or more: **3 mmHg**\n- One abnormal: **8**\n- Over 21 mm, collapses under 50%: **15**\n- Not valid on a ventilator",
+  "sec": "Under the ribs and above the sternum",
+  "src": "ASE 2025 right heart",
+  "tag": "number"
+ },
+ {
+  "q": "Long axis view: pericardial or left pleural fluid?",
+  "a": "- Pericardial passes **between heart and descending aorta**\n- Pleural stays **behind** the aorta",
+  "sec": "Five patterns to know on sight",
+  "src": "General teaching",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the 60/60 sign, and how good is it?",
+  "a": "- PA acceleration time **under 60 ms** with TR gradient **under 60 mmHg**\n- About **71% sensitive, 94% specific** for acute PE\n- Absence does **not** rule PE out",
+  "sec": "Five patterns to know on sight",
+  "src": "Shah 2021",
+  "tag": "number"
+ },
+ {
+  "q": "ASE 2025: abnormal TAPSE, S′, FAC and RV basal diameter?",
+  "a": "- TAPSE **17 mm or less**\n- S′ **9.5 cm/s or less**\n- FAC **35% or less**\n- Basal diameter **over 41 mm**",
+  "sec": "Five patterns to know on sight",
+  "src": "ASE 2025 right heart",
+  "tag": "number"
+ }
+]
