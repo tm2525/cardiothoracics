@@ -1,0 +1,128 @@
+[
+ {
+  "q": "What sits under the triangle between the right and non-coronary cusps?",
+  "a": "- **Membranous septum**\n- **Conduction bundle**",
+  "sec": "The aortic root, sinus by sinus",
+  "src": "Paiocchi 2021",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How much of the aortic ring is fibrous, and how thick is that part?",
+  "a": "- About **55%** fibrous, 45% muscle\n- Fibrous part: only **a couple of mm** thick",
+  "sec": "The aortic root, sinus by sinus",
+  "src": "Paiocchi 2021; Jahanyar 2024",
+  "tag": "number"
+ },
+ {
+  "q": "Which three things predict a pacemaker after surgical aortic valve replacement?",
+  "a": "- **Short membranous septum** on CT (explains the most)\n- **Heavy valve calcium**\n- **Right bundle branch block** already there",
+  "sec": "Heart block: the membranous septum",
+  "src": "Okada 2026 (abstract)",
+  "tag": "number"
+ },
+ {
+  "q": "How far is the membranous septum from the right and non-coronary cusps?",
+  "a": "- Right cusp: mean **1.7 mm**\n- Non-coronary cusp: mean **0.8 mm**",
+  "sec": "Heart block: the membranous septum",
+  "src": "Teofilovski-Parapid 1991 (abstract)",
+  "tag": "number"
+ },
+ {
+  "q": "Nicks or Manouguian: where is the cut, and how many sizes do you gain?",
+  "a": "- **Nicks:** through the non-coronary sinus, **1 size**\n- **Manouguian:** left and non-coronary commissure onto the anterior mitral leaflet, **2 sizes**",
+  "sec": "Root enlargement: four cuts, four hazards",
+  "src": "Jahanyar 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "Y-incision: where exactly do you stop at each trigone?",
+  "a": "- Left: **2 to 3 mm** short of the **muscle**\n- Right: **2 to 3 mm** short of the **membranous septum**",
+  "sec": "Root enlargement: four cuts, four hazards",
+  "src": "Yang 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "What must you find on imaging before a Konno incision?",
+  "a": "- The **first septal artery**: where it is and how big",
+  "sec": "Root enlargement: four cuts, four hazards",
+  "src": "Mehta 2021",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Where is the circumflex closest to the mitral annulus, and how close?",
+  "a": "- Anterolateral commissure to mid **P1**: mean **5.5 mm**\n- Under **3 mm** in **1 in 4** patients",
+  "sec": "Mitral valve: the circumflex and the node",
+  "src": "Caruso 2020 (abstract)",
+  "tag": "number"
+ },
+ {
+  "q": "Which coronary pattern puts the circumflex at more risk in mitral surgery?",
+  "a": "- **Left** or **co-dominant**: closer all the way round",
+  "sec": "Mitral valve: the circumflex and the node",
+  "src": "Caruso 2020 (abstract)",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Which mitral commissure is close to the AV node?",
+  "a": "- The **posteromedial** commissure",
+  "sec": "Mitral valve: the circumflex and the node",
+  "src": "Leo 2020",
+  "tag": "anatomy"
+ },
+ {
+  "q": "Before closing a transthoracic clamp, which two structures must you see?",
+  "a": "- **Right pulmonary artery**\n- **Left atrial appendage**\n- The back jaw lies in the transverse sinus",
+  "sec": "The clamp through the right chest",
+  "src": "Bates 2021",
+  "tag": "technique"
+ },
+ {
+  "q": "You cannot find the LAD. Which side of the vein do you look, and when do you stop digging?",
+  "a": "- Usually to the **right of the great cardiac vein**\n- Stop at about **4 mm** deep: the right ventricle is next",
+  "sec": "Coronary surgery: finding the artery and laying the graft",
+  "src": "Ziadinov 2013",
+  "tag": "technique"
+ },
+ {
+  "q": "Femoral VA ECMO: what decides where the two flows meet?",
+  "a": "- **Pump flow** against the **heart's own output**\n- Very weak heart: in the **root or proximal ascending aorta**",
+  "sec": "VA ECMO: two flows meet",
+  "src": "Lauriero 2025",
+  "tag": "physiology"
+ },
+ {
+  "q": "Which line separates right from left paratracheal nodes on the IASLC map?",
+  "a": "- The **left edge of the trachea**, not the middle",
+  "sec": "Lymph node stations: the lines that matter",
+  "src": "Kim 2015",
+  "tag": "anatomy"
+ },
+ {
+  "q": "What separates station 4L from station 5?",
+  "a": "- The **ligamentum arteriosum**: 5 is lateral\n- Calcified in only **11%** of adults, so often not visible on CT",
+  "sec": "Lymph node stations: the lines that matter",
+  "src": "Kim 2015",
+  "tag": "anatomy"
+ },
+ {
+  "q": "How often does a middle lobe vein cross the horizontal fissure?",
+  "a": "- **32%** of 2,007 patients\n- At risk in a **right upper lobectomy**",
+  "sec": "Pulmonary veins that go to the wrong place",
+  "src": "Hao 2025 (abstract)",
+  "tag": "number"
+ },
+ {
+  "q": "Right S6: how often is there more than one artery?",
+  "a": "- About **40%** (two in 37%, three in 3.5%)\n- Bronchus is single in 96.5%",
+  "sec": "Segmentectomy: the numbers behind the plan",
+  "src": "Zhu 2023",
+  "tag": "number"
+ },
+ {
+  "q": "Name the vein in each right upper lobe plane.",
+  "a": "- S1 and S3: **V1b**\n- S1 and S2: **V2a**\n- S2 and S3: **V2c**",
+  "sec": "Segmentectomy: the numbers behind the plan",
+  "src": "Nakazawa 2020 (abstract)",
+  "tag": "anatomy"
+ }
+]

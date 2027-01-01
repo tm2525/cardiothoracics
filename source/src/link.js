@@ -10,7 +10,7 @@ const post=(m,t)=>parent.postMessage({suite:1,app:ME,...m},'*',t);
 window.suiteAt=(h,title)=>post({t:'at',h,title});
 // ---- links to another part of the suite open in the shell
 const target=a=>{const r=a.getAttribute('href');if(!r||r[0]==='#'||a.hasAttribute('download'))return null;let u;try{u=new URL(a.href,location.href)}catch{return null}
-  if(!u.href.startsWith(ROOT)||(u.pathname===location.pathname&&u.search===location.search))return null;return{path:u.href.slice(ROOT.length).split('#')[0].split('?')[0],h:decodeURIComponent(u.hash.slice(1))}};
+  if(!u.href.startsWith(ROOT)||(u.pathname===location.pathname&&u.search===location.search))return null;if(ME==='lab'&&u.href.startsWith(ROOT+'lab/'))return null;return{path:u.href.slice(ROOT.length).split('#')[0].split('?')[0],h:decodeURIComponent(u.hash.slice(1))}};
 document.addEventListener('click',e=>{const a=e.target.closest?.('a[href]');if(!a)return;setTimeout(()=>{},0);const t=target(a);if(t){e.preventDefault();e.stopPropagation();post({t:'open',...t})}
   else if(/^https?:/.test(a.getAttribute('href'))){if(CL){e.preventDefault();post({t:'ext',u:a.href})}else{a.target='_blank';a.rel='noopener'}}},false);
 // ---- saving files: the shell offers them where the viewer blocks downloads

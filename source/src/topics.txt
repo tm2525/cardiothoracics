@@ -1,33 +1,39 @@
 # id | title | group
 #   n: notes pages or sections   c: card decks by page   a: 3D tours   s: 3D structures   i: ICU module or module/section number
+#   l: lab pages with their hash, split by ;
 #   g: angiogram pages   k: angiogram card pages   x: calculators (notes ids)
 # Every reference is checked by build.py.
 mitral | Mitral valve | Cardiac
- n: c1, k1, c19--fibrous-skeleton-and-the-valves, em4--av-groove-rupture-after-mitral-valve-replacement, k37--mitral-tricuspid-pulmonary-and-combined-valves
- c: c1, k1, em4
+ n: c1, k1, c19--fibrous-skeleton-and-the-valves, em4--av-groove-rupture-after-mitral-valve-replacement, k37--mitral-tricuspid-pulmonary-and-combined-valves, k38--mitral-valve-the-circumflex-and-the-node, k39--transcatheter-mitral-valve-in-a-calcified-annulus
+ c: c1, k1, em4, k38, k39
  a: Emergency: AV groove rupture; Mitral repair; Mitral prolapse: triangular resection; Mitral prolapse: sliding repair; Edge-to-edge mitral repair; Calcified annulus and replacement; Ways into the left atrium; Around the mitral annulus; Rheumatic mitral valve; Papillary muscles and cords
+ l: dissect.html#field/27; dissect.html#field/28; dissect.html#field/29; dissect.html#field/38; dissect.html#field/36; dissect.html#field/37; skills.html#echo/2; skills.html#echo/3; skills.html#echo/4; skills.html#motion; reconstruction.html#mitral; lab.html#mitral
  i: lvoto, vsd/5
  x: xc--wilkins-echo-score, xc--nunes-score-pmc
 tricuspid | Tricuspid valve | Cardiac
  n: c2, k37--mitral-tricuspid-pulmonary-and-combined-valves
  c: c2
  a: Tricuspid annuloplasty; Tricuspid leaflet patch; Ebstein malformation; Cone repair
+ l: skills.html#echo/10; skills.html#echo/11; skills.html#echo/22
  i: vent/3
  x: xc--tri-score
 pulmonaryvalve | Pulmonary valve | Cardiac
  n: c3, c3--choosing-a-pulmonary-prosthesis-homograft-bioprosthesis-or-mechanical, c3--pulmonary-valve-replacement-the-operation-transcatheter-valves-and-the, g3, g11, k37--mitral-tricuspid-pulmonary-and-combined-valves
  c: c3, g3
  a: Tetralogy repair; Ross procedure; Tetralogy of Fallot; Pulmonary atresia and unifocalisation
+ l: skills.html#echo/10; skills.html#echo/19
 aorticvalve | Aortic valve and root | Cardiac
- n: c4, fc2, k1, k37--aortic-valve
- c: c4, fc2
+ n: c4, fc2, k1, k37--aortic-valve, k38--the-aortic-root-sinus-by-sinus, k38--root-enlargement-four-cuts-four-hazards, k39--leaflet-cutting-before-a-transcatheter-valve
+ c: c4, fc2, k38, k39
  a: Aortic valve replacement; Root enlargement compared; Y-incision, step by step; Ross procedure; Root replacement; Valve-sparing root: David; Transcatheter aortic valve: what CT measures; Aortic root and fibrous skeleton; Bicuspid, unicuspid, quadricuspid
+ l: dissect.html#field/22; dissect.html#field/23; dissect.html#field/24; dissect.html#field/25; dissect.html#field/26; dissect.html#field/30; skills.html#echo/9; skills.html#echo/5; reconstruction.html#root; lab.html#root
  i: lvoto
  g: grafts
 coronary | Coronary surgery | Cardiac
- n: c5, fc1, k10, k37--coronary-surgery
- c: c5, fc1
+ n: c5, fc1, k10, k37--coronary-surgery, k38--coronary-surgery-finding-the-artery-and-laying-the-graft, k39--coronary-surgery-jump-grafts-and-a-torn-coronary-sinus
+ c: c5, fc1, k38, k39
  a: Coronary bypass; Internal thoracic artery harvest; Coronary grafts: configurations; Off-pump exposure; Radial artery harvest; Saphenous vein harvest; Coronary circulation; Coronary dominance; Coronary anomalies
+ l: dissect.html#field/0; dissect.html#field/32; dissect.html#field/33
  i: stemi, crash/13
  g: theatre, grafts, significance, syntax, evidence, redo
  k: decision, grading, rare
@@ -36,6 +42,7 @@ angiogram | Reading an angiogram | Cardiac
  n: fc1, k27
  c: fc1, k27
  a: Coronary circulation; Coronary dominance; How the left coronary divides; Small arteries that matter; Coronary targets and endarterectomy
+ l: lab.html#coronary
  g: anatomy, views, passes, pressure, stenosis, flow, culprit, lvgram, lab
  k: views, anatomy, grading, pitfalls, modern
 ecg | ECG | Cardiac
@@ -49,6 +56,7 @@ mechanical | Rupture, VSD and shock after infarction | Cardiac
  n: c5, c18--left-ventricular-aneurysm, k19, k37--coronary-surgery
  c: c5, k19
  a: Septal rupture after infarction; Papillary muscle rupture; Free wall rupture and aneurysms; Infarct exclusion, anterior; Infarct exclusion, inferior; Septal rupture: sandwich patch (Asai); Surgical ventricular restoration
+ l: skills.html#echo/16; skills.html#echo/3
  i: vsd, stemi, prof, crash/13
  g: culprit, lvgram
  k: mi
@@ -56,12 +64,14 @@ aorta | Aorta and dissection | Cardiac
  n: c6, c6--type-a-dissection-how-far-to-go-in-the-arch-hemiarch-amds-frozen-eleph, k36--circulatory-arrest-which-operations-how-cold-how-long, k2, fc2, em4--aortic-dissection-at-cannulation, k37--aorta-root-and-ascending, k37--aorta-arch-and-type-a-dissection, k37--aorta-descending-and-thoracoabdominal
  c: c6, k2, k36, k37, fc2, em4
  a: Emergency: dissection at cannulation; Aortic dissection, root to iliacs; Naming a dissection; Dissected root and malperfusion; Type A repair: hemiarch and root; Total arch and elephant trunk; Arterial inflow and brain perfusion; Thoracoabdominal repair; Aortic zones 0 to 4; Aortic zones 5 to 11; Blood supply of the spinal cord
+ l: dissect.html#field/40; skills.html#echo/6; skills.html#echo/24; skills.html#echo/26
  i: tamp
  x: xc--add-rs-aortic-dissection-detection
 af | AF surgery and the conduction system | Cardiac
- n: c7, k16, k37--mitral-tricuspid-pulmonary-and-combined-valves
- c: c7, k16
+ n: c7, k16, k37--mitral-tricuspid-pulmonary-and-combined-valves, k38--heart-block-the-membranous-septum, k39--rhythm-surgery-what-not-to-add-and-when-to-cut-the-nerves
+ c: c7, k16, k38, k39
  a: Atrial fibrillation surgery; Cox-Maze IV, line by line; Conduction system; Shapes of the left appendage; Arrhythmia circuits
+ l: skills.html#echo/14
  i: arr/2, arr/3
  x: xc--cha2ds2-va-esc-2024, xc--has-bled
  k: rhythm
@@ -69,28 +79,33 @@ endocarditis | Endocarditis | Cardiac
  n: c8, k15, fc3, k37--mitral-tricuspid-pulmonary-and-combined-valves
  c: c8, k15, fc3
  a: Root abscess: where it goes; Rebuilding the root and curtain; Root replacement
+ l: dissect.html#field/39; skills.html#echo/9; skills.html#echo/5
 echo | Echo and CT | Cardiac
  n: k31, k32, k33, k34, k35, c9, k24, k1, archecho
  c: k31, k32, k33, k34, k35, c9, k24
  a: CT levels; Measuring the left ventricle; One heartbeat
+ l: skills.html#echo; lab.html#heart; lab.html#lung; lab.html#volume
  i: nop, vsd/4
  g: ct
  x: xc--left-ventricular-size-indexed-diameters-volumes-and-mass
 redo | Redo surgery and access | Cardiac
- n: c11, c20, k36--by-operation-redo-transplant-lvad-and-special-cases, k37--other-adult-operations
- c: c11, c20
+ n: c11, c20, k36--by-operation-redo-transplant-lvad-and-special-cases, k37--other-adult-operations, k38--opening-the-chest-again
+ c: c11, c20, k38
  a: Redo sternotomy; Limited access: hemisternotomy; Limited access: between the ribs
+ l: dissect.html#field/31
  g: redo
  k: rare
 bypass | Bypass and myocardial protection | Cardiac
- n: c14, k36, k36--circulatory-arrest-which-operations-how-cold-how-long, k4, k28, k29, em4--air-in-the-bypass-circuit, k37
- c: c14, k36, k37, k4, k29, em4
+ n: c14, k36, k36--circulatory-arrest-which-operations-how-cold-how-long, k4, k28, k29, em4--air-in-the-bypass-circuit, k37, k39--blood-and-metabolic-disorders-on-bypass
+ c: c14, k36, k37, k4, k29, em4, k39
  a: Emergency: air in the bypass circuit; Bypass set-up; Needle routes; Pericardial reflections; Arterial inflow and brain perfusion
+ l: lab.html#support
  i: wean, tamp/5
 hcm | HOCM, SAM and outflow obstruction | Cardiac
  n: c18, c1, k37--other-adult-operations
  c: c18
  a: Obstructive cardiomyopathy and septal myectomy; Cardiomyopathy: other causes of obstruction; Subaortic, mitral, atrial and sinus lesions
+ l: skills.html#echo/4
  i: lvoto, crash/3, vent/5
 lowoutput | Low cardiac output and shock | ICU
  n: c17, k3, k20
@@ -101,16 +116,18 @@ rvfailure | Right ventricular failure | ICU
  n: c17, c15, c16--acute-pulmonary-embolism
  c: c17, c15
  a: Assist devices: joins, driveline, right side; LVAD, RVAD or BiVAD
+ l: skills.html#echo/10; skills.html#echo/18
  i: vent/3, vent/4, crash/5, resp/5, mcs/9
  x: xc--michigan-rv-failure-risk-score, xc--euromacs-rhf-score
 mcs | ECMO, Impella, balloon pump and VAD | ICU
- n: c15, k9, k37--other-adult-operations
- c: c15, k9
+ n: c15, k9, k37--other-adult-operations, k38--va-ecmo-two-flows-meet, k39--shock-donor-hearts-and-replacing-the-heart
+ c: c15, k9, k38, k39
  a: ECMO cannulae; ECMO circuits compared; Balloon, axial pump and venting; Left ventricular assist device; LVAD, RVAD or BiVAD; Total artificial heart
+ l: dissect.html#field/34; dissect.html#field/35; lab.html#support
  i: mcs, ecmo, circ, crash/10, crash/4, wean/3
 transplant | Heart transplantation | ICU
- n: c15--heart-transplantation, k9, k37--other-adult-operations
- c: c15, k9
+ n: c15--heart-transplantation, k9, k37--other-adult-operations, k39--shock-donor-hearts-and-replacing-the-heart
+ c: c15, k9, k39
  a: Donor cardiectomy; Transplantation, bicaval; Transplantation: last joins and other methods
  i: vent/3
 tamponade | Tamponade, bleeding and pericardium | ICU
@@ -146,9 +163,10 @@ pe | Pulmonary embolism and CTEPH | ICU
  a: Acute pulmonary embolectomy; Pulmonary endarterectomy; Levels of chronic thromboembolic disease
  x: xi--pesi, xi--spesi-simplified-pesi, xi--wells-score-for-pe-two-level
 nodules | Nodules, lung cancer and staging | Thoracic
- n: t1, k6, k35, t16, t3, t4
- c: t1, k6, k35, t16
+ n: t1, k6, k35, t16, t3, t4, k38--lymph-node-stations-the-lines-that-matter
+ c: t1, k6, k35, t16, k38
  a: Mediastinal nodal stations; Reaching the mediastinal nodes; Where each lobe drains; Mediastinal node dissection
+ l: dissect.html#field/63; dissect.html#field/64; dissect.html#field/65; dissect.html#field/66; dissect.html#field/67; dissect.html#field/68
  x: xt--brock-pancan-nodule-model, xt--herder-model-mayo-plus-pet
 fitness | Fitness for lung resection | Thoracic
  n: t2, k5, t17
@@ -156,30 +174,34 @@ fitness | Fitness for lung resection | Thoracic
  a: Right pneumonectomy; Left pneumonectomy
  x: xt--predicted-postoperative-fev1-and-dlco, xt--thrcri-thoracic-revised-cardiac-risk-index
 lungresection | Lung resection | Thoracic
- n: t9, t17, k21, em4--torn-pulmonary-artery-during-lobectomy
- c: t9, t17, k21, em4
+ n: t9, t17, k21, em4--torn-pulmonary-artery-during-lobectomy, k38--pulmonary-veins-that-go-to-the-wrong-place
+ c: t9, t17, k21, em4, k38
  a: Emergency: torn pulmonary artery; Right upper lobectomy; Right middle lobectomy; Right lower lobectomy; Left upper lobectomy; Left lower lobectomy; Sleeve right upper lobectomy; Intrapericardial control; Covering a bronchial stump; Finding your way: right hilum; Finding your way: left hilum
+ l: dissect.html#field/59; dissect.html#field/60; dissect.html#field/61; dissect.html#field/62; dissect.html#field/14; dissect.html#field/15; dissect.html#field/17; lab.html#lung
 segments | Segmentectomy and lung anatomy | Thoracic
- n: t9--segmentectomy, k22
- c: t9, k22
+ n: t9--segmentectomy, k22, k38--segmentectomy-the-numbers-behind-the-plan
+ c: t9, k22, k38
  a: Right S6 segmentectomy; Left S6 segmentectomy; Lingulectomy; Subsegments: right upper lobe; Subsegments: left upper lobe; Pulmonary vein patterns; Segmental branch variants
+ l: dissect.html#field/41; dissect.html#field/46; dissect.html#field/51; dissect.html#field/55; dissect.html#field/16; dissect.html#field/18
 pleura | Pleura, drains and empyema | Thoracic
- n: t11, k7, em2, k30
- c: t11, k7, em2, k30
+ n: t11, k7, em2, k30, k39--two-thoracic-trials-to-know
+ c: t11, k7, em2, k30, k39
  a: Lung ultrasound: where to put the probe; Decortication and chest drains; Chest incisions and drains; Extrapleural pneumonectomy
  x: xt--light-s-criteria, xt--rapid-score, xt--lent-score
 airway | Airway | Thoracic
- n: t12, em1
- c: t12, em1
+ n: t12, em1, k39--airway-collapse-and-rare-lung-disease
+ c: t12, em1, k39
  a: Trachea and larynx; Tracheal resection; Carinal resection; Tracheostomy
+ l: lab.html#scope; dissect.html#field/59
  i: crash/11
 mediastinum | Mediastinum and thymus | Thoracic
- n: t5, k8
- c: t5, k8
+ n: t5, k8, k39--rare-things-in-the-mediastinum-and-great-vessels
+ c: t5, k8, k39
  a: Extended thymectomy; Thymectomy from the left; Posterior and anterior mediastinal masses; Nerves at risk; Brachiocephalic and thymic veins; Finding your way: right mediastinum; Finding your way: left mediastinum
+ l: dissect.html#field/10; dissect.html#field/11; dissect.html#field/12; dissect.html#field/13; skills.html#pathology
 chestwall | Chest wall and diaphragm | Thoracic
- n: t13
- c: t13
+ n: t13, k39--slipping-rib
+ c: t13, k39
  a: Funnel chest; Chest wall resection and rib plates; Superior sulcus tumours; Thoracic outlet and first rib; Muscle and omental flaps; Diaphragm: plication and hernias
 emphysema | Emphysema and lung transplantation | Thoracic
  n: t14
@@ -191,13 +213,14 @@ trauma | Chest trauma | Thoracic
  a: Resuscitative thoracotomy; Cardiac wound beside a coronary artery; Flail chest; Isthmus rupture, haematoma and ulcer; Thoracic inlet
  x: xt--stumbl-score
 oesophagus | Oesophagus | Thoracic
- n: t18, k8
- c: t18, k8
+ n: t18, k8, k39--when-the-gastric-conduit-fails
+ c: t18, k8, k39
  a: Ivor Lewis oesophagectomy; McKeown and transhiatal oesophagectomy; Gastric tube; Hiatus and fundoplication; Oesophagus: relations and weak points; Pharyngeal pouch
 shunts | Septal defects and shunts | Congenital
  n: g9, g3, k37--children-holes-and-right-heart
  c: g9
  a: Atrial septal defects; Ventricular septal defects; Atrioventricular septal defect: one valve; Repair of complete AVSD: two patches; Patent foramen and septal pouches; Pulmonary venous anomalies; Coarctation and duct repair
+ l: skills.html#echo/12
 arch | Arch and left heart obstruction | Congenital
  n: g10, k37--children-great-arteries-arch-and-single-ventricle
  c: g10
@@ -206,6 +229,7 @@ conotruncal | Tetralogy, transposition and conotruncal | Congenital
  n: g11, k37--children-great-arteries-arch-and-single-ventricle
  c: g11
  a: Tetralogy of Fallot; Tetralogy repair; Transposition and common trunk; Arterial switch, step by step; Coronary patterns in transposition; Double outlet right ventricle: inside; Pulmonary atresia and unifocalisation; Ebstein malformation
+ l: lab.html#flow
 single | Single ventricle and Fontan | Congenital
  n: g12, g8, k37--children-great-arteries-arch-and-single-ventricle
  c: g12, g8
@@ -218,3 +242,4 @@ embryology | Embryology and cardiac anatomy | Congenital
  n: g8, g6, c19
  c: g8, g6, c19
  a: Heart tube to finished heart; How the atria divide; How the ventricles and valves divide; How the outflow tract divides; What becomes of the aortic arches; Blood flow before and after birth; Finding your way: the heart from outside
+ l: lab.html#heart; anatomy.html

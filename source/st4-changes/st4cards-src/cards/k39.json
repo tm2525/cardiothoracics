@@ -1,0 +1,163 @@
+[
+ {
+  "q": "What most strongly predicted errors when heart operations were observed?",
+  "a": "- **Teamwork and communication** failures\n- 31 operations",
+  "sec": "Human factors in the cardiac theatre",
+  "src": "Wiegmann 2007 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "The WHO checklist study: what changed, and what are its two limits?",
+  "a": "- Deaths **1.5% to 0.8%**, complications **11% to 7%**\n- **Before and after** design\n- **Non-cardiac** surgery",
+  "sec": "Human factors in the cardiac theatre",
+  "src": "Haynes 2009 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "What is immortal time bias?",
+  "a": "- Follow-up time when the event **could not happen**, because of how groups were defined\n- Classic case: transplanted against waiting list",
+  "sec": "Statistics that catch people out",
+  "src": "Suissa 2008 (abstract)",
+  "tag": "statistics"
+ },
+ {
+  "q": "Why not use Kaplan-Meier for valve failure in old patients?",
+  "a": "- **Death competes** with valve failure\n- Kaplan-Meier **overstates** it\n- Use **cumulative incidence**",
+  "sec": "Statistics that catch people out",
+  "src": "Austin 2016 (abstract)",
+  "tag": "statistics"
+ },
+ {
+  "q": "What is the fragility index, and what should you compare it with?",
+  "a": "- Patients who must change outcome to **lose significance**\n- Compare with the **number lost to follow-up**",
+  "sec": "Statistics that catch people out",
+  "src": "Walsh 2014 (abstract)",
+  "tag": "statistics"
+ },
+ {
+  "q": "The survival curves cross. What can replace the hazard ratio?",
+  "a": "- **Restricted mean survival time**: average time alive up to a fixed point",
+  "sec": "Statistics that catch people out",
+  "src": "Royston 2013 (abstract)",
+  "tag": "statistics"
+ },
+ {
+  "q": "BASILICA or LAMPOON: which leaflet, and what does each prevent?",
+  "a": "- **BASILICA:** aortic leaflet, **coronary obstruction**\n- **LAMPOON:** anterior mitral leaflet, **outflow obstruction**",
+  "sec": "Leaflet cutting before a transcatheter valve",
+  "src": "BASILICA 2019; LAMPOON 2019 (abstracts)",
+  "tag": "technique"
+ },
+ {
+  "q": "SUMMIT-MAC: deaths at 30 days and the main result at a year?",
+  "a": "- **6.8%** dead at 30 days\n- **60%** alive without heart failure admission at a year\n- No surgical comparison",
+  "sec": "Transcatheter mitral valve in a calcified annulus",
+  "src": "SUMMIT-MAC 2026 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "Do routine embolic filters prevent stroke in TAVI?",
+  "a": "- **No.** BHF PROTECT-TAVI: **2.1% against 2.2%** in 7,635 patients",
+  "sec": "Filters to catch debris during TAVI",
+  "src": "BHF PROTECT-TAVI 2025 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "Vein grafts with several targets: what did PREVENT IV show?",
+  "a": "- **More graft failure** at 1 year (odds ratio 1.24)\n- More death or infarction at 5 years\n- Not randomised",
+  "sec": "Coronary surgery: jump grafts, and a torn coronary sinus",
+  "src": "PREVENT IV analysis 2011 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "Torn coronary sinus: how do you prevent it and repair it?",
+  "a": "- Prevent: line up the cannula, check the tip on **TOE**\n- Repair: **pericardial roof** sewn to healthy epicardium around the tear",
+  "sec": "Coronary surgery: jump grafts, and a torn coronary sinus",
+  "src": "Orihashi 2016; Smith 2022 (abstracts)",
+  "tag": "technique"
+ },
+ {
+  "q": "Should you add ganglionated plexus ablation to thoracoscopic AF surgery?",
+  "a": "- **No** (AFACT)\n- No less AF\n- More bleeding and pacemakers",
+  "sec": "Rhythm surgery: what not to add, and when to cut the nerves",
+  "src": "AFACT 2016 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "Cardiac sympathetic denervation for VT: one side or both?",
+  "a": "- **Both**\n- Left side only did worse\n- 58% free of VT or shock at a year",
+  "sec": "Rhythm surgery: what not to add, and when to cut the nerves",
+  "src": "Vaseghi 2017 (abstract)",
+  "tag": "technique"
+ },
+ {
+  "q": "Cold agglutinins but no haemolysis: what is the bypass plan?",
+  "a": "- **Warm** bypass, 37°C\n- **Warm** cardioplegia\n- No further tests",
+  "sec": "Blood and metabolic disorders on bypass",
+  "src": "Barbara 2013 (abstract)",
+  "tag": "decision"
+ },
+ {
+  "q": "When does malignant hyperthermia show itself on bypass, and what are the early signs?",
+  "a": "- Often on **rewarming**\n- High **CO2** production\n- **Metabolic acidosis**\n- Then a very high creatine kinase",
+  "sec": "Blood and metabolic disorders on bypass",
+  "src": "Metterlein 2011 (abstract)",
+  "tag": "emergency"
+ },
+ {
+  "q": "Cold oxygenated donor heart perfusion: what did the Lancet trial show?",
+  "a": "- Main outcome **19% against 30%**, **P 0.059**: missed\n- Graft dysfunction **11% against 28%**",
+  "sec": "Shock, donor hearts and replacing the heart",
+  "src": "Rega 2024 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "What makes you think of sarcoma rather than a pulmonary embolus?",
+  "a": "- No response to **anticoagulation**, no leg clot\n- **PET**: takes up tracer (13 of 14)",
+  "sec": "Rare things in the mediastinum and great vessels",
+  "src": "Li 2022 (abstract)",
+  "tag": "diagnosis"
+ },
+ {
+  "q": "Castleman disease in one node: first treatment?",
+  "a": "- **Complete resection**: often a cure\n- Not resectable with inflammation: **siltuximab**",
+  "sec": "Rare things in the mediastinum and great vessels",
+  "src": "van Rhee 2020 (abstract)",
+  "tag": "decision"
+ },
+ {
+  "q": "Dynamic airway collapse or tracheobronchomalacia: what gives way in each?",
+  "a": "- Dynamic collapse: the **back membrane**\n- Malacia: the **cartilage**\n- Same operation: tracheobronchoplasty",
+  "sec": "Airway collapse and rare lung disease",
+  "src": "Cho 2025 (abstract)",
+  "tag": "diagnosis"
+ },
+ {
+  "q": "How do you test for a slipping rib, and which rib is it most often?",
+  "a": "- **Hook** the fingers under the costal margin and pull\n- The **10th**",
+  "sec": "Slipping rib",
+  "src": "Foley 2019 (abstract)",
+  "tag": "diagnosis"
+ },
+ {
+  "q": "How common are leak and conduit necrosis after oesophagectomy?",
+  "a": "- Leak **14%**\n- Conduit necrosis **2.7%**",
+  "sec": "When the gastric conduit fails",
+  "src": "OGAA 2024 (abstract)",
+  "tag": "number"
+ },
+ {
+  "q": "What does tying off part of the stomach's blood supply before oesophagectomy achieve?",
+  "a": "- Fewer **leaks** and **strictures**\n- No proven drop in **necrosis**",
+  "sec": "When the gastric conduit fails",
+  "src": "Aiolfi 2023 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "Did MIST-3 show that early VATS beats enzymes?",
+  "a": "- **No.** It only showed a bigger trial is **feasible**\n- 60 patients",
+  "sec": "Two thoracic trials to know",
+  "src": "MIST-3 2023 (abstract)",
+  "tag": "trial"
+ }
+]

@@ -181,6 +181,18 @@ NODES = json.loads(rd(HILUM, 'data', 'nodes.json'))['nodes']; NM = {n['id']: n['
 for n in NODES: add('hilum', 's:' + n['id'], n['n'], '3D structure' + (' · ' + NM[n['p']] if n.get('p') in NM else ''))
 for k, c in enumerate(json.loads(rd(HILUM, 'data', 'cases.json'))): add('hilum', f'c:{k}', c['n'], '3D viva case · ' + c['h'])
 
+# ---------------------------------------------------------------- the lab: modules ported from the owner's Ostium app, kept in lab/ of this repository (they read the models in hilum/data)
+LABD = os.path.abspath(os.path.join(HERE, '..', '..', 'lab')); cp(LABD, 'lab')
+LAB = json.loads(re.search(r'^const LAB=(.*?\]\]\]\]);$', rd(HERE, 'shell.js'), re.M | re.S)[1]); LABS = {}
+def lab(h, t, w): LABS[h] = t; add('lab', h, t, w)
+for g, l in LAB:
+    for _, h, t, w in l: lab(h, t, 'Lab · ' + w)
+for k, x in enumerate(json.loads(rd(LABD, 'toe.json'))): lab(f'skills.html#echo/{k}', 'TOE view: ' + x['name'], 'Lab · ' + x['level'])
+lab('reconstruction.html#mitral', 'Mitral valve reconstruction', 'Lab · Valve and root reconstruction'); lab('reconstruction.html#repair', 'Incisions, patches and sutures, step by step', 'Lab · Valve and root reconstruction')
+for k, n in enumerate(re.findall(r"^ \['([^']+)'", rd(LABD, 'diseases.mjs'), re.M)): lab(f'skills.html#pathology/{k}', 'Compare: ' + n, 'Lab · disease models')
+FLD = json.loads(subprocess.run(['node', '--input-type=module', '-e', f"const{{fields}}=await import('file://{LABD}/fields.mjs');console.log(JSON.stringify(fields.map(f=>f.n)))"], capture_output=True, text=True, check=True).stdout)
+for k, n in enumerate(FLD + [x['title'] for x in json.loads(rd(LABD, 'operative.json'))]): LABS.pop(f'dissect.html#field/{k}', 0); lab(f'dissect.html#field/{k}', n, 'Lab · focused dissection')
+
 # ---------------------------------------------------------------- topics
 topics, cur, bad = [], None, []
 for ln in rd(HERE, 'topics.txt').splitlines():
@@ -188,12 +200,13 @@ for ln in rd(HERE, 'topics.txt').splitlines():
     if ln[0] != ' ':
         i_, t, g = [x.strip() for x in ln.split('|')]; cur = {'id': i_, 't': t, 'g': g, 'l': []}; topics.append(cur); continue
     k, v = ln.strip().split(':', 1); L = []
-    for x in [y.strip() for y in v.split(';' if k == 'a' else ',')]:
-        app = {'n': 'st4', 'x': 'st4', 'c': 'st4cards', 'k': 'angiocards', 'a': 'hilum', 'i': 'icu', 'g': 'angio'}[k]
+    for x in [y.strip() for y in v.split(';' if k in 'al' else ',')]:
+        app = {'n': 'st4', 'x': 'st4', 'c': 'st4cards', 'k': 'angiocards', 'a': 'hilum', 'i': 'icu', 'g': 'angio', 'l': 'lab'}[k]
         if k in 'nx':
             sl = x.split('--')[0]; ok = sl in NOTES and ('--' not in x or x in NOTES[sl]); a_, t = (f'{sl}/{x}', heads.get(x, x)) if '--' in x else (x, TITLE.get(x, x))
         elif k in 'ck': ok = x in DECK[app]; a_ = 'page:' + x; t = next((p['t'] for p in (d1 if k == 'c' else d2)['pages'] if p['s'] == x), x)
         elif k == 'a': ok = x in TOURS; a_ = 't:' + x; t = x
+        elif k == 'l': ok = x in LABS; a_ = x; t = LABS.get(x, x)
         elif k == 'i':
             m_, _, n_ = x.partition('/'); ok = m_ in ICU and (not n_ or 0 < int(n_) <= len(ICU[m_])); a_ = x; t = (ICU[m_][int(n_) - 1] if n_ else next(r[2] for r in IX if r[0] == 'icu' and r[1] == m_)) if ok else x
         else: ok = x in ANG; a_ = x; t = next((r[2] for r in IX if r[0] == 'angio' and r[1] == x), x)
