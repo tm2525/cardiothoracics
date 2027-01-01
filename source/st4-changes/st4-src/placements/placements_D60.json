@@ -1,0 +1,302 @@
+[
+ {
+  "fig": "cn_root",
+  "slug": "c6",
+  "h2": "Viva case: aortic root aneurysm and root replacement (TSRA Clinical Scenarios ch. 56)",
+  "caption": "Root replacement. Original drawing for these notes from TSRA Clinical Scenarios (root replacement) and Cardiac 14. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_ascending",
+  "slug": "c6",
+  "h2": "Viva case: ascending aortic aneurysm with aortic stenosis (TSRA Clinical Scenarios ch. 57)",
+  "caption": "Ascending aortic replacement with the clamp on. Original drawing for these notes from TSRA Clinical Scenarios (ascending aneurysm) and Cardiac 14. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_hemiarch",
+  "slug": "c6",
+  "h2": "Viva case: aortic arch aneurysm (TSRA Clinical Scenarios ch. 58)",
+  "caption": "Hemiarch with an open distal join. Original drawing for these notes from EACTS/STS 2024, TSRA Clinical Scenarios ch. 58 and Fong 2013. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_arch",
+  "slug": "c6",
+  "h2": "Viva case: aortic arch aneurysm (TSRA Clinical Scenarios ch. 58)",
+  "caption": "Total arch replacement or frozen elephant trunk. Original drawing for these notes from EACTS/STS 2024, TSRA Clinical Scenarios ch. 58 and Martens 2026. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_typea",
+  "slug": "c6",
+  "h2": "Acute type A dissection: the operation",
+  "caption": "Type A dissection: the usual sites. Two arterial sites are drawn because you choose one. Original drawing for these notes from EACTS/STS 2024, AATS 2021 and TSRA ch. 75. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_truelumen",
+  "slug": "c6",
+  "h2": "Samurai cannulation (direct open true-lumen) in acute type A dissection",
+  "caption": "Open true-lumen (\"Samurai\") cannulation. Original drawing for these notes from Kitamura 2018 and El Beyrouti 2020. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_iatrogenic",
+  "slug": "c6",
+  "h2": "Viva case: iatrogenic aortic dissection (TSRA Clinical Scenarios ch. 55)",
+  "caption": "Dissection at cannulation: where the lines move to. Original drawing for these notes from TSRA Clinical Scenarios ch. 55. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_iatrogenic",
+  "slug": "em4",
+  "h2": "Aortic dissection at cannulation",
+  "caption": "Dissection at cannulation: where the lines move to. Original drawing for these notes from TSRA Clinical Scenarios ch. 55. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_porcelain",
+  "slug": "c11",
+  "h2": "Viva case: the porcelain aorta (TSRA Clinical Scenarios ch. 36)",
+  "caption": "Porcelain aorta: nothing touches the ascending aorta until the circulation is stopped. Original drawing for these notes from TSRA Clinical Scenarios ch. 36. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_taaa",
+  "slug": "c6",
+  "h2": "Viva case: descending thoracic and thoracoabdominal aneurysm (TSRA Clinical Scenarios ch. 59)",
+  "caption": "Descending or thoracoabdominal repair on left heart bypass. Original drawing for these notes from TSRA Clinical Scenarios ch. 59 and EACTS/STS 2024. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_dhca_desc",
+  "slug": "c6",
+  "h2": "Viva case: acute type B aortic dissection (TSRA Clinical Scenarios ch. 54)",
+  "caption": "Descending aorta under circulatory arrest, through the left chest. Two arterial sites are drawn because you choose one. Original drawing for these notes from TSRA Clinical Scenarios ch. 54 and EACTS/STS 2024. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_avr",
+  "slug": "c4",
+  "h2": "Aortic valve replacement: steps",
+  "caption": "Aortic valve replacement, competent valve. Original drawing for these notes from TSRA ch. 55. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_avr_ar",
+  "slug": "c4",
+  "h2": "Viva case: chronic severe aortic regurgitation with a dilating ventricle (TSRA Clinical Scenarios ch. 40)",
+  "caption": "Aortic valve replacement, leaking valve. Original drawing for these notes from TSRA Clinical Scenarios (aortic regurgitation). Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_miniavr",
+  "slug": "c20",
+  "h2": "Minimally invasive AVR",
+  "caption": "Small incision aortic valve replacement. Aortic and femoral inflow are both drawn because you choose one. Original drawing for these notes from TSRA ch. 68. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_ross",
+  "slug": "g10",
+  "h2": "Ross-Konno: operative steps and results",
+  "caption": "Ross procedure. Original drawing for these notes from the Ross-Konno steps in Congenital 10. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_mitral",
+  "slug": "c1",
+  "h2": "Viva case: degenerative mitral regurgitation, repair and its complications (TSRA Clinical Scenarios ch. 43)",
+  "caption": "Mitral repair or replacement by sternotomy. Original drawing for these notes from TSRA Clinical Scenarios (mitral). Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_minimitral",
+  "slug": "c1",
+  "h2": "Femoral cannulation",
+  "caption": "Small incision or robotic mitral surgery. Original drawing for these notes from Cardiac 1 and TSRA Clinical Scenarios (mini access). Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_tricuspid",
+  "slug": "c2",
+  "h2": "Set-up and exposure",
+  "caption": "Tricuspid repair or replacement. Original drawing for these notes from Cardiac 2 and McCarthy 2011. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_pvr",
+  "slug": "c3",
+  "h2": "Pulmonary valve replacement: the operation, transcatheter valves and the autograft",
+  "caption": "Pulmonary valve replacement. Original drawing for these notes from Cardiac 3 and Congenital 3. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_double",
+  "slug": "c4",
+  "h2": "Viva case: double valve disease, calcific aortic stenosis with rheumatic mitral stenosis (TSRA Clinical Scenarios ch. 49)",
+  "caption": "Double valve surgery and the Commando operation. Original drawing for these notes from Perri 2022 and TSRA Clinical Scenarios (double valve). Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_endocarditis",
+  "slug": "c8",
+  "h2": "Viva case: infective endocarditis needing surgery (TSRA Clinical Scenarios ch. 51)",
+  "caption": "Surgery for endocarditis. Original drawing for these notes from TSRA Clinical Scenarios (endocarditis) and Cardiac 8. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_maze",
+  "slug": "c7",
+  "h2": "Viva case: long-standing persistent AF with severe MR, and the Cox-Maze IV (TSRA Clinical Scenarios ch. 46)",
+  "caption": "Cox-Maze. Original drawing for these notes from TSRA Clinical Scenarios ch. 46. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_cabg",
+  "slug": "c5",
+  "h2": "Viva case: stable ischaemic heart disease and CABG (TSRA Clinical Scenarios ch. 34)",
+  "caption": "First-time CABG on bypass. Blue lines are vein grafts; green dashes show cardioplegia down them. Original drawing for these notes from Cheat sheet 21 and TSRA Clinical Scenarios (CABG). Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_cabgavr",
+  "slug": "c5",
+  "h2": "Operative sequence: CABG + AVR",
+  "caption": "CABG with aortic valve replacement. Original drawing for these notes from TSRA ch. 54. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_cabgmv",
+  "slug": "c5",
+  "h2": "Operative sequence: CABG + MV repair or replacement",
+  "caption": "CABG with mitral surgery. Original drawing for these notes from TSRA Clinical Scenarios (AVR at CABG). Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_vsr",
+  "slug": "c5",
+  "h2": "Viva case: post-infarction ventricular septal defect (TSRA Clinical Scenarios ch. 38)",
+  "caption": "Repair of septal rupture after infarction. Original drawing for these notes from TSRA Clinical Scenarios (septal rupture). Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_redo",
+  "slug": "c11",
+  "h2": "Viva case: redo coronary artery bypass (TSRA Clinical Scenarios ch. 37)",
+  "caption": "Redo sternotomy with bypass ready before the saw. Axillary and femoral inflow are both drawn because you choose one. Original drawing for these notes from Cardiac 11 and Ata 2020. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_myectomy",
+  "slug": "c18",
+  "h2": "Viva case: hypertrophic obstructive cardiomyopathy and septal myectomy (TSRA Clinical Scenarios ch. 60)",
+  "caption": "Septal myectomy. Original drawing for these notes from TSRA Clinical Scenarios (myectomy) and the Toronto technique in Cardiac 18. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_myxoma",
+  "slug": "c16",
+  "h2": "Viva case: left atrial myxoma with obstruction and embolism (TSRA Clinical Scenarios ch. 61)",
+  "caption": "Left atrial myxoma. Original drawing for these notes from TSRA Clinical Scenarios (myxoma). Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_embolectomy",
+  "slug": "c16",
+  "h2": "Viva case: high-risk pulmonary embolism and surgical embolectomy (TSRA Clinical Scenarios ch. 62)",
+  "caption": "Surgical pulmonary embolectomy. Original drawing for these notes from Cardiac 16. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_pea",
+  "slug": "c16",
+  "h2": "Chronic thromboembolic pulmonary hypertension",
+  "caption": "Pulmonary endarterectomy. Original drawing for these notes from TSRA ch. 82. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_lvad",
+  "slug": "c15",
+  "h2": "Cannulation and coring",
+  "caption": "LVAD implantation. Original drawing for these notes from ISHLT 2023 in Cardiac 15. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_transplant",
+  "slug": "c15",
+  "h2": "Viva case: heart transplantation, from listing to late graft failure (TSRA Clinical Scenarios ch. 66)",
+  "caption": "Heart transplantation, two-cava technique. Original drawing for these notes from Cardiac 15. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_donor",
+  "slug": "c15",
+  "h2": "Cardiac procurement (TSRA)",
+  "caption": "Donor heart retrieval. Original drawing for these notes from TSRA ch. 73 and Thoracic 14. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_lungtx",
+  "slug": "t14",
+  "h2": "Lung implantation technique, part 2: bypass or ECMO, disease-specific points, and heart-lung transplant",
+  "caption": "Lung transplantation on central support. Original drawing for these notes from Thoracic 14. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_asd",
+  "slug": "g5",
+  "h2": "ASD",
+  "caption": "Atrial septal defect. Original drawing for these notes from the TSRA Primer in Congenital 5. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_vsd",
+  "slug": "g5",
+  "h2": "VSD",
+  "caption": "Ventricular septal defect; the same set-up serves an AVSD. Original drawing for these notes from the TSRA Primer in Congenital 5. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_warden",
+  "slug": "g12",
+  "h2": "Modified Warden procedure with a right atrial appendage flap",
+  "caption": "Sinus venosus defect and the Warden operation. Original drawing for these notes from Congenital 9 and 12. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_fallot",
+  "slug": "g11",
+  "h2": "Viva case: tetralogy of Fallot with cyanotic spells (TSRA Clinical Scenarios ch. 74)",
+  "caption": "Tetralogy repair. Original drawing for these notes from TSRA Clinical Scenarios (Fallot). Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_switch",
+  "slug": "g11",
+  "h2": "Viva case: TGA with intact septum and a restrictive atrial septum (TSRA Clinical Scenarios ch. 80)",
+  "caption": "Arterial switch, drawn on a normal heart: the great arteries are not transposed here. Original drawing for these notes from TSRA Clinical Scenarios (arterial switch). Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_truncus",
+  "slug": "g11",
+  "h2": "Truncus arteriosus",
+  "caption": "Common arterial trunk, drawn on a normal heart: the single trunk is not shown. Original drawing for these notes from Congenital 11. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_tapvd",
+  "slug": "g12",
+  "h2": "TAPVR repair",
+  "caption": "Total anomalous pulmonary venous drainage. The abnormal veins are not drawn. Original drawing for these notes from Congenital 12. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_iaa",
+  "slug": "g10",
+  "h2": "Viva case: neonatal coarctation in shock, and interrupted aortic arch (TSRA Clinical Scenarios ch. 73)",
+  "caption": "Interrupted arch repair, drawn on a normal arch: the gap is not shown. Original drawing for these notes from TSRA ch. 95 and TSRA Clinical Scenarios ch. 73. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_norwood",
+  "slug": "g10",
+  "h2": "A modified BT shunt Norwood (John and McKenzie)",
+  "caption": "Norwood stage 1, drawn on a normal heart: the tiny aorta is not shown. Original drawing for these notes from Congenital 10. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_glenn",
+  "slug": "g5",
+  "h2": "Operative steps: BT shunt, band, Glenn, Fontan",
+  "caption": "Bidirectional Glenn. Original drawing for these notes from the TSRA Primer in Congenital 5. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_fontan",
+  "slug": "g5",
+  "h2": "Operative steps: BT shunt, band, Glenn, Fontan",
+  "caption": "Extracardiac Fontan. Original drawing for these notes from Congenital 5 and Kumar 2020. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_alcapa",
+  "slug": "g12",
+  "h2": "Viva case: ALCAPA in a 2-month-old in heart failure (TSRA Clinical Scenarios ch. 83)",
+  "caption": "Left coronary from the lung artery. Original drawing for these notes from TSRA Clinical Scenarios (ALCAPA). Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_coarct",
+  "slug": "g10",
+  "h2": "Viva case: neonatal coarctation in shock, and interrupted aortic arch (TSRA Clinical Scenarios ch. 73)",
+  "caption": "Coarctation repair through the left chest: clamps only. Original drawing for these notes from TSRA Clinical Scenarios ch. 73. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_sites",
+  "slug": "c14",
+  "h2": "Cannulation for bypass 6: choosing the site (calcified aorta, type A dissection, redo, minimal access)",
+  "caption": "The common sites on one drawing, with the letters used on every map. Original drawing for these notes from Cardiac 14 and the 2024 bypass guideline. Sources and other operations: Cheat sheet 37"
+ },
+ {
+  "fig": "cn_cavatumour",
+  "slug": "c16",
+  "h2": "Cardiac tumours",
+  "caption": "Tumour in the IVC, removed under circulatory arrest. Original drawing for these notes from Zhu 2018. Sources and other operations: Cheat sheet 37"
+ }
+]

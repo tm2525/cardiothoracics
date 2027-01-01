@@ -88,7 +88,7 @@ SECTIONS = [
         ('k23', 'Landmark trials in one line', 'card'), ('k24', 'Imaging thresholds: CT, TOE and nuclear', 'card'),
         ('fc1', 'Flashcards: angiography and pressure wire', 'card'), ('fc2', 'Flashcards: aortic root and ascending', 'card'),
         ('fc3', 'Flashcards: endocarditis surgery timing', 'card'),
-        ('k25', 'Scores: cardiac and valve', 'card'), ('k26', 'Scores: thoracic, ICU and general', 'card'), ('k27', 'Reading investigations: two-minute cards', 'card'), ('k28', 'Coming off bypass: checks', 'card'), ('k29', 'Heparin and protamine problems', 'card'), ('k30', 'Lung ultrasound', 'card'), ('k31', 'Reading a transthoracic echo (TTE)', 'card'), ('k32', 'TOE views on a real heart', 'card'), ('k33', 'Reading Doppler traces', 'card'), ('k34', 'Reading a heart and aorta CT', 'card'), ('k35', 'Reading a chest CT', 'card'), ('k36', 'Cardioplegia by operation, circulatory arrest', 'card')]),
+        ('k25', 'Scores: cardiac and valve', 'card'), ('k26', 'Scores: thoracic, ICU and general', 'card'), ('k27', 'Reading investigations: two-minute cards', 'card'), ('k28', 'Coming off bypass: checks', 'card'), ('k29', 'Heparin and protamine problems', 'card'), ('k30', 'Lung ultrasound', 'card'), ('k31', 'Reading a transthoracic echo (TTE)', 'card'), ('k32', 'TOE views on a real heart', 'card'), ('k33', 'Reading Doppler traces', 'card'), ('k34', 'Reading a heart and aorta CT', 'card'), ('k35', 'Reading a chest CT', 'card'), ('k36', 'Cardioplegia by operation, circulatory arrest', 'card'), ('k37', 'Where the cannulas go: every operation', 'card')]),
     ('calc', 'Calculators', [
         ('xc', 'Cardiac calculators', 'calc'), ('xt', 'Thoracic calculators', 'calc'), ('xi', 'ICU and general calculators', 'calc')]),
     ('emerg', 'Emergencies', [
@@ -314,7 +314,7 @@ def place_figures(pages):
         for r in rs:
             if 'h2' in r:  # whole-section placement: after the first block of the section with this heading
                 want = ' '.join(r['h2'].split())
-                h = next((x for x in soup.find_all('h2') if ' '.join(x.get_text(' ').split()) == want), None)
+                h = next((x for lv in ('h2', 'h3') for x in soup.find_all(lv) if ' '.join(x.get_text(' ').split()) == want), None)
                 box_ = None
                 if h is not None:
                     sm = h.find_parent('summary')
