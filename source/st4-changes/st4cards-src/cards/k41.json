@@ -1,0 +1,212 @@
+[
+ {
+  "q": "SYNTAX at 10 years: who lived longer with CABG?",
+  "a": "- **Three-vessel disease**: PCI hazard ratio for death **1.42**\n- **Not** left main disease\n- Overall 28% v 24%, not significant",
+  "sec": "SYNTAX: stents or surgery for three-vessel and left main disease",
+  "src": "Thuijs 2019 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "Main weakness of SYNTAX?",
+  "a": "- **First-generation paclitaxel stents**\n- More withdrawals after CABG allocation (50 v 11)",
+  "sec": "SYNTAX: stents or surgery for three-vessel and left main disease",
+  "src": "Mohr 2013, Thuijs 2019 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "FREEDOM: what is the price of CABG in diabetes?",
+  "a": "- **Stroke 5.2% v 2.4%** at 5 years\n- Gain: death, MI or stroke **18.7% v 26.6%**",
+  "sec": "FREEDOM: diabetes with multivessel disease",
+  "src": "Farkouh 2012 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "Why do EXCEL and NOBLE seem to disagree?",
+  "a": "- **Different end points**\n- NOBLE: counts repeat revascularisation, omits procedural MI\n- EXCEL: death, stroke or MI, no repeat procedures\n- Pooled: 5-year death **11.2% v 10.2%**, not significant",
+  "sec": "EXCEL and NOBLE: left main disease, two answers",
+  "src": "Stone 2019, Holm 2020, Sabatine 2021 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "FAME 3: what changed between the 1-year and 5-year results?",
+  "a": "- 1 year: PCI **failed non-inferiority** (10.6% v 6.9%)\n- 5 years: death, stroke or MI 16% v 14%, not significant\n- Beware: **repeat procedures were dropped** from the 5-year outcome",
+  "sec": "FAME 3: modern stents guided by pressure wire",
+  "src": "Fearon 2022, 2025 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "Which patients does ISCHEMIA NOT apply to?",
+  "a": "- **Left main** disease\n- **EF under 35%**\n- Recent ACS\n- Unacceptable angina on full tablets",
+  "sec": "ISCHEMIA: stable disease, tablets first or angiogram first",
+  "src": "Maron 2020 (abstract and part of full text), Hochman 2026 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "STICH v STICHES: what changed?",
+  "a": "- Median 56 months: death 36% v 41%, **P = 0.12**\n- 10 years: 58.9% v 66.1%, **HR 0.84**, significant\n- 17% of the medical arm crossed over to CABG by the first report",
+  "sec": "STICH: surgery for the failing ischaemic ventricle",
+  "src": "Velazquez 2011, 2016 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "What did the STICH viability substudy show?",
+  "a": "- Viability testing did **not** identify who benefits from CABG\n- Interaction **P = 0.53**, 601 patients\n- No MRI or PET",
+  "sec": "STICH: surgery for the failing ischaemic ventricle",
+  "src": "Bonow 2011 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "Does REVIVED prove CABG beats PCI in a poor ventricle?",
+  "a": "- **No.** It compared PCI with medical therapy\n- HR **0.99** for death or HF admission\n- **STICH3C** is the PCI v CABG trial",
+  "sec": "REVIVED: stents for the failing ischaemic ventricle",
+  "src": "Perera 2022, Fremes 2023 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "ART: name the two flaws that blur a neutral result",
+  "a": "- **14%** given two mammaries on paper got one\n- **22%** of the single group also had a **radial**\n- Result: 15-year death 37.8% v 37.6%",
+  "sec": "ART: one mammary artery or two",
+  "src": "Taggart 2019, 2026 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "Radial v vein, pooled RCTs at 10 years?",
+  "a": "- Death, MI or repeat procedure **HR 0.73** (0.61 to 0.88)\n- Death or MI HR 0.77\n- **Six** trials pooled, 1,036 patients",
+  "sec": "RADIAL: radial artery or vein as the second graft",
+  "src": "Gaudino 2018, 2020 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "ROOBY at 5 years: death off-pump v on-pump?",
+  "a": "- **15.2% v 11.9%** (RR 1.28)\n- At 1 year patency **82.6% v 87.8%**",
+  "sec": "ROOBY, CORONARY and GOPCABE: off-pump surgery",
+  "src": "Shroyer 2009, 2017 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "CORONARY at 5 years: the message?",
+  "a": "- **No difference**: 23.1% v 23.6%\n- 4,752 patients, 19 countries",
+  "sec": "ROOBY, CORONARY and GOPCABE: off-pump surgery",
+  "src": "Lamy 2016 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "PARTNER 3: what happened to the TAVI advantage by 5 years?",
+  "a": "- 1 year: 8.5% v 15.1%, superior\n- 5 years: **22.8% v 27.2%, not significant**\n- Death 10.0% v 8.2%",
+  "sec": "PARTNER 3: balloon-expandable TAVI in low-risk patients",
+  "src": "Mack 2019, 2023 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "Who was excluded from PARTNER 3?",
+  "a": "- **Bicuspid** valves\n- Unfavourable anatomy\n- Complex coronary disease",
+  "sec": "PARTNER 3: balloon-expandable TAVI in low-risk patients",
+  "src": "Ternacle 2026 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "Evolut Low Risk at 7 years: the new signal?",
+  "a": "- Reintervention **9.8% TAVI v 6.0% surgery**\n- Driven by **regurgitation** (5.6% v 1.6%)\n- Death or disabling stroke at 6 years: not different",
+  "sec": "Evolut Low Risk: self-expanding TAVI, and the seven-year signal",
+  "src": "Forrest 2026 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "Why can't NOTION settle durability in the young?",
+  "a": "- Mean age **79**, 280 patients\n- About **two thirds** had died, had a stroke or an MI by 10 years\n- Few valves left at risk",
+  "sec": "NOTION and NOTION-2: ten-year data, and bicuspid valves",
+  "src": "Thyregod 2024 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "NOTION-2, bicuspid subgroup: result and caution?",
+  "a": "- Events **14.3% TAVI v 3.9% surgery** at 1 year\n- Only **100** patients, interval **0.8 to 18.5**",
+  "sec": "NOTION and NOTION-2: ten-year data, and bicuspid valves",
+  "src": "Jørgensen 2024 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "UK TAVI: what does TAVI cost in complications?",
+  "a": "- Pacemaker **14.2% v 7.3%**\n- Vascular **10.3% v 2.4%**\n- But major bleeding 7.2% v **20.2%** with surgery",
+  "sec": "DEDICATE and UK TAVI: trials not run by valve makers",
+  "src": "UK TAVI 2022 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "RECOVERY: who was it for, and what made it work?",
+  "a": "- **Very severe** AS: area 0.75 cm² or less, velocity 4.5 m/s or more\n- **Zero operative mortality**\n- 10-year operative or CV death **1% v 19%**",
+  "sec": "RECOVERY and EARLY TAVR: severe aortic stenosis without symptoms",
+  "src": "Kang 2020, 2026 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "EARLY TAVR: what drove the benefit?",
+  "a": "- **Unplanned admission** 20.9% v 41.7%\n- Death 8.4% v 9.2%\n- **87%** of the waiting arm had a valve anyway",
+  "sec": "RECOVERY and EARLY TAVR: severe aortic stenosis without symptoms",
+  "src": "Généreux 2025 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "RE-ALIGN: why was it stopped?",
+  "a": "- **Dabigatran** with mechanical valves\n- Stroke **5% v 0**\n- Major bleeding 4% v 2%, **all pericardial**",
+  "sec": "RE-ALIGN: no dabigatran with a mechanical valve",
+  "src": "Eikelboom 2013 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "CTSN severe ischaemic MR: the number to quote?",
+  "a": "- Moderate or severe MR back at 2 years: **58.8% repair v 3.8% replacement**\n- Death 19.0% v 23.2%, not significant",
+  "sec": "CTSN severe ischaemic mitral regurgitation: repair or replace",
+  "src": "Goldstein 2016 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "Two design limits of the CTSN severe ischaemic MR trial?",
+  "a": "- Main outcome was **LV size**, not survival\n- **No CABG-only arm**",
+  "sec": "CTSN severe ischaemic mitral regurgitation: repair or replace",
+  "src": "Acker 2014 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "Adding mitral repair to CABG for moderate ischaemic MR: gain and cost?",
+  "a": "- Gain: residual MR 11.2% v 32.3%\n- **No** gain in LV size or survival\n- Cost: more **neurological events** and arrhythmias",
+  "sec": "CTSN moderate ischaemic mitral regurgitation: leave it or mend it",
+  "src": "Michler 2016 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "Why might COAPT and MITRA-FR differ?",
+  "a": "- COAPT: **more leak, smaller ventricle** (disproportionate MR)\n- MITRA-FR: leak in proportion to a dilated ventricle\n- A **hypothesis**, made after the trials",
+  "sec": "COAPT and MITRA-FR: same clip, opposite results",
+  "src": "Grayburn 2019 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "MATTERHORN: three weaknesses?",
+  "a": "- **Small** (210), with main result in only 185\n- **One year** of follow-up\n- Surgery arm **mixed repair and replacement**",
+  "sec": "MATTERHORN: clip or surgery for secondary mitral regurgitation",
+  "src": "Baldus 2024 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "UK Mini Mitral: main result?",
+  "a": "- **No better** physical function at **12 weeks**\n- Repair about **96%** in both\n- Expert surgeons only",
+  "sec": "UK Mini Mitral: small incision or sternotomy",
+  "src": "Akowuah 2023 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "CTSN tricuspid trial: benefit and price?",
+  "a": "- Progression, reoperation or death **3.9% v 10.2%**\n- **Pacemaker 14.1% v 2.5%**\n- No survival difference at 2 years",
+  "sec": "CTSN tricuspid: add a ring at mitral surgery?",
+  "src": "Gammie 2022 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "TRILUMINATE v TRIC-I-HF: how do they differ?",
+  "a": "- TRILUMINATE: win ratio 1.48, from **quality of life** only\n- TRIC-I-HF: win ratio 2.42, and fewer **deaths or HF admissions** to 3 years",
+  "sec": "TRILUMINATE and TRIC-I-HF: tricuspid clip",
+  "src": "Sorajja 2023, Hausleiter 2026 (abstracts)",
+  "tag": "trial"
+ }
+]

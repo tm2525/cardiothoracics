@@ -1,0 +1,156 @@
+[
+ {
+  "q": "EASE: what did early surgery prevent?",
+  "a": "- **Emboli**, not deaths\n- Death or embolism at 6 weeks **3% v 23%**\n- 76 patients only; **77%** of controls also had surgery",
+  "sec": "EASE: early surgery for large vegetations",
+  "src": "Kang 2012 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "POET II: why be cautious although it was non-inferior?",
+  "a": "- **Relapse 5.1% v 1.6%**\n- Relapse was **not in** the main safety outcome\n- Stable patients only",
+  "sec": "POET and POET II: tablets, and stopping early",
+  "src": "Bundgaard 2026 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "POET: who could switch to tablets?",
+  "a": "- **Stable**, left-sided\n- At least **10 days** intravenous first\n- Streptococci, *E. faecalis*, staphylococci\n- Events 9.0% v 12.1%",
+  "sec": "POET and POET II: tablets, and stopping early",
+  "src": "Iversen 2019 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "LAAOS III: can you stop anticoagulation after closure?",
+  "a": "- **No.** 77% were still anticoagulated at 3 years\n- Stroke or embolism **4.8% v 7.0%**, HR 0.67\n- All patients already **had AF**",
+  "sec": "LAAOS III: close the appendage during cardiac surgery",
+  "src": "Whitlock 2021 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "CTSN ablation trial: gain, price and what it did not show?",
+  "a": "- AF-free **63% v 29%**\n- More **pacemakers** (21.5 v 8.1 per 100 patient-years)\n- **No** difference in 1-year death; not built for stroke",
+  "sec": "CTSN ablation: treat atrial fibrillation at mitral surgery",
+  "src": "Gillinov 2015 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "New AF after cardiac surgery: rate or rhythm?",
+  "a": "- **No difference** in hospital days (5.1 v 5.0), death or serious events\n- Over **90%** out of AF at 60 days\n- 25% switched strategy",
+  "sec": "Rate or rhythm control for new atrial fibrillation after surgery",
+  "src": "Gillinov 2016 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "PALACS: result and main weakness?",
+  "a": "- Postoperative AF **17% v 32%**, effusion 12% v 21%\n- **Single centre**, 420 of 3,601 screened\n- No mitral patients",
+  "sec": "PALACS: open the back of the pericardium",
+  "src": "Gaudino 2021 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "INSTEAD-XL: why treat the 5-year benefit with care?",
+  "a": "- **Landmark analysis**: starts at year 2, skips early harm\n- All-cause death 11.1% v 19.3%, **P = 0.13**\n- 140 patients, original trial underpowered",
+  "sec": "INSTEAD-XL and ADSORB: stent a quiet type B dissection?",
+  "src": "Nienaber 2009, 2013 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "GOT ICE: which temperature was non-inferior to deep, and what is the catch?",
+  "a": "- **20.1 to 24°C**, with antegrade brain perfusion\n- Catch: **verbal memory** better with deep than with 24.1 to 28°C\n- Only **4 weeks**",
+  "sec": "GOT ICE: how cold for the arch?",
+  "src": "Hughes 2024 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "TITRe2 v TRICS III on death?",
+  "a": "- TITRe2: **4.2% restrictive v 2.6% liberal**, secondary, P = 0.045\n- TRICS III: 3.0% v 3.6%, **not confirmed**\n- Trigger in both: **75 g/L**",
+  "sec": "TITRe2 and TRICS III: when to transfuse",
+  "src": "Murphy 2015, Mazer 2017 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "SIRS and DECS: the joint message?",
+  "a": "- **No routine steroids** on bypass in adults\n- SIRS: 24% v 24%\n- DECS: 7.0% v 8.5%, **P = 0.07**",
+  "sec": "SIRS and DECS: steroids on bypass",
+  "src": "Whitlock 2015, Dieleman 2012 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "BART: the numbers that ended routine aprotinin?",
+  "a": "- 30-day death **6.0%** v 3.9% (TXA) and 4.0%\n- Massive bleeding 9.5% v 12.1%, not significant\n- **Stopped early**, no placebo",
+  "sec": "BART: why aprotinin was withdrawn",
+  "src": "Fergusson 2008 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "ATACAS: benefit and harm of tranexamic acid?",
+  "a": "- Return to theatre for bleeding **1.4% v 2.8%**\n- **Seizures 0.7% v 0.1%**\n- No more thrombosis",
+  "sec": "ATACAS and OPTIMAL: tranexamic acid",
+  "src": "Myles 2017 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "IABP-SHOCK II: 30-day death and where it does not apply?",
+  "a": "- **39.7% v 41.3%**\n- Does not cover **mechanical complications** or failure to wean",
+  "sec": "IABP-SHOCK II: the balloon pump in infarct shock",
+  "src": "Thiele 2012 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "DanGer Shock: NNT and NNH?",
+  "a": "- NNT about **8** (death 45.8% v 58.5%)\n- NNH about **6** (24.0% v 6.2%)\n- ST-elevation infarct shock only",
+  "sec": "DanGer Shock: the microaxial pump",
+  "src": "Møller 2024 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "ECLS-SHOCK: result and harm?",
+  "a": "- 30-day death **47.8% v 49.0%**\n- Bleeding **23.4% v 9.6%**\n- Limb complications 11.0% v 3.8%",
+  "sec": "ECLS-SHOCK: early VA-ECMO in infarct shock",
+  "src": "Thiele 2023 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "MOMENTUM 3: pump replacement and 5-year survival?",
+  "a": "- Replacement **2.3% v 11.3%** at 2 years\n- 5-year survival **58.4% v 43.7%** (observational follow-up)",
+  "sec": "REMATCH and MOMENTUM 3: durable assist devices",
+  "src": "Mehra 2019, 2022 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "REMATCH: what did it prove?",
+  "a": "- 1-year survival **52% v 25%** without transplant option\n- Founded **destination therapy**\n- Pump now obsolete",
+  "sec": "REMATCH and MOMENTUM 3: durable assist devices",
+  "src": "Rose 2001 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "DCD heart trial: two design weaknesses?",
+  "a": "- Non-inferiority margin of **20 points**\n- **As-treated** analysis\n- Result: 6-month survival 94% v 90%",
+  "sec": "DCD heart transplant trial",
+  "src": "Schroder 2023 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "SVR trial: conduit v BT shunt at 1 and 12 years?",
+  "a": "- 1 year: **74% v 64%**\n- 12 years: **59% v 54%**, not significant\n- Conduit: more interventions",
+  "sec": "Single Ventricle Reconstruction: which shunt at Norwood",
+  "src": "Ohye 2010, Goldberg 2023 (abstracts and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "Boston Circulatory Arrest trial: early and late message?",
+  "a": "- 1 year: motor score **6.5 points lower** after arrest, worse with longer arrest\n- Age 16: groups **similar**, both below expected\n- **65%** needed extra help",
+  "sec": "Boston circulatory arrest trial: the baby's brain",
+  "src": "Bellinger 1995, 2011 (abstract; part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "STRESS: why might a benefit have been hidden?",
+  "a": "- Placebo babies got **more hydrocortisone** afterwards\n- Main result OR **0.86** (0.71 to 1.05)\n- Win ratio 1.15 (1.00 to 1.32)",
+  "sec": "STRESS: steroids for babies on bypass",
+  "src": "Hill 2022 (abstract and part of full text)",
+  "tag": "trial"
+ }
+]
