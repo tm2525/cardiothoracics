@@ -3,8 +3,8 @@
 #   g: angiogram pages   k: angiogram card pages   x: calculators (notes ids)
 # Every reference is checked by build.py.
 mitral | Mitral valve | Cardiac
- n: c1, k1, c19--fibrous-skeleton-and-the-valves
- c: c1, k1
+ n: c1, k1, c19--fibrous-skeleton-and-the-valves, em4--av-groove-rupture-after-mitral-valve-replacement
+ c: c1, k1, em4
  a: Mitral repair; Mitral prolapse: triangular resection; Mitral prolapse: sliding repair; Edge-to-edge mitral repair; Calcified annulus and replacement; Ways into the left atrium; Around the mitral annulus; Rheumatic mitral valve; Papillary muscles and cords
  i: lvoto, vsd/5
  x: xc--wilkins-echo-score, xc--nunes-score-pmc
@@ -53,8 +53,8 @@ mechanical | Rupture, VSD and shock after infarction | Cardiac
  g: culprit, lvgram
  k: mi
 aorta | Aorta and dissection | Cardiac
- n: c6, k2, fc2
- c: c6, k2, fc2
+ n: c6, k2, fc2, em4--aortic-dissection-at-cannulation
+ c: c6, k2, fc2, em4
  a: Aortic dissection, root to iliacs; Naming a dissection; Dissected root and malperfusion; Type A repair: hemiarch and root; Total arch and elephant trunk; Arterial inflow and brain perfusion; Thoracoabdominal repair; Aortic zones 0 to 4; Aortic zones 5 to 11; Blood supply of the spinal cord
  i: tamp
  x: xc--add-rs-aortic-dissection-detection
@@ -83,8 +83,8 @@ redo | Redo surgery and access | Cardiac
  g: redo
  k: rare
 bypass | Bypass and myocardial protection | Cardiac
- n: c14, k4, k28, k29
- c: c14, k4, k29
+ n: c14, k4, k28, k29, em4--air-in-the-bypass-circuit
+ c: c14, k4, k29, em4
  a: Bypass set-up; Needle routes; Pericardial reflections; Arterial inflow and brain perfusion
  i: wean, tamp/5
 hcm | HOCM, SAM and outflow obstruction | Cardiac
@@ -119,8 +119,8 @@ tamponade | Tamponade, bleeding and pericardium | ICU
  a: Pericardial window and drain; Pericardiectomy; Pericardial reflections; Redo sternotomy
  i: tamp, crash/2, crash/6
 arrest | Arrest after cardiac surgery | ICU
- n: k14, c10--cardiac-arrest-after-cardiac-surgery-frcs-critical-condition, em3
- c: k14, em3
+ n: k14, c10--cardiac-arrest-after-cardiac-surgery-frcs-critical-condition, em3, em4--cardiac-arrest-on-the-ward-after-heart-surgery
+ c: k14, em3, em4
  a: Resuscitative thoracotomy; ECMO cannulae
  i: crash/1, crash/12, crash/8, mir, mcs/11, ecmo/13
 rhythmicu | Pacing and arrhythmias | ICU
@@ -155,8 +155,8 @@ fitness | Fitness for lung resection | Thoracic
  a: Right pneumonectomy; Left pneumonectomy
  x: xt--predicted-postoperative-fev1-and-dlco, xt--thrcri-thoracic-revised-cardiac-risk-index
 lungresection | Lung resection | Thoracic
- n: t9, t17, k21
- c: t9, t17, k21
+ n: t9, t17, k21, em4--torn-pulmonary-artery-during-lobectomy
+ c: t9, t17, k21, em4
  a: Right upper lobectomy; Right middle lobectomy; Right lower lobectomy; Left upper lobectomy; Left lower lobectomy; Sleeve right upper lobectomy; Intrapericardial control; Covering a bronchial stump; Finding your way: right hilum; Finding your way: left hilum
 segments | Segmentectomy and lung anatomy | Thoracic
  n: t9--segmentectomy, k22

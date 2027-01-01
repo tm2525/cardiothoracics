@@ -207,6 +207,7 @@ URLS = {'main': '../', 'cards': 'cards/'} if '--web' in sys.argv else json.loads
 EM = [[t, [[r[1], re.sub(r'^\d+\. ', '', r[2])] for r in IX if r[0] == 'st4' and r[1].startswith(k + '/') and not re.search('Sources and what|Gaps filled|Guideline updates', r[2])]] for k, t in (('em3', 'Heart, aorta and bypass'), ('em1', 'Airway'), ('em2', 'Chest'))]
 EM.append(['Children', [[r[1], r[2]] for r in IX if r[0] == 'st4' and r[1].startswith('g13/') and re.match('(?i)cardiac arrest after paed|neonatal cardiac emerg', r[2])]])
 assert [len(l) for _, l in EM] == [18, 19, 18, 2], [len(l) for _, l in EM]
+assert sum(r[0] == 'st4' and "'" + r[1] + "'" in rd(HERE, 'shell.js') for r in IX if r[1].startswith('em4/')) == 5  # the five em4 buttons point at real sections
 open(OUT + '/suite/emergency.json', 'w').write(json.dumps(EM, ensure_ascii=False, separators=(',', ':')))
 # ---------------------------------------------------------------- the flashcards app, in its own folder next to OUT
 OC = OUT + '-cards'; shutil.rmtree(OC, ignore_errors=True); os.makedirs(OC + '/suite'); os.makedirs(OC + '/icu')

@@ -1,0 +1,72 @@
+[
+ {
+  "q": "Massive air in the arterial line on bypass: the order of actions?",
+  "a": "1. **Stop the pump**, clamp arterial and venous lines\n2. **Steep head-down**\n3. **100% oxygen**\n4. **Vent the aortic root**\n5. De-air the circuit\n6. **Retrograde cerebral perfusion** up the SVC\n7. Restart, cool, finish\n8. Call the hyperbaric unit",
+  "sec": "Air in the bypass circuit",
+  "src": "TSRA ch. 49; Cardiac 14",
+  "tag": "technique"
+ },
+ {
+  "q": "When should hyperbaric oxygen be given after arterial air embolism in cardiac surgery?",
+  "a": "- **As early as possible**: two cohorts did better within **6 to 7 hours**\n- Late is still worth a call: full recovery reported at **54 hours**\n- A normal early CT does not exclude cerebral air",
+  "sec": "Air in the bypass circuit",
+  "src": "Niyibizi 2016; Hubara 2024",
+  "tag": "decision"
+ },
+ {
+  "q": "The aorta goes blue at the cannulation site, line pressure is high and the radial is low. First moves?",
+  "a": "- **Dissection until proven otherwise: stop flow through that cannula**\n- **TOE**: flap, arch, true lumen\n- Re-cannulate an **uninvolved artery** (right axillary, innominate, direct aortic)\n- Confirm true-lumen flow, **cool**, replace the ascending aorta, usually with hemiarch",
+  "sec": "Aortic dissection at cannulation",
+  "src": "Cardiac 6; Wu 2026; EACTS 2026 consensus (no class or level)",
+  "tag": "decision"
+ },
+ {
+  "q": "The pulmonary artery tears during lobectomy. What do you do first, and what must you not do?",
+  "a": "- **Press** with a sponge stick, finger or the lung, and hold\n- **Do not clamp blindly**; no clips or energy into a field you cannot see\n- Call for blood, second sucker, clamps, senior help; stop traction\n- Then **main PA control**, distal control, repair",
+  "sec": "Torn pulmonary artery during lobectomy",
+  "src": "Thoracic 9; Battan-Wraith 2024",
+  "tag": "technique"
+ },
+ {
+  "q": "Pulmonary artery tear: how does the size decide the repair?",
+  "a": "- **Under 30%** of the wall: stitch (5-0 polypropylene)\n- **30 to 50%**: patch\n- **Over 50%**: end-to-end, conduit, or ligate",
+  "sec": "Torn pulmonary artery during lobectomy",
+  "src": "Safdie 2017; Thoracic 9",
+  "tag": "technique"
+ },
+ {
+  "q": "Bright blood wells up behind the heart after mitral valve replacement. What is it, and what do you do?",
+  "a": "- **AV groove (posterior LV) rupture**\n- **Do not lift the heart**\n- **Back on bypass**, arrest, open the atrium, **take the valve out**\n- **Pericardial patch from inside**, larger than the hole\n- Smaller, lower-profile valve; check the **circumflex**",
+  "sec": "AV groove rupture after mitral valve replacement",
+  "src": "David 2020; Cardiac 1 (TSRA ch. 59)",
+  "tag": "complication"
+ },
+ {
+  "q": "How do you prevent AV groove rupture at mitral valve replacement?",
+  "a": "- **Keep the posterior leaflet** (no ruptures in 513 patients, Deniz)\n- Do not over-debride calcium, oversize or stitch deep\n- Distal grafts **before** the valve\n- **Never lift the heart** once the valve is in",
+  "sec": "AV groove rupture after mitral valve replacement",
+  "src": "David 2020; Cardiac 1",
+  "tag": "technique"
+ },
+ {
+  "q": "Inside or outside repair for AV groove rupture: what does the evidence say?",
+  "a": "- Small series only, and they **disagree**\n- Inside patch: 7 of 7 theatre ruptures survived (David)\n- Outside felt and glue: 3 of 13 died in hospital (Dobrilovic)\n- A review quotes 67% survival outside, 27% inside, yet prefers inside (Sersar)",
+  "sec": "AV groove rupture after mitral valve replacement",
+  "src": "David 2020; Dobrilovic 2015; Sersar 2009",
+  "tag": "viva"
+ },
+ {
+  "q": "Arrest on the ward, day 4 after CABG: how does it differ from arrest on the ICU?",
+  "a": "- Same first steps: **3 stacked shocks**, pace if wires, compress, **adrenaline 50 to 100 micrograms**\n- Call the **cardiac surgeon and ICU team with the reopening set**\n- **Move** to ICU or theatre to open; **not routinely on the ward** (STS 2017)",
+  "sec": "Cardiac arrest on the ward after heart surgery",
+  "src": "STS 2017; RCUK 2025",
+  "tag": "decision"
+ },
+ {
+  "q": "What is survival after chest reopening for arrest on the ICU against the ward (Mackay 2002)?",
+  "a": "- ICU: **19 of 58 (33%)**\n- Outside the ICU: **1 of 21 (5%)**\n- Opened on the ward: **0 of 12**\n- Within 10 minutes of arrest 48%, later 12%",
+  "sec": "Cardiac arrest on the ward after heart surgery",
+  "src": "Mackay 2002 (abstract)",
+  "tag": "number"
+ }
+]
