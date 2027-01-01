@@ -53,8 +53,8 @@ mechanical | Rupture, VSD and shock after infarction | Cardiac
  g: culprit, lvgram
  k: mi
 aorta | Aorta and dissection | Cardiac
- n: c6, c6--type-a-dissection-how-far-to-go-in-the-arch-hemiarch-amds-frozen-eleph, k2, fc2, em4--aortic-dissection-at-cannulation
- c: c6, k2, fc2, em4
+ n: c6, c6--type-a-dissection-how-far-to-go-in-the-arch-hemiarch-amds-frozen-eleph, k36--circulatory-arrest-which-operations-how-cold-how-long, k2, fc2, em4--aortic-dissection-at-cannulation
+ c: c6, k2, k36, fc2, em4
  a: Emergency: dissection at cannulation; Aortic dissection, root to iliacs; Naming a dissection; Dissected root and malperfusion; Type A repair: hemiarch and root; Total arch and elephant trunk; Arterial inflow and brain perfusion; Thoracoabdominal repair; Aortic zones 0 to 4; Aortic zones 5 to 11; Blood supply of the spinal cord
  i: tamp
  x: xc--add-rs-aortic-dissection-detection
@@ -77,14 +77,14 @@ echo | Echo and CT | Cardiac
  g: ct
  x: xc--left-ventricular-size-indexed-diameters-volumes-and-mass
 redo | Redo surgery and access | Cardiac
- n: c11, c20
+ n: c11, c20, k36--by-operation-redo-transplant-lvad-and-special-cases
  c: c11, c20
  a: Redo sternotomy; Limited access: hemisternotomy; Limited access: between the ribs
  g: redo
  k: rare
 bypass | Bypass and myocardial protection | Cardiac
- n: c14, k4, k28, k29, em4--air-in-the-bypass-circuit
- c: c14, k4, k29, em4
+ n: c14, k36, k36--circulatory-arrest-which-operations-how-cold-how-long, k4, k28, k29, em4--air-in-the-bypass-circuit
+ c: c14, k36, k4, k29, em4
  a: Emergency: air in the bypass circuit; Bypass set-up; Needle routes; Pericardial reflections; Arterial inflow and brain perfusion
  i: wean, tamp/5
 hcm | HOCM, SAM and outflow obstruction | Cardiac
