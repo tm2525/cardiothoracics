@@ -674,6 +674,11 @@ except ImportError:
     pass
 
 try:
+    from figs_k30 import *  # noqa: F401,F403  lung ultrasound, 1 January 2027
+except ImportError:
+    pass
+
+try:
     from figs_dec24 import *  # noqa: F401,F403  drawings of 24 December 2026
 except ImportError:
     pass

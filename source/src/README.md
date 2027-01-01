@@ -25,3 +25,4 @@ The build writes `out` (main app) and `out-cards` (the flashcards, their own app
 - `st4-changes/` holds the ST4 kit files changed or added on 31 December 2026 (pulmonary valve page, cards, chart, out-of-date lines). Copy them over the ST4 kit and run its `make.py` before building.
 - 1 January 2027: guideline update. `st4-changes/` also holds 20 notes files, 14 card files and two corrected drawings. What was checked, how each source was read, and what could not be opened is on the notes' Guideline check page.
 - 1 January 2027, later: EACTS 2026 lung volume reduction (read in full, Thoracic 14) and the surgical sections of ACC/AHA 2025 acute coronary syndromes (Cardiac 5), with one new drawing and 11 new cards. Source files are in `st4-changes/`. The papers themselves are not in this repository.
+- 1 January 2027: lung ultrasound. New notes page `k30` with its own drawings file (`figs_k30.py`) and 16 cards.

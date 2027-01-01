@@ -1,0 +1,114 @@
+[
+ {
+  "q": "Lung ultrasound: which three signs each rule out a pneumothorax at the spot under the probe?",
+  "a": "- **Lung sliding**\n- **B-lines**\n- **Lung pulse**\n- Only for **that spot**: scan the others too",
+  "sec": "Pneumothorax on ultrasound: the order to look",
+  "src": "Volpicelli 2012",
+  "tag": "decision"
+ },
+ {
+  "q": "What is the lung point, and what does it tell you?",
+  "a": "- The place where sliding **comes and goes**: the edge of the air\n- It **confirms** pneumothorax\n- Further round the side means a **bigger** one (rough grade only)",
+  "sec": "Pneumothorax on ultrasound: the order to look",
+  "src": "Volpicelli 2012; Volpicelli 2026 commentary",
+  "tag": "decision"
+ },
+ {
+  "q": "Lung sliding is absent. Name the causes other than pneumothorax.",
+  "a": "- **Pleurodesis**, pleurectomy, adhesions\n- **Lung not ventilated**: apnoea, main bronchus tube, mucus plug\n- Large **bulla**\n- **Pneumonectomy** side",
+  "sec": "Pneumothorax on ultrasound: the order to look",
+  "src": "General teaching, no single source read",
+  "tag": "viva"
+ },
+ {
+  "q": "Shocked patient, suspected pneumothorax, no sliding, no B-lines, no lung pulse. Do you look for the lung point?",
+  "a": "- **No.** Consider **immediate drainage**\n- Tension pneumothorax is treated on **clinical** signs; the scan must not delay it",
+  "sec": "Pneumothorax on ultrasound: the order to look",
+  "src": "Volpicelli 2026, as reported in the Girard 2026 editorial",
+  "tag": "decision"
+ },
+ {
+  "q": "Trauma, supine: how do ultrasound and chest film compare for pneumothorax?",
+  "a": "- Ultrasound: sensitivity **91%**, specificity **99%**\n- Supine film: sensitivity **47%**, specificity **100%**\n- Do **not** apply these to a chest just operated on",
+  "sec": "Pneumothorax on ultrasound: the order to look",
+  "src": "Cochrane 2020 (Chan), 9 studies, 1,271 patients",
+  "tag": "number"
+ },
+ {
+  "q": "What does BTS 2023 require before a needle or drain for pleural fluid?",
+  "a": "- **Ultrasound**, except in an emergency\n- In the **position for the procedure**\n- Mark and do it **straight away, without moving** the patient\n- Still go just **above the rib**",
+  "sec": "Pleural effusion and choosing a drain site",
+  "src": "BTS 2023 clinical statement",
+  "tag": "guideline"
+ },
+ {
+  "q": "After heart surgery, how do you estimate effusion volume on ultrasound?",
+  "a": "- **Volume (mL) = 16 x D (mm)**\n- D: widest gap between mid-diaphragm and lung\n- 30 mm is about **480 mL**\n- Drain for **symptoms** too, not the number alone",
+  "sec": "Pleural effusion and choosing a drain site",
+  "src": "Usta 2010 (abstract), 150 patients",
+  "tag": "number"
+ },
+ {
+  "q": "When is a B-line scan positive for interstitial syndrome?",
+  "a": "- **3 or more** B-lines between two ribs = one positive area\n- **2 or more** positive areas on **both** sides (8-area scan)",
+  "sec": "B-lines and solid lung",
+  "src": "Volpicelli 2012",
+  "tag": "number"
+ },
+ {
+  "q": "Both lungs have B-lines. What points to ARDS rather than cardiogenic oedema?",
+  "a": "- **Patchy**, with spared areas\n- **Thick, broken** pleural line\n- Small **solid areas at the front**\n- Sliding **reduced**",
+  "sec": "B-lines and solid lung",
+  "src": "Volpicelli 2012",
+  "tag": "decision"
+ },
+ {
+  "q": "No B-lines after heart surgery. Does the patient need fluid?",
+  "a": "- It shows **fluid tolerance**, not **fluid responsiveness**\n- **New B-lines** during a challenge: possible early oedema\n- No validated cut-off number",
+  "sec": "B-lines and solid lung",
+  "src": "Volpicelli 2026 commentary",
+  "tag": "physiology"
+ },
+ {
+  "q": "In ICU after cardiothoracic surgery, did ultrasound or the chest film find more lung complications?",
+  "a": "- **Touw 2018, 177 patients, day 0:** ultrasound **90%**, film **61%**\n- Clinically important, days 0 to 3: **26 of 45** against **17 of 45**\n- No CT reference, and no proof that patients do better",
+  "sec": "After heart surgery",
+  "src": "Touw 2018",
+  "tag": "trial"
+ },
+ {
+  "q": "After lung surgery, can a normal ultrasound rule out pneumothorax?",
+  "a": "- **No.** Galetin 2021 (208 patients): sensitivity **45%**, specificity **88%** against the film\n- Large ones (3 cm or more) were all found in one 2019 study\n- Unclear scan or unwell patient: **film or CT**",
+  "sec": "After lung surgery",
+  "src": "Galetin 2021; Grapatsas 2022 review",
+  "tag": "trial"
+ },
+ {
+  "q": "How does surgical emphysema affect lung ultrasound?",
+  "a": "- Air under the skin **hides the pleura**\n- Specificity for pneumothorax fell to **73%** (from 88%)\n- No ribs and pleura in view: **film or CT**",
+  "sec": "After lung surgery",
+  "src": "Galetin 2021",
+  "tag": "complication"
+ },
+ {
+  "q": "How do you show a paralysed hemidiaphragm on ultrasound?",
+  "a": "- Breathing **without** positive pressure; **compare both sides**\n- **Sniff**: it moves the **wrong way** (away from the probe)\n- Thickens by **under 20%**",
+  "sec": "Diaphragm and phrenic nerve",
+  "src": "Boussuges 2021; Thoracic 13",
+  "tag": "technique"
+ },
+ {
+  "q": "What is the lowest normal diaphragm movement?",
+  "a": "- **Quiet:** 0.9 cm (Boussuges); EXODUS calls **under 2 cm** abnormal: sources disagree\n- **Deep breath:** women about **3.2 cm**, men about **4.1 cm**\n- The deep breath is the better test for weakness",
+  "sec": "Diaphragm and phrenic nerve",
+  "src": "Boussuges 2021; EXODUS 2022",
+  "tag": "number"
+ },
+ {
+  "q": "Is there an international guideline for lung ultrasound after cardiothoracic surgery?",
+  "a": "- **None found** (1 January 2027)\n- The 2026 document is **expert consensus**: 83 statements, 21 experts, **no certainty grades**\n- Its editorial notes that it leaves out scanning around operations",
+  "sec": "Lung ultrasound in one minute",
+  "src": "Volpicelli 2026 (abstract); Girard 2026 editorial",
+  "tag": "guideline"
+ }
+]
