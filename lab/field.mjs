@@ -67,6 +67,7 @@ function source([key,url]=[]){
  if(m&&refs[m[1]])key=refs[m[1]][0]+' · PDF '+m[2]
  return '<div class=line>'+e(key)+'</div>'
 }
+function cite(){let a=f?.refs||(f?.url?[[f.source,f.url],...(f.more||[])]:[]);return a.length?'<small>Sources</small>'+a.map(source).join(''):''}
 function render(){
  let n=nodes[id]||{},p=nodes[n.p]||{},kin=fields.map((a,b)=>[a,b]).filter(([a])=>a!==f&&(a.i===i||a.chain.includes(id))),related=(inv.get(id)||[]).filter(([a,b])=>a!==i||b!==j)
  let more=kin.length?'<h3>Focused dissections</h3>'+kin.map(([a,b])=>chip(fh(b),a.n)).join(''):''
@@ -81,7 +82,7 @@ function render(){
  }else if(!tab){
  content=(f?'<small>Landmark '+num(pos)+' of 04</small>'+para(f.t):'')+facts+
  (n.q?fold('Measurements & observations',n.q.split('|').map(x=>para(x.replace('=',' · '))).join('')):'')+
- (f?'<div class=box><small>Test yourself</small>'+para(f.q)+fold('Reveal answer',para(f.answer))+'</div>':'<h3>'+e(s.n)+'</h3>'+para(lead))+
+ (f?'<div class=box><small>Test yourself</small>'+para(f.q)+fold('Reveal answer',para(f.answer))+'</div>'+cite():'<h3>'+e(s.n)+'</h3>'+para(lead))+
  '<div class=pair><button data-tab=1>Study this step →</button><button data-tab=2>Review risks</button></div>'+more+
  (related.length?fold('Other views with this structure · '+related.length,related.slice(0,24).map(([a,b])=>line(href(a,b)+'/'+id,tours[a].n,tours[a].s[b].n)).join('')+(related.length>24?btn('related','See all views'):' ')):'')
  }else if(tab===1){
@@ -96,7 +97,7 @@ function render(){
  for(let m of JSON.stringify([d,o.b,o.e]).matchAll(/‹([\d, ]+)›/g))m[1].split(',').forEach(x=>numbers.add(+x))
  let list=[...(s.sources||[]),...[...numbers].map(x=>o.R?.[x-1]).filter(Boolean)]
  let codes=[...new Set([n.x,p.x].filter(Boolean).join(';').split(';').filter(x=>x&&!x.startsWith('w:')))]
- content=(f?.url?source([f.source,f.url]):'')+head+box('Geometry · '+name(id),provenance)+(f?.ref?source(['Dissection reading · PMC'+f.ref,'https://pmc.ncbi.nlm.nih.gov/articles/PMC'+f.ref+'/']):'')+'<h3>'+e(n.n)+'</h3>'+codes.map(x=>source([x])).join('')+'<h3>Step & procedure</h3>'+[...new Set(list.map(x=>source(x)))].join('')+fold('Textbook key',Object.values(refs).map(a=>para(a[1])).join(''))+line('../hilum/index.html#t:'+encodeURIComponent(t.n)+'','Full reference viewer')+para('Page locators refer to the source PDFs. Notes summarise techniques from different editions. Check current guidance and local practice.')+para('Models include adapted BodyParts3D geometry © Database Center for Life Science, CC BY 4.0, and constructed teaching geometry. Reveal projects hidden anatomy through tissue.')
+ content=cite()+head+box('Geometry · '+name(id),provenance)+'<h3>'+e(n.n)+'</h3>'+codes.map(x=>source([x])).join('')+'<h3>Step & procedure</h3>'+[...new Set(list.map(x=>source(x)))].join('')+fold('Textbook key',Object.values(refs).map(a=>para(a[1])).join(''))+line('../hilum/index.html#t:'+encodeURIComponent(t.n)+'','Full reference viewer')+para('Page locators refer to the source PDFs. Notes summarise techniques from different editions. Check current guidance and local practice.')+para('Models include adapted BodyParts3D geometry © Database Center for Life Science, CC BY 4.0, and constructed teaching geometry. Reveal projects hidden anatomy through tissue.')
  }
  article.innerHTML=(f&&tab!==4?line(href(i,j),'← '+t.n,s.n):'')+content+line('anatomy.html?case='+i+'&step='+j,'Open rehearsal tools')+'<footer>For supervised study only. Schematic anatomy and historical technique notes are not clinical guidance or patient-specific planning.</footer>'
  article.scrollTop=0;if(tab===4)toolsState()
@@ -190,14 +191,14 @@ function theatre(n,provenance){
  let imageLink=i===148&&j===3?'<p class=minor>The sample chest CT does not cover the femoral access site.</p>':'<div class=pair><button id=scanlink>Pair CT and model</button>'+((f?.lung||[8,9,10,11,12].includes(i))?'<a href="lab.html#lung">Lung CT</a>':'<a href="lab.html#coronary">Coronary projections</a>')+'</div><div id=correlation></div>'
  return '<small>'+e(f?.category||t.h)+' · Teaching model</small><h2>'+e(f?.n||s.n)+'</h2>'+
  '<div class=pair>'+path.map((k,l)=>f?chip(at(l),name(k)):'').join('')+'</div>'+
- para(f?.t||s.t)+box('Model limits',f?.note,true)+
- (a?'<div class="box warn"><small>At risk or adjacent</small>'+para(f.danger)+a.map(k=>'<button class=chip data-target="'+k+'">'+e(name(k))+'</button>').join('')+'<button class=chip id=danger>Show in amber</button><div class=minor>Projected through tissue. Hidden or clipped surfaces are excluded. Colour does not indicate distance.</div></div>':box('Hazard',d.risk||s.risk,true))+
+ para(f?.t||s.t)+box('Model limits',f?.note,true)+(a?'':cite())+
+ (a?'<div class="box warn"><small>At risk or adjacent</small>'+para(f.danger)+a.map(k=>'<button class=chip data-target="'+k+'">'+e(name(k))+'</button>').join('')+'<button class=chip id=danger>Show in amber</button><div class=minor>Projected through tissue. Hidden or clipped surfaces are excluded. Colour does not indicate distance.</div></div>'+cite():box('Hazard',d.risk||s.risk,true))+
  (compare.length?fold('Compare related anatomy',compare.map(([x,y])=>line(href(x,y),tours[x].s[y].n,tours[x].n)).join('')):'')+
  '<h3>Explore the exposure</h3><div class=pair><button class=chip data-lens=0>Atlas</button><button class=chip data-lens=1.2>Scope</button><button class=chip data-lens=.76>Close scope</button></div><div class=minor>Perspective teaching views. A close lens can clip near surfaces.</div><div class=minor id=selection>'+e(name(id))+'</div><div class=pair>'+['rotate','remove','split','pull'].map((k,l)=>'<button class=chip data-tool="'+k+'">'+['Rotate','Peel','Incise','Retract'][l]+'</button>').join('')+'</div><p class=minor id=hint></p><label class=minor for=depth>Section depth</label><input type=range min=-70 max=100 id=depth value="'+depth+'"><div class=pair><button id=undo>Undo edit</button><button id=clear>Reset exposure</button></div>'+
  '<div class=minor>Exploratory surface edits only. No tissue strength, flow, injury prediction or safe dissection margin is simulated.</div>'+
  fold('Viewing angles',Object.entries({'Sternal':'0,0.15','Right lateral':'-1.57,0.12','Left lateral':'1.57,0.12','Right anterior oblique':'-1,0.2','Left anterior oblique':'1,0.2','Atrial':'-2.25,0.63','Root':'-1.2,1.08'}).map(([x,y])=>'<button class=chip data-cam="'+y+'">'+x+'</button>').join('')+para('Approximate viewing axes. No physical port or endoscope calibration.'))+
  '<div class=pair><a href="skills.html#motion">Suture animation</a><a href="skills.html#echo">TOE cine</a><a href="skills.html#pathology">Pathology</a></div><h3>Check the images</h3>'+para(f?.imaging||n.i)+imageLink+
- (f?.url?line('skills.html#review/'+(index-first),'Review evidence')+'<h3>Related reading</h3>'+source([f.source,f.url]):'')+
+ (f?.url?line('skills.html#review/'+(index-first),'What the source says'):'')+
  line(href(i,j),t.n,s.n)+btn('theatre','All surgical exposures',cases.length)
 }
 document.addEventListener('input',ev=>{if(ev.target.id==='depth'){depth=+ev.target.value;view.lab('clip',depth/100)}})

@@ -25,9 +25,9 @@ export const paths=[
 ]
 export const refs={
 root:[['ESC/EACTS · Valve disease 2025','https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/all-esc-practice-guidelines/valvular-heart-disease/'],['Membranous septum and valve','2053041']],
-mitral:[['Annulus and circumflex','32307241'],['Chordal mechanics','9386184']],
-cabg:[['STS · Arterial conduits','https://www.sts.org/sites/default/files/documents/Guidelines_Arterial%20Conduits%20for%20CABG_Final.pdf'],['Myocardial bridging','21467656']],
-arch:[['MMCTS · Root and partial arch case','https://mmcts.org/tutorial/2055']],
+mitral:[['Circumflex and mitral surgery','https://pmc.ncbi.nlm.nih.gov/articles/PMC8308277/'],['Chordal mechanics','9386184']],
+cabg:[['STS · Arterial conduits guideline 2016','https://www.sts.org/sites/default/files/documents/Guidelines_ArterialConduitsforCABG.pdf'],['Myocardial bridging','21467656']],
+arch:[['MMCTS · Root and partial arch, chronic dissection','https://mmcts.org/tutorial/2055']],
 support:[['EACTS / ELSO / STS / AATS · Post-cardiotomy support','33036737'],['ECLS-SHOCK · Infarct-related shock, different population','37634145']],
 lung:[['Thoracoscopic S10 case','36239739'],['CTSNet · Right middle lobectomy','https://www.ctsnet.org/article-video/vats-right-middle-lobe-lobectomy/']],
 congenital:[['Ventricular septum anatomy','2053041']]}

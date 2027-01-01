@@ -2,12 +2,12 @@ const books=['Master Techniques · Cardiac Surgery','Master Techniques · Thorac
 const readings=[
 ['Guideline','ESC/EACTS · Valvular heart disease','2025 · Review patient selection and intervention recommendations separately from operative technique.','https://www.escardio.org/Guidelines/Clinical-Practice-Guidelines/All-ESC-Practice-Guidelines/Valvular-Heart-Disease'],
 ['Consensus','EACTS / ELSO / STS / AATS · Post-cardiotomy ECLS','2020 · Adult post-cardiotomy support. Compare the consensus population with the trial population below.','https://pubmed.ncbi.nlm.nih.gov/33036737/'],
-['Guideline','STS · Arterial conduits in CABG','Review conduit choice and graft strategy.','https://www.sts.org/sites/default/files/documents/Guidelines_ArterialConduitsforCABG.pdf'],
+['Guideline','STS · Arterial conduits in CABG','2016 · Review conduit choice and graft strategy.','https://www.sts.org/sites/default/files/documents/Guidelines_ArterialConduitsforCABG.pdf'],
 ['Technique','MMCTS · Root and arch reconstruction','A case of chronic dissection with valve-sparing root and partial arch replacement.','https://submit.mmcts.org/tutorial/2055'],
 ['Technique','CTSNet · Mitral repair','Folding leaflet and neochordal repair in Barlow disease.','https://www.ctsnet.org/article-video/folding-leaflet-technique-neochordal-repair-barlows-syndrome-step-step/'],
 ['Trial','NEJM · ECLS-SHOCK','Thiele et al., 2023 · The randomised population had infarct-related shock. Why would extrapolation to postcardiotomy failure be uncertain?','https://pubmed.ncbi.nlm.nih.gov/37634145/'],
 ['Trial','NEJM · CALGB 140503','Altorki et al., 2023 · In selected peripheral NSCLC ≤2 cm with intraoperative confirmation of node-negative disease, sublobar resection was noninferior for disease-free survival. Which staging details constrain generalisation?','https://pubmed.ncbi.nlm.nih.gov/36780674/'],
-['Review','LV unloading during VA-ECMO','Compare echocardiographic signs of LV loading with the variables missing from this simulation.','https://pmc.ncbi.nlm.nih.gov/articles/PMC10278569/']]
+['Review','Early mechanical support for cardiogenic shock','Includes VA-ECMO and LV unloading. Compare signs of LV loading with the variables missing from this simulation.','https://pmc.ncbi.nlm.nih.gov/articles/PMC10278569/']]
 const tracks=[
 ['Aortic root','How would you distinguish cusp pathology from root geometry before considering preservation?','Compare the cusp free margins, commissures and root dimensions. Explain why changing a virtual diameter alone cannot establish repairability.','Cardiac pp. 176, 180 · Safeguards pp. 69, 72','root',[0,3]],
 ['Mitral repair','What else would you inspect after identifying a displaced P2?','Describe the annulus, both leaflets, commissures, chordae and papillary muscles. Contrast focal prolapse with a ventricular mechanism.','Cardiac pp. 313, 318 · Safeguards pp. 131, 134 · Key Questions pp. 302, 304','mitral',[0,4]],
