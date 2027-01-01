@@ -23,3 +23,4 @@ The build writes `out` (main app) and `out-cards` (the flashcards, their own app
 ## Web version (GitHub Pages) and the edited notes
 - `python3 src/build.py kits <hilum clone> web --web` makes a copy whose two apps link to each other by relative address; put `web-cards` inside it as `cards/`. It holds no claude.ai links.
 - `st4-changes/` holds the ST4 kit files changed or added on 31 December 2026 (pulmonary valve page, cards, chart, out-of-date lines). Copy them over the ST4 kit and run its `make.py` before building.
+- 1 January 2027: guideline update. `st4-changes/` also holds 20 notes files, 14 card files and two corrected drawings. What was checked, how each source was read, and what could not be opened is on the notes' Guideline check page.

@@ -23189,7 +23189,7 @@ def d9_boerhaave():
 
 def d9_perf_pathway():
     """Oesophageal perforation: management pathway once the diagnosis is made."""
-    b = box(170, 8, 380, 44, ['Water-soluble swallow (thin barium if negative)', 'or CT with oral contrast'], 'b0', 'f-s')
+    b = box(170, 8, 380, 44, ['CT with oral contrast first (STS, AUGIS 2026);', 'if not available, water-soluble swallow'], 'b0', 'f-s')
     b += arrow(360, 52, 360, 70)
     b += box(120, 72, 480, 44, ['Broad antibiotics with antifungal cover. Endoscopy in theatre', 'to exclude distal obstruction before any repair'], 'b1', 'f-s')
     b += arrow(250, 116, 126, 146) + arrow(360, 116, 360, 146) + arrow(470, 116, 594, 146)
@@ -36331,7 +36331,7 @@ def d44_perf_numbers():
     b += o
     y, o = _d44_bars(y, [('Water-soluble swallow: missed', (10, 20), 'warn', '10 to 20% (Thoracic 10: at least 20%)'),
                      ('CT with oral contrast: sensitivity', 95, 'ok', 'over 95%')], 100,
-                 'Imaging: swallow first, but it misses leaks', 250, span=230)
+                 'Imaging: CT first, because a swallow misses leaks', 250, span=230)
     b += o
     w = 168
     cells = [(['Boerhaave tear', '2 to 6 cm above the', 'diaphragm, left', 'posterolateral wall'], 'b1'),
