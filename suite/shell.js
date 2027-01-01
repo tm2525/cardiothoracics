@@ -57,16 +57,17 @@ const out=u=>{const l=document.createElement('a');l.href=u;l.target='_blank';l.r
 function open(app,h,push=true){if(!APPS[app])return leave(app,h);if(h==null&&!F[app])h=last[app]?.[0]||'';closeAll();on=app;const f=frameFor(app,h);
   for(const k in F)F[k].el.hidden=k!==app;$('#page').hidden=true;setHash(slug(app,h||f.at),push);paint();waitMsg()}
 function page(name,push=true){closeAll();on=null;for(const k in F)F[k].el.hidden=true;$('#wait').hidden=true;$('#page').hidden=false;setHash(name,push);paint(name);
-  const P=$('#page');P.scrollTop=0;if(name.startsWith('topic-'))topic(name.slice(6));else if(name==='emergency')emergency();else if(name==='papers')window.PAPERS.show(P,CLAUDE);else if(name==='lab')labs();else DECKS?decks():home()}
-function paint(name){const t=on?(DECKS?on:on==='icu'&&/^crash/.test(F[on]?.at)||on==='st4'&&/^em\d/.test(F[on]?.at)?'emergency':APPS[on].tab):name==='emergency'||name==='papers'||name==='lab'?name:'home';document.querySelectorAll('[data-tab]').forEach(a=>a.dataset.tab===t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
-  $('#linksB').hidden=DECKS||!on||on==='pacingref';document.title=(on?APPS[on].n:name==='emergency'?'Emergency':name==='papers'?'New papers':name==='lab'?'Lab':name?.startsWith('topic-')?(TOPICS?.find(x=>x.id===name.slice(6))?.t||'Topic'):'')+(on||name!=='home'?' · ':'')+NAME}
+  const P=$('#page');P.scrollTop=0;window.EXAM?.stop();if(name.startsWith('topic-'))topic(name.slice(6));else if(name==='emergency')emergency();else if(name==='papers')window.PAPERS.show(P,CLAUDE);else if(/^exam/.test(name))window.EXAM.show(P,name,page);else if(name==='lab')labs();else DECKS?decks():home()}
+function paint(name){const t=on?(DECKS?on:on==='icu'&&/^crash/.test(F[on]?.at)||on==='st4'&&/^em\d/.test(F[on]?.at)?'emergency':APPS[on].tab):name==='emergency'||name==='papers'||name==='lab'?name:/^exam/.test(name)?'exam':'home';document.querySelectorAll('[data-tab]').forEach(a=>a.dataset.tab===t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  {const a=$('#tabs [aria-current]'),b=$('#tabs');if(a&&b.scrollWidth>b.clientWidth)b.scrollLeft=a.offsetLeft-b.offsetLeft-(b.clientWidth-a.offsetWidth)/2}
+  $('#linksB').hidden=DECKS||!on||on==='pacingref';document.title=(on?APPS[on].n:name==='emergency'?'Emergency':name==='papers'?'New papers':name==='lab'?'Lab':/^exam/.test(name)?'Exam practice':name?.startsWith('topic-')?(TOPICS?.find(x=>x.id===name.slice(6))?.t||'Topic'):'')+(on||name!=='home'?' · ':'')+NAME}
 function route(){const h=location.hash.slice(1)||'home';if(h===here)return;const[a,...r]=h.split('-'),sub=r.join('-');
-  {const m=DECKS&&h.match(/^cards-(notes|angio)-([a-z0-9]+)$/);if(m)return open(m[1]==='notes'?'st4cards':'angiocards',m[2]==='viva'?'viva':'page:'+m[2],false)}if(BYAT[h])return open(BYAT[h],null,false);if(h==='home'||(a==='topic'||h==='emergency'||h==='papers'||h==='lab')&&!DECKS)return page(h,false);if(a==='lab'&&LABAT[sub]&&!DECKS)return open('lab',labKey(F.lab?.at)===sub?null:LABAT[sub],false);
+  {const m=DECKS&&h.match(/^cards-(notes|angio)-([a-z0-9]+)$/);if(m)return open(m[1]==='notes'?'st4cards':'angiocards',m[2]==='viva'?'viva':'page:'+m[2],false)}if(BYAT[h])return open(BYAT[h],null,false);if(h==='home'||(a==='topic'||h==='emergency'||h==='papers'||h==='lab'||a==='exam')&&!DECKS)return page(h,false);if(a==='lab'&&LABAT[sub]&&!DECKS)return open('lab',labKey(F.lab?.at)===sub?null:LABAT[sub],false);
   if(TAB[a]){const app=TAB[a],f=F[app];return open(app,sub?(f&&(f.at||'').split('/')[0]===sub?null:sub):null,false)}page('home',false)}
 addEventListener('hashchange',route);
 
 // links anywhere in the shell: data-app and data-h, or a plain #name
-document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;if(a.dataset.app){e.preventDefault();open(a.dataset.app,a.dataset.h||null);return}
+document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;if(a.dataset.app==='exam'){e.preventDefault();return page(a.dataset.h)}if(a.dataset.app){e.preventDefault();open(a.dataset.app,a.dataset.h||null);return}
   const h=a.getAttribute('href');if(h?.[0]!=='#')return;e.preventDefault();const n=h.slice(1);if(BYAT[n])return open(BYAT[n],null);if(TAB[n])return(on===TAB[n]||/^(crash|em\d)/.test(F[TAB[n]]?.at||last[TAB[n]]?.[0]))&&n!=='anatomy'?open(TAB[n],{st4:'home',icu:'lcos',angio:'anatomy'}[TAB[n]]):open(TAB[n],null);page(n)});
 
 // ---------------------------------------------------------------- messages from the apps
@@ -107,7 +108,7 @@ function labs(){const at=last.lab;$('#page').innerHTML=`<section class="top in">
 const NAMES={st4:'Notes',icu:'Critical care',hilum:'3D anatomy',angio:'Angiogram and ECG'},WHAT={st4:'123 pages: topics, cheat sheets, trials, calculators',icu:'26 modules: low output, ECMO, Impella, gases, drugs',hilum:'253 operations and tours, 2,930 structures, viva cases',angio:'How to read a film, cath lab, graft planning, ECG'};
 function home(){$('#page').innerHTML=`<section class="hero"><div class="in"><div class="txt"><h1>Cardio&shy;thoracics</h1><p>Notes, critical care, 3D operations, angiograms and a practice lab, linked topic by topic.</p></div><img src="suite/heart.webp" width="640" height="830" alt="The heart from the front, with its coronary arteries">
  <button class="big" id="homeQ" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500L21 21"/></svg>Search everything</button></div></section>
- <section class="sec in"><h2>Open an app</h2><ul class="rows cols">${Object.keys(NAMES).map(k=>row(k,last[k]?.[0]||'',NAMES[k],last[k]?.[1]?'Continue: '+last[k][1]:WHAT[k])).join('')}<li><a href="#lab"><b>Lab</b><small>Moving TOE views, 69 dissections, suturing, ECMO simulator, timed viva room</small></a></li><li><a href="#papers"><b>New papers</b><small>The latest from PubMed: surgical journals, JAMA, Nature, NEJM and more</small></a></li></ul></section>
+ <section class="sec in"><h2>Open an app</h2><ul class="rows cols"><li><a href="#exam"><b>Exam practice</b><small>FRCS (C-Th): two timed papers, clinical stations, scores by topic</small></a></li>${Object.keys(NAMES).map(k=>row(k,last[k]?.[0]||'',NAMES[k],last[k]?.[1]?'Continue: '+last[k][1]:WHAT[k])).join('')}<li><a href="#lab"><b>Lab</b><small>Moving TOE views, 69 dissections, suturing, ECMO simulator, timed viva room</small></a></li><li><a href="#papers"><b>New papers</b><small>The latest from PubMed: surgical journals, JAMA, Nature, NEJM and more</small></a></li></ul></section>
  <section class="sec in"><h2>Topics</h2><div class="cols" id="tl"><p>Loading topics…</p></div></section>
  <section class="due"><div class="in"><h2>Flashcards</h2><ul class="rows cols"><li><a href="${esc(OTHER)}" target="_blank" rel="noopener"><b>Open the flashcards app</b><small>All four decks and the viva cases</small></a></li></ul></div></section>
  <footer class="foot in"><p>Revision and decision support for clinicians. No consultant has checked the content. Check the cited source before you rely on a number or a dose. Not a medical device.</p><p>Progress and stars are kept on this device. Never enter patient names or numbers.</p></footer>`;
@@ -118,7 +119,7 @@ function decks(){$('#page').innerHTML=`<section class="top in"><h1>CT flashcards
  <footer class="foot in"><p>Revision for clinicians. No consultant has checked the content. Not a medical device.</p></footer>`}
 const groups=t=>ORDER.map(k=>t.l.find(x=>x[0]===k)).filter(Boolean);
 function topic(id){const P=$('#page');P.innerHTML='<section class="top in"><p>Loading…</p></section>';topicsJ().then(T=>{TOPICS=T;if(here!=='topic-'+id)return;const t=T.find(x=>x.id===id);if(!t)return page('home',false);paint(here);
-  P.innerHTML=`<section class="top in"><a href="#home">All topics</a><h1>${esc(t.t)}</h1></section><div class="in cols">${groups(t).map(([k,app,l])=>`<section class="sec"><h2>${KIND[k]}</h2><ul class="rows">${l.map(([h,x])=>row(app,h,x)).join('')}</ul></section>`).join('')}</div><footer class="foot"></footer>`}).catch(()=>P.innerHTML='<section class="top in"><p>This topic did not load. Check your signal and reload.</p></section>')}
+  P.innerHTML=`<section class="top in"><a href="#home">All topics</a><h1>${esc(t.t)}</h1></section><div class="in cols">${groups(t).map(([k,app,l])=>`<section class="sec"><h2>${KIND[k]}</h2><ul class="rows">${l.map(([h,x])=>row(app,h,x)).join('')}</ul></section>`).join('')}${t.q?`<section class="sec"><h2>Exam practice</h2><ul class="rows"><li><a href="#exam-t-${t.q[0]}"><b>Written questions on this topic</b><small>${t.q[1]} single-best-answer questions with references</small></a></li></ul></section>`:''}</div><footer class="foot"></footer>`}).catch(()=>P.innerHTML='<section class="top in"><p>This topic did not load. Check your signal and reload.</p></section>')}
 
 // ---------------------------------------------------------------- links for what is on screen
 const STOP=new Set('the a an of and or in on to for with by from after before at as is are be it its your you this that not no new part step how what when why which who one two three viva case points overview update updates additions guideline guidelines notes course textbook account surgery surgical esc eacts aats sts nice tsra atlas 2017 2018 2019 2020 2021 2022 2023 2024 2025 2026 full text evidence best topics operation technique right left'.split(' '));
@@ -126,7 +127,7 @@ const words=s=>[...new Set(s.toLowerCase().replace(/₀|₁|₂/g,'2').split(/[^
 let IDF=null,WORDS=null;
 async function near(title,app){const I=await indexJ();if(!IDF){IDF={};WORDS=I.map(r=>words(r[2]));for(const w of WORDS)for(const x of w)IDF[x]=(IDF[x]||0)+1;for(const x in IDF)IDF[x]=Math.log(I.length/IDF[x])}
   const q=words(title);if(!q.length)return[];const tot=q.reduce((a,w)=>a+(IDF[w]||0),0),out=[];
-  I.forEach((r,i)=>{if(r[0]===app)return;const w=WORDS[i];let s=0;for(const x of q)if(w.includes(x))s+=IDF[x];if(!s)return;const own=w.reduce((a,x)=>a+IDF[x],0);const v=s/Math.sqrt(tot*own);if(v>.5)out.push([v,r])});
+  I.forEach((r,i)=>{if(r[0]===app||r[0]==='exam')return;const w=WORDS[i];let s=0;for(const x of q)if(w.includes(x))s+=IDF[x];if(!s)return;const own=w.reduce((a,x)=>a+IDF[x],0);const v=s/Math.sqrt(tot*own);if(v>.5)out.push([v,r])});
   const n={};return out.sort((a,b)=>b[0]-a[0]).filter(([,r])=>(n[r[0]]=(n[r[0]]||0)+1)<=4).slice(0,10).map(x=>x[1])}
 async function openLinks(){const f=F[on];if(!f)return;const app=on,at=f.at,D=$('#links');$('#lt').textContent=f.title||APPS[app].n;$('#ll').innerHTML='<p>Finding links…</p>';if(!D.open)D.showModal();
   try{const T=TOPICS=await topicsJ(),base=at.split('/')[0],full=[],part=[];
@@ -140,7 +141,7 @@ async function openLinks(){const f=F[on];if(!f)return;const app=on,at=f.at,D=$('
 $('#linksB').onclick=openLinks;$('#lx').onclick=()=>$('#links').close();$('#links').onclick=e=>{if(e.target===$('#links'))$('#links').close()};
 
 // ---------------------------------------------------------------- search
-const GROUP=[['icu','Critical care'],['st4','Notes'],['hilum','3D anatomy and operations'],['angio','Angiogram and ECG'],['lab','Lab'],['cards','Flashcards']];let more={},qt;
+const GROUP=[['icu','Critical care'],['st4','Notes'],['hilum','3D anatomy and operations'],['angio','Angiogram and ECG'],['lab','Lab'],['exam','Exam practice'],['cards','Flashcards']];let more={},qt;
 function openFind(){const D=$('#find');$('#links').close();if(!D.open)D.showModal();more={};$('#q').value='';search();$('#q').focus();indexJ().catch(()=>{})}
 function closeAll(){for(const d of[$('#find'),$('#links')])if(d.open)d.close()}
 $('#findB').onclick=openFind;$('#q').oninput=()=>{clearTimeout(qt);more={};qt=setTimeout(search,120)};

@@ -1,0 +1,202 @@
+# Aorta
+
+S: A 64-year-old man with hypertension has an ascending aorta of 56 mm and a tricuspid aortic valve. He is well. What does European guidance advise?
++ Surgery now, because the diameter is at or over 55 mm
+- Repeat CT in a year, because surgery starts at 60 mm
+- Surgery only if it grows by 3 mm in a year
+- A beta-blocker alone, because he has no symptoms
+- A stent graft in the ascending aorta
+E: With a tricuspid valve and no genetic cause, 55 mm is the class I threshold. Low-risk patients in expert hands may be offered surgery from about 52 mm. Genetic disease, family history, growth and short stature lower the threshold.
+R: Czerny 2024 EACTS/STS Guidelines for diagnosing and treating acute and chronic syndromes of the aortic organ
+K: ascending aorta threshold surgery 55 mm tricuspid 52 mm
+
+S: A 32-year-old woman with Loeys-Dietz syndrome (TGFBR2) has a root of 46 mm. A first cousin had a dissection at 42 mm. What is the best advice?
++ Root replacement now
+- Root replacement at 50 mm
+- Root replacement at 55 mm
+- Losartan and annual echo
+- Root replacement only after her family is complete
+E: TGFBR variants dissect at small diameters. Guidelines advise surgery at about 45 mm and earlier with high-risk features, such as a family history of dissection. Imaging should cover head to pelvis, because disease is not limited to the root.
+R: Czerny 2024 EACTS/STS Guidelines for diagnosing and treating acute and chronic syndromes of the aortic organ
+K: Loeys-Dietz root threshold 45 mm TGFBR
+
+S: A man with type A dissection has BP 75/50, distended neck veins and a large pericardial effusion. Theatre is ready in 15 minutes. What is the best immediate step if he is about to arrest?
++ Drain just enough blood to restore a pressure
+- Drain the pericardium completely and leave a large drain
+- Give labetalol to bring the heart rate under 60
+- Insert an intra-aortic balloon pump
+- Wait for a CT coronary angiogram
+E: Full drainage lets the pressure shoot up, which can extend the tear or complete the rupture. If he will not survive to sternotomy, take out small volumes and aim for a systolic pressure around 90. A balloon pump is contraindicated in dissection.
+R: Isselbacher 2022 ACC/AHA Guideline for the Diagnosis and Management of Aortic Disease ; Cruz 2015 pericardiocentesis acute type A aortic dissection controlled
+K: type A dissection tamponade pericardiocentesis small volumes controlled
+
+S: Which medical treatment comes first in an uncomplicated acute type B dissection with BP 180/100 and heart rate 96?
++ Intravenous beta-blocker, then a vasodilator if needed
+- Intravenous vasodilator, then a beta-blocker if needed
+- Oral amlodipine
+- Intravenous hydralazine
+- Fluids and noradrenaline
+E: The aim is lower wall stress: a systolic pressure under 120 and a heart rate of 60 or less (60 to 80 in EACTS/STS guidance). A vasodilator alone causes a reflex tachycardia and a harder pulse wave.
+R: Mazzolai 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases
+K: acute aortic dissection heart rate 60 systolic 120 beta-blocker first
+
+S: On day 2 of an acute type B dissection a patient has severe abdominal pain and a lactate of 6. CT shows a true lumen crushed by the false lumen at the level of the mesenteric arteries. What is the best treatment?
++ Stent graft over the primary entry tear
+- Laparotomy and bowel resection first
+- Higher dose beta-blocker and repeat lactate
+- Open replacement of the descending aorta
+- Anticoagulation with heparin
+E: Malperfusion makes this a complicated type B. Covering the entry tear sends flow back to the true lumen and often reopens the branches. Persisting static obstruction then needs branch stents. Bowel is examined after flow is restored.
+R: Mazzolai 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases
+K: complicated type B dissection malperfusion TEVAR entry tear
+
+S: During arch surgery at 25°C with one-sided antegrade perfusion through the right axillary artery, left cerebral oximetry falls by 35%. What is the best next step?
++ Add direct perfusion of the left common carotid artery
+- Cool the patient to 14°C
+- Lower the antegrade flow to 5 ml/kg/min
+- Give mannitol and dexamethasone
+- Accept it, because the circle of Willis is usually complete
+E: A fall on the other side suggests poor cross-flow. First check clamp and cannula position, pressure and carbon dioxide, then add a cannula to the left carotid. Usual flow is 10 to 15 ml/kg/min with a right radial pressure of 40 to 80 mmHg.
+R: Czerny 2024 EACTS/STS Guidelines for diagnosing and treating acute and chronic syndromes of the aortic organ
+K: bilateral antegrade cerebral perfusion near infrared spectroscopy fall left carotid flow ml/kg/min
+
+S: A patient wakes paraplegic 10 hours after open thoracoabdominal repair. MAP is 65 mmHg, Hb 78 g/l and the spinal drain is clamped. What is the best first response?
++ Raise MAP to 90 or more and drain to about 10 mmHg
+- High-dose methylprednisolone and MRI within 24 hours
+- Lower MAP to 60 to limit bleeding and open the drain freely
+- Remove the spinal drain to avoid haematoma
+- Emergency reimplantation of intercostal arteries
+E: Cord perfusion pressure is arterial pressure minus spinal fluid pressure. Raise one, lower the other, and improve oxygen delivery. Draining too fast risks subdural bleeding. MRI follows and should not delay treatment.
+R: Czerny 2024 EACTS/STS Guidelines for diagnosing and treating acute and chronic syndromes of the aortic organ ; Coselli 2002 cerebrospinal fluid drainage reduces paraplegia after thoracoabdominal aortic aneurysm repair
+K: delayed paraplegia thoracoabdominal repair MAP CSF drain rescue
+
+S: Which thoracoabdominal aneurysm has the highest risk of cord injury at open repair?
++ Crawford extent II
+- Crawford extent I
+- Crawford extent III
+- Crawford extent IV
+- Crawford extent V
+E: Extent II runs from below the left subclavian to below the renal arteries, so it takes the most segmental arteries. Extent IV, which starts at the diaphragm, has the lowest risk.
+R: Coselli 2016 outcomes of 3309 thoracoabdominal aortic aneurysm repairs
+K: Crawford extent II paraplegia risk thoracoabdominal
+
+S: In acute type A dissection the tear is in the ascending aorta, the arch is 38 mm with no tear, and the root is 42 mm with a competent valve once the commissures are resuspended. Which operation fits best for a 74-year-old?
++ Ascending and hemiarch replacement with an open distal join
+- Total arch replacement with a frozen elephant trunk
+- Replacement of the ascending aorta with the distal clamp on
+- Bentall operation and total arch replacement
+- Stent graft of the ascending aorta
+E: In an older patient the aim is to come out alive: take out the tear, restore true lumen flow and a working valve. An open distal join lets you inspect the arch. Arch replacement is for an arch tear, an arch aneurysm or malperfusion that demands it.
+R: Czerny 2024 EACTS/STS Guidelines for diagnosing and treating acute and chronic syndromes of the aortic organ
+K: type A dissection hemiarch open distal anastomosis arch replacement indications
+
+S: In a valve-sparing root replacement by reimplantation (David), what is the main advantage over remodelling (Yacoub)?
++ It fixes the annulus
+- It keeps the sinuses moving more naturally
+- It needs fewer suture lines
+- It avoids coronary buttons
+- It takes less clamp time
+E: Reimplantation places the valve inside the tube graft, so the ventriculo-aortic junction cannot dilate. That suits connective tissue disease. Remodelling keeps more natural sinus movement and is quicker, but needs an added annuloplasty if the annulus is large.
+R: David 2017 reimplantation aortic valve aortic root aneurysm
+K: David reimplantation Yacoub remodelling annulus stabilised
+
+S: At the end of a Bentall operation with the heart off bypass, the right ventricle distends and there is inferior ST elevation. What is the most likely cause and answer?
++ Kinked right button: graft the right coronary
+- Protamine reaction: give adrenaline and wait
+- Kinked left coronary button: graft the LAD
+- Aortic valve mismatch: change to a larger conduit
+- Air in the left main stem: raise the perfusion pressure
+E: The right button lies in front and is easily kinked or stretched when the heart fills. Air in the right coronary can look the same and clears with pressure, but if it does not settle quickly, graft the vessel.
+R: Milano 2003 coronary ostial anastomoses modified Bentall
+K: right coronary button kink Bentall RV failure inferior ST vein graft
+
+S: An adult of average height has a bicuspid valve that works well. The tubular ascending aorta is 51 mm and the root is 36 mm. Which extra finding would make surgery advisable at this size?
++ Coarctation of the aorta
+- Mild aortic stenosis
+- Male sex
+- Age over 60
+- Fusion of the right and left cusps
+E: For the tubular aorta the threshold is 55 mm. It falls to 50 mm with coarctation, family history of dissection, fast growth or uncontrolled hypertension. A dilated root (root phenotype) is itself treated at 50 mm. The aorta is replaced at 45 mm if the valve needs surgery.
+R: Czerny 2024 EACTS/STS Guidelines for diagnosing and treating acute and chronic syndromes of the aortic organ ; Mazzolai 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases
+K: bicuspid aortopathy 50 mm coarctation risk factors threshold
+
+S: A 70-year-old has a crescent-shaped thickening of 12 mm in the wall of the ascending aorta, bright on unenhanced CT. There is no flap. The ascending aorta is 51 mm and he still has pain. What is the best treatment?
++ Urgent surgery, as for type A dissection
+- Blood pressure control and repeat CT in six months
+- Steroids for large vessel vasculitis
+- Heparin for mural thrombus
+- Stent graft in the descending aorta
+E: This is a type A intramural haematoma. Pain, a diameter over 45 to 50 mm and a thickness of 10 mm or more predict progression. European practice is surgery for fit patients. Only highly selected low-risk patients are watched, with very close imaging.
+R: Mazzolai 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases
+K: type A intramural haematoma surgery thickness 11 mm diameter 50 mm
+
+S: A 24-year-old driver survives a high-speed crash. CT shows a contained pseudoaneurysm just beyond the left subclavian artery. He also has a splenic laceration and a small subdural haematoma. What is the best plan for the aorta?
++ Blood pressure control, then an early stent graft
+- Immediate left thoracotomy with full heparin and bypass
+- No treatment if he stays well for 48 hours
+- Aspirin and CT in three months
+- Median sternotomy and arch replacement
+E: A contained pseudoaneurysm (grade III) is treated by stent graft, usually within 24 hours or after other life-threatening injuries are controlled. Lower pressure reduces early rupture, balanced against brain perfusion. Free rupture (grade IV) goes straight to treatment.
+R: Lee 2011 endovascular repair of traumatic thoracic aortic injury: clinical practice guidelines of the Society for Vascular Surgery
+K: blunt traumatic aortic injury grade III pseudoaneurysm TEVAR timing
+
+S: A stent graft must cover the left subclavian artery. Which patient most needs the artery revascularised first?
++ One with a patent LITA to LAD graft
+- One who is right-handed
+- One with a dominant right vertebral artery
+- One with a stent length of 10 cm
+- One with a bovine arch
+E: Covering the origin would cut off the LITA and cause infarction. Others who need it have a dominant left vertebral, a left arm dialysis fistula, or a high risk of cord injury from long coverage or earlier aortic repair.
+R: Matsumura 2009 Society for Vascular Surgery Practice Guidelines management of the left subclavian artery with thoracic endovascular aortic repair
+K: TEVAR left subclavian coverage revascularisation LITA graft
+
+S: Three weeks after a stent graft in the descending aorta, a patient has fever and then a small haematemesis. What is the most important diagnosis to exclude?
++ Aorto-oesophageal fistula
+- Mallory-Weiss tear
+- Stress ulcer
+- Post-implantation syndrome
+- Oesophageal varices
+E: A small warning bleed followed by a massive one is typical. CT shows gas around the graft. A covered stent can only buy time: cure needs infected tissue removed, the aorta replaced and the oesophagus dealt with. Post-implantation syndrome comes early and does not bleed.
+R: Czerny 2014 aorto-oesophageal fistulation thoracic endovascular aortic repair
+K: aorto-oesophageal fistula after TEVAR haematemesis
+
+S: Which GERAADA or Penn observation best guides risk in acute type A dissection?
++ Organ malperfusion raises operative mortality
+- Age has no effect on operative mortality
+- A bicuspid valve doubles the operative mortality
+- Female sex lowers operative mortality
+- Time of day is the strongest predictor
+E: The Penn classes grade ischaemia: none, local, general shock, or both. Mortality rises with each. The GERAADA score also counts organ malperfusion, along with age, resuscitation, intubation, catecholamines and extent of dissection.
+R: Czerny 2020 prediction of mortality rate in acute type A dissection: the German Registry for Acute Type A Aortic Dissection score
+K: GERAADA score Penn classification malperfusion mortality type A
+
+S: What is the main purpose of a frozen elephant trunk in chronic dissection with a dilated arch and proximal descending aorta?
++ To treat the arch and land a later stent graft
+- To avoid circulatory arrest
+- To remove the risk of paraplegia
+- To replace the aortic valve through the same graft
+- To treat the thoracoabdominal aorta in one stage
+E: The stented part opens the true lumen, promotes false lumen thrombosis and lets a later stent graft land inside fabric. Cord injury is a known risk, higher with long stents and those that reach T8. Circulatory arrest of the lower body is still needed.
+R: Shrestha 2015 current status and recommendations for use of the frozen elephant trunk technique: a position paper by the Vascular Domain of EACTS
+K: frozen elephant trunk purpose landing zone spinal cord injury T8
+
+S: A 68-year-old with a 62 mm arch aneurysm is a smoker and has a hoarse voice. Which nerve is affected and where?
++ Left recurrent laryngeal, as it hooks under the arch
+- Right recurrent laryngeal, as it hooks under the subclavian
+- Left phrenic, as it crosses the arch
+- Left superior laryngeal, in the neck
+- Left vagus, behind the lung root
+E: The left recurrent nerve leaves the vagus at the lower border of the arch and passes behind the ligamentum arteriosum. Stretch there causes hoarseness (Ortner syndrome). A lung tumour in the aortopulmonary window can do the same.
+R: Stoob 2004 Ortner's syndrome
+H: k22--nerves-course-and-where-they-are-injured
+K: recurrent laryngeal nerve left arch ligamentum arteriosum hoarseness
+
+S: How should the distal aorta be followed after surgery for acute type A dissection?
++ CT or MR of the whole aorta, then yearly
+- Chest X-ray every six months
+- Echo every year, without cross-sectional imaging
+- CT only if new pain develops
+- One CT at five years
+E: Most patients leave with a patent false lumen beyond the repair, and a share of them later dilate. Lifelong imaging at set intervals and strict blood pressure control are part of the treatment. Echo does not show the descending aorta well.
+R: Mazzolai 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases
+K: follow-up imaging after type A dissection repair 6 months yearly false lumen

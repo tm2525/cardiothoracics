@@ -1,0 +1,183 @@
+# Rhythm, muscle and tumours
+
+S: A patient with persistent AF for two years has mitral surgery. What does adding a biatrial Cox-Maze lesion set, rather than left atrial lesions alone, mainly cost?
++ More permanent pacemakers
+- More strokes
+- More mediastinitis
+- Worse ventricular function
+- More oesophageal injury
+E: Right-sided lesions treat right atrial flutter and give a little more freedom from AF, but sinus node dysfunction and pacemaker rates go up. In the CTSN trial, ablation at mitral surgery raised freedom from AF from 29% to 63% and pacemakers from 8.1 to 21.5 per 100 patient-years.
+R: Gillinov 2015 surgical ablation of atrial fibrillation during mitral-valve surgery
+K: surgical ablation CTSN mitral pacemaker biatrial left atrial lesion
+
+S: What did LAAOS III show about closing the left atrial appendage during cardiac surgery in patients with AF?
++ Fewer strokes, with most still on anticoagulants
+- Fewer strokes, so anticoagulants could be stopped safely
+- No change in stroke, with more bleeding
+- Fewer deaths but more strokes
+- Fewer strokes only in those not on anticoagulants
+E: Stroke or systemic embolism fell from 7.0% to 4.8% at 3.8 years. About three quarters were still on an anticoagulant, so the trial supports closure as well as, not instead of, treatment.
+R: Whitlock 2021 left atrial appendage occlusion during cardiac surgery to prevent stroke
+K: LAAOS III left atrial appendage occlusion stroke
+
+S: For a durable Cox-Maze lesion, why is the line from the left isthmus to the mitral annulus often finished over the coronary sinus?
++ The coronary sinus wall can carry current across
+- The circumflex artery must be cooled to protect it
+- The sinus node artery runs there
+- The coronary sinus drains the pulmonary veins
+- It prevents thrombus in the coronary sinus
+E: An endocardial mitral line alone can leave a bridge through coronary sinus muscle and cause perimitral flutter. A cryolesion on the sinus from outside completes it. The circumflex lies close by and can be injured by heat.
+R: Damiano 2011 the Cox maze IV procedure: predictors of late recurrence
+K: mitral isthmus line coronary sinus cryoablation Cox-Maze perimitral flutter
+
+S: A 48-year-old with hypertrophic cardiomyopathy has exertional syncope despite a beta-blocker and disopyramide. Septum 21 mm, provoked gradient 85 mmHg, and an abnormal papillary muscle inserting into the anterior leaflet. What is the best treatment?
++ Septal myectomy with papillary muscle correction
+- Alcohol septal ablation
+- Mitral valve replacement alone, leaving the septum
+- Dual-chamber pacing
+- Left ventricular assist device
+E: Surgery removes the muscle and deals with mitral and papillary abnormalities at one sitting. Alcohol cannot treat an abnormal papillary muscle and leaves a scar. A gradient of 50 mmHg or more with drug-resistant symptoms is the usual indication.
+R: Arbelo 2023 ESC Guidelines for the management of cardiomyopathies ; Ommen 2024 AHA/ACC Guideline for the Management of Hypertrophic Cardiomyopathy
+K: septal myectomy versus alcohol ablation papillary muscle anomaly gradient 50 mmHg
+
+S: At septal myectomy, where is the safest place to start the cut?
++ Below the nadir of the right coronary cusp, working towards the left
+- Below the commissure between the right and non-coronary cusps
+- Below the non-coronary cusp, working to the right
+- At the membranous septum
+- Below the left coronary cusp, working backwards
+E: The bundle of His passes under the commissure between the right and non-coronary cusps, so the cut stays to the left of it. Left bundle branch block is expected. Complete block follows when there was right bundle branch block before.
+R: Ommen 2024 AHA/ACC Guideline for the Management of Hypertrophic Cardiomyopathy
+K: septal myectomy incision right coronary cusp nadir bundle of His left bundle branch block
+
+S: TOE in a 54-year-old woman with a stroke shows a 4 cm mobile mass attached to the left atrial side of the fossa ovalis. What is the best surgical approach?
++ Prompt excision with a cuff of septum
+- Anticoagulation for six weeks, then repeat TOE
+- Excision of the mass flush with the septum
+- Percutaneous aspiration through the femoral vein
+- Biopsy, then excision if malignant
+E: The site and mobility suggest a myxoma. Embolism and obstruction are the risks, so operate soon. Take the stalk with full-thickness septum to limit recurrence. Young patients with several or ventricular myxomas may have Carney complex.
+R: Pinede 2001 clinical presentation of left atrial cardiac myxoma
+K: left atrial myxoma excision septum cuff Carney recurrence
+
+S: Which primary malignant cardiac tumour is most common in adults, and where does it usually arise?
++ Angiosarcoma, in the right atrium
+- Rhabdomyosarcoma, in the left ventricle
+- Angiosarcoma, in the left atrium
+- Lymphoma, in the left ventricle
+- Leiomyosarcoma, in the right ventricle
+E: Angiosarcoma typically grows in the right atrial free wall with pericardial effusion and early lung spread. Undifferentiated sarcoma tends to the left atrium. Metastases are far more common than any primary malignant tumour.
+R: Burke 1992 primary sarcomas of the heart
+K: primary cardiac sarcoma angiosarcoma right atrium most common malignant
+
+S: A 60-year-old with a clear cell renal cancer has tumour thrombus reaching the right atrium, without metastases. What should the cardiac surgeon be ready to provide?
++ Bypass, with circulatory arrest if needed
+- Percutaneous thrombectomy before nephrectomy
+- An IVC filter above the thrombus the day before
+- Left heart bypass
+- Thrombolysis and delayed nephrectomy
+E: Complete removal of kidney and thrombus offers the best chance of cure. Level IV thrombus extends above the diaphragm and often needs bypass. A filter cannot be placed safely above an atrial thrombus.
+R: Blute 2004 Mayo Clinic experience surgical management complications outcome renal cell carcinoma venous tumour thrombus ; Neves 1987 surgical treatment of renal cancer with vena cava extension
+K: renal cell carcinoma IVC tumour thrombus right atrium circulatory arrest
+
+S: On day 3 after CABG a patient with a temporary epicardial lead has pacing spikes without capture. The rhythm underneath is complete heart block at 32 beats per minute with BP 80/40. What is the first action?
++ Turn the output to maximum and check connections
+- Lower the sensitivity value
+- Give amiodarone
+- Remove the wires and put in a new set
+- Ask for a permanent pacemaker on the next working list
+E: Failure to capture is answered by more output, then by checking the leads and reversing polarity or adding a skin electrode. Have transcutaneous pacing and isoprenaline or adrenaline ready. Sensitivity deals with the pacemaker not seeing beats.
+R: Reade 2007 temporary epicardial pacing after cardiac surgery: a practical review. Part 2
+K: temporary epicardial pacing failure to capture output polarity
+
+S: A patient with a dual-chamber pacemaker needs elective CABG. He is pacemaker-dependent. How should the device be set for diathermy?
++ Asynchronous mode (DOO or VOO) with rate response off
+- VVI with the highest sensitivity
+- DDD with rate response on
+- Switched off, with epicardial wires ready
+- No change, with a magnet taped on after the chest is closed
+E: Diathermy can be read as heartbeats and stop pacing. An asynchronous mode ignores it. Reprogramme and check the device afterwards. A magnet makes most pacemakers asynchronous but on a defibrillator it only stops shocks.
+R: Glikson 2021 ESC Guidelines on cardiac pacing and cardiac resynchronization therapy
+K: pacemaker perioperative diathermy asynchronous DOO magnet
+
+S: New AF at 130 beats per minute starts on day 2 after CABG. BP is 125/70 and potassium 3.6. What is the best first treatment?
++ Correct potassium and give a beta-blocker
+- Immediate synchronised shock
+- Flecainide
+- Digoxin alone
+- Catheter ablation before discharge home
+E: In a stable patient, rate control and rhythm control gave similar results in the CTSN trial. Correct potassium and magnesium, treat pain and hypoxia, and use a beta-blocker, adding amiodarone if needed. Shock is for instability. Flecainide is unsafe with coronary disease.
+R: Gillinov 2016 rate control versus rhythm control for atrial fibrillation after cardiac surgery
+K: postoperative atrial fibrillation rate control rhythm control beta-blocker potassium
+
+S: Which patient with heart failure and LVEF 30% gains most from cardiac resynchronisation?
++ Sinus rhythm, left bundle branch block, QRS 160 ms
+- Sinus rhythm, right bundle branch block, QRS 140 ms
+- Sinus rhythm, narrow QRS of 105 ms, with dyssynchrony on echo
+- AF with a fast rate, QRS 110 ms
+- Left bundle branch block, QRS 125 ms, no symptoms
+E: The gain is greatest with left bundle branch block and QRS of 150 ms or more in sinus rhythm. Pacing both ventricles with a narrow QRS caused harm in the EchoCRT trial.
+R: Glikson 2021 ESC Guidelines on cardiac pacing and cardiac resynchronization therapy ; Ruschitzka 2013 cardiac-resynchronization therapy in heart failure with a narrow QRS complex
+K: CRT indication LBBB QRS 150 ms class I narrow QRS harm
+
+# Pericardium and pulmonary embolism
+
+S: Eight hours after valve surgery, drainage of 150 ml/h stops suddenly. CVP rises from 9 to 19, BP is 80/60 and urine output falls. Transthoracic echo is a poor view. What should you do?
++ Re-explore the chest now
+- Arrange a CT to confirm a collection
+- Give 2 litres of fluid and repeat the echo in two hours
+- Needle the pericardium from below the xiphoid
+- Start milrinone for right ventricular failure
+E: Blocked drains with a rising CVP, falling pressure and poor output mean tamponade until the chest is opened. Clot after surgery is often local and missed by transthoracic echo. It cannot be drained through a needle.
+R: Adler 2015 ESC Guidelines for the diagnosis and management of pericardial diseases ; Schulz-Menger 2025 ESC Guidelines management myocarditis pericarditis
+K: tamponade after cardiac surgery re-exploration TTE localised clot
+
+S: Right heart catheterisation shows equal diastolic pressures, a dip and plateau, and right and left ventricular systolic pressures that move in opposite directions with breathing. BNP is mildly raised. What is the diagnosis?
++ Constrictive pericarditis
+- Restrictive cardiomyopathy
+- Cardiac tamponade
+- Right ventricular infarction
+- Severe tricuspid regurgitation
+E: Opposite movement of ventricular systolic pressures (ventricular interdependence) is the best catheter sign of constriction. In restriction they move together, pulmonary pressure is higher and BNP is usually much higher.
+R: Talreja 2008 constrictive pericarditis in the modern era: novel criteria for diagnosis in the cardiac catheterization laboratory
+K: constriction versus restriction ventricular discordance catheter BNP
+
+S: During pericardiectomy for constriction, what is the correct aim?
++ Clear both ventricles and the diaphragm, left side early
+- Open a window over the right atrium only
+- Free the right ventricle first and leave the left ventricle covered
+- Remove only the calcified plaques
+- Remove the anterior pericardium and leave the diaphragmatic part
+E: Incomplete removal is the main cause of persistent symptoms. Many surgeons free the left side early, because a freed right ventricle can flood the lungs while the left still cannot fill. Both phrenic nerves are kept.
+R: Chowdhury 2006 pericardiectomy for constrictive pericarditis: a clinical, echocardiographic, and hemodynamic evaluation of two surgical techniques
+K: pericardiectomy complete total left ventricle first phrenic to phrenic
+
+S: A patient 10 days after hip replacement collapses. BP is 70/40 on noradrenaline, CT shows clot in both main pulmonary arteries and the right ventricle is dilated. What is the best treatment if a cardiac surgical team is present?
++ Surgical embolectomy
+- Full-dose systemic thrombolysis
+- Heparin infusion alone
+- IVC filter alone
+- Pulmonary endarterectomy under deep hypothermia
+E: This is high-risk embolism, and recent major surgery makes systemic thrombolysis dangerous. Surgical embolectomy or a catheter treatment is advised when thrombolysis is contraindicated or fails. Endarterectomy is for chronic disease.
+R: Konstantinides 2020 ESC Guidelines for the diagnosis and management of acute pulmonary embolism
+K: high-risk pulmonary embolism surgical embolectomy thrombolysis contraindicated
+
+S: Which patient with chronic thromboembolic pulmonary hypertension is best suited to pulmonary endarterectomy?
++ Lobar disease, with resistance that matches the obstruction
+- Disease only in subsegmental arteries, with very high resistance
+- Acute embolism two weeks ago, with new breathlessness
+- Mild disease on scan, with severe emphysema explaining symptoms
+- Idiopathic pulmonary arterial hypertension with clot in situ
+E: The operation removes the inner layer of the artery down to segmental branches, usually with periods of circulatory arrest at 18 to 20°C. Diagnosis needs three months of anticoagulation first. Distal disease is treated with balloon angioplasty and riociguat.
+R: Kim 2019 chronic thromboembolic pulmonary hypertension ; Delcroix 2021 ERS statement on chronic thromboembolic pulmonary hypertension
+K: pulmonary endarterectomy CTEPH operability proximal circulatory arrest
+
+S: An hour after pulmonary endarterectomy there is frothy, blood-stained fluid in the airway, hypoxia and shadowing in the lung areas that were cleared. Pulmonary artery pressure is low. What is the most likely cause?
++ Reperfusion lung injury
+- Residual pulmonary hypertension
+- Left ventricular failure
+- Aspiration
+- Transfusion-related haemolysis
+E: High-permeability oedema appears in the reperfused segments, usually within 72 hours. Treatment is lung-protective ventilation, fluid restriction and, if severe, veno-venous ECMO. Residual hypertension would keep pulmonary pressure high.
+R: Jamieson 2003 pulmonary endarterectomy: experience and lessons learned in 1,500 cases
+K: pulmonary endarterectomy reperfusion oedema lung injury

@@ -1,0 +1,183 @@
+# cardiac-patient | Cardiac intermediate case
+
+T: Breathless on the stairs, with a murmur
+P: Mr A is 71. He has been breathless on one flight of stairs for six months and fainted once while carrying shopping. Please take a focused history, then examine his heart.
+Q: What do you ask?
+A: Breathlessness, chest pain and faints: when, how much effort, getting worse? | Night breathlessness, ankle swelling, palpitations | Diabetes, kidney, lung, stroke and bleeding history, previous chest surgery or radiotherapy | Blood thinners, allergies, teeth | What he can do in a day, who is at home, and what he wants from treatment
+Q: You hear an ejection murmur at the right second space that goes to the neck, with a slow-rising pulse and a soft second sound. Present this.
+A: Signs fit severe aortic stenosis | The soft second sound and slow pulse point to severe disease, not the loudness of the murmur | Say what is absent: signs of heart failure, endocarditis and mitral disease | Look for vein quality, scars, leg pulses and carotid bruits, because they change the operation
+Q: Echo: area 0.7 cm², mean gradient 48 mmHg, peak velocity 4.4 m/s, LVEF 58%. What else do you need?
+A: Coronary imaging: CT or angiogram | Gated CT of heart, aorta and leg arteries if a catheter valve is possible | ECG, lung function if lung disease, blood count, kidney function | Frailty check and a surgical risk score | Dental review
+Q: Surgery or TAVI?
+A: Symptomatic severe stenosis needs a valve | A heart team and the patient decide | At 71 he is in the overlap: ESC/EACTS 2025 prefers TAVI from 70 if the valve is three-leaflet and leg access suits, and surgery for younger low-risk patients | Bicuspid valve, large aorta, poor access, low coronaries or other disease needing surgery favour surgery | Lifetime plan: what happens when the first valve fails
+Q: He chooses surgery. Take consent in two minutes.
+A: What will be done and why, and what happens without it | Other choices: TAVI, medical care | Serious risks with your own unit's figures: death, stroke, bleeding and reopening, kidney injury, infection, pacemaker, atrial fibrillation | Tissue valve wears out; mechanical valve needs lifelong warfarin | Check he has understood, give written information and time
+R: Praz 2025 ESC/EACTS Guidelines for the management of valvular heart disease
+K: aortic stenosis TAVI or surgery ESC/EACTS 2025 age 70 heart team
+
+T: Angina in a man with diabetes
+P: Mr B is 63 and has type 2 diabetes. He gets tight chest pain when walking uphill despite two drugs. Assess him for coronary surgery.
+Q: What do you look for when you examine him for bypass surgery?
+A: Leg veins: varicose veins, old stripping, ulcers, swelling | Both arms: hand dominance, modified Allen test, earlier wrist angiogram, dialysis plans | Blood pressure in both arms: a difference may mean subclavian stenosis and a poor mammary graft | Carotid bruits, foot pulses, chest wall, lungs | Murmurs and signs of heart failure
+Q: The angiogram shows three-vessel disease with a tight proximal LAD. LVEF is 42%. What do you advise and why?
+A: Bypass surgery, agreed by the heart team | Diabetes with multivessel disease: FREEDOM showed fewer deaths and infarcts with surgery than with stents, and more strokes | Lower LVEF adds to the case | Tell him about stents and drugs as other choices
+Q: Plan the grafts.
+A: Left internal mammary to the LAD | A second arterial graft where the target is tight: radial for a stenosis of 70% or more, or right mammary | Avoid taking both mammaries in full if diabetes is poorly controlled and he is obese: wound infection; if used, skeletonise | Vein for other targets, with little handling | Measure flow at the end
+Q: HbA1c is 82 mmol/mol (9.7%). Do you go ahead?
+A: Poor control raises infection and other risks | If stable, get diabetes help first and accept a short delay | If unstable, do not wait: control glucose with insulin round the operation | Aim for glucose under 10 mmol/l in intensive care and avoid lows
+Q: Day 5: a clicking sternum and pus. What now?
+A: Treat as deep sternal infection | Blood cultures, wound swabs, CT, start broad antibiotics that cover staphylococci | Early opening, tissue samples, cleaning, and vacuum therapy or direct closure over drains | Muscle or omental flap if bone is lost | Tell the patient openly and review what could have been prevented
+R: Farkouh 2012 strategies for multivessel revascularization in patients with diabetes ; Vrints 2024 ESC Guidelines for the management of chronic coronary syndromes ; PMID 28077503
+K: CABG diabetes multivessel FREEDOM graft choice radial mammary
+
+T: A leaking mitral valve in an active woman
+P: Mrs C is 56, runs 5 km and feels well. Her GP heard a murmur. Examine her and discuss what you would do.
+Q: You find a pansystolic murmur at the apex that goes to the armpit, and a displaced apex. Give your findings.
+A: Signs of mitral regurgitation, and a displaced apex suggests a volume-loaded ventricle | Check rhythm: atrial fibrillation matters | Look for raised neck veins, a loud pulmonary sound and tricuspid regurgitation | No signs of endocarditis or heart failure
+Q: Echo: P2 prolapse with a broken chord, severe regurgitation, LVEF 58%, end-systolic diameter 41 mm. Should she have surgery?
+A: Yes, although she feels well | LVEF of 60% or less or end-systolic diameter of 40 mm or more is a class I reason | LVEF looks better than it is, because blood leaks back at low pressure | Repair in a centre with a high repair rate and low mortality
+Q: Describe the repair.
+A: Bypass with two venous cannulas, left atrium opened through the groove, and the valve checked segment by segment | P2: artificial chords or a small resection | Ring or band sized to the front leaflet | Test with saline, then TOE: no more than trace regurgitation, no SAM, low gradient | Close the appendage and treat atrial fibrillation if present
+Q: What are the dangers around the annulus?
+A: Circumflex artery: beside the lateral part of the back annulus | Coronary sinus: behind | Aortic non- and left cusps: in front | Bundle of His: near the right trigone | Atrioventricular groove rupture: too much pull or calcium removal
+Q: What if the repair leaves moderate regurgitation?
+A: Say so and find out why on TOE: residual prolapse, cleft, restriction, SAM | Go back on bypass and fix it, or replace with chords kept | Leaving the operation with moderate regurgitation in a fit patient is not a good result
+R: Praz 2025 ESC/EACTS Guidelines for the management of valvular heart disease
+K: primary mitral regurgitation asymptomatic surgery LVEF 60 LVESD 40 repair
+
+T: Fever three weeks after a new valve
+P: Mr D is 66. He had a tissue aortic valve three weeks ago. He now has fever and feels weak. Assess him.
+Q: What do you look for?
+A: Temperature, blood pressure, signs of heart failure | Wound and sternum, line sites | New murmur, splinters, spleen | Nervous system: stroke or confusion | ECG: a longer PR interval means a root abscess until ruled out
+Q: Cultures grow Staphylococcus epidermidis in three bottles. What is the diagnosis and plan?
+A: Early prosthetic endocarditis, not contamination | Endocarditis team the same day | TOE, and repeat if the first is clear; CT of the heart; PET-CT is hard to read soon after surgery | Vancomycin with rifampicin added later and gentamicin, guided by microbiology | Daily ECG
+Q: TOE shows an abscess next to the root, and PR has gone from 170 to 260 ms. What now?
+A: Urgent surgery: uncontrolled local infection | Temporary pacing ready | CT of brain, and the coronaries by CT if the valve has vegetations | Tell the family the risk is high
+Q: What operation?
+A: Redo sternotomy with groin access ready | Remove all infected valve and tissue, and send samples for culture and PCR | Patch the root with pericardium, or replace the root, often with a homograft or biological root | New valve type matters less than complete clearance | Expect heart block: leave leads
+Q: How long are antibiotics, and how do you follow up?
+A: At least six weeks for a prosthetic valve, counted from surgery if the valve culture is positive | Repeat echo before discharge and at intervals | Advice on teeth, skin and fever; antibiotic cover for dental work | Audit: report the infection
+R: Delgado 2023 ESC Guidelines for the management of endocarditis
+K: prosthetic valve endocarditis abscess PR interval urgent surgery antibiotics six weeks
+
+T: An aneurysm found on a scan
+P: Mr E is 48. A CT for a cough showed a 52 mm ascending aorta. His father died suddenly at 50. Assess him.
+Q: What history and signs matter?
+A: Chest or back pain, high blood pressure, drugs such as cocaine | Family: dissection, sudden death, aneurysm | Eyes, joints, height, arm span, high palate, scoliosis, split uvula, wide-set eyes | Aortic regurgitation murmur, pulses in all limbs | Work and sport: heavy lifting
+Q: What tests?
+A: Gated CT of the whole aorta, measured at right angles | Echo: number of leaflets, regurgitation, LVEF | Genetic referral and testing | Screening of parents, brothers, sisters and children | Coronary imaging
+Q: When would you operate?
+A: Tubular ascending aorta: 55 mm in general, and lower (50 to 52 mm) with low risk in an experienced centre | Root with Marfan: 50 mm, or 45 mm with risk factors such as family dissection or fast growth | Some genes (such as TGFBR) lower still | His family history makes surgery at 52 mm reasonable now | Height-based measures help in small or tall people
+Q: The valve is normal with a 46 mm root. What operations are possible?
+A: Ascending replacement alone if the root can be left | Valve-sparing root replacement (David) if the root is diseased, and the cusps are good | Composite root (Bentall) if the valve is poor | Extend to the hemiarch if the arch is wide, with circulatory arrest
+Q: What do you tell him until the operation?
+A: Blood pressure control: beta-blocker or angiotensin blocker | No heavy straining or contact sport | Go to hospital with any sudden chest or back pain and say he has an aneurysm | Avoid fluoroquinolones if there is another choice | Driving rules: check with the DVLA
+R: Mazzolai 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases ; Czerny 2024 EACTS/STS Guidelines for diagnosing and treating acute and chronic syndromes of the aortic organ
+K: ascending aortic aneurysm threshold surgery 55 mm 50 mm family history genetic
+
+T: Swollen legs and a tight pericardium
+P: Ms F is 59. She had chest radiotherapy for lymphoma 25 years ago. She has swollen legs and a swollen belly. Examine her.
+Q: The neck veins rise when she breathes in. What is this and what else do you seek?
+A: Kussmaul sign: the right heart cannot take more blood | Steep fall in the neck vein wave (y descent), early knock after the second sound | Large liver, fluid in the belly, leg swelling | Radiotherapy marks, and murmurs of valve disease | Signs of liver disease from other causes: the neck veins tell them apart
+Q: How do you separate constriction from restrictive muscle disease?
+A: Echo: septal bounce, flow that changes with breathing, normal or high tissue velocity at the septal annulus | CT or MRI: thick or calcified pericardium, inflammation | Right and left heart catheter: ventricular pressures that move apart in opposite directions with breathing | High BNP favours muscle disease | Radiotherapy can cause both
+Q: What operation is best?
+A: Complete pericardiectomy, from phrenic nerve to phrenic nerve and under the heart | Sternotomy; bypass on standby or used if it helps complete removal | Free the left ventricle before the right in many surgeons' practice, to avoid lung oedema | Treat valves and coronaries if radiotherapy damaged them
+Q: What makes the outlook worse?
+A: Radiotherapy as the cause | Poor kidney function, high lung pressure, low LVEF, older age, low sodium | Incomplete removal | Advanced liver disease | Late referral
+Q: After surgery, output is low with high filling pressure. Why?
+A: The muscle has wasted and dilates when freed | Residual constriction | Bleeding or tamponade, graft or coronary damage | Treat with inotropes, careful filling, pacing at a good rate, early echo and support if needed
+R: Schulz-Menger 2025 ESC Guidelines for the management of myocarditis and pericarditis ; Bertog 2004 constrictive pericarditis: etiology and cause-specific survival after pericardiectomy
+K: constrictive pericarditis pericardiectomy radiation outcome Kussmaul
+
+# thoracic-patient | Thoracic intermediate case
+
+T: A lung cancer and poor lungs
+P: Mrs G is 69 and stopped smoking last year. She has a 3 cm tumour in the right upper lobe. FEV1 is 48%, and TLCO 45%. Assess whether she can have surgery.
+Q: What do you want to know from her?
+A: Cough, blood, weight loss, bone pain, headache, voice change | How far she walks, stairs, oxygen, steroids, flare-ups | Heart disease, kidney disease, blood thinners | Frailty, mood and support at home | What matters most to her
+Q: Calculate her predicted function after right upper lobectomy.
+A: The right upper lobe has 3 of 19 segments | 48% × 16/19 = 40% for FEV1 | 45% × 16/19 = 38% for TLCO | If the upper lobe is destroyed by emphysema the loss is less: use a perfusion scan
+Q: What next, and what do the numbers mean?
+A: Both are under 60%, so do a walk or stair test, then exercise testing if that is poor | TLCO under 40% predicted after surgery is one relative high-risk factor in ERS/ESTS 2025 | Peak oxygen uptake: 15 or more lower risk, under 12 high-risk marker | NICE still offers treatment under 30% if the patient accepts the risk
+Q: PET shows no nodes. Peak oxygen uptake is 13. What can you offer?
+A: VATS or robotic lobectomy or segmentectomy, at more than usual risk | A 3 cm tumour is large for segmentectomy: margin is the issue | Radiotherapy (SABR) as the main alternative | MDT view, then her choice | Prehabilitation, stop smoking, treat COPD and anaemia
+Q: She asks, "Will I be breathless for life?" Answer her.
+A: Be honest: most people lose some function, and it is worst in the first weeks and improves over months | Explain her own numbers in plain words | Small chance of needing oxygen at home | Compare with radiotherapy, and with no treatment | Check what loss would be unacceptable to her
+R: PMID 41232938 ; https://www.nice.org.uk/guidance/ng122 | NICE NG122: lung cancer: diagnosis and management
+K: predicted postoperative FEV1 segment counting ERS/ESTS 2025 cut-offs
+
+T: A second collapsed lung
+P: Mr H is 24 and tall. He has had a second right pneumothorax in eight months. A drain is in. Examine him and plan his care.
+Q: What do you check at the bedside?
+A: Breathing rate, oxygen, and that the trachea is central | Drain: swinging, bubbling, site, suction | Features of Marfan syndrome | Smoking and cannabis | Job, sport, flying and diving plans
+Q: What do you offer, and why now?
+A: Surgery, because this is a second event | VATS with removal of the bleb area and pleurodesis or pleurectomy | Lower recurrence than drainage alone: a few per cent after surgery | Other choices: talc through the drain, or waiting
+Q: How do you do it?
+A: Double-lumen tube, left side down, ports placed to reach the apex | Check the whole lung, staple the bleb area | Strip the parietal pleura from the apex down, or abrade it | Watch the subclavian vessels, the sympathetic chain and the phrenic nerve | One drain, and nerve blocks for pain
+Q: Which patients need further tests?
+A: Women, pain with periods: endometriosis | Cysts: lymphangioleiomyomatosis, Birt-Hogg-Dubé (skin lumps, kidney tumours) | Family history or skin and joint signs | Older smokers: emphysema or cancer
+Q: What advice do you give at discharge?
+A: No smoking or cannabis | Fly only once the lung is up on X-ray: usually at least a week after that | No diving unless he has had surgery on both sides and passes a diving medical | Come back if chest pain or breathlessness | Numbness of the chest wall is common and often fades
+R: Roberts 2023 British Thoracic Society Guideline for pleural disease ; Walker 2024 joint ERS/EACTS/ESTS clinical practice guidelines on adults with spontaneous pneumothorax
+K: recurrent primary spontaneous pneumothorax surgery VATS pleurectomy flying diving
+
+T: Drooping eyelids and a chest mass
+P: Ms I is 38. She has double vision and tires when chewing. CT shows a 5 cm mass in the front of the chest. Examine her.
+Q: What signs do you look for?
+A: Eyelids that drop on looking up for a minute | Eye movements, face, speech, swallow, neck and arm strength with repeated use | Breathing: vital capacity, count on one breath | Neck nodes, swollen face or arm veins | No sensory loss and normal pupils
+Q: Which tests?
+A: Acetylcholine receptor antibodies, MuSK if negative | Nerve tests by neurology | Contrast CT, MRI if invasion is unclear | AFP, beta-hCG and LDH if young or the picture is odd | Vital capacity, blood count (red cell aplasia) and immunoglobulins
+Q: How do you prepare her?
+A: Neurology and anaesthetic plan | Treat weakness first: pyridostigmine, steroids, immunoglobulin or plasma exchange if swallowing or breathing is weak | Avoid drugs that make it worse (such as aminoglycosides) | Plan intensive care
+Q: What operation?
+A: Complete removal of thymus and fat with the tumour, without opening the capsule | Sternotomy for large or invading tumours; VATS or robot for smaller ones | Take invaded pericardium, lung or vein with it; try to keep at least one phrenic nerve in myasthenia | Mark doubtful margins with clips | Take nodes
+Q: Pathology: type B2, through the capsule into fat, clear margins. What next?
+A: Stage by TNM and Masaoka-Koga (IIa or IIb) | Discuss at the thymic MDT: radiotherapy is considered for B2 and above at stage II, not routine | Myasthenia may take months to improve | Follow-up with CT for at least ten years because late return is common
+R: Girard 2015 thymic epithelial tumours: ESMO Clinical Practice Guidelines ; Wolfe 2016 randomized trial of thymectomy in myasthenia gravis
+K: thymoma myasthenia thymectomy radiotherapy B2 Masaoka stage II
+
+T: A fluid-filled chest and weight loss
+P: Mr J is 74 and worked as a lagger. He is breathless, with dullness at the right base. Assess him.
+Q: Give your findings and the likely causes.
+A: Reduced movement, stony dullness, quiet breath sounds | Trachea pushed away if the effusion is large; not pushed if the lung is trapped or blocked | Clubbing, nodes, chest wall lump, old drain sites | Mesothelioma, lung cancer, other cancer, infection, heart failure
+Q: How do you reach a diagnosis?
+A: Ultrasound-guided tap: protein, LDH, pH, glucose, cells, culture | CT with pleural-phase contrast before full drainage | Cytology rarely gives the full answer in mesothelioma | Thoracoscopy with deep biopsies, and talc or a tunnelled catheter at the same sitting
+Q: It is epithelioid mesothelioma. What treatment do you discuss?
+A: Immunotherapy (nivolumab with ipilimumab) or platinum with pemetrexed | Control of fluid and pain, and palliative care from the start | MARS 2: extended pleurectomy decortication with chemotherapy had worse survival to 42 months and more harm than chemotherapy alone | Surgery with intent to remove the disease only in trials or after expert MDT review
+Q: His lung stays trapped. How do you manage the fluid?
+A: Tunnelled pleural catheter | Talc will not work if the surfaces do not meet | Community nurse support, drain for comfort | Watch for infection and tumour along the track
+Q: He asks about a claim. What do you say?
+A: Mesothelioma from work can qualify for UK government payments and a civil claim | Refer early to the specialist nurse and a welfare adviser | Record his job history well | Explain that the coroner will be told when he dies, and tell the family kindly in advance
+R: Lim 2024 extended pleurectomy decortication and chemotherapy versus chemotherapy alone for pleural mesothelioma (MARS 2) ; Baas 2021 first-line nivolumab plus ipilimumab in unresectable malignant pleural mesothelioma ; Woolhouse 2018 British Thoracic Society Guideline for the investigation and management of malignant pleural mesothelioma
+K: mesothelioma MARS 2 thoracoscopy trapped lung compensation coroner
+
+T: A dip in the chest
+P: Mr K is 17. He dislikes the look of his chest and is breathless at football. Examine him.
+Q: What do you look for?
+A: Depth and symmetry of the dip, turned sternum, rib flaring, posture | Marfan signs | Scoliosis | Heart murmur | His feelings about it: mood and confidence
+Q: What tests?
+A: CT or MRI for the Haller index: over 3.25 is the usual line | Echo: compression, mitral prolapse, root size | Lung function and exercise test | Metal allergy test if a bar is planned | Photographs with consent
+Q: What can be offered?
+A: Nothing, with reassurance | Exercise and posture, vacuum bell for mild flexible chests | Nuss bar: best in flexible chests | Ravitch operation: stiff, lopsided or complex chests | Say what the NHS in his area pays for
+Q: What are the risks of a Nuss bar?
+A: Cardiac injury: rare and can kill, so the bar is passed under direct view | Bar movement, pneumothorax, infection, metal allergy | Strong pain: freezing the nerves, blocks or an epidural | Return of the dip after removal | A bar removal operation at two to three years can bleed
+Q: He is 17. Who gives consent?
+A: At 16 and 17 a young person is presumed able to consent to treatment | It is good to involve his parents if he agrees | See him alone for part of the visit | Explore pressure from others and hopes that may not be met
+R: Kelly 2010 twenty-one years of experience with minimally invasive repair of pectus excavatum by the Nuss procedure in 1215 patients
+K: pectus excavatum assessment Haller index Nuss Ravitch risks
+
+T: Noisy breathing after intensive care
+P: Mrs L is 52. She spent 21 days on a ventilator four months ago. She now has noisy breathing on effort. Assess her.
+Q: What do you check first?
+A: Is she safe now? Stridor at rest, tiredness, oxygen, unable to speak | If so: sit up, oxygen or helium mix, nebulised adrenaline, call anaesthetics and ENT, and go to theatre | If stable: timing, voice, swallow, tracheostomy, reflux, steroids, diabetes
+Q: Which tests?
+A: CT of neck and chest with reconstructions | Flow-volume loop: flat both ways in fixed narrowing | Bronchoscopy in theatre with rigid scopes ready: length, distance from the cords, state of the lining | Check that the cords move | Rule out vasculitis if there was no clear cause
+Q: There is a 2 cm stenosis, 3 cm below the cords. What is the plan?
+A: Dilate with a rigid scope for relief | Let swelling settle and get her off steroids | Then resection with end-to-end joining | Avoid metal stents | Silicone T-tube if she is not fit
+Q: Describe the operation and its dangers.
+A: Collar incision, free the front of the trachea and stay on its wall to protect the nerves | Keep the side blood supply except next to the cut | Ventilate across the field | Absorbable stitches with no tension; release steps if needed | Dangers: separation, nerve palsy, narrowing, bleeding from the innominate artery
+Q: Day 5: air under the skin of the neck and a hoarse voice. What now?
+A: The join is failing until proved otherwise | Bronchoscopy in theatre now | Small gap: drain, antibiotics, hyperbaric oxygen in some centres | Large gap: reoperate, T-tube or tracheostomy through the gap | Tell the patient and family clearly
+R: Grillo 1995 postintubation tracheal stenosis: treatment and results ; Wright 2004 anastomotic complications after tracheal resection: prognostic factors and management
+K: postintubation tracheal stenosis resection anastomotic dehiscence management

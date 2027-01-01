@@ -1,0 +1,281 @@
+# Heart valves and endocarditis
+
+S: An active 62-year-old woman has severe symptomatic calcific aortic stenosis, a tricuspid valve, a 24 mm annulus and low surgical risk. Transfemoral access is good. Under ESC/EACTS 2025, what should she be offered?
++ Surgical aortic valve replacement
+- Transfemoral TAVI, because it has fewer complications at any age
+- Balloon valvuloplasty as a bridge to TAVI at 70
+- Medical follow-up until the peak velocity passes 5 m/s
+- Transapical TAVI
+E: The 2025 guideline favours surgery under 70 years at low risk, and TAVI from 70 with a suitable tricuspid valve. She is likely to outlive one valve, so the first choice must allow for the second. The Heart Team and the patient make the final decision.
+R: Praz 2025 ESC/EACTS Guidelines management of valvular heart disease
+K: ESC/EACTS 2025 SAVR under 70 TAVI age 70
+
+S: An 81-year-old man has a valve area of 0.8 cm², mean gradient 24 mmHg, LVEF 30% and stroke volume index 27 ml/m². On low-dose dobutamine the stroke volume rises by 30%, the mean gradient to 44 mmHg and the area stays 0.8 cm². What does this show?
++ True severe aortic stenosis with flow reserve
+- Pseudo-severe aortic stenosis
+- Severe stenosis without flow reserve
+- Moderate stenosis with cardiomyopathy
+- Paradoxical low-flow, low-gradient severe stenosis
+E: Flow rose by more than 20%, so there is flow reserve. The gradient passed 40 mmHg while the area stayed under 1 cm², so the valve is the problem. In pseudo-severe stenosis the area opens up as flow rises. Paradoxical means LVEF is 50% or more.
+R: Praz 2025 ESC/EACTS Guidelines management of valvular heart disease
+K: dobutamine stress echo low-flow low-gradient true severe pseudo-severe aortic stenosis flow reserve
+
+S: A 78-year-old woman has a valve area of 0.9 cm², mean gradient 30 mmHg, LVEF 62% and stroke volume index 31 ml/m². Blood pressure is controlled. Which test best settles whether the stenosis is severe?
++ Non-contrast CT calcium score of the aortic valve
+- Low-dose dobutamine echo
+- Coronary angiography with pullback across the valve
+- Cardiac MRI with late gadolinium
+- BNP
+E: This is low-flow, low-gradient stenosis with a normal ejection fraction. Calcium scoring is the recommended arbiter: severe is likely from about 1200 units in women and 2000 in men. Dobutamine is for a reduced ejection fraction.
+R: Pawade 2018 computed tomography aortic valve calcium scoring in patients with aortic stenosis
+K: calcium score aortic stenosis women 1200 men 2000
+
+S: A 45-year-old man has severe aortic regurgitation without symptoms. Which finding is a clear indication for surgery?
++ LVEF 48%
+- LV end-diastolic diameter 62 mm
+- LV end-systolic diameter 42 mm
+- Pulse pressure 90 mmHg
+- Regurgitant fraction 52%
+E: Operate for symptoms, or without them when LVEF is 50% or less, end-systolic diameter is over 50 mm or over 25 mm/m². The other findings describe severe regurgitation in a ventricle that is still coping.
+R: Praz 2025 ESC/EACTS Guidelines management of valvular heart disease
+K: aortic regurgitation surgery asymptomatic LVEF LVESD 50 mm 25 mm/m2
+
+S: Which patient with severe primary mitral regurgitation and no symptoms has a class I indication for surgery?
++ A 60-year-old with LV end-systolic diameter 41 mm and LVEF 61%
+- A 60-year-old with LV end-systolic diameter 34 mm and LVEF 68%
+- A 60-year-old with left atrial volume index 45 ml/m² and sinus rhythm
+- A 60-year-old with resting pulmonary systolic pressure 35 mmHg
+- A 60-year-old with LV end-diastolic diameter 57 mm
+E: An end-systolic diameter of 40 mm or more, or LVEF of 60% or less, marks ventricular dysfunction. In mitral regurgitation the ventricle empties partly into the atrium, so a normal-looking ejection fraction already hides damage.
+R: Praz 2025 ESC/EACTS Guidelines management of valvular heart disease
+K: primary mitral regurgitation asymptomatic surgery LVESD 40 mm LVEF 60% class I
+
+S: After mitral repair for posterior leaflet prolapse, the patient comes off bypass on adrenaline. BP is 75/40. TOE shows systolic anterior motion with an outflow gradient of 60 mmHg and moderate regurgitation. What is the first step?
++ Stop adrenaline, give volume and raise afterload
+- Increase adrenaline and add milrinone
+- Go back on bypass and replace the valve
+- Insert an intra-aortic balloon pump
+- Give furosemide and glyceryl trinitrate
+E: Systolic anterior motion is worse in an empty, hypercontractile ventricle with low afterload. Most settle with volume, a pressor, no inotrope and a slower rate. Re-repair is for those that do not. A balloon pump lowers afterload and makes it worse.
+R: Varghese 2012 management of systolic anterior motion after mitral valve repair: an algorithm
+K: systolic anterior motion after mitral repair stop inotropes volume vasopressor
+
+S: Which feature before mitral repair most raises the risk of systolic anterior motion afterwards?
++ A tall posterior leaflet (over 15 mm) close to the septum
+- Posterior leaflet height under 10 mm with a dilated ventricle
+- Restricted posterior leaflet in systole
+- Wide aorto-mitral angle with a large annulus
+- Coaptation point far from the septum
+E: A tall posterior leaflet pushes coaptation towards the outflow tract. A septal distance of 25 mm or less, a narrow aorto-mitral angle, a thick basal septum and a small ventricle add to the risk. Answers are to lower the posterior leaflet and avoid a small ring.
+R: Maslow 1999 echocardiographic predictors left ventricular outflow tract obstruction systolic anterior motion mitral valve reconstruction
+K: predictors SAM posterior leaflet height C-sept distance 25 mm aorto-mitral angle
+
+S: Soon after mitral repair with a complete ring, TOE shows a new lateral wall motion abnormality and the ECG shows lateral ST elevation. Which stitch is most likely responsible?
++ One near the anterolateral commissure and P1
+- One at the middle of P3
+- One at the posteromedial commissure
+- One at the right fibrous trigone
+- One at the middle of the anterior annulus
+E: The circumflex runs closest to the annulus around the anterolateral commissure and P1, above all in a left-dominant heart. Remove the stitch or graft the circumflex. The right trigone is where the bundle of His is at risk.
+R: Hiltrop 2016 circumflex coronary artery injury after mitral valve surgery
+K: circumflex artery injury mitral repair anterolateral commissure left dominant
+
+S: An hour after mitral valve replacement in an 80-year-old with a heavily calcified annulus, bright blood wells up from behind the heart. What is the safest repair?
++ Go back on bypass, remove the valve and patch from inside
+- Lift the apex and place deep pledgeted stitches from outside
+- Pack the area and give protamine and platelets
+- Apply glue from outside with the heart beating
+- Place a balloon pump and observe
+E: This is atrioventricular groove rupture. Lifting the heart against a rigid valve extends the tear, and outside stitches can catch the circumflex. Repair from inside on an arrested, empty heart, then put in a new valve.
+R: Karlson 1988 rupture of left ventricle following mitral valve replacement
+K: AV groove rupture mitral replacement repair from inside remove prosthesis
+
+S: Which step during mitral replacement best lowers the risk of ventricular rupture and protects ventricular function?
++ Keeping the posterior leaflet and its cords
+- Removing all of both leaflets to avoid outflow obstruction
+- Using the largest prosthesis that can be seated
+- Debriding all annular calcium
+- Cutting the papillary muscles at their bases
+E: The cords tie the annulus to the ventricle. Keeping them preserves shape and function and protects the posterior wall. Full decalcification, oversizing and deep papillary excision are the recognised causes of rupture.
+R: Yun 2002 randomized trial comparing partial versus complete chordal-sparing mitral valve replacement
+K: chordal preservation mitral valve replacement ventricular function rupture
+
+S: A pregnant woman of 34 with severe rheumatic mitral stenosis is breathless at rest at 24 weeks despite a beta-blocker and diuretic. The valve is pliable without clot or more than mild regurgitation. What is the best treatment?
++ Percutaneous mitral commissurotomy
+- Mitral valve replacement on bypass
+- Early delivery by caesarean section
+- Edge-to-edge clip repair
+- Digoxin and bed rest until term
+E: With a suitable valve, balloon commissurotomy is the treatment of choice when symptoms persist on medical treatment. Bypass surgery is safe enough for the mother but carries a high risk of losing the baby. A clip would narrow the valve further.
+R: De Backer 2025 ESC Guidelines management cardiovascular disease and pregnancy ; Regitz-Zagrosek 2018 ESC Guidelines management of cardiovascular diseases during pregnancy
+K: pregnancy mitral stenosis percutaneous commissurotomy
+
+S: Which finding argues most strongly against percutaneous mitral commissurotomy?
++ Clot in the left atrium
+- Mean gradient of 14 mmHg
+- Pulmonary systolic pressure of 65 mmHg
+- Atrial fibrillation
+- Previous surgical commissurotomy
+E: Left atrial clot can be dislodged by the catheter. The other main contraindications are more than mild regurgitation, severe or both-sided commissural calcium, and no commissural fusion. A high gradient and pulmonary hypertension are reasons to treat.
+R: Praz 2025 ESC/EACTS Guidelines management of valvular heart disease
+K: contraindications percutaneous mitral commissurotomy left atrial thrombus
+
+S: A patient is having mitral repair for degenerative disease. Tricuspid regurgitation is mild and the annulus measures 42 mm (22 mm/m²). What does the CTSN trial say about adding a tricuspid ring?
++ Less progression of regurgitation at two years, but more pacemakers
+- Better survival at two years, but more strokes
+- Less progression at two years, with no extra pacemakers
+- No effect on progression, but more pacemakers
+- Fewer admissions with heart failure at two years
+E: The primary end point was lower with a ring, driven by less progression to severe regurgitation. Permanent pacemakers were needed in 14.1% against 2.5%. Survival and function were the same at two years.
+R: Gammie 2022 concomitant tricuspid repair in patients with degenerative mitral regurgitation
+K: CTSN tricuspid annuloplasty at mitral surgery pacemaker 14.1%
+
+S: While sewing a tricuspid ring, where should you leave a gap to avoid heart block?
++ Around the anteroseptal commissure
+- Around the anteroposterior commissure
+- At the middle of the anterior leaflet
+- At the middle of the posterior leaflet, near the right coronary
+- At the coronary sinus opening only
+E: The bundle of His crosses the membranous septum near the anteroseptal commissure. The triangle of Koch lies between the septal leaflet, the tendon of Todaro and the coronary sinus opening, with the node at its apex. Most rings are open there.
+R: Anderson 2000 anatomy of the human atrioventricular junctions revisited ; McCarthy 2004 tricuspid valve repair durability risk factors failure
+K: tricuspid annuloplasty ring gap AV node anteroseptal commissure triangle of Koch
+
+S: A 30-year-old woman with severe aortic stenosis plans a pregnancy in the next two years and wants to avoid anticoagulation. Root anatomy is normal. Which statement about the Ross procedure is correct?
++ No anticoagulation, but two valves may need later surgery
+- It is the only option that avoids anticoagulation
+- It needs lifelong warfarin for the pulmonary homograft
+- It is contraindicated in women under 40
+- It has no risk of later dilatation when done as a root
+E: The pulmonary autograft can grow, gives normal flow and needs no anticoagulant. The cost is a longer operation and two valves at risk. A bioprosthesis also avoids warfarin but wears out fast at her age. An unsupported root can dilate.
+R: El-Hamamsy 2022 long-term outcomes of patients undergoing the Ross procedure
+K: Ross procedure young adult advantages autograft dilatation homograft
+
+S: During aortic valve replacement the right coronary cusp joins the non-coronary cusp at a heavily calcified commissure. Deep debridement just below this commissure most endangers which structure?
++ The bundle of His in the membranous septum
+- The left main coronary artery behind the left sinus
+- The first septal artery
+- The anterior mitral leaflet
+- The artery to the sinus node
+E: The membranous septum lies under the commissure between the right and non-coronary cusps. The anterior mitral leaflet is in continuity with the left and non-coronary cusps.
+R: Piazza 2008 anatomy of the aortic valvar complex and its implications for transcatheter implantation of the aortic valve
+K: membranous septum bundle of His commissure right non-coronary aortic valve
+
+S: A woman with body surface area 1.9 m² has an aortic annulus that accepts only a 19 mm prosthesis with an effective orifice area of 1.2 cm². What is the best intraoperative choice?
++ Enlarge the root and place a larger valve
+- Accept it, because an indexed area of 0.63 cm²/m² is mild mismatch
+- Place the 19 mm valve above the annulus at an angle
+- Place a mechanical valve of the same size to remove the mismatch
+- Close and refer for TAVI
+E: 1.2 divided by 1.9 is 0.63 cm²/m². Severe mismatch is 0.65 or less if BMI is under 30. Enlargement (Nicks, Manouguian or the Y-incision) is the lasting answer and helps any later valve-in-valve.
+R: Chen 2025 aortic annular enlargement Y-incision rationale technique outcomes ; Pibarot 2006 prosthesis-patient mismatch: definition, clinical impact, and prevention
+K: severe prosthesis-patient mismatch 0.65 indexed effective orifice area root enlargement
+
+S: An aortic root enlargement is carried through the commissure between the left and non-coronary cusps into the anterior mitral leaflet. What is this technique called?
++ Manouguian
+- Nicks
+- Konno
+- Ross-Konno
+- Bentall
+E: Manouguian goes through that commissure into the anterior mitral leaflet. Nicks goes through the non-coronary sinus towards the mitral annulus. Konno opens the septum in front, between the right and left cusps, to the left of the right coronary opening.
+R: Manouguian 1979 patch enlargement aortic valve ring anterior mitral leaflet
+K: Manouguian Nicks Konno root enlargement
+
+S: A man with a bileaflet mechanical mitral valve is admitted in pulmonary oedema. INR has been 1.4 for three weeks. TOE shows an immobile leaflet with a 15 mm mass. He is in shock but fit for surgery. What is the best treatment?
++ Emergency valve replacement
+- Low-dose, slow thrombolysis over 25 hours
+- Intravenous heparin and repeat echo in 48 hours
+- Higher warfarin target and aspirin
+- Percutaneous valve-in-valve
+E: Obstruction with critical illness is the main indication for emergency surgery if risk is acceptable. Thrombolysis is for those who cannot have surgery or for right-sided valves, and a large mobile clot raises the risk of embolism.
+R: Praz 2025 ESC/EACTS Guidelines management of valvular heart disease
+K: obstructive mechanical valve thrombosis emergency surgery fibrinolysis
+
+S: A patient with a mechanical aortic valve asks to change from warfarin to dabigatran. What did RE-ALIGN show?
++ More clots and more bleeding with dabigatran
+- More clots but less bleeding with dabigatran
+- Equal clots and less bleeding with dabigatran
+- Fewer clots and more bleeding with dabigatran
+- No difference in either
+E: The trial stopped early for harm on both counts. Direct oral anticoagulants are contraindicated with mechanical valves. They can be used for atrial fibrillation with a bioprosthesis after the first three months.
+R: Eikelboom 2013 dabigatran versus warfarin in patients with mechanical heart valves
+K: RE-ALIGN dabigatran mechanical valve
+
+S: Six years after a bioprosthetic aortic valve, a 79-year-old has a mean gradient of 42 mmHg. It was 12 mmHg a month after surgery. CT shows thickened leaflets with low density and reduced motion, and there is no calcium. What should be tried first?
++ Oral anticoagulation, with repeat imaging
+- Redo surgical valve replacement
+- Valve-in-valve TAVI
+- Dual antiplatelet treatment
+- Six weeks of intravenous antibiotics
+E: Low-density thickening with reduced motion points to leaflet thrombosis, which can reverse with a vitamin K antagonist. Calcified structural degeneration would not. Redo or valve-in-valve is for failure of treatment or true degeneration.
+R: Dangas 2016 prosthetic heart valve thrombosis
+K: bioprosthetic valve thrombosis anticoagulation hypoattenuated leaflet thickening
+
+S: A patient with native aortic valve endocarditis develops a PR interval of 280 ms on day 6 of treatment. What does this most likely mean?
++ Spread of infection below the annulus
+- Side effect of gentamicin
+- Septic embolus to the left main stem
+- Expected effect of fever
+- Mitral leaflet perforation
+E: The conducting tissue lies beside the non-coronary and right sinuses. New PR prolongation suggests an abscess and needs urgent TOE and a surgical plan. Uncontrolled local infection is an indication for urgent surgery.
+R: Delgado 2023 ESC Guidelines for the management of endocarditis
+K: endocarditis PR prolongation aortic root abscess
+
+S: A 50-year-old has severe acute aortic regurgitation from endocarditis with pulmonary oedema and BP 80/35. Which treatment is contraindicated while theatre is prepared?
++ Intra-aortic balloon pump
+- Intubation and ventilation
+- Dobutamine infusion
+- Sodium nitroprusside
+- Intravenous antibiotics
+E: A balloon that inflates in diastole drives more blood back through the leaking valve. Heart failure from acute regurgitation needs emergency surgery. Avoid slowing the heart too, because a longer diastole means more leak.
+R: Delgado 2023 ESC Guidelines for the management of endocarditis
+K: IABP contraindication aortic regurgitation acute
+
+S: A patient with mitral endocarditis, a 14 mm mobile vegetation and severe regurgitation has a small ischaemic stroke. He is alert with mild arm weakness, and CT shows no blood. Heart failure is getting worse. When should he have surgery?
++ Without delay
+- After two weeks
+- After four weeks
+- After six weeks of antibiotics
+- Only if a second embolus occurs
+E: After an ischaemic stroke without haemorrhage or coma, surgery should not wait if there is heart failure, uncontrolled infection or high embolic risk. After an intracranial haemorrhage the usual advice is to wait a month or more unless the patient is unstable.
+R: Delgado 2023 ESC Guidelines for the management of endocarditis
+K: endocarditis ischaemic stroke timing of surgery without delay haemorrhage one month
+
+S: Which statement about left-sided endocarditis treated in the POET trial is correct?
++ After 10 or more days by vein, tablets were non-inferior
+- Oral treatment was started on day 1 in stable patients
+- Oral treatment was inferior in staphylococcal infection
+- Patients with an abscess on TOE were included
+- Most patients in the trial injected drugs
+E: POET took stable patients after at least 10 days of intravenous antibiotics, or 7 days after surgery, with TOE showing no abscess. The composite outcome was no worse with oral treatment. Few injected drugs, so applying it to them needs care.
+R: Iversen 2019 partial oral versus intravenous antibiotic treatment of endocarditis
+K: POET oral antibiotics endocarditis
+
+S: Blood cultures in a 74-year-old with aortic valve endocarditis grow Streptococcus gallolyticus. Besides heart treatment, what investigation is needed?
++ Colonoscopy
+- Bone marrow examination
+- Dental extraction of all remaining teeth
+- CT of the sinuses
+- Cystoscopy
+E: Streptococcus gallolyticus (bovis biotype I) is linked to colonic cancer and adenomas. Look at the colon once the patient is fit. Enterococcus faecalis of unknown source raises the same question.
+R: Boleij 2011 clinical importance of Streptococcus gallolyticus infection among colorectal cancer patients
+K: Streptococcus gallolyticus bovis colonoscopy
+
+S: Which patient with ventricular secondary mitral regurgitation matches the group that gained from edge-to-edge repair in COAPT?
++ LVEF 30%, end-systolic diameter 55 mm, regurgitant orifice 41 mm², symptoms on full medical treatment
+- LVEF 15%, end-systolic diameter 78 mm, regurgitant orifice 31 mm², symptoms on full medical treatment
+- LVEF 30%, end-systolic diameter 76 mm, regurgitant orifice 20 mm², not yet on medical treatment
+- LVEF 65%, flail P2, regurgitant orifice 60 mm²
+- LVEF 35%, end-systolic diameter 50 mm, regurgitant orifice 15 mm², no symptoms
+E: COAPT took LVEF 20 to 50%, end-systolic diameter up to 70 mm and symptoms despite full treatment. Regurgitation was large for the size of the ventricle. MITRA-FR had bigger ventricles and less regurgitation, and showed no benefit.
+R: Stone 2018 transcatheter mitral-valve repair in patients with heart failure
+K: COAPT inclusion LVEF 20-50% LVESD 70 mm disproportionate MITRA-FR
+
+S: After TAVI with a self-expanding valve, a patient with previous right bundle branch block develops complete heart block that persists for 48 hours. What is the best plan?
++ Permanent pacemaker
+- Electrophysiology study in six weeks
+- Removal of the valve
+- Oral theophylline
+- Loop recorder and discharge
+E: Right bundle branch block before TAVI is the strongest ECG predictor of complete block, because the valve frame can press on the left bundle at the membranous septum. Block that persists for 24 to 48 hours needs a permanent pacemaker.
+R: Glikson 2021 ESC Guidelines on cardiac pacing and cardiac resynchronization therapy
+K: TAVI right bundle branch block permanent pacemaker persistent complete AV block 24-48 h

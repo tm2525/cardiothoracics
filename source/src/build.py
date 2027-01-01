@@ -235,13 +235,25 @@ for ln in rd(HERE, 'topics.txt').splitlines():
     cur['l'].append([k, app, L])
 assert not bad, bad
 CARDS = ('st4cards', 'angiocards', 'icucards', 'pacing')
+# the Exam tab: src/exam/make_exam.py writes exam.json. Its stations join the search, and each topic page links to the questions on it
+EXAM = json.loads(rd(HERE, 'exam.json'))
+for s in EXAM['s']: add('exam', 'exam-s-' + s['i'], s['t'], 'Section 2 station')
+for s in EXAM['q'] + EXAM['s']: assert s['n'][0].split('/')[1] in NOTES[s['n'][0].split('/')[0]], s['n']
+for k in EXAM['v'].values():
+    for h, _ in k: assert h.split('/')[1] in NOTES[h.split('/')[0]], h
+for i, (t, _, l) in enumerate(EXAM['t']):
+    for h, _ in l:
+        x = next(y for y in topics if y['id'] == h); x.setdefault('q', [i, sum(q['d'] == t for q in EXAM['q'])])
 js(topics, 'suite', 'topics.json'); js([r for r in IX if r[0] not in CARDS], 'suite', 'index.json')
 for t in topics: assert t['g'] in ('Cardiac', 'ICU', 'Thoracic', 'Congenital')
 
 # ---------------------------------------------------------------- shell
-for f in ('shell.js', 'shell.css', 'link.js', 'papers.js', 'papers.json'): cp(os.path.join(HERE, f), 'suite', f)
+for f in ('shell.js', 'shell.css', 'link.js', 'papers.js', 'papers.json', 'exam.js', 'exam.json'): cp(os.path.join(HERE, f), 'suite', f)
 for f in ('heart.webp', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'): cp(os.path.join(HERE, f), 'suite', f)
 URLS = {'main': '../', 'cards': 'cards/'} if '--web' in sys.argv else json.loads(rd(HERE, 'urls.json')); wr(rep(rd(HERE, 'index.html'), 'CARDS_URL', URLS['cards']), 'index.html'); cp(os.path.join(HERE, 'sw.js'), 'sw.js'); cp(os.path.join(HERE, 'manifest.webmanifest'), 'manifest.webmanifest')
+if '--web' not in sys.argv:  # the 512-file limit again: exam.js rides at the end of papers.js, and the private page loads one script fewer
+    wr(rd(HERE, 'papers.js') + '\n;' + rd(HERE, 'exam.js'), 'suite', 'papers.js'); os.remove(OUT + '/suite/exam.js')
+    h = rd(OUT, 'index.html'); t = '<script src="suite/exam.js"></script>\n'; assert h.count(t) == 1; wr(h.replace(t, ''), 'index.html')
 # ---------------------------------------------------------------- the Emergency tab: every emergency section of the notes, by page
 EM = [[t, [[r[1], re.sub(r'^\d+\. ', '', r[2])] for r in IX if r[0] == 'st4' and r[1].startswith(k + '/') and not re.search('Sources and what|Gaps filled|Guideline updates', r[2])]] for k, t in (('em3', 'Heart, aorta and bypass'), ('em1', 'Airway'), ('em2', 'Chest'))]
 EM.append(['Children', [[r[1], r[2]] for r in IX if r[0] == 'st4' and r[1].startswith('g13/') and re.match('(?i)cardiac arrest after paed|neonatal cardiac emerg', r[2])]])
