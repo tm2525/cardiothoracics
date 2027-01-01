@@ -484,7 +484,7 @@
  },
  {
   "q": "Which 2026 society consensus documents were identified but not yet read in the notes?",
-  "a": "- EACTS robotic cardiac surgery (now read, in this tab)\n- EACTS iatrogenic aortic dissection (now read in full, in Cardiac 6)\n- EACTS civil aviation (read in part, in Cardiac 10)\n- ESC/EACTS free-wall rupture, pseudoaneurysm, papillary rupture after MI\n- EACTS lung volume reduction\n- Also STS 2026 POAF guideline, STS 2026 tricuspid IE in PWID, AATS 2026 atrial functional MR and HIT",
+  "a": "- EACTS robotic cardiac surgery (now read, in this tab)\n- EACTS iatrogenic aortic dissection (now read in full, in Cardiac 6)\n- EACTS civil aviation (read in part, in Cardiac 10)\n- ESC/EACTS free-wall rupture, pseudoaneurysm, papillary rupture after MI\n- EACTS lung volume reduction (now read in full, in Thoracic 14)\n- Also STS 2026 POAF guideline, STS 2026 tricuspid IE in PWID, AATS 2026 atrial functional MR and HIT",
   "sec": "Society documents published in 2026 that the notes do not yet hold",
   "src": "EJCTS guidelines index (titles only); STS/AATS news and abstracts only",
   "tag": "guideline"

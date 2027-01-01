@@ -123,7 +123,7 @@ Viva point: a fully transseptal replacement is now feasible with no LVOT obstruc
 
 ## Society documents published in 2026 that the notes do not yet hold
 
-Added 24 November 2026 from the EJCTS "Guidelines, recommendations and position papers" index page (academic.oup.com/ejcts/pages/guidelines), read 24 November 2026. Only titles and DOIs were available; the documents themselves could not be opened in this session, so no recommendations are given. Updated 1 January 2027: the robotic document is now read in the section "Robotic cardiac surgery: EACTS 2026 minimum standards" in this tab, and the civil aviation document in part in Cardiac 10. Only the lung volume reduction document is still unread (subscribers only).
+Added 24 November 2026 from the EJCTS "Guidelines, recommendations and position papers" index page (academic.oup.com/ejcts/pages/guidelines), read 24 November 2026. Only titles and DOIs were available; the documents themselves could not be opened in this session, so no recommendations are given. Updated 1 January 2027: the robotic document is now read in the section "Robotic cardiac surgery: EACTS 2026 minimum standards" in this tab, and the civil aviation document in part in Cardiac 10. The lung volume reduction document was read in full the same day (Thoracic 14).
 
 | Document | DOI | Belongs in |
 |---|---|---|
@@ -131,7 +131,7 @@ Added 24 November 2026 from the EJCTS "Guidelines, recommendations and position 
 | EACTS Expert Consensus on iatrogenic aortic dissection | 10.1093/ejcts/ezag221 | Aorta (the current section there uses a 2026 case series; updated 19 December 2026: full text now read and summarised in "EACTS 2026 iatrogenic aortic dissection consensus (1)" to "(3)") |
 | EACTS Expert Consensus on civil aviation after cardiothoracic surgery and transcatheter procedures | 10.1093/icvts/ivag217 | Perioperative and safety |
 | ESC/EACTS clinical consensus on free-wall rupture, pseudoaneurysm and papillary muscle rupture after MI | 10.1093/ejcts/ezag157 | Coronary surgery (summary added there) |
-| EACTS Expert Consensus on lung volume reduction for emphysema | 10.1093/ejcts/ezag226 | Thoracic: emphysema and transplantation |
+| EACTS Expert Consensus on lung volume reduction for emphysema | 10.1093/ejcts/ezag226 | Thoracic: emphysema and transplantation (now read in full, Thoracic 14) |
 
 The 2026 EACTS consensus on aortic valve repair and valve-sparing root replacement (ezag182) and the 2025 Ross, protected-surgery and temporary support documents are already in the notes. No new 2026 STS or AATS clinical practice guideline was found within the search budget. (Corrected 15 December 2026: this is no longer right. Found in the guideline currency check of 15 December 2026: the STS 2026 guideline on new-onset postoperative AF after cardiac surgery (Chatterjee S et al. Ann Thorac Surg 2026;122(2):255-277, doi:10.1016/j.athoracsur.2026.04.002); the STS 2026 consensus on tricuspid endocarditis in people who inject drugs (Goldberg et al. Ann Thorac Surg, 17 July 2026, doi:10.1016/j.athoracsur.2026.06.065); and AATS 2026 documents on atrial functional MR (doi:10.1016/j.jtcvs.2026.03.621) and on HIT in cardiac surgery (doi:10.1016/j.jtcvs.2026.03.619). All were reached as news pages, list pages or abstracts only; none was read in full. See "Guideline updates to check (15 December 2026)" in this tab.)
 

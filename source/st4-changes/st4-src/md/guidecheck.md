@@ -215,7 +215,7 @@ On 15 December 2026 every guideline family cited in these notes was checked for 
 | DAS difficult airway | 2025 | 2025 | CURRENT (not re-searched) | n/a | Not separately checked |
 | GOLD | 2025 pocket guide plus "Key changes GOLD 2026" (t14, t17) | GOLD 2027 report, previewed 5 to 9 November 2026, publication stated for 18 November 2026 | UPDATED | [healio.com](https://www.healio.com/news/pulmonology/20261109/2027-gold-report-discusses-ct-use-nonpharmacological-treatments-cvd-in-copd) ; [hcplive.com](https://www.hcplive.com/view/what-s-new-in-2027-gold-report-copd) | News reports of the GOLD conference presentation; the report itself not opened |
 | NICE NG115 COPD / HTG69 LVRS | NG115; HTG69 (January 2026) | Not re-checked (no NICE page reachable through search) | COULD NOT CHECK | n/a | n/a |
-| EACTS lung volume reduction | 2026 (title only, t6 and t14) | 2026, doi:10.1093/ejcts/ezag226 | CURRENT (still unread) | [academic.oup.com](https://academic.oup.com/ejcts/pages/guidelines) | EJCTS list |
+| EACTS lung volume reduction | 2026 (title only, t6 and t14) | 2026, doi:10.1093/ejcts/ezag226 | CURRENT (read in full 1 January 2027, Thoracic 14) | [academic.oup.com](https://academic.oup.com/ejcts/pages/guidelines) | EJCTS list |
 | ISHLT lung transplant candidate selection | 2021 (Leard) | 2021 for adults; new paediatric document 8 October 2025 | CURRENT (adult) | [ishlt.org](https://www.ishlt.org/list-pages/standards-guidelines) | ISHLT list, page 1 of 6 |
 | ISHLT lung transplant, other | PGD 2016, CLAD 2019, rejection 2007 | New 2026 ISHLT documents: ALAD consensus (13 May 2026), pulmonary AMR statement (11 June 2026), BLAD consensus (11 August 2026), frailty in candidates (20 August 2026), perioperative ECLS (1 January 2026), short telomere syndrome (8 January 2026). No replacement of the PGD 2016 or CLAD 2019 documents seen on page 1 | NEW | [ishlt.org](https://www.ishlt.org/list-pages/standards-guidelines) | ISHLT list page 1 only; ALAD detail page read (introduction only) |
 | AATS lung transplant size matching | ISHLT registry 2019 (t14 "Size matching") | AATS 2026 expert consensus: donor/recipient size-matching in lung transplantation, 20 recommendations (3 May 2026) | NEW | [guidelinecentral.com](https://www.guidelinecentral.com/insights/may-2026-aats-annualmeeting-guideline-rundown/) | Secondary list; not read |
@@ -240,7 +240,7 @@ On 15 December 2026 every guideline family cited in these notes was checked for 
 - HRS 2026 lead update: read from the full paper on 30 December 2026.
 - STS 2026 POAF guideline: full text and levels of evidence not read; four classes from a news report.
 - STS 2026 tricuspid endocarditis consensus, EACTS 2026 iatrogenic dissection consensus (full text since read, 19 December 2026), EACTS 2026 robotic consensus, AATS 2026 atrial functional MR consensus: abstracts or news pages only; no statements seen.
-- ACC/AHA 2025 acute coronary syndromes guideline: acc.org pages returned a maintenance redirect; title confirmed by search only. The notes use ESC 2023 for acute coronary syndromes.
+- ACC/AHA 2025 acute coronary syndromes guideline: acc.org pages returned a maintenance redirect; title confirmed by search only. The notes use ESC 2023 for acute coronary syndromes. (1 January 2027: surgical sections now read, Cardiac 5.)
 - AHA/ACC hypertrophic cardiomyopathy: the AHA page is headed "2026 Guideline" but says the guideline was "reviewed and found current as of August 2026" with recommendations unchanged and one take-home message reworded to include newly approved myosin inhibitors; its supporting files and DOI are those of 2024. The AHA labels a reaffirmed 2024 perioperative guideline the same way ([acc.org](https://www.acc.org/latest-in-cardiology/journal-scans/2026/09/29/12/22/joint-guideline), search title only). This reads as a 2026 reaffirmation of the 2024 guideline, not a new edition; that could not be confirmed from a journal page.
 - ACC/AHA valvular (2020), ACC/AHA aortic (2022), ACC/AHA/SCAI revascularisation (2021), STS/AATS type B (2022), EHRA 2024 ablation consensus: "no newer edition found" rests on searches, because the ACC topic pages do not list titles and the STS guideline list page retrieved stopped at 2021.
 - NICE NG208: TAVI update in development; whether it has published could not be confirmed (stored copies of the NICE pages disagree).
@@ -370,7 +370,8 @@ The documents listed as unread were tried again, with a search for anything newe
 | SCAI SHOCK 2026, final text | Draft wording removed. Stage E pH is 7.2 or less | Cardiac 15 |
 | Blood pleurodesis on day 1 for an air leak after VATS (randomised, 268 patients) | **New.** Drain out at 3.4 against 5.0 days | Thoracic 17 |
 | PROSPECT: open thoracotomy 2025, oesophagectomy 2026 | **New.** Epidural or paravertebral for thoracotomy; epidural for oesophagectomy | Thoracic 17, Thoracic 18 |
-| ACC/AHA 2025 acute coronary syndromes | **Read in part.** Urgent CABG: ideally 24 hours off a P2Y12 inhibitor | Cardiac 5 |
+| ACC/AHA 2025 acute coronary syndromes | **Surgical sections now read** (PDF supplied later the same day). Urgent CABG: ideally 24 hours off a P2Y12 inhibitor. Microaxial pump 2a; routine balloon pump or ECMO 3: No benefit | Cardiac 5 |
+| EACTS 2026 lung volume reduction | **Now read in full** (PDF supplied later the same day). **Changes selection:** residual volume first; lower-lobe and some homogeneous disease accepted; collateral ventilation decides between surgery and valves | Thoracic 14 |
 | TACSI, Bayesian re-analysis | **New.** 6% chance of a worthwhile benefit from a year of ticagrelor after CABG | Cardiac 5 |
 | EACTS 2026 robotic standards | **Now read** | Cardiac 20 |
 | EACTS 2026 flying after surgery | **Read in part.** Passengers 10 to 14 days | Cardiac 10 |
@@ -383,7 +384,7 @@ The documents listed as unread were tried again, with a search for anything newe
 | STS 2026 tricuspid endocarditis | Three statements read: neither vegetation size nor organism alone is a reason to operate | Cardiac 8 |
 
 ### Still not readable
-STS 2026 postoperative AF (full table); the CABG and shock tables of ACC/AHA 2025; EACTS 2026 lung volume reduction; AATS 2026 atrial functional MR, chest wall tumours and neonatal antithrombotics; AATS/STS 2026 small aortic root; the STS 2026 perforation statements. The BTS nodule guideline is still a draft as far as one search shows.
+STS 2026 postoperative AF (full table); AATS 2026 atrial functional MR, chest wall tumours and neonatal antithrombotics; AATS/STS 2026 small aortic root; the STS 2026 perforation statements. The BTS nodule guideline is still a draft as far as one search shows.
 
 This was a targeted search, not a full review. No consultant has checked these changes.
 

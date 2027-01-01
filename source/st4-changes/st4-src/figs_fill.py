@@ -57404,3 +57404,18 @@ def x31_pvr_choice():
     b += T(12, y + 18, 'Different studies and different outcomes: do not compare the two charts with each other.', 'f-s', 'start')
     b += T(12, y + 36, 'Bristol 2019 (209 patients); seven centres 2017 (364 valves).', 'f-s', 'start')
     return svg(y + 50, b)
+
+
+def g29_lvr_choice():
+    """Surgery or valves for emphysema: target pattern against collateral ventilation (EACTS 2026)."""
+    b = T(12, 24, 'Hyperinflated emphysema, selected by the MDT', 'f-h', 'start')
+    b += T(320, 56, 'No collateral ventilation', 'f-h') + T(570, 56, 'Collateral ventilation', 'f-h')
+    b += T(320, 74, 'fissure complete, balloon test negative', 'f-s') + T(570, 74, 'fissure incomplete, test positive', 'f-s')
+    for y, h in ((88, ['One lobe clearly', 'worse than the rest']), (186, ['No clear difference', 'between lobes'])):
+        b += box(12, y, 172, 86, h, 'b0')
+        b += box(450, y, 240, 86, ['Surgery', '', 'valves would not work'], 'b1')
+    b += box(200, 88, 240, 86, ['Surgery or valves', '', 'the informed patient chooses'], 'ok')
+    b += box(200, 186, 240, 86, ['Surgery or valves', '', 'smaller benefit: say so'], 'ok')
+    b += T(12, 304, 'Towards surgery: severe disease on both sides, paraseptal disease, large bulla', 'f-s', 'start')
+    b += T(12, 326, 'Towards valves: moderate or high surgical risk', 'f-s', 'start')
+    return svg(340, b)
