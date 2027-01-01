@@ -99,7 +99,7 @@ function emergency(){$('#page').innerHTML=`<section class="crash"><div class="in
  emergJ().then(E=>{const el=$('#el');if(el)el.innerHTML=E.map(([t,l])=>`<section class="sec"><h2>${esc(t)}</h2><ul class="rows">${l.map(([h,x])=>row('st4',h,x)).join('')}</ul></section>`).join('')}).catch(()=>{const el=$('#el');if(el)el.innerHTML='<p class="sec">The emergency notes did not load. Check your signal and reload.</p>'})}
 function due(){const t=(()=>{const d=new Date();return Math.floor((d-d.getTimezoneOffset()*6e4)/864e5)})(),n=k=>{const s=store(k);return s?.c?[Object.values(s.c).filter(x=>x&&x.d<=t).length,Object.keys(s.c).length]:[0,0]};
   const q=store('ccc-suite-sm2-v1')||{},c=Object.values(q).filter(x=>x?.reps>0);return{st4cards:n('st4cards-v1'),angiocards:n('angiocards-v1'),icucards:[c.filter(x=>x.due<=Date.now()).length,c.length]}}
-const dueRows=()=>{const d=due(),N={st4cards:'12,173 cards from the notes',angiocards:'316 cards and 21 viva cases',icucards:'117 cards',pacing:'Threshold, modes and troubleshooting'};
+const dueRows=()=>{const d=due(),N={st4cards:'12,243 cards from the notes',angiocards:'316 cards and 21 viva cases',icucards:'117 cards',pacing:'Threshold, modes and troubleshooting'};
   return Object.keys(N).map(k=>row(k,'',APPS[k].n,N[k]+(d[k]?.[1]?` · ${d[k][1]} seen, ${d[k][0]} due today`:''))).join('')};
 function labs(){const at=last.lab;$('#page').innerHTML=`<section class="top in"><h1>Lab</h1><p>Practise with moving echo views, dissections, simulators and timed cases.</p>${at?.[0]?`<ul class="rows">${row('lab',at[0],'Continue',at[1])}</ul>`:''}</section>
  <div class="in cols">${LAB.map(([t,l])=>`<section class="sec"><h2>${esc(t)}</h2><ul class="rows">${l.map(([,h,n,w])=>row('lab',h,n,w)).join('')}</ul></section>`).join('')}</div>

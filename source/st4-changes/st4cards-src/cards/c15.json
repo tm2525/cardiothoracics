@@ -4289,5 +4289,33 @@
   "sec": "Patient blood management 2024 (EACTS/EACTAIC/EBCP): anticoagulation, bleeding and transfusion on temporary and durable MCS",
   "src": "Cardiac 15; Pharmacy Times review 2026",
   "tag": "drug"
+ },
+ {
+  "q": "Axillary Impella 5.5: what must you check first?",
+  "a": "- **LV clot**, mechanical aortic valve, bad aortic leak\n- Artery about **7 mm** on CT\n- Plexus lies round the artery",
+  "sec": "Temporary ventricular assist in practice: putting it in, running it, taking it out",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "A left-sided pump has low flow and chatters. Causes?",
+  "a": "- Dry\n- **Tamponade**\n- **Right ventricle failing**\n- Cannula on the wall, clot, kink",
+  "sec": "Temporary ventricular assist in practice: putting it in, running it, taking it out",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "DanGer Shock in one line?",
+  "a": "- Impella CP: deaths **45.8 v 58.5%**\n- Harm **24 v 6%**, kidney support 42 v 27%\n- Selected heart attack shock",
+  "sec": "Temporary ventricular assist in practice: putting it in, running it, taking it out",
+  "src": "Møller 2024 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Percutaneous support for the right ventricle: two devices and flows?",
+  "a": "- **ProtekDuo** 3 to 5 L/min, oxygenator possible\n- **Impella RP Flex** 3.7 to 4.2 L/min, none",
+  "sec": "Temporary ventricular assist in practice: putting it in, running it, taking it out",
+  "src": "Wang 2026",
+  "tag": "advanced"
  }
 ]

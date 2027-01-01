@@ -852,5 +852,68 @@
   "sec": "Lung volume reduction: EACTS 2026 consensus, read in full",
   "src": "EACTS 2026 (ezag226), full text",
   "tag": "number"
+ },
+ {
+  "q": "In emphysema, which is lost first: alveoli or small airways?",
+  "a": "- **Terminal bronchioles**: 72 to 89% gone in GOLD 4\n- The loss comes **before** the emphysema",
+  "sec": "Emphysema: what goes wrong in the lung, and why surgery can help",
+  "src": "McDonough 2011 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "What is dynamic hyperinflation, and how do you treat it on a ventilator?",
+  "a": "- Not enough time to empty, so **end-expiratory volume climbs**\n- Low blood pressure, barotrauma\n- **Disconnect**, then slow rate and long expiry",
+  "sec": "Emphysema: what goes wrong in the lung, and why surgery can help",
+  "src": "Puente-Maestu 2006; standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Explain the equal pressure point.",
+  "a": "- Where airway pressure falls to the pressure outside it\n- Beyond it the airway is **squeezed**\n- Less recoil moves it to **small floppy airways**: effort adds no flow",
+  "sec": "Emphysema: what goes wrong in the lung, and why surgery can help",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Who benefits most from giant bullectomy?",
+  "a": "- Bulla fills **half the chest or more**\n- **Squashed, near-normal lung** beside it\n- **No diffuse emphysema** elsewhere",
+  "sec": "Giant bulla: who to operate on, and how",
+  "src": "Meyers 2003; Palla 2005 (abstracts)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Giant bullectomy: benefit and main complication?",
+  "a": "- FEV1 **34 to 55%** at 6 months, 49% at 3 years\n- Air leak over 7 days in **53%**",
+  "sec": "Giant bulla: who to operate on, and how",
+  "src": "Schipper 2004 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Giant bulla but unfit for resection: options?",
+  "a": "- Drain the bulla (**Monaldi type**)\n- **One-way valves**: FEV1 35 to 47% in a small series",
+  "sec": "Giant bulla: who to operate on, and how",
+  "src": "Greenberg 2003; Santini 2011 (abstracts)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Who still needs a heart-lung rather than a double lung transplant?",
+  "a": "- **Congenital heart disease** with pulmonary vascular disease, not repairable\n- Pulmonary hypertension only if the **left ventricle** also fails",
+  "sec": "Heart-lung transplant: who still needs it, and the operation",
+  "src": "Toyoda 2014 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Heart-lung transplant: which nerves are at risk and how do you save them?",
+  "a": "- **Phrenics**: leave on pericardial strips, lungs pass behind\n- **Left recurrent laryngeal**: leave a button of PA at the ligament\n- **Vagi**: stay off the oesophagus",
+  "sec": "Heart-lung transplant: who still needs it, and the operation",
+  "src": "Heart-lung technique; standard teaching for the vagi",
+  "tag": "advanced"
+ },
+ {
+  "q": "Order of joins in a heart-lung transplant?",
+  "a": "- **Trachea**, aorta, clamp off, IVC, SVC",
+  "sec": "Heart-lung transplant: who still needs it, and the operation",
+  "src": "Heart-lung technique",
+  "tag": "advanced"
  }
 ]

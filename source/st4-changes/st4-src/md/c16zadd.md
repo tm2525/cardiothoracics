@@ -1,0 +1,97 @@
+## FRCS Atlas teaching notes: pericardium and constriction
+
+Added 20 November 2026 from "FRCS Atlas: single-PDF study compilation" (19 November 2026), thoracic teaching notes, page 8. Read in full (all 16 note pages). **Short teaching notes reconstructed for private study, not a guideline;** the compilation states they are not verbatim exports and not approved clinical protocols.
+
+- An effusion on imaging is not the same as tamponade; loculated postoperative fluid can matter.
+- Distinguish constriction from myocardial restriction and consider whether inflammation is reversible.
+- Drainage, pericardial window and pericardiectomy have different goals.
+
+## Pericardium, tumours and pulmonary embolism: additions from the FRCS Atlas HTML builds
+Added 20 November 2026 after comparing the FRCS Atlas HTML builds (Master Updater 31, chapters 27, 28 section 1, and 29; Consolidated section 44) with this tab. Only points not already in the ST4 course are listed; each says whether it was checked against a primary source.
+
+### Constriction against restriction
+| Point | Source and status |
+|---|---|
+| Mitral annular tissue velocity: in constriction e′ is preserved, and medial e′ exceeds lateral e′ ("annulus reversus") in 75%; in restriction e′ is 6 cm/s or less; with heart failure, e′ over 8 cm/s points to constriction. The Atlas gives medial e′ ≥9 cm/s as the Mayo criterion (corrected 24 November 2026: ESC 2025 gives medial e′ >8 cm/s; see Constriction and pericardiectomy: ESC 2025) | Checked: TSRA Review ch. 48, PDF p. 390. The 9 cm/s figure is superseded by over 8 cm/s (ESC 2025) |
+| Other Mayo echo signs: respiratory septal shift, expiratory diastolic flow reversal in the hepatic veins, and over 25% respiratory variation in mitral E velocity | Checked 28 December 2026: ESC 2025 (this tab): septal bounce or shift, hepatic vein expiratory reversal ratio over 0.78, mitral E variation over 25% |
+| Two mechanisms separate constriction from restriction: (1) the inspiratory fall in intrathoracic and pulmonary venous pressure is not transmitted through the rigid pericardium to the LA and LV, so LV filling falls; (2) enhanced ventricular interdependence: with respiration RV and LV systolic pressures move in opposite directions (discordance, the systolic area index at catheter), whereas in restriction they move together | Checked 28 December 2026: discordant RV and LV systolic pressures, dissociation of intrathoracic and intracardiac pressures, and a systolic area index over 1.1 (97% sensitive, 100% specific) mark constriction; in restriction the pressures move together (Hsu 2021; Talreja 2008 abstract; Cardiac 19, "Constriction, restriction and tamponade", in the notes) |
+| Up to 18% (corrected 24 November 2026: ESC 2025 gives up to 20%; see Constriction and pericardiectomy: ESC 2025) of surgically proven constriction has normal pericardial thickness; CT shows where calcium lies relative to myocardium and coronary arteries | Checked 28 December 2026: ESC 2025 (this tab), up to 20%; CT before surgery maps the calcification |
+| Contradiction: the Atlas calls CT the gold standard for pericardial thickness. TSRA says MRI shows thickening and is more sensitive and specific than CT, as this tab says | TSRA Review ch. 86, PDF p. 671 (the FRCS Atlas draft states CT) |
+| Transient inflammatory constriction: pericardial oedema on T2 and late gadolinium enhancement on CMR, with raised CRP, can resolve with anti-inflammatory treatment; the Atlas advises a 2 to 3 month trial (corrected 24 November 2026: ESC 2025 gives 3 to 6 months; see Constriction and pericardiectomy: ESC 2025) (NSAID or aspirin with colchicine; low-dose steroid or an anti-IL-1 agent) before pericardiectomy. TSRA gives NSAIDs and colchicine as first-line medical treatment of constriction | NSAID and colchicine first line checked: TSRA Review ch. 86, PDF p. 671. CMR markers, 2 to 3 months, steroids and anti-IL-1: FRCS Atlas draft citing the 2025 ESC myocarditis and pericarditis guideline, which was not read; not checked against a primary source (corrected 25 November 2026: the 2025 ESC guideline has since been read from the online full text; CMR oedema or LGE with raised CRP as the marker of active inflammation, and the 3 to 6 month trial, are confirmed in "Constriction and pericardiectomy: ESC 2025") |
+| Chronic or refractory constriction: operate without delay; the Atlas says results are best within 6 months of symptom onset, and that the 2025 ESC guideline adds a new Class I recommendation for concomitant tricuspid repair when severe TR coexists | FRCS Atlas draft; not checked against a primary source. Verify in the guideline before quoting (corrected 25 November 2026: confirmed from the 2025 ESC full text, tricuspid valve repair for constriction with severe TR is new, Class I, level C; see "Constriction and pericardiectomy: ESC 2025") |
+| Radiation-induced constriction has the poorest surgical outcome, because the myocardium, coronaries and valves are also damaged | Checked 28 December 2026: worst long-term survival, and constriction can coexist with restriction (TSRA Clinical Scenarios ch. 63, this tab) |
+
+### Pericardiectomy technique
+| Point | Source and status |
+|---|---|
+| Sternotomy and radical resection: anterior, diaphragmatic and left lateral pericardium to behind the left phrenic nerve, both nerves kept on pedicles (phrenic-to-phrenic alone is a partial resection: ESC 2025); partial anterior resection leaves constriction and persistent heart failure | Extent checked: TSRA Review ch. 86, PDF p. 671 (already here). Pedicles: no source found on 28 December 2026. A CTSNet technique page stops about 1 cm in front of each phrenic nerve, which is the partial resection ESC 2025 advises against |
+| Free the LV first, then the RV, diaphragmatic surface, right atrium and cavae: releasing the RV while the LV is still encased floods the lungs | Checked in part 28 December 2026: freeing the LV before the RV, to avoid pulmonary oedema, is described as the conventional order (CTSNet, "Surgical treatment for constrictive pericarditis", web extract). Sources differ: TSRA Clinical Scenarios ch. 63 (this tab) starts on the right and uses bypass for the left. The order of the diaphragm, right atrium and cavae: not found |
+| Bypass on standby, or used electively when dense calcium invades the epicardium, posterior AV groove or coronaries. Leave small calcified islands over coronary arteries rather than risk coronary or RV laceration | Checked 28 December 2026: most operations are done off bypass, which is kept for dense posterior adhesions, instability or calcium invading the myocardium (ESC 2025); small islands may be left over the coronaries (TSRA Clinical Scenarios ch. 63); both in this tab |
+| After release, transient low output and RV dilatation are common: cautious preload, inotropes, pulmonary vasodilators if needed, diuresis | Checked in part 28 December 2026: RV dilatation with reduced LV function predicts early death, and mechanical support was used in up to 12% of patients with RV dilatation or dysfunction before surgery, so plan it early (ESC 2025, this tab). The drug steps: not found |
+| Worked case: mediastinal radiotherapy 18 years earlier, Kussmaul sign, septal bounce, medial e′ 11 against lateral 7 cm/s, severe TR, circumferential calcification, CRP 3 mg/L, no oedema on CMR. Burnt-out constriction, so no anti-inflammatory trial: pericardiectomy, with tricuspid repair | Checked 28 December 2026: pericardiectomy for permanent constriction without active inflammation (I C) and tricuspid repair when TR is severe (I C) (ESC 2025, this tab). Warn that survival is worst after radiation and that restriction can coexist (TSRA Clinical Scenarios ch. 63) |
+
+### Acute pulmonary embolism
+| Point | Source and status |
+|---|---|
+| Risk classes as quoted by the Atlas: high risk, shock or persistent systolic under 90 mmHg; intermediate-high risk, normotensive with RV dysfunction (RV:LV over 0.9 to 1.0 on CT or echo) and raised troponin or BNP. TSRA describes submassive embolism as RV dysfunction with troponin leak and no shock | Submassive definition checked: TSRA Review ch. 82, PDF p. 643. Checked 28 December 2026: RV:LV 0.9 or 1.0 on CT and 1.0 on echo (ESC 2019, this tab) |
+| A multidisciplinary pulmonary embolism response team (PERT) manages high and intermediate-high risk embolism | Checked 28 December 2026: a PE team for high-risk and selected intermediate-risk embolism is IIa C (ESC 2019); the 2026 AHA/ACC summary makes team assessment Class 1 for its categories C to E (this tab) |
+| The Atlas calls surgical embolectomy Class I when thrombolysis is contraindicated or has failed. TSRA says primary indications for embolectomy are uncertain and gives the indications already in this tab | TSRA Review ch. 82, PDF p. 643 (the FRCS Atlas draft states Class I) |
+| Avoid passing Fogarty catheters blindly into distal branches: pulmonary artery rupture and endobronchial haemorrhage | Searched 28 December 2026, no source found: treat as teaching, do not quote. The sourced technique uses forceps and suction under vision, and compresses the lungs to deliver distal clot (TSRA ch. 82, this tab) |
+
+### Chronic thromboembolic pulmonary hypertension
+| Point | Source and status |
+|---|---|
+| Definition in the Atlas: mean PA pressure over 20 mmHg, wedge 15 mmHg or less and PVR over 2 Wood units, with mismatched perfusion defects after at least 3 months of effective anticoagulation. The mean pressure (over 20 mmHg) and PVR (over 2 Wood units) thresholds match the 2022 ESC/ERS pulmonary hypertension definition. TSRA instead says to suspect CTEPH when mean PA pressure exceeds 35 mmHg more than 6 months after embolism | Mean pressure and PVR thresholds checked: Triantafyllou and Maron, Adv Pulm Hypertens 2023;22:62–66 (in Cardiac 19). TSRA Review ch. 82, PDF p. 645. Checked 28 December 2026: wedge 15 mmHg or less and 3 months of anticoagulation (ESC/ERS 2022, this tab) |
+| V/Q scanning is over 96% sensitive; CT pulmonary angiography alone can miss distal webs and slits | Checked in part 28 December 2026: V/Q is the best test to exclude CTEPH and a negative CT does not (ESC/ERS 2022, this tab). The 96% figure: not checked (a normal V/Q excludes CTEPH: TSRA, already here) |
+| Results at high-volume centres: in-hospital mortality under 2 to 4%, 5-year survival over 85 to 90% (added 21 November 2026: ESC/ERS 2022 gives peri-operative mortality under 2.5% in CTEPH centres and survival about 90% at 3 years — see the CTEPH section added today) | Checked 28 December 2026: San Diego in-hospital mortality 4.4% in the first 1,500 patients, 2.2% in the latest 500 (Madani, Methodist DeBakey Cardiovasc J 2016;12:213). TSRA gives mortality "as low as 5%" (PDF p. 647, already here) |
+| Circulatory arrest periods of no more than 20 minutes each at 18 to 20°C; dissecting too deep in the plane perforates the artery | Checked 28 December 2026: about 20°C and 20 minutes at a time (Madani 2016). One centre now uses 24°C with 7 to 10 minute periods (PMC9012201). The perforation warning: not checked |
+| No routine tricuspid annuloplasty at endarterectomy: functional TR resolves as PVR falls. TSRA notes that significant RV support is rarely needed after a successful endarterectomy | Supporting statement: TSRA Review ch. 82, PDF p. 647. Checked 28 December 2026: repair only for a structural valve abnormality; annular regurgitation usually settles within days (Madani 2016) |
+| Reperfusion oedema: about 8 to 10%; ECMO is rarely needed (the Atlas says 10 to 20%) | **Corrected 28 December 2026**: about 10% (TSRA ch. 82) or 8 to 10% (TSRA Clinical Scenarios, PE case), treated with ventilation and diuresis, rarely nitric oxide or ECMO; both in this tab. The 20% figure: not found |
+| Inoperable disease (distal, level IV, or prohibitive risk) or persistent pulmonary hypertension after endarterectomy: balloon pulmonary angioplasty and riociguat (soluble guanylate cyclase stimulator), with lifelong anticoagulation | Checked 28 December 2026: balloon angioplasty and riociguat are each I B (ESC/ERS 2022, this tab) |
+
+### Cardiac tumours
+| Point | Source and status |
+|---|---|
+| Secondary cardiac tumours are 20 to 40 times commoner than primary tumours | **Corrected 28 December 2026**: the sourced figure in the Cardiac course-day page is 20 to 30 times (TSRA ch. 83, PDF p. 649: the majority are metastases) |
+
+## CTEPH: the UCSD classifications by name: gap filled from the Atlas audit
+Added 21 November 2026 after auditing all 54 FRCS Atlas chapters against this site: only points the site lacked. Each line says what it was checked against.
+
+- **UCSD surgical classification (Jamieson and Thistlethwaite)**: Type I fresh or organised thrombus in the main or lobar arteries; Type II thickened intima and webs proximal to the segmental arteries; Type III disease confined to distal segmental and subsegmental arteries; Type IV intrinsic small-vessel arteriopathy (not operable). This is not the TSRA Type I to IV scheme (main, lobar, segmental, subsegmental) given earlier in this tab.
+- **UCSD level classification (Madani, Jamieson and colleagues, 2012)**, which replaced it in surgical reporting: Level 0 no disease; Level I main pulmonary artery (**Level IC** complete occlusion of one main pulmonary artery); Level II lobar; Level III segmental; Level IV subsegmental. Levels I to III are suitable for endarterectomy at an expert centre; Level IV is technically demanding and often goes to balloon pulmonary angioplasty.
+- The Atlas chapter's levels ("II lobar/segmental, III distal segmental") do not match these published definitions; use the ones above. Checked 3 December 2026: the levels against the UCSD group's 2023 table in 'CTEPH in the UK: Royal Papworth results, and the UCSD levels checked' in this tab (level II starts at the lobar or main descending arteries); the surgical types against the abstract of Thistlethwaite et al., J Thorac Cardiovasc Surg 2002 (corrected: type 1 is fresh thrombus in the main and lobar arteries, type 2 intimal thickening and fibrosis proximal to the segmental arteries, type 3 disease within the distal segmental arteries only, type 4 distal arteriolar vasculopathy with no visible thromboembolic disease). The original level paper and its date were not read.
+
+## Operating on a cardiac tumour, and what comes back
+**Left atrial myxoma, step by step (standard teaching unless linked)**
+- Operate soon: it can block the valve or embolise at any time. Coronary angiogram or CT if the patient is at risk. Echo on the table, and look in **all four chambers** ([Harpa 2025](https://doi.org/10.3390/medsci13040294)).
+- Two venous cannulas, away from the tumour. **Do not handle the heart** until the aorta is clamped.
+- Open the left atrium, the right atrium and septum, or both. Going through the septum gives the base of the stalk under direct view.
+- Take it in one piece with its **base and a rim of septum** around it, full thickness. Patch the hole.
+- No pieces left: wash out, and use a bag and a separate sucker.
+- Test the mitral valve. Annulus and leaflet can be damaged by the swinging mass.
+
+**Results**
+- 403 operations: 0.7% died in hospital, 6 recurrences, late AF in 11.9% ([Jiang 2019](https://doi.org/10.11909/j.issn.1671-5411.2019.04.003)). Another series: 4 of 94 came back between 1 and 8 years ([Pacini 2012](https://doi.org/10.1093/ejcts/ezr067)).
+- **Recurrence is more likely** in the young, in familial disease (Carney complex), with several tumours and with incomplete excision (standard teaching). A review says 10 to 15% come back and advises yearly echo for at least 4 years ([Tyebally 2020](https://doi.org/10.1016/j.jaccao.2020.05.009)). The surgical series above are lower.
+
+**Papillary fibroelastoma**
+- Take out left-sided tumours of 1 cm or more in low-risk patients, or any found at other heart surgery ([Tyebally 2020](https://doi.org/10.1016/j.jaccao.2020.05.009)). Some also act on smaller mobile ones after an embolus.
+- **Shave it off and keep the valve.** That was enough in 96%. But it came back in 15.8% by 10 years ([Mazur 2024](https://doi.org/10.1016/j.jtcvs.2022.06.022)) and 12.2% in another series ([Sorour 2022](https://doi.org/10.1016/j.athoracsur.2021.03.114)). So follow with echo.
+
+**Sarcoma**
+- Complete removal is the aim, often not possible. Give chemotherapy through the sarcoma team.
+- **Left atrium:** if it cannot be seen from inside, take the heart out, remove the tumour on the bench, rebuild with pericardium, and put the heart back (**autotransplant**). No deaths in 15 done alone, but **3 of 6** when a lung was removed too. Mean survival with sarcoma 22 months ([Blackmon 2008](https://pubmed.ncbi.nlm.nih.gov/18941651/)). An earlier report: median 18.5 months ([Reardon 2006](https://doi.org/10.1016/j.athoracsur.2006.02.086)).
+- **Right heart sarcoma** tends to be bulky and to spread early: chemotherapy first is common (standard teaching).
+
+**References for this section**
+
+- **Blackmon 2008.** Blackmon SH, et al. Cardiac autotransplantation for malignant or complex primary left-heart tumors. Tex Heart Inst J 2008;35:296-300. [Open](https://pubmed.ncbi.nlm.nih.gov/18941651/). Read: abstract.
+- **Harpa 2025.** Harpa MM, et al. Atrial Myxoma in Both Chambers: Biatrial or Bilateral? A Rare Case Resected via Endoscopic Approach and Literature Review. Med Sci (Basel) 2025;13. [Open](https://doi.org/10.3390/medsci13040294). Read: open full text, searched for the points used.
+- **Jiang 2019.** Jiang CX, et al. Long-term outcome of patients with atrial myxoma after surgical intervention: analysis of 403 cases. J Geriatr Cardiol 2019;16:338-343. [Open](https://doi.org/10.11909/j.issn.1671-5411.2019.04.003). Read: abstract.
+- **Mazur 2024.** Mazur P, et al. Operative management of cardiac papillary fibroelastomas. J Thorac Cardiovasc Surg 2024;167:1088-1097.e2. [Open](https://doi.org/10.1016/j.jtcvs.2022.06.022). Read: abstract.
+- **Pacini 2012.** Pacini D, et al. Primary benign cardiac tumours: long-term results. Eur J Cardiothorac Surg 2012;41:812-9. [Open](https://doi.org/10.1093/ejcts/ezr067). Read: abstract.
+- **Reardon 2006.** Reardon MJ, et al. Cardiac autotransplantation for primary cardiac tumors. Ann Thorac Surg 2006;82:645-50. [Open](https://doi.org/10.1016/j.athoracsur.2006.02.086). Read: abstract.
+- **Sorour 2022.** Sorour AA, et al. Recurrence of Pathologically Proven Papillary Fibroelastoma. Ann Thorac Surg 2022;113:1208-1214. [Open](https://doi.org/10.1016/j.athoracsur.2021.03.114). Read: abstract.
+- **Tyebally 2020.** Tyebally S, et al. Cardiac Tumors: JACC CardioOncology State-of-the-Art Review. JACC CardioOncol 2020;2:293-311. [Open](https://doi.org/10.1016/j.jaccao.2020.05.009). Read: open full text, searched for the points used.
+
+Added 1 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
