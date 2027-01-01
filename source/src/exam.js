@@ -1,4 +1,4 @@
-// The Exam tab: two written mock papers, short practice sets, and Section 2 stations, in the format of the FRCS (C-Th).
+// The exam part of the practice app: two written mock papers, short practice sets, and Section 2 stations, in the format of the FRCS (C-Th).
 // Questions, answers and references come from exam.json, which source/src/exam/make_exam.py builds from text files. Results stay on this device.
 window.EXAM=(()=>{
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -112,7 +112,11 @@ function station(id,c){stop();const s=SI[id];if(!s)return stations();const list=
 document.addEventListener('keydown',e=>{if(!S.run||!here()||!/^#exam-(run|p\d)$/.test(location.hash)||e.ctrlKey||e.metaKey||e.altKey||document.querySelector('dialog[open]')||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)||!P.querySelector('.xo'))return;
  const k=e.key.toUpperCase(),i='ABCDE'.indexOf(k)>=0&&k.length===1?'ABCDE'.indexOf(k):'12345'.indexOf(k)>=0&&k.length===1?+k-1:-1;if(i>=0)pick(i);else if(e.key==='ArrowRight')move(1);else if(e.key==='ArrowLeft')move(-1)});
 
-return{stop,show(el,name,page){P=el;go=page;stop();if(!D)P.innerHTML='<section class="top in"><p>Loading…</p></section>';
+// scores carried over from the main app's private copy (see examAt in shell.js). The address is outside input: only known shapes and whole numbers get in
+function take(t){try{const d=JSON.parse(atob(t.replace(/\./g,'+').replace(/_/g,'/'))),num=(a,n)=>Array.isArray(a)&&a.length===n&&a.every(x=>Number.isSafeInteger(x)&&x>=0);
+ for(const[k,n]of[['q',2],['st',3]])for(const[i,a]of Object.entries(d[k]||{}))if(/^[0-9a-f]{6}$/.test(i)&&num(a,n)&&!S[k][i])S[k][i]=a;save()}catch{}}
+
+return{stop,show(el,name,page){if(name.startsWith('exam-in-')){take(name.slice(8));return page('exam',false)}P=el;go=page;stop();if(!D)P.innerHTML='<section class="top in"><p>Loading…</p></section>';
  load().then(()=>{if(('#'+name)!==(location.hash||'#home'))return;const h=name.slice(5);
   if(/^p[12]$/.test(h))S.run&&S.run.k===h?run():intro(h);else if(h==='run')run();else if(h==='result')result();else if(/^c[ab]$/.test(h))circ(h[1]);else if(h==='s')stations();else if(/^t-\d+$/.test(h)){home();const t=D.t[+h.slice(2)],e=$('#xt');if(t){e.value=t[0];P.scrollTop=e.getBoundingClientRect().top+P.scrollTop-160}}else if(h.startsWith('s-')){const[,i,c]=h.split('-');station(i,c)}else home()})
  .catch(e=>{if(D)throw e;P.innerHTML='<section class="top in"><h1>Exam</h1><p>The questions did not load. Check your signal.</p><p><button type="button" class="xb">Try again</button></p></section>';P.querySelector('.xb').onclick=()=>window.EXAM.show(P,name,page)})}}})();

@@ -12,7 +12,7 @@ h1,h2,h3,p{margin:0}
 #tabs a{flex:1 1 auto;display:grid;place-items:center;padding:0 6px;font-weight:600;font-size:15px;color:var(--mute);border-bottom:3px solid transparent;border-top:3px solid transparent;white-space:nowrap}
 #tabs a[aria-current],.ib[aria-current]{color:var(--art)}#tabs a[aria-current]{border-bottom-color:var(--art)}
 #tabs a[data-tab=emergency]{color:var(--art)}
-/* phones: eight tabs at a size you can read; the row slides sideways where they do not all fit */
+/* phones: the tabs at a size you can read; the row slides sideways where they do not all fit */
 @media(max-width:430px){#tabs{overflow-x:auto;scrollbar-width:none}#tabs::-webkit-scrollbar{display:none}#tabs a{flex:1 0 auto;padding:0 2px;font-size:clamp(12.5px,3.2vw,14px)}.ib{width:38px!important}}@media(max-width:380px){.ib{width:33px!important}}
 .ib{flex:none;width:44px;display:grid;place-items:center}
 .ib svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
