@@ -1,0 +1,212 @@
+[
+ {
+  "q": "LCSG 821: the finding, and why it no longer covers 2 cm tumours?",
+  "a": "- **Local recurrence tripled** after limited resection\n- T1 up to **3 cm**, before modern CT and PET\n- 247 analysed",
+  "sec": "LCSG 821: why lobectomy became the standard",
+  "src": "Ginsberg 1995 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "JCOG0802: what is the paradox?",
+  "a": "- **Local relapse 10.5% v 5.4%** after segmentectomy\n- Yet **5-year survival 94.3% v 91.1%**\n- Fewer deaths from **other diseases**",
+  "sec": "JCOG0802: segmentectomy for 2 cm or less",
+  "src": "Saji 2022 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "CALGB 140503: what must you do in theatre before quoting it?",
+  "a": "- **Prove hilar and mediastinal nodes clear**\n- Tumour 2 cm or less, peripheral\n- **59%** had a wedge",
+  "sec": "CALGB 140503: sublobar or lobar, in the West",
+  "src": "Altorki 2023 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "JCOG0802 v CALGB 140503: three differences?",
+  "a": "- Main outcome: **overall** v **disease-free** survival\n- Operation: **segment only** v wedge or segment\n- 5-year survival: 94% v 80% in the sublobar arm",
+  "sec": "CALGB 140503: sublobar or lobar, in the West",
+  "src": "Saji 2022, Altorki 2023 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "ACOSOG Z0030: the common misquote?",
+  "a": "- It does **not** excuse skipping nodes\n- Randomised only **after** systematic sampling was **negative**\n- Early disease; not for scan-only staging",
+  "sec": "ACOSOG Z0030: sample the nodes or clear them",
+  "src": "Darling 2011 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "VIOLET: main outcome and its limit?",
+  "a": "- **Physical function at 5 weeks**, better with VATS (4.65 points)\n- Fewer complications (RR 0.74)\n- Only **1 year** of survival follow-up",
+  "sec": "VIOLET: keyhole or open lobectomy",
+  "src": "Lim 2022 (HTA abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "Why did NELSON have fewer false alarms than NLST?",
+  "a": "- It measured nodule **volume** and growth\n- Referred **2.1%**; NLST had **24%** positive scans, 96% false\n- Deaths: NELSON men −24%, NLST −20%",
+  "sec": "NLST and NELSON: CT screening",
+  "src": "NLST 2011, de Koning 2020 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "MEDIASTrial: how close to the margin was it?",
+  "a": "- Unforeseen N2 **8.8% v 7.7%**\n- Upper limit **7.2** against a margin of **8** points\n- Needs **systematic** endosonography",
+  "sec": "ASTER and MEDIASTrial: do we still need mediastinoscopy?",
+  "src": "Bousema 2023 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "CheckMate 816: complete response and 5-year survival?",
+  "a": "- pCR **24.0% v 2.2%**\n- 5-year survival **65.4% v 55.0%**, HR 0.72, **P = 0.048**\n- Surgery reached: 83% v 75%",
+  "sec": "CheckMate 816: chemo-immunotherapy before surgery",
+  "src": "Forde 2022, 2025 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "The central design flaw of every perioperative immunotherapy trial?",
+  "a": "- **Cannot separate** the neoadjuvant from the adjuvant part\n- Comparator is chemotherapy alone\n- KEYNOTE-671: 3-year survival 71% v 64%",
+  "sec": "KEYNOTE-671 and CheckMate 77T: treatment before and after",
+  "src": "Wakelee 2023, Spicer 2024 (abstracts and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "ADAURA: 5-year survival, and what the surgeon must do?",
+  "a": "- **88% v 78%**, HR 0.49\n- Stage IB to IIIA, EGFR-mutated\n- **Test the specimen for EGFR**",
+  "sec": "ADAURA: osimertinib after resection",
+  "src": "Tsuboi 2023 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "Lung ART: benefit and harm?",
+  "a": "- 3-year DFS **47% v 44%**, not significant\n- Severe late heart or lung toxicity **11% v 5%**\n- So **no routine PORT** for resected N2",
+  "sec": "Lung ART: radiotherapy after resected N2",
+  "src": "Le Pechoux 2022 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "Intergroup 0139: what killed patients in the surgery arm?",
+  "a": "- **Pneumonectomy** after chemoradiotherapy: **14 of 16** treatment deaths\n- Survival 23.6 v 22.2 months, not significant\n- Lobectomy benefit = unplanned analysis",
+  "sec": "Intergroup 0139: surgery after chemoradiotherapy for N2",
+  "src": "Albain 2009 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "PACIFIC: the number a surgeon must beat in stage III?",
+  "a": "- **42.9%** alive at 5 years (v 33.4%)\n- But only patients who **got through** chemoradiotherapy were enrolled",
+  "sec": "PACIFIC: durvalumab when surgery is not possible",
+  "src": "Spigel 2022 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "STARS/ROSEL pooled: why not enough?",
+  "a": "- **58 patients, 7 deaths** in total\n- Both trials **closed early**\n- HR interval 0.017 to **1.19**",
+  "sec": "STARS and ROSEL: SABR against surgery",
+  "src": "Chang 2015 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "PulMiCC: the finding worth quoting?",
+  "a": "- Control 5-year survival about **30%**, not near zero\n- HR 0.93 (**0.56 to 1.56**)\n- 93 patients, stopped early",
+  "sec": "PulMiCC: removing colorectal lung metastases",
+  "src": "Milosevic 2020 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "MARS 1: why quote with care?",
+  "a": "- **Feasibility** trial, **50** randomised\n- Survival 14.4 v 19.5 months with EPP v none\n- Only 16 of 24 completed EPP",
+  "sec": "MARS: extrapleural pneumonectomy for mesothelioma",
+  "src": "Treasure 2011 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "MARS 2: answer \"the control arm simply got more immunotherapy\"",
+  "a": "- True: **39% v 22%**\n- But the result **held after adjustment**\n- And being too unwell for it is **part of the effect** of surgery",
+  "sec": "MARS 2: pleurectomy decortication for mesothelioma",
+  "src": "Lim 2024 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "MARS 2: survival and harm?",
+  "a": "- **19.3 v 24.8 months** (surgery worse)\n- Serious events **3.6 times**\n- 90-day mortality **9%**",
+  "sec": "MARS 2: pleurectomy decortication for mesothelioma",
+  "src": "Lim 2024 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "MIST2: which arm did worse than placebo?",
+  "a": "- **DNase alone**: 39% referred for surgery v 16%\n- Both drugs: **4%**\n- Main outcome was the **chest X-ray**",
+  "sec": "MIST1, MIST2 and MIST3: clot-busters for empyema",
+  "src": "Rahman 2011 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "MIST3: what did it actually test?",
+  "a": "- **Feasibility** of randomising early VATS v early enzymes v standard care\n- 60 patients\n- **Not powered** for which is better",
+  "sec": "MIST1, MIST2 and MIST3: clot-busters for empyema",
+  "src": "Bedawi 2023 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "TIME2: catheter v talc, the trade?",
+  "a": "- Breathlessness at 6 weeks: **same**\n- Catheter: no stay (0 v 4 days), fewer repeat procedures (6% v 22%)\n- But **more adverse events** (21/52 v 7/54)",
+  "sec": "TIME2: pleural catheter or talc",
+  "src": "Davies 2012 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "Conservative pneumothorax trial: the key weakness?",
+  "a": "- **Missing data**: counted as failure, non-inferiority is **lost**\n- Main result 94.4% v 98.5% re-expanded\n- **85%** watched needed nothing",
+  "sec": "Leave the pneumothorax alone? The Australasian trial",
+  "src": "Brown 2020 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "NETT: best and worst candidates?",
+  "a": "- Best: **upper-lobe + low exercise**, RR for death **0.47**\n- Worst: **non-upper-lobe + high exercise**, RR **2.06**\n- Overall: no difference",
+  "sec": "NETT: lung volume reduction surgery",
+  "src": "Fishman 2003 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "CELEB: the weakness that matters most?",
+  "a": "- Main outcome in only **49 of 88**\n- No difference is **not** equivalence\n- Only patients suitable for both",
+  "sec": "CELEB: surgery or valves for emphysema",
+  "src": "Buttery 2023 (abstract and part of full text)",
+  "tag": "trial"
+ },
+ {
+  "q": "CROSS: what did it NOT reduce?",
+  "a": "- **Isolated distant relapse** (HR 0.76, interval crosses 1)\n- It did improve: R0 92% v 69%, 10-year survival **38% v 25%**",
+  "sec": "CROSS: chemoradiotherapy before oesophagectomy",
+  "src": "van Hagen 2012, Eyck 2021 (abstracts)",
+  "tag": "trial"
+ },
+ {
+  "q": "ESOPEC: who does it NOT apply to?",
+  "a": "- **Squamous** cancer\n- Patients **not fit for FLOT** (severe events 58% v 50%)\n- 3-year survival 57.4% v 50.7%",
+  "sec": "ESOPEC: FLOT or CROSS for adenocarcinoma",
+  "src": "Hoeppner 2025 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "MIRO: what exactly was the hybrid operation?",
+  "a": "- **Laparoscopic abdomen, open right chest**\n- Major complications **36% v 64%**\n- Lung complications 18% v 30%",
+  "sec": "TIME and MIRO: minimally invasive oesophagectomy",
+  "src": "Mariette 2019 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "SANO: three reasons for caution?",
+  "a": "- **15-point** non-inferiority margin\n- **Hospitals**, not patients, were randomised\n- Only **2 years**",
+  "sec": "SANO: wait and watch after a complete response",
+  "src": "van der Wilk 2025 (abstract)",
+  "tag": "trial"
+ },
+ {
+  "q": "MGTX: who and which operation does it cover?",
+  "a": "- **AChR antibody positive**, 18 to 65, under 5 years of disease, no thymoma\n- **Extended transsternal** thymectomy\n- Admissions 9% v 37%",
+  "sec": "MGTX: thymectomy for myasthenia without thymoma",
+  "src": "Wolfe 2016 (abstract and part of full text)",
+  "tag": "trial"
+ }
+]

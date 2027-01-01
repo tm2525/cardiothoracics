@@ -684,6 +684,11 @@ except ImportError:
     pass
 
 try:
+    from figs_trials import *  # noqa: F401,F403  forest charts on the landmark trial pages, 1 January 2027
+except ImportError:
+    pass
+
+try:
     from figs_k37 import *  # noqa: F401,F403  cannula and cardioplegia maps, 1 January 2027
 except ImportError:
     pass
