@@ -53,7 +53,7 @@ mechanical | Rupture, VSD and shock after infarction | Cardiac
  g: culprit, lvgram
  k: mi
 aorta | Aorta and dissection | Cardiac
- n: c6, k2, fc2, em4--aortic-dissection-at-cannulation
+ n: c6, c6--type-a-dissection-how-far-to-go-in-the-arch-hemiarch-amds-frozen-eleph, k2, fc2, em4--aortic-dissection-at-cannulation
  c: c6, k2, fc2, em4
  a: Emergency: dissection at cannulation; Aortic dissection, root to iliacs; Naming a dissection; Dissected root and malperfusion; Type A repair: hemiarch and root; Total arch and elephant trunk; Arterial inflow and brain perfusion; Thoracoabdominal repair; Aortic zones 0 to 4; Aortic zones 5 to 11; Blood supply of the spinal cord
  i: tamp
