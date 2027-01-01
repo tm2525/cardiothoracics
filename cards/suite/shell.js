@@ -49,23 +49,23 @@ const out=u=>{const l=document.createElement('a');l.href=u;l.target='_blank';l.r
 function open(app,h,push=true){if(!APPS[app])return leave(app,h);if(h==null&&!F[app])h=last[app]?.[0]||'';closeAll();on=app;const f=frameFor(app,h);
   for(const k in F)F[k].el.hidden=k!==app;$('#page').hidden=true;setHash(slug(app,h||f.at),push);paint();waitMsg()}
 function page(name,push=true){closeAll();on=null;for(const k in F)F[k].el.hidden=true;$('#wait').hidden=true;$('#page').hidden=false;setHash(name,push);paint(name);
-  const P=$('#page');P.scrollTop=0;if(name.startsWith('topic-'))topic(name.slice(6));else DECKS?decks():home()}
-function paint(name){const t=on?(DECKS?on:APPS[on].tab):'home';document.querySelectorAll('[data-tab]').forEach(a=>a.dataset.tab===t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
-  $('#linksB').hidden=DECKS||!on||on==='pacingref';document.title=(on?APPS[on].n:name?.startsWith('topic-')?(TOPICS?.find(x=>x.id===name.slice(6))?.t||'Topic'):'')+(on||name!=='home'?' · ':'')+NAME}
+  const P=$('#page');P.scrollTop=0;if(name.startsWith('topic-'))topic(name.slice(6));else if(name==='emergency')emergency();else DECKS?decks():home()}
+function paint(name){const t=on?(DECKS?on:on==='icu'&&/^crash/.test(F[on]?.at)||on==='st4'&&/^em\d/.test(F[on]?.at)?'emergency':APPS[on].tab):name==='emergency'?name:'home';document.querySelectorAll('[data-tab]').forEach(a=>a.dataset.tab===t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  $('#linksB').hidden=DECKS||!on||on==='pacingref';document.title=(on?APPS[on].n:name==='emergency'?'Emergency':name?.startsWith('topic-')?(TOPICS?.find(x=>x.id===name.slice(6))?.t||'Topic'):'')+(on||name!=='home'?' · ':'')+NAME}
 function route(){const h=location.hash.slice(1)||'home';if(h===here)return;const[a,...r]=h.split('-'),sub=r.join('-');
-  {const m=DECKS&&h.match(/^cards-(notes|angio)-([a-z0-9]+)$/);if(m)return open(m[1]==='notes'?'st4cards':'angiocards',m[2]==='viva'?'viva':'page:'+m[2],false)}if(BYAT[h])return open(BYAT[h],null,false);if(h==='home'||a==='topic'&&!DECKS)return page(h,false);
+  {const m=DECKS&&h.match(/^cards-(notes|angio)-([a-z0-9]+)$/);if(m)return open(m[1]==='notes'?'st4cards':'angiocards',m[2]==='viva'?'viva':'page:'+m[2],false)}if(BYAT[h])return open(BYAT[h],null,false);if(h==='home'||(a==='topic'||h==='emergency')&&!DECKS)return page(h,false);
   if(TAB[a]){const app=TAB[a],f=F[app];return open(app,sub?(f&&(f.at||'').split('/')[0]===sub?null:sub):null,false)}page('home',false)}
 addEventListener('hashchange',route);
 
 // links anywhere in the shell: data-app and data-h, or a plain #name
 document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;if(a.dataset.app){e.preventDefault();open(a.dataset.app,a.dataset.h||null);return}
-  const h=a.getAttribute('href');if(h?.[0]!=='#')return;e.preventDefault();const n=h.slice(1);if(BYAT[n])return open(BYAT[n],null);if(TAB[n])return on===TAB[n]&&n!=='anatomy'?open(TAB[n],{st4:'home',icu:'lcos',angio:'anatomy'}[TAB[n]]):open(TAB[n],null);page(n)});
+  const h=a.getAttribute('href');if(h?.[0]!=='#')return;e.preventDefault();const n=h.slice(1);if(BYAT[n])return open(BYAT[n],null);if(TAB[n])return(on===TAB[n]||/^(crash|em\d)/.test(F[TAB[n]]?.at||last[TAB[n]]?.[0]))&&n!=='anatomy'?open(TAB[n],{st4:'home',icu:'lcos',angio:'anatomy'}[TAB[n]]):open(TAB[n],null);page(n)});
 
 // ---------------------------------------------------------------- messages from the apps
 const runs={};
 addEventListener('message',async e=>{const d=e.data;if(!d||d.suite!==1)return;const app=Object.keys(F).find(k=>F[k].el.contentWindow===e.source);if(!app)return;const f=F[app],m=APPS[app];
   if(d.t==='ready'){f.ready=true;clearTimeout(f.slow);if(f.want!=null)send(f,{t:'go',h:f.want});f.want=null;if(on===app)waitMsg()}
-  else if(d.t==='at'){f.at=String(d.h||'');f.title=String(d.title||'');if(f.at){last[app]=[f.at,f.title];store('suite-last',last)}if(on===app)setHash(slug(app,f.at),false)}
+  else if(d.t==='at'){f.at=String(d.h||'');f.title=String(d.title||'');if(f.at){last[app]=[f.at,f.title];store('suite-last',last)}if(on===app){setHash(slug(app,f.at),false);paint()}}
   else if(d.t==='open'){const k=appOf(String(d.path));if(k){let h=String(d.h||'');if(k==='st4'&&!h)h='home';if(k==='angiocards'&&!h)h=null;open(k,h)}}
   else if(d.t==='find')openFind();
   else if(d.t==='ext'){if(/^https?:\/\//.test(d.u))out(d.u)} // the viewer opens outside links only from the outer page
@@ -81,7 +81,12 @@ addEventListener('message',async e=>{const d=e.data;if(!d||d.suite!==1)return;co
 
 // ---------------------------------------------------------------- home, topics, cards
 const row=(app,h,t,s)=>`<li><a href="#" data-app="${app}" data-h="${esc(h)}"><b>${esc(t)}</b>${s?`<small>${esc(s)}</small>`:''}</a></li>`;
-const CRASH=[['crash/1','Arrest'],['crash/2','Tamponade'],['crash/6','Bleeding'],['crash/5','RV failure'],['crash/3','SAM'],['crash/7','Vasoplegia'],['crash/8','VT or VF storm'],['crash/9','Pacing failure'],['crash/10','ECMO circuit'],['crash/11','Desaturation'],['crash/13','Shock after STEMI']];
+const CRASH=[['crash/1','Arrest after surgery'],['crash/2','Tamponade'],['crash/6','Bleeding'],['crash/5','RV failure'],['crash/3','SAM'],['crash/7','Vasoplegia'],['crash/8','VT or VF storm'],['crash/9','Pacing failure'],['crash/11','Desaturation'],['crash/13','Shock after STEMI'],['crash/4','Worse on balloon pump'],['crash/10','ECMO circuit'],['crash/12','Arrest on Impella or ECMO']];
+const emergJ=DECKS?async()=>[]:get('suite/emergency.json');
+function emergency(){$('#page').innerHTML=`<section class="crash"><div class="in"><h1>Emergency</h1><p>Tap for the steps.</p><div class="g">${CRASH.map(([h,t])=>`<a href="#" data-app="icu" data-h="${h}">${t}</a>`).join('')}</div></div></section>
+ <div class="in cols" id="el"><p class="sec">Loading the emergency notes…</p></div>
+ <footer class="foot in"><p>Decision support for clinicians. No consultant has checked the content. Follow your local protocol.</p></footer>`;
+ emergJ().then(E=>{const el=$('#el');if(el)el.innerHTML=E.map(([t,l])=>`<section class="sec"><h2>${esc(t)}</h2><ul class="rows">${l.map(([h,x])=>row('st4',h,x)).join('')}</ul></section>`).join('')}).catch(()=>{const el=$('#el');if(el)el.innerHTML='<p class="sec">The emergency notes did not load. Check your signal and reload.</p>'})}
 function due(){const t=(()=>{const d=new Date();return Math.floor((d-d.getTimezoneOffset()*6e4)/864e5)})(),n=k=>{const s=store(k);return s?.c?[Object.values(s.c).filter(x=>x&&x.d<=t).length,Object.keys(s.c).length]:[0,0]};
   const q=store('ccc-suite-sm2-v1')||{},c=Object.values(q).filter(x=>x?.reps>0);return{st4cards:n('st4cards-v1'),angiocards:n('angiocards-v1'),icucards:[c.filter(x=>x.due<=Date.now()).length,c.length]}}
 const dueRows=()=>{const d=due(),N={st4cards:'11,794 cards from the notes',angiocards:'316 cards and 21 viva cases',icucards:'117 cards',pacing:'Threshold, modes and troubleshooting'};
@@ -89,7 +94,6 @@ const dueRows=()=>{const d=due(),N={st4cards:'11,794 cards from the notes',angio
 const NAMES={st4:'Notes',icu:'Critical care',hilum:'3D anatomy',angio:'Angiogram and ECG'},WHAT={st4:'106 pages: topics, cheat sheets, trials, calculators',icu:'26 modules: low output, ECMO, Impella, gases, drugs',hilum:'253 operations and tours, 2,930 structures, viva cases',angio:'How to read a film, cath lab, graft planning, ECG'};
 function home(){$('#page').innerHTML=`<section class="hero"><div class="in"><div class="txt"><h1>Cardio&shy;thoracics</h1><p>Notes, critical care, 3D operations and angiograms, linked topic by topic.</p></div><img src="suite/heart.webp" width="640" height="830" alt="The heart from the front, with its coronary arteries">
  <button class="big" id="homeQ" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="M15.500 15.500L21 21"/></svg>Search everything</button></div></section>
- <section class="crash"><div class="in"><h2>Emergency now</h2><div class="g">${CRASH.map(([h,t])=>`<a href="#" data-app="icu" data-h="${h}">${t}</a>`).join('')}</div></div></section>
  <section class="sec in"><h2>Open an app</h2><ul class="rows cols">${Object.keys(NAMES).map(k=>row(k,last[k]?.[0]||'',NAMES[k],last[k]?.[1]?'Continue: '+last[k][1]:WHAT[k])).join('')}</ul></section>
  <section class="sec in"><h2>Topics</h2><div class="cols" id="tl"><p>Loading topics…</p></div></section>
  <section class="due"><div class="in"><h2>Flashcards</h2><ul class="rows cols"><li><a href="${esc(OTHER)}" target="_blank" rel="noopener"><b>Open the flashcards app</b><small>All four decks and the viva cases</small></a></li></ul></div></section>

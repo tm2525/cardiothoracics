@@ -203,6 +203,11 @@ for t in topics: assert t['g'] in ('Cardiac', 'ICU', 'Thoracic', 'Congenital')
 for f in ('shell.js', 'shell.css', 'link.js'): cp(os.path.join(HERE, f), 'suite', f)
 for f in ('heart.webp', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'): cp(os.path.join(HERE, f), 'suite', f)
 URLS = {'main': '../', 'cards': 'cards/'} if '--web' in sys.argv else json.loads(rd(HERE, 'urls.json')); wr(rep(rd(HERE, 'index.html'), 'CARDS_URL', URLS['cards']), 'index.html'); cp(os.path.join(HERE, 'sw.js'), 'sw.js'); cp(os.path.join(HERE, 'manifest.webmanifest'), 'manifest.webmanifest')
+# ---------------------------------------------------------------- the Emergency tab: every emergency section of the notes, by page
+EM = [[t, [[r[1], re.sub(r'^\d+\. ', '', r[2])] for r in IX if r[0] == 'st4' and r[1].startswith(k + '/') and not re.search('Sources and what|Gaps filled|Guideline updates', r[2])]] for k, t in (('em3', 'Heart, aorta and bypass'), ('em1', 'Airway'), ('em2', 'Chest'))]
+EM.append(['Children', [[r[1], r[2]] for r in IX if r[0] == 'st4' and r[1].startswith('g13/') and re.match('(?i)cardiac arrest after paed|neonatal cardiac emerg', r[2])]])
+assert [len(l) for _, l in EM] == [18, 19, 18, 2], [len(l) for _, l in EM]
+open(OUT + '/suite/emergency.json', 'w').write(json.dumps(EM, ensure_ascii=False, separators=(',', ':')))
 # ---------------------------------------------------------------- the flashcards app, in its own folder next to OUT
 OC = OUT + '-cards'; shutil.rmtree(OC, ignore_errors=True); os.makedirs(OC + '/suite'); os.makedirs(OC + '/icu')
 for d in ('st4cards', 'angiocards'): shutil.move(os.path.join(OUT, d), os.path.join(OC, d))
