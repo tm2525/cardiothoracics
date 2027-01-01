@@ -1850,6 +1850,8 @@ Added 1 January 2027 from Rao SV, O'Donoghue ML, Ruel M, et al. 2025 ACC/AHA/ACE
 | Clopidogrel | 5 days | Ideally at least **24 hours**; going before 5 days may be reasonable |
 | Prasugrel | 7 days | Ideally at least **24 hours**; going before 7 days may be reasonable |
 
+!fig c5_p2y12 | How long to stop each P2Y12 inhibitor before CABG, and when to restart, on one day line. Original drawing for these notes from ACC/AHA 2025, Table 8.
+
 Restart when the bleeding risk allows, typically 24 to 72 hours after surgery. EACTS 2024 agrees on elective stopping: ticagrelor at least 3 days, clopidogrel 5, prasugrel 7 (Cardiac 10).
 
 ### When to operate
@@ -1859,6 +1861,8 @@ Restart when the bleeding risk allows, typically 24 to 72 hours after surgery. E
 | STEMI, culprit already stented, complex disease of the LAD or left main: **elective CABG** for the rest | 2a | C-EO |
 | NSTE-ACS, multivessel disease: choose CABG or PCI by complexity and comorbidity | 1 | C-EO |
 | Keep parenteral anticoagulation going until revascularisation | 1 | C-LD |
+
+!fig c5_acs_surgeon | Five situations in acute coronary syndrome that need the surgeon, with the class of recommendation. Original drawing for these notes from ACC/AHA 2025.
 
 - In NSTE-ACS with multivessel disease, CABG may be preferred for (Table 16): left main with complex disease; complex or diffuse multivessel disease; diabetes with LAD disease; multivessel or complex left main disease with severe LV dysfunction.
 - Timing: no trial. Observational studies found similar results with CABG within 3 days and later. In NSTE-ACS, surgery "could be considered" before discharge. After STEMI the best time is unclear.

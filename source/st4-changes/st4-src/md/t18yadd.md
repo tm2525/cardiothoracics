@@ -676,6 +676,8 @@ Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), 
 
 Added 1 January 2027 from (1) Das S, Slim N, Tincknell L, et al. (AUGIS). Initial management of oesophageal perforation: recommendations based on a systematic review and two-stage consensus method. BJS Open 2026;10(6):zrag184, doi:10.1093/bjsopen/zrag184; open access, read by web extraction (most of the page, not the last part). (2) Worrell S, Antonoff MB, et al. The Society of Thoracic Surgeons (2026) expert consensus document on management of esophageal perforation. Ann Thorac Surg 2026 (online 17 September 2026); abstract only, the ten statements are not readable.
 
+!fig t18_before_transfer | Steps before transfer in oesophageal perforation and the share of UK experts who agreed with each. Original drawing for these notes from AUGIS 2026.
+
 **What changes: CT with oral contrast is the first test.** The older books in these notes start with a water-soluble swallow.
 
 ### The UK consensus for the referring hospital
@@ -705,6 +707,8 @@ Source: Das S, Slim N, Tincknell L, et al. (AUGIS). Initial management of oesoph
 ## Pain relief after oesophagectomy: PROSPECT 2026
 
 Added 1 January 2027 from Peri-operative pain management for oesophagectomy: a systematic review and procedure-specific postoperative pain management (PROSPECT) recommendations. Eur J Anaesthesiol 2026, doi:10.1097/EJA.0000000000002452. Abstract only, from an index page; the recommendation list was not read.
+
+!fig t17_pain_prospect | The first-choice block for VATS, open thoracotomy and oesophagectomy. Original drawing for these notes from the three PROSPECT documents (Thoracic 17 and 18).
 
 - 32 randomised trials, 3,045 patients, searched to March 2025.
 - **Continuous thoracic epidural, during and after surgery, is the recommended standard**, inside a multimodal regimen. It lowered pain scores and opioid use.

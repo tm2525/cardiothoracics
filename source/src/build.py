@@ -149,25 +149,31 @@ add('icucards', '', 'Critical care flashcards', '117 cards'); add('pacing', '', 
 
 # ---------------------------------------------------------------- Hilum
 shutil.copytree(HILUM, os.path.join(OUT, 'hilum'), ignore=shutil.ignore_patterns('.git*', 'README.md'))
+FIN = 'suite: open a tour' in rd(HILUM, 'app.js')  # HILUM may also be hilum/ from this repository, which is already finished
 a = rd(HILUM, 'app.js')
-a = rep(a, 'window.__h={probe,', 'window.__h={renderTab,get tour(){return tour},get sel(){return sel},get N(){return N},probe,')
-a += r"""
+if not FIN: a = rep(a, 'window.__h={probe,', 'window.__h={renderTab,get tour(){return tour},get sel(){return sel},get N(){return N},probe,')
+if not FIN: a += r"""
 // ---- suite: open a tour, a structure or a part of the app, and say what is on screen
 {const ready=f=>{const go=()=>Object.keys(by).length&&$('#load').hidden?f():setTimeout(go,150);go()};
 window.suiteGo=h=>{const k=h.slice(0,2),v=h.slice(2);if(k=='t:')ready(()=>{const i=tours.findIndex(t=>t.n==v);if(i<0)return;find.hidden=true;endQuiz();setTab('study');tour={t:tours[i],i:0};runStep()});else if(k=='s:')ready(()=>{if(!by[v])return;find.hidden=true;endQuiz();tour=null;piece='';focusOn(v);renderTab()});else if(k=='c:')ready(async()=>{await LN.load();lvStart(+v)});else if(location.hash=='#'+h)goHash();else location.hash=h};
 let was='';setInterval(()=>{if(document.hidden)return;const x=tour?['t:'+tour.t.n,tour.t.n]:sel&&by[sel]?['s:'+sel,by[sel].n]:['',''];if(x[0]!=was){was=x[0];window.suiteAt?.(...x)}},700)}
 """
 wr(a, 'hilum', 'app.js')
-h = rd(HILUM, 'index.html'); cfg = json.loads(re.search(r'window\.HILUM=(\{.*?\})</script>', h, re.S)[1]); cfg['other'] = ''
-h = re.sub(r'<meta name="claude:search"[^>]*>\s*', '', h)
-setcfg = lambda c: re.sub(r'window\.HILUM=\{.*?\}</script>', lambda m: 'window.HILUM=' + json.dumps(c) + '</script>', h, count=1, flags=re.S)
-wr(link(setcfg(cfg), 'hilum', wait=True), 'hilum', 'index.html')
-# phone: same app, lighter models from data-phone/ where they exist, else the full ones
-light = json.loads(rd(HERE, 'phone-sizes.json')); c2 = dict(cfg, tier='phone', bytes={k: light.get(k, v) for k, v in cfg['bytes'].items()})
-ph = setcfg(c2).replace('<head>', '<head>\n<script>{const L=new Set(' + json.dumps(sorted(light)) + '),f=window.fetch;window.fetch=(u,o)=>{const m=typeof u=="string"&&u.match(/^\\.\\/data\\/(\\w+)\\.json$/);return m&&L.has(m[1])?f(`./data-phone/${m[1]}.json`,o).then(r=>r.ok?r:f(u,o),()=>f(u,o)):f(u,o)}}</script>', 1)
-wr(link(ph, 'hilum', wait=True), 'hilum', 'phone.html')
+if not FIN:
+    h = rd(HILUM, 'index.html'); cfg = json.loads(re.search(r'window\.HILUM=(\{.*?\})</script>', h, re.S)[1]); cfg['other'] = ''
+    h = re.sub(r'<meta name="claude:search"[^>]*>\s*', '', h)
+    setcfg = lambda c: re.sub(r'window\.HILUM=\{.*?\}</script>', lambda m: 'window.HILUM=' + json.dumps(c) + '</script>', h, count=1, flags=re.S)
+    wr(link(setcfg(cfg), 'hilum', wait=True), 'hilum', 'index.html')
+    # phone: same app, lighter models from data-phone/ where they exist, else the full ones
+    light = json.loads(rd(HERE, 'phone-sizes.json')); c2 = dict(cfg, tier='phone', bytes={k: light.get(k, v) for k, v in cfg['bytes'].items()})
+    ph = setcfg(c2).replace('<head>', '<head>\n<script>{const L=new Set(' + json.dumps(sorted(light)) + '),f=window.fetch;window.fetch=(u,o)=>{const m=typeof u=="string"&&u.match(/^\\.\\/data\\/(\\w+)\\.json$/);return m&&L.has(m[1])?f(`./data-phone/${m[1]}.json`,o).then(r=>r.ok?r:f(u,o),()=>f(u,o)):f(u,o)}}</script>', 1)
+    wr(link(ph, 'hilum', wait=True), 'hilum', 'phone.html')
+# six extra tours for the emergency and lung ultrasound pages: text only, every model is Hilum's own
+MARK = '// ---- suite: six tours'
+wr(rd(HILUM, 'scenes.js').split(MARK)[0].rstrip() + '\n' + rd(HERE, 'tours-add.js'), 'hilum', 'scenes.js')
+od = json.loads(rd(HILUM, 'data', 'opd.json')); od.update(json.loads(rd(HERE, 'tours-add-sources.json'))); js(od, 'hilum', 'data', 'opd.json')
 with tempfile.TemporaryDirectory() as t:
-    shutil.copy(os.path.join(HILUM, 'scenes.js'), t + '/s.mjs'); open(t + '/r.mjs', 'w').write("import{tours}from'./s.mjs';console.log(JSON.stringify(tours.map(t=>[t.n,t.d,t.h||''])))")
+    shutil.copy(os.path.join(OUT, 'hilum', 'scenes.js'), t + '/s.mjs'); open(t + '/r.mjs', 'w').write("import{tours}from'./s.mjs';console.log(JSON.stringify(tours.map(t=>[t.n,t.d,t.h||''])))")
     T = json.loads(subprocess.run(['node', t + '/r.mjs'], capture_output=True, text=True, check=True).stdout)
 TOURS = {t[0] for t in T}
 for n, d, hh in T: add('hilum', 't:' + n, n, '3D step by step' + (' · ' + hh if hh else ''))
