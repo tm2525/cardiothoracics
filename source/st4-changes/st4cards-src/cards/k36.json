@@ -1,0 +1,170 @@
+[
+ {
+  "q": "Which four questions settle the cardioplegia plan?",
+  "a": "- Does the **aortic valve leak**?\n- Is a **coronary blocked** or grafted?\n- How **long** is the clamp?\n- **Anaemic**, small, or kidney disease?",
+  "sec": "Choosing cardioplegia in one minute",
+  "src": "EACTS/EACTAIC/EBCP 2024 bypass guideline; arrangement is ours",
+  "tag": "decision"
+ },
+ {
+  "q": "When does the 2024 guideline prefer blood cardioplegia?",
+  "a": "- **Anaemia**, **small** patient, **kidney disease**, **complex** operation\n- Class **IIa, B**: less dilution",
+  "sec": "Choosing cardioplegia in one minute",
+  "src": "EACTS/EACTAIC/EBCP 2024 bypass guideline",
+  "tag": "number"
+ },
+ {
+  "q": "del Nido in an adult: dose, temperature, and how long does it last?",
+  "a": "- **20 mL/kg**, maximum about **1 L**\n- **8 to 12°C** over 1 to 2 min\n- 10 mL/kg if the clamp is under 30 min\n- One dose for **up to 90 min** (guideline)",
+  "sec": "The solutions: dose, temperature and when to repeat",
+  "src": "Matte 2012; EACTS/EACTAIC/EBCP 2024 bypass guideline",
+  "tag": "number"
+ },
+ {
+  "q": "HTK (Custodiol): adult volume, speed and the sodium trap?",
+  "a": "- **1.5 to 2 L** at 6 to 10°C\n- Over **6 to 8 min**, never faster\n- Sodium falls: if osmolality is normal, **do not correct** it",
+  "sec": "The solutions: dose, temperature and when to repeat",
+  "src": "Custodiol UK label; EACTS/EACTAIC/EBCP 2024 bypass guideline",
+  "tag": "number"
+ },
+ {
+  "q": "Cold blood cardioplegia: first dose and repeats?",
+  "a": "- About **1 L** first (Caputo protocol)\n- Repeat every **20 to 30 min**\n- Optional hot shot: 500 mL at 37°C over 2 min before unclamping",
+  "sec": "The solutions: dose, temperature and when to repeat",
+  "src": "Caputo 1998; EACTS/EACTAIC/EBCP 2024 bypass guideline",
+  "tag": "number"
+ },
+ {
+  "q": "Aortic regurgitation and AVR: how do you give cardioplegia?",
+  "a": "- **Not the root alone**: it runs into the ventricle and distends it\n- Open the aorta: **each ostium**, or **retrograde**, or both\n- **Vent** early",
+  "sec": "By operation: valves and septum",
+  "src": "TSRA Review ch. 49, 54, 64; EACTS/EACTAIC/EBCP 2024 bypass guideline",
+  "tag": "decision"
+ },
+ {
+  "q": "Tight left main: which route?",
+  "a": "- **Root plus retrograde**\n- Graft the worst territory early\n- Give doses **down each finished vein graft**",
+  "sec": "By operation: coronary surgery",
+  "src": "EACTS/EACTAIC/EBCP 2024 bypass guideline; TSRA Review ch. 54",
+  "tag": "decision"
+ },
+ {
+  "q": "Isolated tricuspid surgery: do you need cardioplegia?",
+  "a": "- Often **no**: beating heart on bypass\n- If clamped: **root**\n- Retrograde is not routine; the right atrium is open",
+  "sec": "By operation: valves and septum",
+  "src": "TSRA Review ch. 66",
+  "tag": "decision"
+ },
+ {
+  "q": "Root replacement: how do you keep the heart protected?",
+  "a": "- **Retrograde** plus intermittent **direct ostial** doses\n- Retrograde allows repeats without stopping (**IIa, C**)",
+  "sec": "By operation: root, ascending aorta and arch",
+  "src": "TSRA Review ch. 77; EACTS/STS 2024 aortic guideline",
+  "tag": "decision"
+ },
+ {
+  "q": "Redo AVR with a working LIMA to LAD. What are the two options?",
+  "a": "- **Clamp** the LIMA during arrest\n- **Leave it open**, cool to **28 to 30°C**, dose often by both routes\n- Decide **before** the clamp",
+  "sec": "By operation: redo, transplant, LVAD and special cases",
+  "src": "TSRA Clinical Scenarios, redo CABG",
+  "tag": "viva"
+ },
+ {
+  "q": "Persistent left SVC: which cardioplegia route fails?",
+  "a": "- **Retrograde**\n- Use the **root** or the **ostia**\n- Clue: a large coronary sinus on TOE",
+  "sec": "By operation: redo, transplant, LVAD and special cases",
+  "src": "TSRA Review ch. 45, 49",
+  "tag": "viva"
+ },
+ {
+  "q": "Known cold agglutinins: how do you protect the heart?",
+  "a": "- **Warm** bypass, above 35°C\n- **Warm** blood cardioplegia, or avoid arrest\n- Watch the cardioplegia circuit for clumps",
+  "sec": "By operation: redo, transplant, LVAD and special cases",
+  "src": "Kalra, Ogawa, Hasegawa, Tholpady (Cardiac 14)",
+  "tag": "decision"
+ },
+ {
+  "q": "Paediatric del Nido: dose, cap and root pressure?",
+  "a": "- **20 mL/kg** (25 for a thick ventricle), cap **1,200 mL**\n- Neonates and infants: root **30 to 40 mmHg**\n- Children: 40 to 50 mmHg",
+  "sec": "By operation: children",
+  "src": "Ginther 2013",
+  "tag": "number"
+ },
+ {
+  "q": "ALCAPA: why is root cardioplegia alone not enough?",
+  "a": "- The left coronary comes off the **pulmonary artery**\n- HTK into **both roots**, or root blood then into the **left ostium**",
+  "sec": "By operation: children",
+  "src": "El Dsouki 2026",
+  "tag": "decision"
+ },
+ {
+  "q": "Hemiarch and total arch: what temperature does the guideline advise?",
+  "a": "- **24.1 to 28°C** core, with cerebral perfusion\n- Hemiarch: **I, C**\n- Complex arch, antegrade perfusion: **IIa, B**",
+  "sec": "Circulatory arrest: which operations, how cold, how long",
+  "src": "EACTS/STS 2024 aortic guideline",
+  "tag": "number"
+ },
+ {
+  "q": "Pulmonary endarterectomy: arrest temperature and time limit?",
+  "a": "- **20°C**\n- **20 min** at a time, often one period each side\n- PEACOG: cognition the same with arrest or brain perfusion",
+  "sec": "Circulatory arrest: which operations, how cold, how long",
+  "src": "Jenkins 2017; PEACOG 2011",
+  "tag": "number"
+ },
+ {
+  "q": "How long is deep arrest safe without brain perfusion?",
+  "a": "- About **30 min** (EACTS/STS)\n- Never more than **30 to 40 min** (bypass guideline)\n- Stroke: 4% under 30 min, **10.7%** at 45 to 59 min",
+  "sec": "Safe arrest times, and when the clock runs over",
+  "src": "EACTS/STS 2024 aortic guideline; EACTS/EACTAIC/EBCP 2024 bypass guideline; Svensson 1993",
+  "tag": "number"
+ },
+ {
+  "q": "Brain perfusion is running. Which organs are still on the clock?",
+  "a": "- **Kidneys, liver, gut**: injury expected beyond **90 min**\n- At 30°C perhaps only **60 min**\n- And the spinal cord",
+  "sec": "Safe arrest times, and when the clock runs over",
+  "src": "EACTS/STS 2024 aortic guideline",
+  "tag": "decision"
+ },
+ {
+  "q": "Antegrade cerebral perfusion in an adult: flow and pressure?",
+  "a": "- **10 to 15 mL/kg/min**\n- Right radial **40 to 80 mmHg**\n- Over 40 min of arrest: **both sides** from the start",
+  "sec": "Running a circulatory arrest, step by step",
+  "src": "EACTS/EACTAIC/EBCP 2024 bypass guideline; EACTS/STS 2024 aortic guideline",
+  "tag": "number"
+ },
+ {
+  "q": "Retrograde cerebral perfusion: flow, pressure and its limit?",
+  "a": "- **100 to 500 mL/min** through the SVC\n- Jugular pressure about **20 mmHg**\n- Only **3 to 5%** returns through the arch vessels",
+  "sec": "Running a circulatory arrest, step by step",
+  "src": "EACTS/EACTAIC/EBCP 2024 bypass guideline",
+  "tag": "number"
+ },
+ {
+  "q": "Cooling and rewarming limits for circulatory arrest?",
+  "a": "- Gap of **10°C** or less while cooling\n- **Cold flow first**, then rewarm\n- Arterial blood never above **37°C**\n- No faster than **1°C every 5 min**",
+  "sec": "Running a circulatory arrest, step by step",
+  "src": "EACTS/EACTAIC/EBCP 2024 bypass guideline; EACTS/STS 2024 aortic guideline",
+  "tag": "number"
+ },
+ {
+  "q": "GOT ICE: what did it show about temperature?",
+  "a": "- Stroke **4.3, 3.4, 3.3%**: no difference\n- Fewest blood products when **warmest**\n- Verbal memory better with **deep** than high-moderate",
+  "sec": "Deep or moderate? What the trials say",
+  "src": "GOT ICE 2024",
+  "tag": "trial"
+ },
+ {
+  "q": "Boston Circulatory Arrest Trial: what was the threshold?",
+  "a": "- Development was worse once arrest passed **41 min** (lower limit 32)\n- The authors name **no** universal safe time",
+  "sec": "Circulatory arrest in children",
+  "src": "Wypij 2003",
+  "tag": "trial"
+ },
+ {
+  "q": "The heart will not arrest. What do you check, in order?",
+  "a": "- **Distended?** Vent or open the aorta\n- **Getting in?** Clamp, valve, cannula position\n- **Warm blood?** LIMA, collaterals, left SVC\n- **Thick muscle?** More volume, cool the surface",
+  "sec": "When it goes wrong",
+  "src": "TSRA Clinical Scenarios ch. 32",
+  "tag": "viva"
+ }
+]
