@@ -145,7 +145,7 @@ s = re.sub(r'<link rel="manifest"[^>]*>', '', rd(CC, 'app', 'flashcards.html'));
 s = rd(CC, 'app', 'pacing', 'index.html'); wr(link(s, 'pacing', '../../'), 'icu', 'pacing', 'index.html')
 s = rd(CC, 'app', 'pacing', 'reference.html'); wr(link(s, 'pacingref', '../../'), 'icu', 'pacing', 'reference.html')
 for f in ('apple-touch-icon.png', 'favicon-32.png', 'icon-192.png', 'LICENSE'): cp(os.path.join(CC, 'app', f), 'icu', f + ('.txt' if f == 'LICENSE' else ''))
-add('icucards', '', 'Critical care flashcards', '117 cards'); add('pacing', '', 'Epicardial pacing flashcards', 'Pacing deck'); add('pacingref', '', 'Epicardial pacing reference', 'Critical care')
+add('icucards', '', 'Critical care flashcards', '134 cards'); add('pacing', '', 'Epicardial pacing flashcards', 'Pacing deck'); add('pacingref', '', 'Epicardial pacing reference', 'Critical care')
 
 # ---------------------------------------------------------------- Hilum
 shutil.copytree(HILUM, os.path.join(OUT, 'hilum'), ignore=shutil.ignore_patterns('.git*', 'README.md'))

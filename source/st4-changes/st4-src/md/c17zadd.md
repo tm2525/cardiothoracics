@@ -938,3 +938,35 @@ Added 1 January 2027. "Standard teaching" means usual practice that we did not t
 - **Wang 2019.** Wang B, et al. Analysis of sternal healing after median sternotomy in low risk patients at midterm follow-up: retrospective cohort study from two centres. J Cardiothorac Surg 2019;14:193. [Open](https://doi.org/10.1186/s13019-019-1000-1). Read: abstract.
 
 Added 1 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Intensive care update, 1 January 2027: new trials and guidelines
+The same points, with the bedside detail, are in the ICU tab (module numbers in brackets).
+
+| Question | Answer |
+|---|---|
+| **How much heparin on ECMO?** | 330 patients. Severe bleeding, severe clot or death by 6 months: 81% at an aPTT of 2.0 to 2.5 times baseline, 72% at 1.5 to 2.0 times, 75% on therapeutic LMWH. Both lower options were non-inferior ([RATE 2026](https://doi.org/10.1016/S0140-6736(26)00851-2)) (Module 07) |
+| **Bicarbonate for acidosis on vasopressors?** | 500 patients with a pH under 7.30. Major kidney events or death 40.2% with it, 39.4% without ([SODa-BIC 2026](https://doi.org/10.1056/NEJMoa2600526)) (Module 14) |
+| **PCC or plasma after bypass?** | PCC. Bleeding controlled in 77.9% against 60.4%, kidney injury 10.3% against 18.8% ([FARES-II 2025](https://doi.org/10.1001/jama.2025.3501)) (Module 11) |
+| **Dapagliflozin to protect the kidney?** | 784 elective patients, four doses from the day before: kidney injury 28% against 52% ([Oosterom-Eijmael 2026](https://doi.org/10.1001/jama.2026.9268)). One trial. Ketoacidosis is the worry (standard teaching) (Module 05) |
+| **New AF on the unit for 48 hours?** | Not an automatic reason to anticoagulate if no cardioversion is planned ([French guideline 2026](https://doi.org/10.1016/j.aicoj.2026.100159)). This is later than the AATS 2014 advice for lung surgery. Cardioverting AF over 24 hours old still needs a TOE or 3 weeks of anticoagulation (ESC 2024) (Module 09) |
+| **Cardiogenic shock: which drug?** | Noradrenaline, then dobutamine or milrinone. Adrenaline should probably not be used ([French guideline 2026](https://doi.org/10.1016/j.aicoj.2026.100038)). Not written for the fresh post-cardiotomy heart (Module 05) |
+| **Ultrafiltrate for fluid alone?** | Not as routine; protocol-led diuretics first ([ESICM 2025](https://doi.org/10.1007/s00134-025-08058-x)) (Module 05) |
+| **Delirium** | Daily screening, wake and breathe, mobilise, sleep, treat the cause ([consensus 2026](https://doi.org/10.1016/j.athoracsur.2026.10.056)). Dexmedetomidine for 12 hours did not cut complications, 30% against 32% ([DOCS 2026](https://doi.org/10.1016/j.bja.2025.09.026)) (Module 12) |
+| **Oxygen target on a ventilator** | 88 to 92% did not save lives: 35.4% against 34.9% in 16,500 patients ([UK-ROX 2025](https://doi.org/10.1001/jama.2025.9663)) (Module 13) |
+| **Leg on femoral ECMO** | At least hourly checks and a preventive distal perfusion cannula ([consensus 2026](https://doi.org/10.1016/j.athoracsur.2026.03.077)) (Module 06) |
+
+**References for this section**
+
+- **RATE 2026.** Minnen, et al. Lancet 2026;408:357-366. [Open](https://doi.org/10.1016/S0140-6736(26)00851-2). Read: abstract.
+- **SODa-BIC 2026.** N Engl J Med 2026;395:1062-1074. [Open](https://doi.org/10.1056/NEJMoa2600526). Read: abstract.
+- **FARES-II 2025.** JAMA 2025;333:1781-1792. [Open](https://doi.org/10.1001/jama.2025.3501). Read: abstract.
+- **Oosterom-Eijmael 2026.** JAMA 2026;336:765-773. [Open](https://doi.org/10.1001/jama.2026.9268). Read: abstract.
+- **French AF guideline 2026.** Ann Intensive Care 2026;16:100159. [Open](https://doi.org/10.1016/j.aicoj.2026.100159). Read: recommendations.
+- **French cardiogenic shock guideline 2026.** Ann Intensive Care 2026;16:100038. [Open](https://doi.org/10.1016/j.aicoj.2026.100038). Read: recommendations.
+- **ESICM 2025.** Fluid therapy, part 3. Intensive Care Med 2025;51:1749-1763. [Open](https://doi.org/10.1007/s00134-025-08058-x). Read: abstract.
+- **Delirium consensus 2026.** Abdulaziz, et al. Ann Thorac Surg 2026. [Open](https://doi.org/10.1016/j.athoracsur.2026.10.056). Read: abstract.
+- **DOCS 2026.** Lei, et al. Br J Anaesth 2026;136:55-64. [Open](https://doi.org/10.1016/j.bja.2025.09.026). Read: abstract.
+- **UK-ROX 2025.** Martin, et al. JAMA 2025;334:398-408. [Open](https://doi.org/10.1001/jama.2025.9663). Read: abstract.
+- **Limb ischaemia consensus 2026.** Said, et al. Ann Thorac Surg 2026;122:1451-1461. [Open](https://doi.org/10.1016/j.athoracsur.2026.03.077). Read: abstract.
+
+Added 1 January 2027. Not checked by a consultant.
