@@ -1,0 +1,163 @@
+[
+ {
+  "q": "Going along the aorta from the heart, what order do the root needle, clamp and arterial cannula sit in?",
+  "a": "- **Root needle, clamp, arterial cannula**\n- Cardioplegia stays on the heart side; the patient is perfused from the far side",
+  "sec": "How to read the maps",
+  "src": "Cardiac 14",
+  "tag": "decision"
+ },
+ {
+  "q": "When do you need a cannula in each cava instead of one two-stage cannula?",
+  "a": "- When the **right heart will be opened**\n- For most **mitral** surgery\n- Add snares if the right atrium is opened",
+  "sec": "How to read the maps",
+  "src": "Cardiac 14, venous cannulation",
+  "tag": "decision"
+ },
+ {
+  "q": "Root replacement: where do cardioplegia and the vent go?",
+  "a": "- Cardioplegia into **both ostia plus retrograde**\n- Vent through the **right upper lung vein**",
+  "sec": "Aorta: root and ascending",
+  "src": "TSRA Clinical Scenarios, root replacement",
+  "tag": "decision"
+ },
+ {
+  "q": "Porcelain aorta: inflow, clamp and cardioplegia?",
+  "a": "- **Right axillary** side graft\n- **No clamp** until the ascending aorta is replaced under arrest, then clamp the graft\n- **Retrograde**, so debris is not blown towards the coronaries",
+  "sec": "Aorta: root and ascending",
+  "src": "TSRA Clinical Scenarios ch. 36",
+  "tag": "decision"
+ },
+ {
+  "q": "Hemiarch: where do you cannulate, and how is the brain perfused?",
+  "a": "- **Right axillary** through a side graft; two-stage venous\n- At arrest, **clamp the innominate** and perfuse through the same line\n- 10 to 15 mL/kg/min, right radial 40 to 80 mmHg",
+  "sec": "Aorta: arch and type A dissection",
+  "src": "EACTS/STS 2024 aorta; EACTS 2024 bypass; Fong 2013",
+  "tag": "decision"
+ },
+ {
+  "q": "Total arch: when do you perfuse both sides of the brain from the start?",
+  "a": "- When arrest is expected to pass **40 min**\n- Add the left subclavian if the circle of Willis is incomplete",
+  "sec": "Aorta: arch and type A dissection",
+  "src": "EACTS/STS 2024 aorta",
+  "tag": "number"
+ },
+ {
+  "q": "Type A dissection: arterial sites in order, AATS 2021?",
+  "a": "- **Right axillary**, or **direct true lumen** with imaging (IIa, B)\n- Then **femoral** (IIb, B)",
+  "sec": "Aorta: arch and type A dissection",
+  "src": "AATS 2021 consensus",
+  "tag": "decision"
+ },
+ {
+  "q": "Type A dissection: how do you check flow as bypass starts?",
+  "a": "- **Both radial pressures**, **NIRS** both sides, **TOE**\n- A fall means the false lumen is being fed: change the site",
+  "sec": "Aorta: arch and type A dissection",
+  "src": "Cardiac 6, type A operation",
+  "tag": "decision"
+ },
+ {
+  "q": "A cannula dissects the aorta. Where does inflow move to?",
+  "a": "- **Stop flow** and take the cannula out\n- **Right axillary** if time, then **femoral**, then **true lumen** over a wire with TOE\n- Cardioplegia retrograde",
+  "sec": "Aorta: arch and type A dissection",
+  "src": "TSRA Clinical Scenarios ch. 55",
+  "tag": "decision"
+ },
+ {
+  "q": "Left heart bypass: drain from where, return to where, and what about cardioplegia?",
+  "a": "- Drain: **left lower lung vein** or left atrial appendage\n- Return: **femoral artery** or distal descending aorta\n- **None**: the heart keeps beating",
+  "sec": "Aorta: descending and thoracoabdominal",
+  "src": "TSRA Clinical Scenarios ch. 59",
+  "tag": "decision"
+ },
+ {
+  "q": "Arrest through the left chest and you cannot give cardioplegia. What may help the heart?",
+  "a": "- A bolus of **potassium chloride** just before arrest",
+  "sec": "Aorta: descending and thoracoabdominal",
+  "src": "EACTS/STS 2024 aorta",
+  "tag": "decision"
+ },
+ {
+  "q": "AVR for severe regurgitation: cardioplegia and vent plan?",
+  "a": "- **Retrograde first**, then into each **ostium**\n- Vent ready early\n- **No cooling** until you can clamp: fibrillation distends the ventricle",
+  "sec": "Aortic valve",
+  "src": "TSRA Clinical Scenarios, aortic regurgitation",
+  "tag": "decision"
+ },
+ {
+  "q": "Small incision mitral: where do the cannulas go?",
+  "a": "- Long **femoral venous** cannula, tip in the SVC; jugular if drainage is poor\n- **Femoral artery**, wire seen in the descending aorta\n- Clamp through its own stab in the chest wall",
+  "sec": "Mitral, tricuspid, pulmonary and combined valves",
+  "src": "Cardiac 1",
+  "tag": "decision"
+ },
+ {
+  "q": "Pulmonary valve replacement: when must you clamp and arrest the heart?",
+  "a": "- When there is an **ASD or VSD**, because air can cross to the left\n- Otherwise the heart can beat",
+  "sec": "Mitral, tricuspid, pulmonary and combined valves",
+  "src": "Cardiac 3; TSRA Clinical Scenarios",
+  "tag": "decision"
+ },
+ {
+  "q": "CABG plus AVR, and CABG plus mitral: how does the venous cannula differ?",
+  "a": "- AVR: one **two-stage**\n- Mitral: **both cavae**",
+  "sec": "Coronary surgery",
+  "src": "TSRA ch. 54; TSRA Clinical Scenarios",
+  "tag": "decision"
+ },
+ {
+  "q": "Redo sternotomy: injury on re-entry with peripheral bypass first, against central cannulation?",
+  "a": "- **1.8%** against **8.3%**\n- 258 reoperations, not randomised",
+  "sec": "Other adult operations",
+  "src": "Ata 2020",
+  "tag": "number"
+ },
+ {
+  "q": "Atrial myxoma: two things you must not do when cannulating?",
+  "a": "- Do not touch the heart **before the clamp**\n- Do not vent through the **right upper lung vein**: vent the root",
+  "sec": "Other adult operations",
+  "src": "TSRA Clinical Scenarios, myxoma",
+  "tag": "decision"
+ },
+ {
+  "q": "LVAD: where does the arterial cannula go, and why there?",
+  "a": "- **Distal ascending aorta**, to leave room for the outflow graft\n- A left vent is usually not needed",
+  "sec": "Other adult operations",
+  "src": "ISHLT 2023 MCS guideline",
+  "tag": "decision"
+ },
+ {
+  "q": "Warden or sinus venosus repair: where does the upper venous cannula go?",
+  "a": "- **Very high on the SVC** or in the **innominate vein**\n- A left SVC gets its own cannula",
+  "sec": "Children: holes and right heart",
+  "src": "Congenital 9 and 12; Kumar 2020",
+  "tag": "decision"
+ },
+ {
+  "q": "Interrupted arch: how do you perfuse the whole body?",
+  "a": "- **Two arterial cannulas on a Y**: ascending aorta and lung trunk through the duct\n- **Snare the branch lung arteries**\n- Or one graft on the innominate",
+  "sec": "Children: great arteries, arch and single ventricle",
+  "src": "TSRA ch. 95; TSRA Clinical Scenarios ch. 73",
+  "tag": "decision"
+ },
+ {
+  "q": "ALCAPA and common trunk: what do you snare as bypass starts, and why?",
+  "a": "- **Both lung arteries**\n- ALCAPA: cardioplegia is not lost into the lungs\n- Trunk: the body is not robbed of flow",
+  "sec": "Children: great arteries, arch and single ventricle",
+  "src": "Congenital 11 and 12",
+  "tag": "decision"
+ },
+ {
+  "q": "Norwood: where can the arterial graft go?",
+  "a": "- **3.5 mm** graft on the **right subclavian** or **innominate** artery\n- It can become the shunt",
+  "sec": "Children: great arteries, arch and single ventricle",
+  "src": "Congenital 10",
+  "tag": "number"
+ },
+ {
+  "q": "Persistent left SVC: what does it change?",
+  "a": "- **Retrograde cardioplegia** is unreliable, even with the vein snared\n- **Snare** it if NIRS holds; if not, **cannulate** it",
+  "sec": "When the plan has to change",
+  "src": "Cardiac 14; Congenital 12",
+  "tag": "decision"
+ }
+]

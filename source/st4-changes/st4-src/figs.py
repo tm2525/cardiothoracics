@@ -684,6 +684,11 @@ except ImportError:
     pass
 
 try:
+    from figs_k37 import *  # noqa: F401,F403  cannula and cardioplegia maps, 1 January 2027
+except ImportError:
+    pass
+
+try:
     from figs_img import *  # noqa: F401,F403  reading echo and CT, 1 January 2027
 except ImportError:
     pass
