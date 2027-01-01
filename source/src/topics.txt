@@ -131,8 +131,8 @@ rhythmicu | Pacing and arrhythmias | ICU
  g: ecg
  k: rhythm, postop
 ventilation | Ventilation and blood gases | ICU
- n: c17--respiratory-failure-and-ards, k3
- c: k3
+ n: c17--respiratory-failure-and-ards, k3, k30
+ c: k3, k30
  i: resp, abg, crash/11
  x: xi--p-f-ratio-berlin-ards-and-oxygenation-index
 drugs | Drugs and doses | ICU
@@ -163,8 +163,8 @@ segments | Segmentectomy and lung anatomy | Thoracic
  c: t9, k22
  a: Right S6 segmentectomy; Left S6 segmentectomy; Lingulectomy; Subsegments: right upper lobe; Subsegments: left upper lobe; Pulmonary vein patterns; Segmental branch variants
 pleura | Pleura, drains and empyema | Thoracic
- n: t11, k7, em2
- c: t11, k7, em2
+ n: t11, k7, em2, k30
+ c: t11, k7, em2, k30
  a: Decortication and chest drains; Chest incisions and drains; Extrapleural pneumonectomy
  x: xt--light-s-criteria, xt--rapid-score, xt--lent-score
 airway | Airway | Thoracic
