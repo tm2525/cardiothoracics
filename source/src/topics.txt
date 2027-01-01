@@ -148,13 +148,13 @@ rhythmicu | Pacing and arrhythmias | ICU
  g: ecg
  k: rhythm, postop
 ventilation | Ventilation and blood gases | ICU
- n: c17--respiratory-failure-and-ards, k3, k30, k44--control-of-breathing, k44--matching-air-to-blood-and-why-oxygen-falls, k44--how-blood-carries-oxygen, k44--reading-acid-and-base-in-five-steps, k44--ventilator-modes-in-plain-words
+ n: c17--ards-and-ventilator-settings-the-evidence-an-examiner-expects, c17--respiratory-failure-and-ards, k3, k30, k44--control-of-breathing, k44--matching-air-to-blood-and-why-oxygen-falls, k44--how-blood-carries-oxygen, k44--reading-acid-and-base-in-five-steps, k44--acid-and-base-the-harder-questions, k44--closing-capacity-and-the-chemoreceptors, k44--ventilator-modes-in-plain-words
  c: k3, k30, k44
  a: Lung ultrasound: where to put the probe
  i: resp, abg, crash/11
  x: xi--p-f-ratio-berlin-ards-and-oxygenation-index
 drugs | Drugs and doses | ICU
- n: k13, c17--drugs, k44--anaesthetic-and-painkilling-drugs, k44--antibiotics-resistance-and-pneumonia-on-the-ventilator, k45--steroid-cover-for-surgery
+ n: k13, c17--inotropes-and-pressors-receptors-trials-and-a-way-to-choose, c17--drugs, k44--anaesthetic-and-painkilling-drugs, k44--antibiotics-resistance-and-pneumonia-on-the-ventilator, k45--steroid-cover-for-surgery
  c: k13, k44, k45
  i: drugs, conv, shock/1, shock/2
 pe | Pulmonary embolism and CTEPH | ICU

@@ -152,5 +152,33 @@
   "sec": "What valves are made of and how they fail",
   "src": "Schoen 2005 (abstract)",
   "tag": "physiology"
+ },
+ {
+  "q": "What does the delta ratio tell you?",
+  "a": "- Rise in gap ÷ fall in bicarbonate\n- **1 to 2**: pure high-gap acidosis\n- **Below 1**: normal-gap acidosis as well\n- **Above 2**: metabolic alkalosis as well",
+  "sec": "Acid and base, the harder questions",
+  "src": "Standard teaching; Kraut 2007 (abstract) for its limits",
+  "tag": "advanced"
+ },
+ {
+  "q": "In the Stewart view, which three things set the pH?",
+  "a": "- **Carbon dioxide**\n- **Strong ion difference**\n- **Weak acids**, mainly albumin\n- Bicarbonate is a result, not a cause",
+  "sec": "Acid and base, the harder questions",
+  "src": "Story 2004 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Why does saline cause acidosis?",
+  "a": "- It **lowers the strong ion difference** (chloride)\n- Not by diluting bicarbonate",
+  "sec": "Acid and base, the harder questions",
+  "src": "Morgan 2005",
+  "tag": "advanced"
+ },
+ {
+  "q": "What is closing capacity and why does age matter?",
+  "a": "- Lung volume at which **basal airways shut**\n- **Rises** with age and smoking; FRC **falls** lying flat and asleep\n- When it passes FRC, oxygen drops",
+  "sec": "Closing capacity and the chemoreceptors",
+  "src": "Wahba 1996 (abstract); standard teaching",
+  "tag": "advanced"
  }
 ]

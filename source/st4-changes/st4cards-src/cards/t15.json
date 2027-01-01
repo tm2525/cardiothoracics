@@ -796,5 +796,26 @@
   "sec": "Guideline updates to check (15 December 2026)",
   "src": "Thoracic 15; WSES-AAST 2025",
   "tag": "viva"
+ },
+ {
+  "q": "UK-REBOA result?",
+  "a": "- Deaths **54 v 42%**\n- **87%** chance of harm",
+  "sec": "Less common chest and heart trauma: balloon, bullet, blow",
+  "src": "Jansen 2023 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Commotio cordis or contusion?",
+  "a": "- Commotio: **VF in a normal heart**, blow just before the T peak, shock fast\n- Contusion: muscle damage, troponin, abnormal ECG or echo",
+  "sec": "Less common chest and heart trauma: balloon, bullet, blow",
+  "src": "Maron 2010; standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Why repeat the echo after a repaired cardiac stab?",
+  "a": "- **23%** had a late lesion\n- Most often a **VSD**",
+  "sec": "Less common chest and heart trauma: balloon, bullet, blow",
+  "src": "Cha 1993 (abstract)",
+  "tag": "advanced"
  }
 ]
