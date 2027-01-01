@@ -1429,9 +1429,9 @@
  },
  {
   "q": "What is the current position on mechanical support in infarct-related shock compared with the TSRA book?",
-  "a": "- Book: **IABP before induction** for every emergency CABG and in shock\n- ESC 2023: routine IABP in shock **III B** (IABP-SHOCK II)\n- **2025 ACC/AHA ACS**: microaxial pump may reduce mortality in selected AMI shock (**DanGer Shock**), more bleeding, limb ischaemia, renal failure\n- Routine non-culprit PCI in shock not recommended\n- Current answer: **no routine IABP; microaxial pump for selected STEMI shock**",
+  "a": "- Book: **IABP before induction** for every emergency CABG and in shock\n- ESC 2023: routine IABP in shock **III B** (IABP-SHOCK II)\n- **2025 ACC/AHA ACS**: microaxial pump in selected STEMI shock **2a**; routine IABP or VA-ECMO **3: No benefit**\n- Routine non-culprit PCI in shock: **3: Harm**\n- Current answer: **no routine IABP; microaxial pump for selected STEMI shock**",
   "sec": "Viva case: acute myocardial infarction and unstable angina (TSRA Clinical Scenarios ch. 35)",
-  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 35",
+  "src": "TSRA Clinical Scenarios 2nd ed. (2020) ch. 35; ACC/AHA 2025 ACS guideline, journal PDF",
   "tag": "guideline"
  },
  {
@@ -2600,7 +2600,7 @@
   "q": "How long should a P2Y12 inhibitor be stopped before urgent CABG (ACC/AHA 2025)?",
   "a": "- Urgent: ideally **at least 24 hours**\n- Elective: ticagrelor **3 to 5 days**, clopidogrel **5**, prasugrel **7**\n- Restart when bleeding risk allows, typically **24 to 72 hours**\n- EACTS 2024 elective: ticagrelor at least 3, clopidogrel 5, prasugrel 7",
   "sec": "ACC/AHA 2025 acute coronary syndromes guideline: what it adds for the surgeon",
-  "src": "ACC/AHA 2025 ACS guideline, Table 8 (web extraction); EACTS 2024",
+  "src": "ACC/AHA 2025 ACS guideline, Table 8 (journal PDF); EACTS 2024",
   "tag": "number"
  },
  {
@@ -2609,5 +2609,33 @@
   "sec": "ACC/AHA 2025 acute coronary syndromes guideline: what it adds for the surgeon",
   "src": "Sartipy, EJCTS 2026 (ezag248), web extraction",
   "tag": "trial"
+ },
+ {
+  "q": "When does ACC/AHA 2025 support CABG in STEMI?",
+  "a": "- PCI not feasible or failed, **large area at risk**: emergency or urgent CABG (**2a, B-NR**)\n- Culprit stented, complex LAD or left main disease left: **elective CABG** (2a, C-EO)\n- Shock: culprit by PCI or CABG, whatever the time (**1, B-R**)",
+  "sec": "ACC/AHA 2025 acute coronary syndromes guideline: what it adds for the surgeon",
+  "src": "ACC/AHA 2025 ACS guideline, journal PDF",
+  "tag": "guideline"
+ },
+ {
+  "q": "In NSTE-ACS with multivessel disease, when may CABG be preferred (ACC/AHA 2025)?",
+  "a": "- Left main with complex disease\n- Complex or diffuse multivessel disease\n- **Diabetes with LAD** disease\n- **Severe LV dysfunction** with multivessel or complex left main disease\n- Overall choice by complexity and comorbidity: class 1, C-EO",
+  "sec": "ACC/AHA 2025 acute coronary syndromes guideline: what it adds for the surgeon",
+  "src": "ACC/AHA 2025 ACS guideline, journal PDF, Table 16",
+  "tag": "decision"
+ },
+ {
+  "q": "Mechanical complication after infarction: what does ACC/AHA 2025 say?",
+  "a": "- Manage where there is **cardiac surgery** (1, C-EO)\n- Short-term support as a **bridge to surgery** (2a, B-NR); device not settled\n- Surgery is the treatment of choice; mortality about **40%**; exact timing uncertain",
+  "sec": "ACC/AHA 2025 acute coronary syndromes guideline: what it adds for the surgeon",
+  "src": "ACC/AHA 2025 ACS guideline, journal PDF",
+  "tag": "guideline"
+ },
+ {
+  "q": "ACC/AHA 2025 accepts a haemoglobin of 10 g/dL in ACS. Does that apply after CABG?",
+  "a": "**No.** It is 2b and rests on MINT, which **excluded patients due for cardiac surgery** and narrowly missed its end point (16.9% v 14.5%, P = 0.07).",
+  "sec": "ACC/AHA 2025 acute coronary syndromes guideline: what it adds for the surgeon",
+  "src": "ACC/AHA 2025 ACS guideline, journal PDF",
+  "tag": "viva"
  }
 ]

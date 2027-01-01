@@ -1661,7 +1661,7 @@ Added 18 December 2026. Tests when CABG has a place in acute coronary syndromes 
 - Mechanical complication timing: chapter 5 to 7 days; the table near the top of this tab gives septal rupture about day 5, free wall within 14 days, papillary muscle median 13 hours.
 
 **Current position (checked 18 December 2026).**
-- Mechanical support in infarct-related shock: the 2025 ACC/AHA/ACEP/NAEMSP/SCAI acute coronary syndromes guideline (Rao SV, O'Donoghue ML, Ruel M, et al., Circulation 2025, doi 10.1161/CIR.0000000000001309) says a microaxial flow pump may reduce mortality in selected patients with AMI cardiogenic shock (based on one trial, DanGer Shock), at the cost of more bleeding, limb ischaemia and renal failure, so access and weaning need care; emergency culprit-vessel revascularisation is indicated in shock, and routine PCI of non-culprit arteries in shock is not recommended (AHA "Top things to know" page, https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know; society summary, classes not shown there). Together with ESC 2023 (routine IABP in shock III B) and the ESC 2026 heart failure classes in Cardiac 15, the current answer is no routine balloon pump; a microaxial pump for selected STEMI shock. Book said: balloon pump before induction for every emergency CABG and in shock.
+- Mechanical support in infarct-related shock: the 2025 ACC/AHA/ACEP/NAEMSP/SCAI acute coronary syndromes guideline (Rao SV, O'Donoghue ML, Ruel M, et al., Circulation 2025, doi 10.1161/CIR.0000000000001309) says a microaxial flow pump may reduce mortality in selected patients with AMI cardiogenic shock (based on one trial, DanGer Shock), at the cost of more bleeding, limb ischaemia and renal failure, so access and weaning need care; emergency culprit-vessel revascularisation is indicated in shock, and routine PCI of non-culprit arteries in shock is not recommended (AHA "Top things to know" page, https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know; society summary). Classes, read from the guideline on 1 January 2027: microaxial pump 2a, routine balloon pump or VA-ECMO 3: No benefit. Together with ESC 2023 (routine IABP in shock III B) and the ESC 2026 heart failure classes in Cardiac 15, the current answer is no routine balloon pump; a microaxial pump for selected STEMI shock. Book said: balloon pump before induction for every emergency CABG and in shock.
 
 Source: TSRA Clinical Scenarios in Cardiothoracic Surgery, 2nd ed. (TSRA 2020), ch. 35, "Acute myocardial infarction/unstable angina", by Basil S. Nasir and James E. Davies, Jr., pp. 294 to 301 (Tobin's uploaded copy, read in full). Cited by the chapter; not read: Hillis 2011 ACCF/AHA CABG guideline; Antman 2004 STEMI guideline; Jneid 2012 UA/NSTEMI focused update.
 
@@ -1841,7 +1841,7 @@ Source: FAME 3 acute coronary syndrome analysis, 2025, read only through the EAP
 
 ## ACC/AHA 2025 acute coronary syndromes guideline: what it adds for the surgeon
 
-Added 1 January 2027 from Rao SV, O'Donoghue ML, Ruel M, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI guideline for the management of patients with acute coronary syndromes. Circulation 2025;151:e771-e862, doi:10.1161/CIR.0000000000001309. Read by web extraction from the American College of Cardiology Georgia chapter's copy: take-home messages, Table 8 and the antithrombotic sections. **The CABG, shock and mechanical complication tables were beyond the part that could be read.** Classes marked "secondary" are from a Cleveland Clinic summary. ESC 2023 (section above) remains the guideline to quote in the UK.
+Added 1 January 2027 from Rao SV, O'Donoghue ML, Ruel M, et al. 2025 ACC/AHA/ACEP/NAEMSP/SCAI guideline for the management of patients with acute coronary syndromes. Circulation 2025;151:e771-e862, doi:10.1161/CIR.0000000000001309. Updated the same day from the journal PDF that Tobin uploaded (92 pages). Read: the take-home messages, Table 8, and the sections on CABG, multivessel disease, shock, mechanical support, mechanical and electrical complications, anaemia, and antiplatelet drugs after discharge. The parts on first assessment, fibrinolysis, lipids and rehabilitation were only skimmed. The classes below are from the guideline's own tables. ESC 2023 (section above) remains the guideline to quote in the UK.
 
 ### Stopping a P2Y12 inhibitor before CABG (Table 8; no class printed)
 | Drug | Elective: stop for | Urgent CABG |
@@ -1852,24 +1852,61 @@ Added 1 January 2027 from Rao SV, O'Donoghue ML, Ruel M, et al. 2025 ACC/AHA/ACE
 
 Restart when the bleeding risk allows, typically 24 to 72 hours after surgery. EACTS 2024 agrees on elective stopping: ticagrelor at least 3 days, clopidogrel 5, prasugrel 7 (Cardiac 10).
 
-### Revascularisation and shock
-| Point | Class | How read |
+### When to operate
+| Recommendation | Class | Level |
 |---|---|---|
-| Multivessel disease: complete revascularisation. In NSTE-ACS, choose CABG or multivessel PCI by disease complexity and comorbidity | 1 | Guideline take-home message; class secondary |
-| Shock: emergency revascularisation of the culprit; no routine PCI of other arteries at the same time | Not seen | Guideline take-home message |
-| Microaxial flow pump in selected infarct shock: reasonable to reduce death; more bleeding, limb ischaemia and renal failure | 2a | Class secondary |
-| Mechanical support as a bridge to surgery for a mechanical complication | 2a | Secondary |
-| Routine balloon pump or ECMO in infarct shock | 3 | Secondary |
-| Red cell transfusion to keep haemoglobin at 10 g/dL in ACS with anaemia, not bleeding: may be reasonable | Not seen | Guideline take-home message |
+| STEMI, PCI not feasible or failed, large area at risk: emergency or urgent CABG | 2a | B-NR |
+| STEMI, culprit already stented, complex disease of the LAD or left main: **elective CABG** for the rest | 2a | C-EO |
+| NSTE-ACS, multivessel disease: choose CABG or PCI by complexity and comorbidity | 1 | C-EO |
+| Keep parenteral anticoagulation going until revascularisation | 1 | C-LD |
 
-How it compares: ESC 2023 makes routine balloon pumping III B in shock without a mechanical complication. The ESC 2026 heart failure guideline gives the microaxial pump IIa (Cardiac 15). On these points Europe and America broadly agree.
+- In NSTE-ACS with multivessel disease, CABG may be preferred for (Table 16): left main with complex disease; complex or diffuse multivessel disease; diabetes with LAD disease; multivessel or complex left main disease with severe LV dysfunction.
+- Timing: no trial. Observational studies found similar results with CABG within 3 days and later. In NSTE-ACS, surgery "could be considered" before discharge. After STEMI the best time is unclear.
+- Stopping heparin early risks reinfarction, most of all in the first 4 to 8 hours.
+- SGLT2 inhibitors: stop 3 days before surgery, ertugliflozin 4.
+
+### Shock
+| Recommendation | Class | Level |
+|---|---|---|
+| Emergency revascularisation of the culprit by PCI **or CABG**, whatever the time since onset | 1 | B-R |
+| Routine PCI of other arteries at the same sitting | 3: Harm | B-R |
+| Microaxial flow pump in selected STEMI with severe or refractory shock | 2a | B-R |
+| Routine balloon pump or VA-ECMO in infarct shock | 3: No benefit | B-R |
+
+- "Selected" means like the DanGer Shock patients: SCAI stage C, D or E, not comatose, no overt RV failure, leg arteries big enough.
+- In the SHOCK trial 36% of the revascularised patients had CABG.
+
+### Mechanical complications
+| Recommendation | Class | Level |
+|---|---|---|
+| Manage where there is cardiac surgery | 1 | C-EO |
+| Short-term mechanical support as a bridge to surgery | 2a | B-NR |
+
+- Surgery is still the treatment of choice, with a mortality of about 40%. Early repair is preferred, but the exact timing is uncertain. Mortality is lower after 7 days, partly because only survivors get that far.
+- Which device is not settled. A balloon pump cuts the shunt in septal rupture. Results with VA-ECMO conflict: lower mortality than balloon pump alone in one review (29% against 52%), higher in a US database (odds ratio 2.8).
+- Catheter repair, transplant or a durable LVAD are options for selected patients.
+
+### Also useful
+| Recommendation | Class | Level |
+|---|---|---|
+| Transfuse to keep haemoglobin at 10 g/dL or more in ACS with anaemia: may be reasonable | 2b | B-R |
+| ICD if LVEF is 40% or less in selected patients, at least 40 days after infarction **and** 90 days after revascularisation | 1 | A |
+| On an anticoagulant: stop aspirin after 1 to 4 weeks, continue the P2Y12 inhibitor | 1 | B-R |
+
+- The transfusion line rests on MINT, which **excluded patients due for cardiac surgery** and narrowly missed its end point (16.9% against 14.5%, P = 0.07). Do not use it as a trigger after CABG.
+- LVEF up to 40% counts only with inducible VT; otherwise 35% or less with symptoms, or 30% or less (Table 17).
+- Late pericarditis after infarction: high-dose aspirin and colchicine. Avoid steroids and other NSAIDs: risk of rupture.
+- LV thrombus: usually 3 months of anticoagulation, then repeat the imaging.
+
+How it compares: ESC 2023 makes emergency CABG I B in shock when PCI cannot be done, routine balloon pumping III B, and a balloon pump for a mechanical complication IIa C. The ESC 2026 heart failure guideline gives the microaxial pump IIa (Cardiac 15). On these points Europe and America broadly agree.
 
 ### Dual antiplatelet therapy after CABG for ACS: TACSI re-analysed
 - Sartipy U, Heuts S, Jeppsson A. Eur J Cardiothorac Surg 2026;68(11-12):ezag248: a Bayesian re-analysis of TACSI (2,201 patients). It was not prespecified.
 - Chance that a year of ticagrelor plus aspirin gives a worthwhile ischaemic benefit (1 percentage point or more): **6%** (2 to 8% across the priors).
 - Chance of at least 1 percentage point more major bleeding: **98%**.
 - The authors conclude that the findings do not support routine use. It supports the TACSI line earlier in this tab. ESC 2023 still prints 12 months (I C), so say both.
+- ACC/AHA 2025 gives at least 12 months of dual therapy after ACS if bleeding risk is not high (1, A). Its text warns that the trials did not randomise CABG patients as such, and that many never restarted the drug after surgery.
 
 Viva line: "For urgent CABG on ticagrelor I want at least 24 hours if the patient can wait, and three days if it is elective. In infarct shock I open the culprit first. I would not use a routine balloon pump."
 
-Source: Rao SV, et al. Circulation 2025;151:e771-e862 (web extraction, part of the guideline). https://accga.org/wp-content/uploads/2025-acc-aha-acep-naemsp-scai-guideline-for-the-management-of-patients-with-acute-coronary-syndromes.pdf American Heart Association, Top things to know. https://professional.heart.org/en/science-news/2025-guideline-for-the-management-of-patients-with-acute-coronary-syndromes/top-things-to-know Cleveland Clinic Consult QD (secondary). https://consultqd.clevelandclinic.org/new-guideline-on-acute-coronary-syndromes-key-takeaways-for-cardiologists Sartipy U, et al. 2026 (web extraction). https://academic.oup.com/ejcts/article/68/11-12/ezag248/9065543
+Source: Rao SV, et al. Circulation 2025;151:e771-e862 (journal PDF, sections as listed above). https://doi.org/10.1161/CIR.0000000000001309 Sartipy U, et al. 2026 (web extraction). https://academic.oup.com/ejcts/article/68/11-12/ezag248/9065543
