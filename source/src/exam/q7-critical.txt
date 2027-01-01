@@ -1,0 +1,184 @@
+# Critical care after surgery
+
+S: Four hours after CABG a patient goes into ventricular fibrillation in the intensive care unit. What should happen first?
++ Up to three shocks in a row, before compressions
+- Two minutes of chest compressions, then one shock
+- Adrenaline 1 mg, then a shock
+- Immediate resternotomy before any shock
+- Amiodarone 300 mg, then a shock
+E: After cardiac surgery a shock or pacing is given first if it can be done within a minute, because compressions can damage grafts and the sternum. If three shocks fail, compress and reopen the chest within five minutes. Full-dose adrenaline is avoided, because a returning pulse could burst the suture lines.
+R: Dunning 2017 The Society of Thoracic Surgeons Expert Consensus for the Resuscitation of Patients Who Arrest After Cardiac Surgery
+K: cardiac arrest after cardiac surgery three stacked shocks resternotomy 5 minutes adrenaline
+
+S: After aortic valve replacement a patient has BP 82/45, cardiac index 3.4 l/min/m², CVP 7, wedge 9, warm hands and lactate 2.1. What is the best drug?
++ Noradrenaline
+- Dobutamine
+- Milrinone
+- Adrenaline
+- Levosimendan
+E: High output with low pressure is vasoplegia. Check for bleeding, sepsis and anaphylaxis, then give noradrenaline and add vasopressin early. Methylene blue and hydroxocobalamin are rescue drugs. Inotropes would widen the vessels further.
+R: Busse 2020 vasoplegic syndrome following cardiothoracic surgery: review of pathophysiology and update of treatment options
+K: vasoplegia after cardiac surgery noradrenaline vasopressin methylene blue
+
+S: A 30-year-old man after mitral repair has BP 85/60, cardiac index 1.7, CVP 16, wedge 17 and pulmonary artery pressure 30/17. TOE shows no collection and poor movement of both ventricles. What is the haemodynamic state?
++ Failure of both ventricles
+- Hypovolaemia
+- Vasoplegia
+- Isolated right ventricular failure
+- Massive pulmonary embolism
+E: Low index with high filling pressures on both sides means pump failure, once tamponade is ruled out. In isolated right failure the wedge pressure would be low. Next look for a cause that can be fixed: graft, valve, rhythm, then give an inotrope and think about support early.
+R: Lomivorotov 2017 low-cardiac-output syndrome after cardiac surgery
+K: low cardiac output syndrome haemodynamic profile CVP wedge cardiac index
+
+S: Which blood loss is the most widely accepted trigger for re-exploration for bleeding after cardiac surgery with normal clotting?
++ More than 400 ml in the first hour
+- More than 100 ml in the first hour
+- More than 100 ml/h for two hours
+- A haemoglobin fall of 10 g/l
+- Any blood-stained drainage at 24 hours
+E: Common triggers are over 400 ml in the first hour (500 ml in some books), 300 ml/h for 2 to 3 hours, 200 ml/h for 4 hours, or any tamponade. Delay raises mortality. Units differ, so learn your own protocol.
+R: Karthik 2004 reexploration for bleeding after coronary artery bypass surgery: risk factors, outcomes, and the effect of time delay
+K: re-exploration bleeding threshold ml per hour cardiac surgery 400
+
+S: A patient is bleeding after bypass. This is the viscoelastic test. What should you give?
+X: rotem
++ Fibrinogen concentrate or cryoprecipitate
+- Prothrombin complex concentrate with platelets
+- More protamine
+- Platelets
+- Recombinant factor VIIa
+E: Poor clot strength with a low fibrinogen trace points to fibrinogen. A long clotting time would suggest factor deficiency or leftover heparin. Treating by test result lowers transfusion. Factor VIIa is a last resort because of thrombosis.
+R: Casselman 2025 EACTS/EACTAIC Guidelines on patient blood management in adult cardiac surgery
+K: viscoelastic test FIBTEM low fibrinogen concentrate cryoprecipitate bleeding after bypass
+
+S: TRICS III compared restrictive and liberal transfusion in cardiac surgery. What was the restrictive trigger and the result?
++ Under 75 g/l, which was non-inferior
+- Under 75 g/l, which caused more strokes
+- Under 90 g/l, which was non-inferior
+- Under 60 g/l, which caused more deaths
+- Under 75 g/l, which lowered deaths
+E: The liberal group was transfused under 95 g/l in theatre and intensive care, and under 85 g/l on the ward. Restrictive practice used fewer units with no excess of the composite outcome at hospital discharge and six months.
+R: Mazer 2017 restrictive or liberal red-cell transfusion for cardiac surgery
+K: TRICS III restrictive transfusion 75 g/l
+
+S: On day 7 after valve surgery platelets have fallen from 210 to 74 and the leg is swollen with a new deep vein thrombosis. He is on prophylactic heparin. What should you do?
++ Stop all heparin and start another anticoagulant
+- Stop heparin and give platelets
+- Change to low molecular weight heparin at treatment dose
+- Start warfarin at once without other treatment
+- Continue heparin until the antibody test is back
+E: A fall over 50% at 5 to 10 days with new thrombosis makes heparin-induced thrombocytopenia very likely. Treat before the result. Warfarin alone can cause limb gangrene, platelets may feed clotting and low molecular weight heparin cross-reacts.
+R: Cuker 2018 American Society of Hematology 2018 guidelines for management of venous thromboembolism: heparin-induced thrombocytopenia
+K: HIT after cardiac surgery stop heparin argatroban bivalirudin platelet fall day 5-10
+
+S: A diabetic woman has a clicking sternum, fever and pus from the wound on day 12 after CABG. CT shows a retrosternal collection. What is the best treatment?
++ Re-open, debride, vacuum, then early closure
+- Six weeks of antibiotics and review
+- Percutaneous drainage alone
+- Rewire at once without debridement
+- Open packing with daily gauze changes until healed
+E: This is deep sternal infection. Dead bone and wires must go. Negative pressure stabilises the chest and is a bridge to closure. Right ventricular tear is the feared risk, so protect the heart with an interface dressing.
+R: PMID 28077503
+K: mediastinitis deep sternal wound infection debridement negative pressure flap
+
+S: On day 4 after bypass a 77-year-old on noradrenaline has abdominal pain out of proportion, lactate 7 and a distended abdomen. CT angiography shows patent main mesenteric arteries with diffuse narrowing of the branches. What is the diagnosis?
++ Non-occlusive mesenteric ischaemia
+- Embolus to the superior mesenteric artery
+- Acute pancreatitis
+- Mesenteric venous thrombosis
+- Colonic pseudo-obstruction
+E: Low flow and vasoconstrictors cause spasm without blockage. Improve output, cut vasopressors, and consider papaverine or prostaglandin into the artery. Dead bowel or peritonitis needs a laparotomy. An embolus would show a cut-off in the main vessel.
+R: Guillaume 2017 acute mesenteric ischemia cardiac surgery ; Clair 2016 mesenteric ischemia
+K: non-occlusive mesenteric ischaemia after cardiac surgery
+
+S: Which finding on day 2 after CABG is enough on its own to diagnose acute kidney injury by the KDIGO definition?
++ A rise in creatinine of 26 µmol/l in 48 hours
+- A rise in creatinine of 10 µmol/l within 24 hours
+- Urine output under 1 ml/kg/h for 2 hours
+- A rise in urea of 50% in 7 days
+- An eGFR under 60 ml/min on day 1
+E: KDIGO stage 1 is a creatinine rise of at least 26 µmol/l in 48 hours, or to 1.5 times baseline in 7 days, or urine output under 0.5 ml/kg/h for 6 hours. Low output, long bypass and nephrotoxic drugs are the causes you can influence.
+R: Khwaja 2012 KDIGO clinical practice guidelines for acute kidney injury
+K: KDIGO acute kidney injury definition creatinine 26 µmol/l 48 hours
+
+S: A ventilated patient after an oesophageal operation has PaO2/FiO2 of 110 mmHg on PEEP 10, both lungs shadowed and a normal heart. Which treatment has the best evidence for lowering mortality?
++ Prone position for 16 hours a day
+- High-frequency oscillation as first choice
+- Inhaled nitric oxide
+- Tidal volumes of 10 ml/kg
+- Intravenous salbutamol
+E: In PROSEVA, 28-day mortality fell from 32.8% to 16.0% with proning in severe ARDS. Keep tidal volume near 6 ml/kg predicted weight and plateau pressure at 30 or less. Nitric oxide improves oxygen for a while but not survival, and oscillation and salbutamol did harm.
+R: Guérin 2013 prone positioning in severe acute respiratory distress syndrome
+K: ARDS prone PROSEVA mortality PaO2/FiO2 150
+
+S: Eighteen hours after an uncomplicated CABG a patient will not wake. Sedation has been off for six hours, pupils are equal and there is left arm weakness with gaze to the right. What is the best next test?
++ CT head and CT angiography now
+- MRI in 48 hours
+- EEG in the morning
+- Wait another 12 hours
+- Carotid duplex on the ward today
+E: A focal sign means stroke until proved otherwise. CT excludes bleeding and CT angiography finds a large vessel blockage that can be treated by thrombectomy. Recent surgery makes thrombolysis unsuitable but does not rule out thrombectomy.
+R: Gaudino 2020 considerations for reduction of risk of perioperative stroke in adult patients undergoing cardiac and thoracic aortic operations: a scientific statement from the American Heart Association
+K: stroke after cardiac surgery CT angiography thrombectomy
+
+S: Pulmonary artery catheter readings after surgery: mean pulmonary artery pressure 34, wedge 12, cardiac output 4.0 l/min. What is the pulmonary vascular resistance?
++ 5.5 Wood units
+- 2.5 Wood units
+- 8.5 Wood units
+- 11.5 Wood units
+- 22 Wood units
+E: Resistance is the mean pulmonary artery pressure minus the wedge, divided by output: (34 − 12) ÷ 4.0 = 5.5 Wood units, or about 440 dyn·s/cm⁵. Under the 2022 definition, above 2 is abnormal.
+R: Humbert 2022 ESC/ERS Guidelines for the diagnosis and treatment of pulmonary hypertension
+K: pulmonary vascular resistance formula Wood units mean PAP wedge cardiac output
+
+S: After mitral surgery an arterial line reads 75/40 and looks flat with a slow upstroke. The cuff reads 118/60 and a fast flush shows no oscillation after the square wave. What is the explanation?
++ Overdamped line from a bubble or clot
+- Underdamped line from resonance in the tubing
+- Vasoplegia
+- Transducer placed too low
+- Severe aortic regurgitation
+E: An overdamped trace reads a falsely low systolic pressure. Flush, look for bubbles and clot, and check the cannula. An underdamped trace overshoots and reads too high. A transducer placed too low would read too high.
+R: PMID 32331527
+K: arterial line overdamped fast flush test systolic
+
+S: A patient had a tracheostomy on the intensive care unit 15 days ago. There is a 30 ml bright red bleed from the tube that stops by itself. What is the best plan?
++ Urgent look in theatre for an arterial fistula
+- Suction and observe on the ward
+- Change the tube at the bedside and go home
+- Tranexamic acid nebuliser and review next day
+- Topical silver nitrate to the stoma
+E: A small warning bleed can come before a fatal one, most often in the first month. For massive bleeding overinflate the cuff, and if that fails intubate from above and press the artery forward against the sternum with a finger. Then divide the innominate artery.
+R: Grant 2006 tracheo-innominate artery fistula after percutaneous tracheostomy
+K: tracheo-innominate fistula sentinel bleed cuff overinflate finger pressure
+
+S: Which change during weaning from ventilation after surgery most suggests that the heart, not the lungs, is the cause of failure?
++ Rising wedge pressure on a T-piece
+- Rapid shallow breathing index of 60
+- Maximum inspiratory pressure of −40 cmH2O
+- PaCO2 that stays at 5 kPa
+- A cuff leak of 200 ml
+E: Removing positive pressure raises venous return and left ventricular afterload. A weak ventricle then fails and the lungs flood. Treat with diuretic and vasodilator, and look for ischaemia or a valve problem. The other readings favour extubation.
+R: Teboul 2014 weaning-induced cardiac dysfunction: where are we today?
+H: k28--difficult-weaning-the-guideline-approach
+K: weaning failure cardiac cause positive pressure preload afterload extubation
+
+S: This ECG strip is from a patient in cardiac intensive care. Potassium is 7.1. What is the first treatment?
+X: ecg-k
++ Intravenous calcium
+- Insulin and dextrose
+- Nebulised salbutamol
+- Haemofiltration
+- Oral potassium binder
+E: Calcium steadies the heart muscle in minutes but does not lower potassium. Insulin with dextrose and salbutamol then move it into cells, and filtration or a working kidney removes it. Wide complexes mean arrest may be close.
+R: Lott 2021 European Resuscitation Council Guidelines 2021: cardiac arrest in special circumstances
+K: hyperkalaemia ECG calcium first insulin dextrose
+
+S: Which statement about perioperative steroids in adult cardiac surgery with bypass is supported by SIRS and DECS?
++ They do not lower death or major complications
+- They lower death in all patients
+- They raise stroke and should never be used
+- They lower the rate of AF by half
+- They lower infarction but raise infection
+E: Both large trials found no benefit in their main outcomes. SIRS found more myocardial injury by enzyme criteria. Routine use is not advised in adults. Patients already on long-term steroids still need cover.
+R: Whitlock 2015 methylprednisolone in patients undergoing cardiopulmonary bypass (SIRS) ; Dieleman 2012 intraoperative high-dose dexamethasone for cardiac surgery
+K: SIRS DECS steroids cardiopulmonary bypass methylprednisolone

@@ -1,0 +1,328 @@
+# cardiac-instruments | Cardiac instruments
+
+T: A clamp
+X: inst-satinsky
+P: You are handed this clamp. Name it and say what you would use it for.
+Q: What is it?
+A: A Satinsky type partial-occlusion (side-biting) vascular clamp | The jaw has three angles, so it holds part of a vessel wall and leaves the rest open | Fine atraumatic teeth (DeBakey pattern)
+Q: Give three uses.
+A: Top ends of vein grafts on the ascending aorta | Cuff of a vena cava or atrium: caval repair, cannulation site, tumour in the right atrium | Side repair of a great vessel
+Q: What can go wrong on the aorta?
+A: Loose plaque and stroke: scan the aorta from outside first | Dissection, more likely if pressure is high: drop systolic to about 90 to 100 mmHg | Slipping, with sudden bleeding | If the aorta is diseased, do not touch it: grafts from the mammary arteries, or a single clamp
+R: PMID 17532403 ; Zhao 2017 coronary artery bypass grafting with and without manipulation of the ascending aorta: a network meta-analysis
+H: c14--cannulation-for-bypass-6-choosing-the-site-calcified-aorta-type-a-diss
+K: partial occlusion clamp proximal anastomosis epiaortic stroke anaortic
+
+T: A needle holder
+X: inst-castro
+P: Here is a needle holder with a spring handle.
+Q: What is it and why this shape?
+A: Castroviejo needle holder | Held like a pen and turned by the fingers, so the wrist stays still | Spring handle with a light catch | Long forms reach deep vessels
+Q: Which stitches go with it?
+A: 7-0 or 8-0 polypropylene for coronary joins | 6-0 for vein to aorta is often held with it too | Larger needles bend the tips: use a heavier holder
+Q: How do you do a good coronary join?
+A: Opening about 1.5 times the width of the vessel | Needle from inside to outside on the coronary, full thickness, even bites | Take care at heel and toe, where narrowing starts | Test flow: transit time over 15 to 20 ml/min with low resistance index
+R: Neumann 2019 2018 ESC/EACTS Guidelines on myocardial revascularization
+H: c5--coronary-surgery-indications-conduits-complications-and-the-mechanical
+K: distal coronary anastomosis technique transit time flow pulsatility index
+
+T: Pipes for bypass
+X: inst-venous
+P: Two venous cannulas lie on the tray. One has two sets of holes. Two others have bent tips.
+Q: What is the difference?
+A: Two-stage cannula: one pipe through the right atrium, with holes in the cava and in the atrium | Two single cannulas: one in each cava, with tapes round them
+Q: When must you use two?
+A: Any operation inside the right heart: tricuspid valve, atrial septal hole, transseptal approach | Most mitral surgery, by choice | Tapes stop air from getting into the venous line
+Q: Venous return suddenly drops. What do you do?
+A: Tell the perfusionist; lower the flow and do not empty the reservoir | Look for a kink, air lock, cannula too deep (liver vein) or too shallow, heart lifted | Table up, fill, add vacuum within limits | Watch brain oxygen and face swelling if the upper cava is blocked
+R: Wahba 2025 2024 EACTS/EACTAIC/EBCP Guidelines on cardiopulmonary bypass in adult cardiac surgery
+K: bicaval cannulation two-stage venous cannula poor venous drainage air lock
+
+T: A pressure trace on support
+X: iabp-early
+P: This is a pressure trace from a patient with a balloon pump at 1:2.
+Q: What is a balloon pump, and where should it sit?
+A: A 30 to 50 ml helium balloon on a catheter | Tip 1 to 2 cm below the left subclavian artery, bottom above the kidney arteries | Fills in diastole for the coronaries, empties before systole to lower the load
+Q: What is wrong on the trace?
+A: The balloon fills before the dicrotic notch: early inflation | The aortic valve closes early or leaks, stroke volume falls, heart work rises | Move inflation later until it meets the notch
+Q: Who must not have one?
+A: More than mild aortic regurgitation, aortic dissection or aneurysm | Severe leg artery disease without another route | Evidence: no survival gain when used for all infarct shock (IABP-SHOCK II)
+Q: Blood appears in the gas line. What does it mean?
+A: The balloon has burst | Stop the pump, put the patient head down and remove it now: clot can trap the balloon | If it will not come out, do not pull hard: remove it in theatre
+R: PMID 21724636 ; Thiele 2012 intraaortic balloon support for myocardial infarction with cardiogenic shock
+K: intra-aortic balloon pump timing early inflation contraindications balloon rupture
+
+T: A replacement valve
+X: inst-bileaflet
+P: Please identify this valve and tell me about its care.
+Q: What is it?
+A: Bileaflet mechanical valve made of pyrolytic carbon with a sewing cuff | Three streams of flow: a small centre and two at the sides | Small normal leaks wash the hinges
+Q: How do you choose and place it?
+A: Under 60 for the aortic position and under 65 for the mitral are usual guides, with the patient's wishes | Size it; do not force it; avoid mismatch | Test that the leaflets move freely before closing; turn it in the cuff if caught | In the mitral position keep the chords at the back but out of its way
+Q: What about warfarin?
+A: For life; INR target depends on valve and risk: around 2.5 for a modern aortic valve with no risk factors, around 3.0 for mitral | No dabigatran or apixaban: trials showed harm | Home testing helps | Pregnancy needs a plan made in advance
+Q: Two years later: breathless, and the click has gone. What now?
+A: Blocked valve: clot, pannus or both | Echo, TOE, then X-ray screening or CT for leaflet movement | Heparin; emergency surgery if critically ill, or slow low-dose lysis where expertise exists | Find out why: missed warfarin
+R: Praz 2025 ESC/EACTS Guidelines for the management of valvular heart disease ; Eikelboom 2013 dabigatran versus warfarin in patients with mechanical heart valves ; Wang 2023 apixaban or warfarin in patients with an On-X mechanical aortic valve
+K: mechanical valve INR target thrombosis bileaflet apixaban dabigatran
+
+T: A pacing strip
+X: pacing
+P: The patient has pacing wires after valve surgery. The box is set to DDD at 80. The strip shows pacing spikes with no QRS after some of them.
+Q: What is the problem?
+A: Loss of capture in the ventricle | Causes: higher threshold (swelling, drugs, potassium, acid), loose wire, flat battery, output set too low
+Q: What do you do?
+A: Look at the patient first: pulse and arterial line | Turn output to maximum, check connections and battery | Swap the poles, or add a skin wire as the second pole | Prepare skin pacing, atropine or isoprenaline, then a wire through a vein
+Q: How do you test a threshold?
+A: Pace above the patient's own rate | Lower output until capture is lost, then raise until it returns: that is the threshold | Set output at two to three times that | Check daily. Do not do this if there is no rhythm underneath
+Q: When do you ask for a permanent pacemaker?
+A: Complete heart block that lasts: wait about five days after surgery to see if it recovers | Earlier if there is no escape rhythm and recovery is unlikely | Endocarditis: avoid leads until infection is cleared if you can
+R: Glikson 2021 ESC Guidelines on cardiac pacing and cardiac resynchronization therapy
+H: c18--temporary-epicardial-pacing-wires-placement-checks-and-removal
+K: epicardial pacing loss of capture threshold permanent pacemaker after cardiac surgery five days
+
+# thoracic-instruments | Thoracic instruments
+
+T: Ring-handled forceps
+X: inst-duval
+P: Name this instrument and say how it is used.
+Q: What is it?
+A: Duval lung forceps | Wide triangular open tips with fine teeth | Spreads the grip so the lung does not tear
+Q: Where do you use it?
+A: To hold and turn a lobe in open surgery | To show the fissure and hilum | Long curved ring forms for VATS | On the part that will be removed, where you can
+Q: The lung tears and leaks. What do you do?
+A: Find the leak under water with gentle inflation | Stitch with fine absorbable thread, staple, or use a patch with sealant | Free the lower ligament, leave a drain | Small leaks at the end often stop with the lung up
+R: Brunelli 2010 evaluation of a new chest tube removal protocol using digital air leak monitoring after lobectomy ; Singhal 2010 management of alveolar air leaks after pulmonary resection
+K: alveolar air leak after lung resection sealant management
+
+T: A metal frame
+X: inst-finochietto
+P: This is used to open the chest.
+Q: What is it?
+A: Finochietto rib spreader | Two blades on a toothed bar, opened with a handle
+Q: How do you open a posterolateral thoracotomy?
+A: Side position, padded, arm supported | Cut from below the tip of the scapula; divide latissimus, spare serratus if you can | Count ribs from the top under the scapula; fifth space for most lobes | Go in along the top of the lower rib | Open slowly to avoid breaking ribs
+Q: How do you cut down pain afterwards?
+A: Small cut, slow spread, intercostal muscle kept off the blade | Stitches that do not trap the nerve below | Paravertebral block or epidural, regular paracetamol and anti-inflammatory drugs if safe | VATS where it is right: less pain in VIOLET
+R: Lim 2022 video-assisted thoracoscopic or open lobectomy in early-stage lung cancer ; Feray 2022 PROSPECT guidelines for video-assisted thoracoscopic surgery
+K: posterolateral thoracotomy technique post-thoracotomy pain paravertebral VIOLET
+
+T: A long metal tube
+X: inst-rigid
+P: Here is a long metal tube with side holes.
+Q: What is it and what are the holes for?
+A: Rigid bronchoscope | Side holes near the tip let gas reach the other lung when the tip is in one main bronchus | Side port for ventilation: breathing circuit or jet
+Q: Why use it, not a flexible scope?
+A: Airway control and ventilation in one | Wide channel: big suction, pressure on bleeding, coring of tumour | Silicone stents, foreign bodies, dilatation | Flexible is better for distant airways and awake patients
+Q: How do you pass it?
+A: Teeth guard, neck extended, check for neck disease | Lift the epiglottis, turn the tip 90 degrees at the cords | Never lever on the teeth | Jet ventilation: make sure gas can get out, or pressure injury follows
+Q: There is a fire risk. When?
+A: Laser or diathermy with high oxygen | Keep oxygen under 40%, avoid plastic tubes, have water ready | Fire: stop gas, remove what is burning, pour in saline, then look again
+R: Ernst 2004 central airway obstruction ; Ost 2015 therapeutic bronchoscopy for malignant central airway obstruction: success rates and impact on dyspnea and quality of life
+K: rigid bronchoscopy technique jet ventilation airway fire laser oxygen 40%
+
+T: An airway tube
+X: inst-dlt
+P: The anaesthetist hands you this tube and asks you to check its place.
+Q: What is it?
+A: Left-sided double-lumen tube | Two channels: one ends in the trachea, one in the left main bronchus | Two cuffs; the one in the bronchus is often blue
+Q: Why left for most operations?
+A: The right upper lobe opening is close to the carina (about 2 cm) and is easily blocked by a right tube | The left main bronchus is longer (about 5 cm): more room | Use a right tube for left pneumonectomy, left sleeve, or a lesion in the left main bronchus
+Q: What should you see through the scope?
+A: Trachea side: carina in view, blue cuff just below it in the left bronchus, not bulging over | Right upper lobe opening with its three segments | Bronchus side: both left lobe openings free | Check again after turning
+Q: The lung will not go down. What are the causes?
+A: Wrong position or cuff not sealed | Lung stuck to the chest wall | Trapped gas in emphysema, or a blocked bronchus | Time: disconnect early, suction, give 100% oxygen before
+R: PMID 11571902 ; PMID 29361458
+K: double-lumen tube position bronchoscopy left main bronchus right upper lobe carina
+
+T: A drain trace
+X: drain
+P: This is the trace from a digital drain on day 2 after lobectomy. Tell me about it and about drains in general.
+Q: How does a simple underwater seal work?
+A: Tube 2 to 3 cm under water: air gets out and cannot get back | Keep the bottle below the chest | Swinging shows it is in the chest; bubbling shows an air leak | Suction is an extra, not a must
+Q: What does this trace show?
+A: Air leak falls from 300 ml/min to under 20 ml/min, and stays there | Fluid is modest | A flat or falling leak under 40 ml/min for 6 to 8 hours on a portable pump is a published rule; other devices use lower limits | With the lung up, this drain can come out
+Q: What fluid volume is accepted before it comes out?
+A: Many units accept 300 to 450 ml a day if it is clear, not blood or chyle | Earlier removal means less pain and shorter stay | Follow the local rule
+Q: The ward has clamped a bubbling drain for a walk. What do you say?
+A: Unclamp it now: clamping a leaking chest can cause tension | Explain calmly; teach the team; report it as a near miss | Portable device or one-way valve for walks
+R: Brunelli 2010 evaluation of a new chest tube removal protocol using digital air leak monitoring after lobectomy ; PMID 38723882
+K: digital air-flow thresholds allow drain removal portable pump flow-sensor fluid
+
+T: A device with jaws
+X: inst-stapler
+P: You plan to divide the superior pulmonary vein with this.
+Q: What is it, and how does it work?
+A: Endoscopic linear cutting stapler | Lays rows of staples on both sides and cuts between them | The load sets staple height: vessels shortest, lung in the middle, thick bronchus tallest | Colours differ between makers: read the box
+Q: How do you use it safely on a vessel?
+A: Free the vessel all round; pass the thin anvil side behind it with no pull | Nothing else in the jaws: no clips | Close, wait, look, fire steadily, open slowly | Instruments for control ready before you fire
+Q: It fires but does not open, with the vein in its jaws. What do you do?
+A: Do not pull | Keep still, call for help, tell anaesthetics | Use the manual release | Control above and below (inside the pericardium if needed) before you cut it free | Convert if there is any doubt; keep the device and report it to the MHRA
+Q: Before you divide the bronchus, what test do you do?
+A: Close the stapler and have the remaining lobe inflated | If it does not come up, you are on the wrong bronchus or narrowing it | Look with the scope if unsure
+R: Decaluwe 2015 major intraoperative complications during video-assisted thoracoscopic anatomical lung resections: an intention-to-treat analysis ; https://www.gov.uk/report-problem-medicine-medical-device | MHRA: report a problem with a medical device
+K: VATS lobectomy stapler vascular failure bronchus test inflation complications
+
+# cardiac-imaging | Cardiac imaging and investigations
+
+T: Two ventricular pressures
+X: constriction
+P: These are pressures from both ventricles at the same time as the patient breathes.
+Q: What do you see?
+A: Diastolic pressures high and equal, with a dip and plateau (square root sign) | On breathing in, right systolic pressure rises while left falls: discordance
+Q: What does it mean?
+A: Constrictive pericarditis: the two sides compete for a fixed space | In restrictive muscle disease they rise and fall together
+Q: What would echo and CT add?
+A: Echo: septal bounce, mitral flow falls over 25% on breathing in, normal or high septal tissue speed | CT: thick or chalky pericardium; but it is normal in about one in five | MRI for inflammation: some cases settle with drugs
+R: Talreja 2008 constrictive pericarditis in the modern era: novel criteria for diagnosis in the cardiac catheterization laboratory ; Talreja 2003 constrictive pericarditis in 26 patients with histologically normal pericardial thickness
+K: constrictive pericarditis ventricular interdependence discordance catheter square root
+
+T: Ventricle and aorta
+X: as-trace
+P: These pressures were recorded in the left ventricle and the aorta.
+Q: Interpret the trace.
+A: Left ventricular pressure is well above aortic pressure in systole: outflow obstruction | Slow rise of the aortic trace: fits valve stenosis | Peak-to-peak difference about 70 mmHg
+Q: How does this relate to echo?
+A: Echo gives the largest instant gradient from 4 × velocity squared: higher than peak-to-peak | Mean gradients agree best | A low flow state gives a low gradient with a tight valve
+Q: How would outflow obstruction from thick muscle look?
+A: Fast rise, then a dip: spike and dome | Gradient changes with filling and effort | After an early beat the gradient rises and the aortic pulse pressure falls (Brockenbrough sign)
+Q: What is the mixed picture to beware of?
+A: Recovery of pressure in a small aorta overstates the echo gradient | High output: anaemia, fistula, sepsis | A second narrowing under or above the valve
+R: Praz 2025 ESC/EACTS Guidelines for the management of valvular heart disease
+K: aortic stenosis catheter gradient peak-to-peak mean echo pressure recovery
+
+T: CT of the heart
+X: ct-hc87
+P: This is a slice from a contrast CT of the heart at the level of the aortic root.
+Q: Show me what you can see.
+A: Aortic root in the middle with the left main coming off it | Right ventricular outflow and pulmonary trunk in front and to the left | Left atrium behind with the pulmonary veins | Superior vena cava, descending aorta and spine
+Q: What does a surgeon or a TAVI team measure here?
+A: Annulus area and edge length (at the lowest points of the three cusps) | Coronary heights, sinus width, calcium spread | Ascending aorta size and wall calcium for the clamp | Leg arteries: width, bends, calcium
+Q: What makes TAVI unsafe on these numbers?
+A: Coronary height under about 10 to 12 mm with narrow sinuses (under about 30 mm): blocked coronary | Heavy calcium under the valve: rupture or leak | Annulus out of range | Poor access
+R: Blanke 2019 computed tomography imaging in the context of transcatheter aortic valve implantation (TAVI)/transcatheter aortic valve replacement (TAVR): an expert consensus document
+K: CT for TAVI annulus coronary height sinus width calcium
+
+T: CT before bypass grafts
+X: ct-cm82
+P: This patient is listed for bypass grafts. Here is the plain CT at the arch.
+Q: What do you see?
+A: Aortic arch running front to back | Bright calcium in its wall on the left side | Trachea on its right side, superior vena cava in front of that
+Q: Why does it matter for surgery?
+A: Clamps and cannulas can crack plaque and cause stroke or dissection | The sites that matter are the cannula, clamp, and top-end graft sites on the ascending aorta: look at every slice | Scan the aorta directly in theatre: better than touch
+Q: How would you change the operation?
+A: No-touch off-pump grafting using both mammaries | Cannulate the axillary artery if bypass is needed | If a valve is needed: TAVI, or replace the ascending aorta under circulatory arrest | Discuss stents with the heart team
+R: Zhao 2017 coronary artery bypass grafting with and without manipulation of the ascending aorta: a network meta-analysis
+K: porcelain aorta CABG off-pump no-touch epiaortic ultrasound stroke
+
+T: Clotting curves
+X: rotem
+P: A patient is bleeding an hour after bypass. This is the viscoelastic test.
+Q: What does each part show?
+A: Time to start: clotting factors and heparin | Slope and height: fibrinogen and platelets | FIBTEM takes out platelets, so it shows fibrinogen alone | Falling height later: clot breakdown
+Q: Read this result.
+A: Start time is normal: no major factor lack or heparin effect | EXTEM height is low | FIBTEM height is very low (4 mm): lack of fibrinogen is the main fault
+Q: What do you give?
+A: Fibrinogen concentrate or cryoprecipitate, only because he is bleeding | Repeat the test and look at the drains | Warm him, fix calcium and acid, tranexamic acid | Platelets if height is still low with FIBTEM corrected
+Q: The test is normal and he still bleeds 400 ml an hour.
+A: This is surgical bleeding: go back to theatre | Do not chase it with products
+R: Casselman 2025 2024 EACTS/EACTAIC Guidelines on patient blood management in adult cardiac surgery
+K: viscoelastic test FIBTEM fibrinogen bleeding after cardiopulmonary bypass algorithm
+
+T: An ECG to act on
+X: ecg-k
+P: This strip is from a patient on day 2 after valve surgery who has passed little urine.
+Q: What does it show?
+A: No P waves, wide QRS, tall pointed T waves | This is high potassium until proved otherwise
+Q: What do you do in the first five minutes?
+A: Call for help, monitor, blood gas for potassium | Calcium first: 10 ml of 10% calcium chloride, or 30 ml of 10% gluconate; repeat if the ECG is the same | Insulin 10 units with 25 g of glucose, salbutamol nebuliser | Stop potassium and drugs that raise it
+Q: And then?
+A: Filtration or dialysis if it does not fall, or there is no urine | Find the cause: kidney injury, low output, dead gut or muscle, transfusion, acid | If he arrests within days of surgery: the cardiac surgery protocol, with early reopening
+R: https://www.ukkidney.org/sites/default/files/documents/FINAL%20VERSION%20-%20UKKA%20CLINICAL%20PRACTICE%20GUIDELINE%20-%20MANAGEMENT%20OF%20HYPERKALAEMIA%20IN%20ADULTS%20-%20UPDATED%20JULY%202026_0.pdf | UK Kidney Association 2026: management of hyperkalaemia in adults ; Dunning 2017 The Society of Thoracic Surgeons Expert Consensus for the Resuscitation of Patients Who Arrest After Cardiac Surgery
+H: em3--18-stroke-hyperkalaemia-and-heparin-induced-thrombocytopenia-in-brief-
+K: hyperkalaemia ECG calcium chloride insulin glucose after cardiac surgery
+
+# thoracic-imaging | Thoracic imaging and investigations
+
+T: A round shadow
+X: ct-nod1
+P: This slice is from a 66-year-old smoker. It is the only finding.
+Q: Describe it.
+A: Solid round nodule in the lung, about 1 to 1.5 cm on this view | Smooth to slightly lobed edge, no calcium or cavity seen on this window | Say what you need: size in mm, old scans, mediastinal windows, the rest of the lungs
+Q: How do you work out the risk?
+A: Age, smoking, past cancer, size, spikes, upper lobe | Brock score for nodules of 8 mm or more | Over 10%: PET-CT, then the Herder score | Old scans: no growth over two years makes a solid one very likely benign
+Q: PET shows bright uptake. What next?
+A: Treat as cancer until proved otherwise | MDT, then biopsy, or straight to surgery if the risk is high (over 70%) and she is fit | Wedge with frozen section, then segment or lobe with nodes
+Q: What could give a false answer on PET?
+A: False bright: tuberculosis, sarcoid, fungus, infection | False dark: carcinoid, lepidic cancer, under 8 to 10 mm, high blood sugar
+R: Callister 2015 British Thoracic Society guidelines for the investigation and management of pulmonary nodules
+H: t1--pulmonary-nodules
+K: solid pulmonary nodule Brock Herder PET BTS 2015 8 mm 10%
+
+T: Blowing in and out
+X: flowvol-variable
+P: Two flow-volume loops are shown: a healthy one and this patient's.
+Q: What do you see?
+A: Breathing-out limb is normal | Breathing-in limb is flat | Moving (variable) narrowing outside the chest
+Q: Why does it happen only on breathing in?
+A: Pressure inside the windpipe falls below the air around it in the neck, so a soft part is sucked in | On breathing out it is pushed open | Inside the chest it is the other way round
+Q: Give causes.
+A: Paralysis of both vocal cords | Goitre, tumour or soft trachea in the neck | Cord spasm (vocal cord dysfunction) | A tight scar after a tube is usually fixed: flat both ways
+R: Miller 1973 evaluation of obstructing lesions of the trachea and larynx by flow-volume loops
+K: flow volume loop variable extrathoracic obstruction vocal cord palsy
+
+T: The middle of the chest
+X: ct-cm75
+P: This is a plain CT at the level of the carina, on a mediastinal window.
+Q: Tell me the landmarks.
+A: Carina and main bronchi in the centre | Ascending aorta in front, descending aorta at the back on the left | Superior vena cava in front and to the right | Azygos arch goes into the cava near this level | Aortopulmonary window on the left
+Q: Which node stations lie here?
+A: 4R: right of the trachea, above the lower edge of the azygos | 4L: left of the trachea, above the top of the left main pulmonary artery | 5: outside the ligament, in the window | 7: under the carina
+Q: How can each be sampled?
+A: 4R, 4L and 7: EBUS or mediastinoscopy | 5 and 6: left VATS, anterior mediastinotomy or extended mediastinoscopy | 8 and 9: EUS or VATS
+Q: What does one positive station change?
+A: N2 in one station is N2a, in more than one N2b (ninth edition) | Drugs before surgery are then discussed for single-station disease | N3: no surgery as a rule
+R: Huang 2024 The International Association for the Study of Lung Cancer Staging Project: proposals for the revision of the N descriptors ; Rusch 2009 the IASLC lung cancer staging project: a proposal for a new international lymph node map
+K: mediastinal lymph node stations CT 4R 4L 5 7 EBUS N2a N2b
+
+T: CT seen from the side
+X: ct-csl
+P: This is a CT slice through the left lung, seen from the side. The front of the chest is on the right. The report asks about the solid area at the base.
+Q: What is the solid area?
+A: The heart and the fat beside it, cut at its edge: normal | It sits at the front, on the diaphragm, where the heart should be | Scroll through the slices, or look in another plane, before you call anything a mass
+Q: Which lobes and fissure are here?
+A: Two lobes on the left: upper (with the lingula) and lower | One sloping fissure from high at the back to low at the front | The lower lobe fills most of the back
+Q: Why do fissures matter to you?
+A: A complete fissure makes lobectomy easy and keeps valves working in emphysema | Incomplete: more air leak, so staple the fissure last | A tumour that crosses a fissure is T2, and may need a second lobe or a wedge from it
+Q: If there were a true mass at the left base fed by an artery from the aorta, what is it?
+A: Sequestration of the lung | Look for the artery on contrast CT: it may come from below the diaphragm | Find and staple it first at surgery: if it is cut by accident it pulls back and bleeds | The type inside the lobe usually needs a lobectomy or segment
+R: Callister 2015 British Thoracic Society guidelines for the investigation and management of pulmonary nodules ; PMID 29787288
+K: pulmonary fissure incomplete fissureless lobectomy sequestration CT
+
+T: Curves of survival
+X: km
+P: This figure compares two treatments for lung cancer.
+Q: Explain what it shows.
+A: Kaplan-Meier curves: share of patients alive over time | Each step is a death; ticks are patients whose follow-up ended | Hazard ratio 0.74 (95% CI 0.58 to 0.95): deaths at a 26% lower rate
+Q: Read off the median and the five-year figures.
+A: Median: where the curve crosses 50% | Five years: about 53% and 42% here | Absolute gain about 11 points: treat about nine to gain one survivor at five years
+Q: What worries you about these curves?
+A: Few patients left at the end: look at the numbers at risk | Curves that cross or split late break the idea of a constant ratio | Who was left out, who changed arms, and how many were lost
+Q: When is a result in a subgroup worth believing?
+A: Planned before, few subgroups, a test of interaction, and a good biological reason | Best if seen in another trial
+R: Rich 2010 a practical guide to understanding Kaplan-Meier curves ; Sun 2012 credibility of claims of subgroup effects in randomised controlled trials
+K: Kaplan-Meier hazard ratio survival curves proportional hazards subgroup
+
+T: Numbers before surgery
+X: pfts
+P: These are the lung tests of a 70-year-old booked for left lower lobectomy.
+Q: Interpret the results.
+A: FEV1/FVC is low: airflow obstruction | FEV1 58%: moderate | Residual volume 165%: gas trapping | TLCO 41%: poor gas transfer, worse than FEV1 suggests: emphysema
+Q: Work out the predicted values after surgery.
+A: Left lower lobe: 4 of 19 segments | FEV1 58 × 15/19 = 46% | TLCO 41 × 15/19 = 32%
+Q: What next?
+A: Walk or stair test, then exercise test | Perfusion or CT analysis: what does this lobe do? | Echo if lung pressure may be high | Smaller resection or SABR as other choices | Rehabilitation and inhalers
+Q: The left lower lobe is the worst one for emphysema. Does this change your advice?
+A: Yes: removal may cost little or even help (volume reduction effect) | Segment counting then makes the loss look too big | Use the perfusion scan for the sums
+R: PMID 41232938 ; Brunelli 2013 physiologic evaluation of the patient with lung cancer being considered for resectional surgery
+K: predicted postoperative TLCO left lower lobectomy segments volume reduction effect

@@ -1,0 +1,187 @@
+# Congenital heart disease
+
+S: A term baby is blue at 6 hours with saturations of 62% that do not rise with oxygen. Echo shows transposition with an intact septum and a small foramen ovale. What should be done now?
++ Balloon atrial septostomy
+- Arterial switch within the next hour
+- Blalock-Taussig-Thomas shunt
+- Pulmonary artery band
+- Oxygen and review in a week
+E: The two circulations run side by side, so life depends on mixing. Septostomy makes a good atrial hole and prostaglandin keeps the duct open. The arterial switch is then planned in the first two weeks or so, before the left ventricle loses strength.
+R: Sarris 2017 clinical guidelines for the management of patients with transposition of the great arteries with intact ventricular septum
+K: transposition balloon atrial septostomy prostaglandin intact septum arterial switch timing
+
+S: A 32-year-old, 26 years after tetralogy repair, has severe pulmonary regurgitation but feels well. Which MRI finding supports a new pulmonary valve?
++ Right ventricular end-diastolic volume 165 ml/m²
+- Right ventricular end-diastolic volume 105 ml/m²
+- Regurgitant fraction 15%
+- Left ventricular ejection fraction 62%
+- Right ventricular ejection fraction 55%
+E: Around 160 ml/m² at end-diastole or 80 ml/m² at end-systole are the levels above which the ventricle may not recover. Falling function or exercise capacity and more tricuspid leak also count. Symptoms are a clear reason.
+R: Baumgartner 2021 2020 ESC Guidelines for the management of adult congenital heart disease ; Therrien 2005 optimal timing for pulmonary valve replacement in adults after tetralogy of Fallot repair
+K: pulmonary valve replacement after tetralogy repair RV end-diastolic volume 160 ml/m2
+
+S: A 40-year-old has a secundum atrial septal defect, a dilated right ventricle and pulmonary vascular resistance of 2 Wood units. What is advised?
++ Close it, by device if the shape allows
+- Observe until symptoms start
+- Close it only if saturation is under 90%
+- Pulmonary vasodilators, then review
+- Heart-lung transplant
+E: Right ventricular overload with PVR under 3 Wood units is a reason to close, with or without symptoms. Surgery is for poor rims, very large holes and other types. Between 3 and 5 units close with care, and above 5 only if it falls with treatment.
+R: Baumgartner 2021 2020 ESC Guidelines for the management of adult congenital heart disease
+K: atrial septal defect closure right ventricular overload PVR Wood units ESC 2020
+
+S: At repair of a perimembranous ventricular septal defect, where is the conduction tissue most at risk?
++ The lower back edge
+- The upper front edge
+- The top edge under the aortic valve
+- The whole edge equally
+- The edge next to the pulmonary valve
+E: The bundle passes from the triangle of Koch through the base of the defect and runs along its lower back rim on the left ventricular side. Place stitches shallow and away from the edge on the right side. In muscular inlet defects it runs in front.
+R: Mostefa-Kara 2015 anatomy of the ventricular septal defect in outflow tract defects: similarities and differences
+K: perimembranous VSD conduction bundle posteroinferior rim sutures
+
+S: A 2-week-old collapses with weak leg pulses, acidosis and poor left ventricular function. What is the first treatment?
++ Prostaglandin E infusion
+- Immediate aortic arch repair
+- Adrenaline alone
+- Oxygen at 100% and fluids only
+- Indometacin
+E: Collapse as the duct closes means a duct-dependent systemic circulation such as severe coarctation or hypoplastic left heart. Opening the duct restores flow to the lower body. Repair follows once organs recover. Indometacin would close the duct.
+R: Torok 2015 coarctation of the aorta: management from infancy to adulthood
+K: neonatal coarctation collapse prostaglandin duct-dependent systemic circulation
+
+S: Six months after a Fontan operation a child has low albumin, swelling and a raised stool alpha-1-antitrypsin. What is the diagnosis?
++ Protein-losing enteropathy
+- Plastic bronchitis
+- Nephrotic syndrome
+- Coeliac disease
+- Chylothorax
+E: High venous pressure leads to loss of protein from the gut. It carries a poor outlook. Look for a narrowing in the pathway, arrhythmia or a poor ventricle, and refer early for transplant assessment. Plastic bronchitis makes casts in the airways.
+R: Rychik 2019 evaluation and management of the child and adult with Fontan circulation: a scientific statement from the American Heart Association
+K: Fontan failure protein-losing enteropathy alpha-1-antitrypsin stool
+
+S: In a neonate with hypoplastic left heart after a Norwood operation, saturation is 92%, lactate is rising and blood pressure is low. What is the best first change?
++ Less oxygen and a higher CO2
+- Increase the inspired oxygen to 100%
+- Hyperventilate
+- Start nitric oxide
+- Clamp the chest drains
+E: The single ventricle feeds both circulations in parallel. A high saturation with poor output means too much flow to the lungs. Oxygen, a low CO2 and nitric oxide make it worse. Lowering systemic resistance also helps. Saturations of about 75 to 85% are usual.
+R: Feinstein 2012 hypoplastic left heart syndrome: current considerations and expectations
+K: Norwood balance Qp:Qs saturation high lactate oxygen CO2
+
+S: A 30-year-old woman with a large ventricular septal defect and Eisenmenger syndrome wants to become pregnant. What should she be told?
++ It is advised against: her risk of death is high
+- It is safe if saturation is over 80%
+- It is safe after the hole has been closed by device
+- Caesarean birth removes the risk
+- Warfarin makes it safe
+E: Maternal death is reported in about 20 to 50%. This is WHO class IV. Offer reliable contraception without oestrogen. Closing the hole once resistance is fixed is harmful because it removes the outlet for the right ventricle.
+R: Regitz-Zagrosek 2018 2018 ESC Guidelines for the management of cardiovascular diseases during pregnancy ; Baumgartner 2021 2020 ESC Guidelines for the management of adult congenital heart disease
+K: Eisenmenger pregnancy WHO class IV mortality contraception
+
+S: In Ebstein anomaly, what does the cone repair do?
++ Uses the tricuspid leaflets to make a full cone at the true valve level
+- Replaces the valve with a mechanical one at the apex
+- Closes the right ventricle from the circulation
+- Joins the superior vena cava to the lung artery as its main step
+- Moves the pulmonary valve to the tricuspid position
+E: The displaced leaflets are freed, rotated and joined to each other so leaflet meets leaflet, then fixed at the true ring. Extra pathways should be looked for and treated before surgery. Results are good when the front leaflet is mobile.
+R: da Silva 2007 the cone reconstruction of the tricuspid valve in Ebstein's anomaly. The operation: early and midterm results ; Dearani 2015 Ebstein anomaly cone repair
+K: Ebstein anomaly cone reconstruction tricuspid leaflet accessory pathway
+
+S: A 6-week-old has feeding sweats, a dilated poor left ventricle, mitral regurgitation and deep Q waves in leads I and aVL. What is the diagnosis?
++ Anomalous left coronary artery
+- Kawasaki disease
+- Atrial septal defect
+- Patent ductus arteriosus
+- Viral pericarditis
+E: As lung artery pressure falls after birth, flow in the left coronary reverses and the muscle becomes short of blood. Treatment is early reimplantation into the aorta. The mitral leak often improves after that, so it is usually left at first.
+R: Dodge-Khatami 2002 anomalous origin of the left coronary artery from the pulmonary artery: collective review of surgical therapy
+K: ALCAPA infant Q waves I aVL mitral regurgitation reimplantation
+
+# Science, statistics and professional practice
+
+S: This forest plot pools five trials of an operation against medical care, with death as the outcome. Which statement is correct?
+X: forest
++ No clear effect, and the trials disagree
+- The operation is proven to lower deaths
+- The largest trial favours the operation with statistical certainty
+- The trials agree closely
+- A fixed effect method is the best choice here
+E: The diamond crosses the line of no effect, and I² of 72% means high variation between trials. Ask why they differ before you trust an average. A random effects method allows for differences, and the interval gets wider.
+R: Higgins 2003 measuring inconsistency in meta-analyses
+H: frcs--diagnostic-tests-meta-analysis-and-propensity-matching-worked-examples
+K: forest plot heterogeneity I2 random effects confidence interval crosses one
+
+S: A new drug lowers stroke after surgery from 4% to 3% (p = 0.02). What is the number needed to treat?
++ 100
+- 1
+- 4
+- 25
+- 33
+E: The absolute reduction is 1%, and 1 divided by 0.01 is 100. The relative reduction is 25%, which sounds larger. Quote both, and weigh them against harm.
+R: Cook 1995 the number needed to treat: a clinically useful measure of treatment effect
+K: number needed to treat absolute risk reduction relative risk
+
+S: A trial reports a hazard ratio for death of 0.80 with a 95% confidence interval of 0.62 to 1.03. Its margin for non-inferiority was 1.20. What is the correct conclusion?
++ Non-inferior, but superiority is not shown
+- Superior and non-inferior
+- Inferior
+- Neither non-inferior nor superior
+- Nothing can be said without the p value
+E: The upper limit of 1.03 is below 1.20, so a worse result larger than the margin is ruled out. The interval includes 1.0, so superiority is not shown. Ask if the margin was sensible and set in advance.
+R: Piaggio 2012 reporting of noninferiority and equivalence randomized trials: extension of the CONSORT 2010 statement
+K: non-inferiority margin confidence interval superiority
+
+S: A surgeon's cumulative sum chart for deaths crosses the upper alert line. What is the best first response?
++ Check the data and case mix first
+- Suspend the surgeon without review
+- Ignore it unless the yearly average is high
+- Stop recording high-risk cases
+- Ask for the line to be moved up
+E: A signal calls for a look, not a verdict. Check coding, risk adjustment and chance, then look for system causes and patterns. Tell the clinical lead early, and stay open. Patient safety decides whether work is limited meanwhile.
+R: Rogers 2004 control chart methods for monitoring cardiac surgical performance and their interpretation
+K: CUSUM control chart surgeon outcome monitoring risk adjusted mortality
+
+S: After surgery you find that a swab was left in the chest. The patient is stable and awake. What must you do?
++ Tell the patient, apologise, report it and plan removal
+- Tell the patient only if harm follows
+- Wait for legal advice before you speak to the patient
+- Record it in the notes but leave the talk to the GP
+- Tell the family but ask them not to tell the patient
+E: A retained swab is a never event. The duty of candour means an open account, an apology and written follow-up. In UK law an apology is not an admission of liability. It is also reported so the system can learn.
+R: https://www.gmc-uk.org/professional-standards/the-professional-standards/candour---openness-and-honesty-when-things-go-wrong | GMC and NMC: openness and honesty when things go wrong ; https://www.england.nhs.uk/patient-safety/patient-safety-insight/revised-never-events-policy-and-framework/ | NHS England: Never Events policy and framework
+K: duty of candour never event retained swab apology
+
+S: A patient with capacity refuses blood for a mitral operation on religious grounds. He understands that he may die. What is correct?
++ Respect it, and record exactly what he accepts
+- Give blood if his life is at risk once he is asleep
+- Ask his wife to sign for him
+- Apply to court to overrule him
+- Refuse to see him again
+E: An adult with capacity may refuse any treatment, even if death follows, and giving blood would be an assault. A surgeon need not do an operation they think is too dangerous, but must offer a second opinion. Plan iron, erythropoietin, cell salvage and a small circuit.
+R: https://www.rcseng.ac.uk/standards-and-research/standards-and-guidance/good-practice-guides/patients-who-refuse-blood/ | Royal College of Surgeons of England: caring for patients who refuse blood
+H: c10--patients-who-refuse-blood-including-jehovah-s-witnesses
+K: Jehovah's Witness consent refusal blood capacity advance decision
+
+S: Under the Montgomery ruling, which risks must you discuss when taking consent?
++ Those that matter to this patient
+- Only risks above 1%
+- Those that most surgeons would mention
+- Only risks of death and stroke
+- All known risks, read out from a list
+E: The test is what matters to the patient, not what doctors usually say. It includes other reasonable treatments and no treatment. Exceptions are few. A professional-standard test (Bolam) now applies to deciding which options are reasonable (McCulloch 2023).
+R: https://www.supremecourt.uk/cases/uksc-2013-0136 | UK Supreme Court: Montgomery v Lanarkshire Health Board ; https://supremecourt.uk/press-summary/uksc-2021-0149.html | UK Supreme Court: McCulloch v Forth Valley Health Board
+K: Montgomery consent material risk reasonable patient
+
+S: A new test for graft failure has sensitivity 90% and specificity 90%. It is used where 5% of patients have graft failure. About what share of positive tests are true?
++ 32%
+- 5%
+- 50%
+- 81%
+- 90%
+E: In 1,000 patients, 50 have graft failure and 45 test positive. Of the other 950, 95 test positive. So 45 of 140 is 32%. Predictive value depends on how common the problem is, even for a good test.
+R: Altman 1994 diagnostic tests 2: predictive values
+H: k12--diagnostic-test-statistics
+K: positive predictive value prevalence sensitivity specificity

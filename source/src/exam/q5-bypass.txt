@@ -1,0 +1,162 @@
+# Cardiopulmonary bypass and myocardial protection
+
+S: Five minutes after 400 units/kg of heparin the ACT is 290 seconds. The patient has been on intravenous heparin for six days. More heparin raises it only to 340. What is the most likely cause and treatment?
++ Antithrombin deficiency: give antithrombin concentrate
+- Protamine contamination: change the sample line
+- Heparin-induced thrombocytopenia: change to bivalirudin
+- Factor XII deficiency: give fresh frozen plasma
+- Platelet dysfunction: give platelets
+E: Heparin works by speeding up antithrombin. Days of heparin use it up. Concentrate works in a small volume. Fresh frozen plasma also contains antithrombin but adds volume and risk. Factor XII deficiency would make the ACT long, not short.
+R: Finley 2013 heparin sensitivity and resistance: management during cardiopulmonary bypass ; Wahba 2025 EACTS/EACTAIC/EBCP Guidelines on cardiopulmonary bypass in adult cardiac surgery
+K: heparin resistance antithrombin concentrate ACT 480
+
+S: During an aortic valve replacement the perfusionist sees air running into the arterial line. What is the first action?
++ Stop the pump and clamp the lines
+- Turn up the flow to push the air through
+- Give mannitol and cool the patient
+- Turn the patient's head up
+- Change the oxygenator at once
+E: Stop the source first. Then head down, remove the aortic cannula and clear it, and consider retrograde flow through the superior vena cava. Resume with cooling, high oxygen and higher pressure, and ask for hyperbaric treatment early.
+R: Mills 1980 massive air embolism cardiopulmonary bypass
+K: massive air embolism bypass stop pump retrograde cerebral perfusion
+
+S: Ten minutes into bypass, arterial line pressure is 380 mmHg, radial pressure falls to 20 and the ascending aorta looks blue and swollen. What is the best next step?
++ Stop, and cannulate another site
+- Raise pump flow to restore the radial pressure
+- Give phenylephrine
+- Turn the cannula and continue
+- Clamp the aorta just beyond the cannula
+E: This is dissection from the aortic cannula. More flow extends it. Confirm with TOE, perfuse through the femoral or axillary artery, cool, and replace the damaged aorta with an open distal join. Clamping can rupture a dissected aorta.
+R: Still 1992 intraoperative aortic dissection
+K: iatrogenic aortic dissection cannulation line pressure alternative site cool
+
+S: During CABG with antegrade cardioplegia the heart does not arrest. The aortic root is soft and the left ventricle is filling. What is the most likely cause?
++ Aortic regurgitation
+- Tight left main stenosis
+- Low potassium in the blood prime
+- Clamp placed too far along the arch
+- Coronary sinus cannula too deep
+E: If the valve leaks, cardioplegia runs into the ventricle, root pressure stays low and the ventricle stretches. Vent it, and give cardioplegia directly into the ostia or backwards through the coronary sinus. An incomplete clamp is the other thing to check.
+R: Buckberg 1995 update on current techniques of myocardial protection
+K: antegrade cardioplegia aortic regurgitation ventricle distends retrograde
+
+S: What is the main weakness of retrograde cardioplegia through the coronary sinus?
++ Poor protection of the right ventricle
+- Poor protection behind blocked coronary arteries
+- It needs a competent aortic valve
+- It cannot be used in redo surgery
+- It must be given at over 80 mmHg
+E: Many right ventricular veins drain straight into the chambers or near the opening of the sinus, so the balloon misses them. It is useful with aortic regurgitation and blocked arteries. Keep sinus pressure below about 40 to 50 mmHg to avoid rupture.
+R: Allen 1995 retrograde cardioplegia right ventricle
+K: retrograde cardioplegia right ventricle protection coronary sinus pressure 40
+
+S: Which statement about del Nido cardioplegia is correct?
++ It contains lidocaine and is usually given once
+- It contains histidine buffer and low sodium
+- It contains no potassium
+- It must be repeated every 20 minutes
+- It is mixed with four parts blood to one part crystalloid
+E: The mix is one part blood to four parts crystalloid, with potassium, lidocaine, magnesium and mannitol. Histidine and low sodium describe Custodiol (HTK). For longer operations plan another dose.
+R: Ad 2018 del Nido cardioplegia in adult cardiac surgery: a prospective randomized trial ; Matte 2012 del Nido cardioplegia
+K: del Nido cardioplegia composition lidocaine single dose 90 minutes
+
+S: The patient's sodium falls to 124 mmol/l just after 2 litres of Custodiol (HTK). Serum osmolality is normal. What should you do?
++ Watch it, because it usually corrects without treatment
+- Give 100 ml of 3% saline quickly
+- Give furosemide and fluid restriction
+- Add hypertonic saline to the reservoir until sodium is 140
+- Start haemofiltration against a high-sodium fluid at once
+E: HTK has a sodium of about 15 mmol/l and dilutes plasma, but its histidine and mannitol keep osmolality normal. So the brain does not swell. Fast correction could do harm.
+R: PMID 22681759
+K: Custodiol HTK hyponatraemia isotonic treatment
+
+S: While rewarming from 28°C, what arterial outlet temperature limit best protects the brain?
++ 37°C
+- 34°C
+- 35°C
+- 39°C
+- 40°C
+E: Temperature at the arterial outlet underestimates brain temperature. Guidelines advise keeping it at 37°C or below, with a gradient of no more than 10°C between arterial outlet and venous inflow. Hyperthermia adds to brain injury.
+R: Engelman 2015 temperature management cardiopulmonary bypass
+K: rewarming arterial outlet temperature 37 gradient 10 degrees
+
+S: At deep hypothermia during cooling for circulatory arrest, what is the effect of pH-stat compared with alpha-stat management?
++ More carbon dioxide, so more flow to the brain
+- Less carbon dioxide, so less brain blood flow
+- Brain autoregulation is better kept
+- Blood gases are read at 37°C without correction
+- Oxygen leaves haemoglobin less easily
+E: pH-stat corrects for temperature and adds carbon dioxide, which dilates brain vessels. It cools well but may carry more emboli. Alpha-stat keeps autoregulation and is usual in adults at moderate hypothermia. pH-stat is favoured for deep cooling in infants.
+R: Abdul Aziz 2010 alpha-stat or pH-stat best strategy in patients undergoing deep hypothermic circulatory arrest
+K: pH-stat alpha-stat carbon dioxide cerebral blood flow deep hypothermia
+
+S: Mean pressure is 48 mmHg on bypass at a flow of 2.4 l/min/m². Haematocrit is 27%, venous saturation 76% and depth of anaesthesia is right. What is the best action?
++ Give a vasoconstrictor
+- Raise flow to 3.5 l/min/m²
+- Transfuse two units of red cells
+- Stop bypass and check the aorta
+- Accept it, because pressure does not matter if flow is normal
+E: Flow and oxygen supply are fine, so this is vasodilation. European guidance aims for 50 to 80 mmHg, first by confirming flow and anaesthetic depth, then with a vasoconstrictor. Driving pressure above 80 with drugs is not advised.
+R: Wahba 2025 EACTS/EACTAIC/EBCP Guidelines on cardiopulmonary bypass in adult cardiac surgery
+H: em3--11-vasoplegia
+K: mean arterial pressure on bypass 50 to 80 mmHg vasoconstrictor
+
+S: Ten minutes after protamine, BP falls to 60/30, airway pressure is normal, pulmonary artery pressure doubles and the right ventricle dilates. What is the first treatment?
++ Stop protamine and get ready to go back on bypass
+- Give the rest of the protamine quickly
+- Give a further 50 mg of protamine with calcium
+- Give glyceryl trinitrate and wait
+- Insert a balloon pump through the left femoral artery
+E: This is catastrophic pulmonary vasoconstriction (type III reaction), caused by heparin-protamine complexes and thromboxane. Support with adrenaline, high oxygen and inhaled nitric oxide. Heparin may help by breaking up the large complexes, and bypass rescues those who do not recover.
+R: Lowenstein 1983 catastrophic pulmonary vasoconstriction associated with protamine reversal of heparin
+K: protamine reaction type III pulmonary vasoconstriction treatment heparin bypass
+
+S: A patient with heparin-induced thrombocytopenia and positive antibodies, platelets 45, needs urgent mitral replacement. Which anticoagulant has the most support for bypass?
++ Bivalirudin
+- Enoxaparin
+- Fondaparinux
+- Dalteparin with antithrombin
+- Apixaban
+E: Bivalirudin is a short-acting direct thrombin inhibitor cleared mainly by enzymes. Avoid stagnant blood in the circuit, because it breaks down there. Plasma exchange or cangrelor with heparin are alternatives. If surgery can wait until antibodies clear, heparin can be used briefly.
+R: Koster 2007 bivalirudin cardiopulmonary bypass heparin-induced thrombocytopenia
+K: heparin-induced thrombocytopenia bypass bivalirudin
+
+S: A patient with a high-titre cold agglutinin active up to 30°C needs CABG. What is the best plan?
++ Normothermic bypass with warm blood cardioplegia
+- Hypothermia to 28°C with cold blood cardioplegia
+- Circulatory arrest at 20°C
+- Steroids on the day, then the usual technique
+- Topical ice slush and crystalloid cardioplegia at 4°C through the vein grafts only
+E: Antibody clumps and breaks red cells below its thermal range. Keep the patient, the cardioplegia and the lines warm, or avoid bypass. Plasma exchange is for high-titre patients who must be cooled.
+R: Barbara 2013 cold agglutinins cardiac surgery
+K: cold agglutinins bypass normothermic warm cardioplegia
+
+S: Which single measure best improves venous drainage when the reservoir falls during vacuum-assisted minimally invasive surgery?
++ Check cannula position on TOE and correct it
+- Raise vacuum to minus 120 mmHg
+- Turn down the arterial flow for the rest of the case
+- Give 2 litres of crystalloid
+- Clamp the vent
+E: Poor drainage is usually from cannula position, a kink, an airlock or an empty patient. Strong vacuum causes haemolysis and sucks in air. Guidance keeps venous line pressure to no more negative than about minus 80 mmHg at the reservoir.
+R: Wahba 2025 EACTS/EACTAIC/EBCP guidelines on cardiopulmonary bypass in adult cardiac surgery
+K: vacuum-assisted venous drainage negative pressure limit haemolysis poor drainage
+
+S: A patient with sickle cell disease (HbSS, HbS 88%) needs elective aortic valve replacement on bypass. What is the key step before surgery?
++ Exchange transfusion to lower HbS, usually below 30%
+- Hydroxycarbamide started the week before
+- Iron infusion to reach a haemoglobin of 150 g/l
+- No change, because bypass is safe if the patient is kept warm
+- Splenectomy
+E: Cold, acidosis, low oxygen and low flow all make cells sickle. Exchange transfusion, warmth, good oxygen supply and early treatment of acidosis are the usual plan. Evidence comes from small series, so work with haematology.
+R: Yousafzai 2010 sickle cell disease open heart surgery
+K: sickle cell disease bypass exchange transfusion HbS 30%
+
+S: What does the evidence say about tranexamic acid in CABG (ATACAS)?
++ Less bleeding and transfusion, with more seizures
+- Less bleeding, with more strokes and infarcts
+- No effect on bleeding, with more seizures
+- Less bleeding, with no side effects
+- More graft occlusion, so it is avoided
+E: The trial found fewer units transfused and fewer reoperations for bleeding, with no excess of death or thrombosis. Seizures were 0.7% against 0.1%, and the dose was halved during the trial. A later trial compared high and low doses.
+R: Myles 2017 tranexamic acid in patients undergoing coronary-artery surgery ; Shi 2022 effect of high- vs low-dose tranexamic acid infusion on need for red blood cell transfusion and adverse events in patients undergoing cardiac surgery
+K: tranexamic acid ATACAS seizures transfusion

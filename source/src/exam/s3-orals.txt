@@ -1,0 +1,161 @@
+# cardiac-oral | Cardiac critical conditions, intensive care and trauma
+
+T: Collapse four hours after bypass surgery
+P: A 68-year-old is four hours out from bypass grafts. The drains gave 600 ml and have now stopped. BP is 70/45, CVP 19 and lactate 6.
+Q: What is happening and what do you do?
+A: Tamponade until proved otherwise: blocked drains, high CVP, low pressure | Call for help, open the emergency set, give blood and small doses of pressor | Echo if it is instant, but a clear scan does not rule out a local clot | Theatre if there is time, otherwise open on the unit
+Q: He loses output as you arrive. Go on.
+A: Follow the cardiac surgery arrest protocol | VF: up to three shocks in a row before compressions. Asystole: pace | No full-dose adrenaline by routine: small doses by a senior | Exclude tension, tube problems and disconnection | Reopen within five minutes
+Q: You open and find the vein graft side branch bleeding. What next?
+A: Clear clot, finger on the bleeding point, internal massage and internal shocks at 20 J if needed | Let the team catch up with blood | Repair with fine stitches, without narrowing the graft | Check all grafts and sites | Wash out, antibiotics, move to theatre for closure
+Q: How would you stop this next time?
+A: Check every site before closing, keep drains clear | Use a bleeding protocol with viscoelastic tests | Agree clear triggers for reopening | Regular arrest practice with the unit team | Discuss at the morbidity meeting, and tell the patient
+R: Dunning 2017 The Society of Thoracic Surgeons Expert Consensus for the Resuscitation of Patients Who Arrest After Cardiac Surgery
+H: c10--cardiac-arrest-after-cardiac-surgery-frcs-critical-condition
+K: cardiac arrest after cardiac surgery protocol resternotomy five minutes tamponade
+
+T: Tearing pain and a cold leg
+P: A 57-year-old has sudden tearing chest pain. BP is 90/60 in the right arm and 150/80 in the left. His right leg is cold. CT shows type A dissection.
+Q: What are your first steps?
+A: Theatre now; call the aortic surgeon, anaesthetist and perfusionist | Pain relief, arterial line in the arm with the higher pressure | Control of rate and pressure if high; do not chase numbers if he is in shock | Echo: tamponade, aortic regurgitation, wall motion | Brief honest talk with him and his family
+Q: Where do you cannulate?
+A: Look at the CT: which vessels come off the true lumen | Right axillary or subclavian if not dissected; here the right arm pressure is low, so the artery may be involved | Other choices: femoral, central under echo, left carotid or direct true lumen | Check flow in both radial lines and brain oxygen
+Q: How much do you do?
+A: Aim for a live patient: remove the entry tear | Ascending and hemiarch with an open distal join | Root: repair or replace by the state of the sinuses and valve | Extend to the arch for a tear in the arch or an aneurysm there | Keep the brain perfused
+Q: The right leg is still cold afterwards. What now?
+A: Most malperfusion is better once the true lumen is refilled, so check again straight away | If not: CT or angiogram, stent or femoral crossover graft | Fasciotomy early if the leg was without blood for over about four to six hours | Watch potassium, acid, kidneys and muscle enzymes | Check the gut too
+R: Czerny 2024 EACTS/STS Guidelines for diagnosing and treating acute and chronic syndromes of the aortic organ
+H: c6--acute-aortic-syndromes-frcs-critical-condition
+K: type A dissection malperfusion cannulation hemiarch entry tear limb
+
+T: Cannot come off bypass
+P: After a double valve operation the heart is poor. The first try at coming off bypass fails.
+Q: How do you think it through?
+A: Go back on and rest the heart | Check simple things: temperature, potassium, calcium, acid, rhythm, ventilation, lines reading correctly | Surgical causes: coronary blockage or air, valve leak or blocked leaflet, SAM, leftover gradient | Which ventricle is failing? Look and use TOE
+Q: The right ventricle is distended and the left is empty. What do you do?
+A: Suspect air in the right coronary, a blocked ostium or graft, high lung resistance or protamine reaction | Raise perfusion pressure and wait if it is air | Noradrenaline or vasopressin for pressure, milrinone or dobutamine, nitric oxide, avoid high CO2 and too much fluid | Graft the right coronary if in doubt
+Q: It still fails. What support do you use?
+A: Decide early, before there is damage to other organs | Right only: temporary RVAD, with an oxygenator if needed | Both: veno-arterial ECMO | Left venting if the left ventricle swells | Agree a goal: recovery, transplant, long-term device or stopping
+Q: The family asks, "Is he going to live?"
+A: Sit down, quiet room, say who you are | Say plainly he is very ill and may die | What you are doing and when you will know more | Do not guess a number without a basis: about four in ten leave hospital alive after this kind of ECMO | Offer a set time to talk again
+R: Lorusso 2021 2020 EACTS/ELSO/STS/AATS expert consensus on post-cardiotomy extracorporeal life support in adult patients
+K: failure to wean from bypass right ventricular failure post-cardiotomy ECMO survival
+
+T: A stab near the heart
+P: A 22-year-old has a stab wound beside the left sternal edge. He is pale and restless, with BP 80/50.
+Q: How do you assess him?
+A: Trauma team, airway and oxygen, two large lines, blood not water | Ultrasound: fluid round the heart, chest or belly | Log roll for other wounds | Fluid round the heart with low pressure: theatre now
+Q: He arrests in the resuscitation room. What do you do?
+A: Lost signs of life minutes ago from a stab: open the chest now | Tube, left fourth or fifth space, clamshell if more room is needed | Open the pericardium in front of the phrenic nerve, clear clot | Finger on the hole, or staple or stitch | Internal massage, clamp the descending aorta
+Q: The hole is next to the LAD. How do you repair it?
+A: Deep mattress stitches that pass under the artery, with pledgets | Check the muscle beyond it for loss of colour or movement | If the LAD itself is cut: close to the apex, tie it; higher up, bypass | Look for a second hole at the back
+Q: What must be done later?
+A: Echo for a hole in the septum or valve damage | Antibiotics, tetanus | Police and safeguarding: gunshot and knife wounds follow GMC guidance on telling the police | Support for him and for staff | Follow-up echo
+R: Burlew 2012 Western Trauma Association critical decisions in trauma: resuscitative thoracotomy ; https://www.gmc-uk.org/professional-standards/the-professional-standards/confidentiality---reporting-gunshot-and-knife-wounds | GMC: reporting gunshot and knife wounds
+K: penetrating cardiac injury resuscitative thoracotomy repair beside coronary artery
+
+T: No urine after valve surgery
+P: Day 2 after mitral replacement. The patient has passed 15 ml/h for 10 hours. Creatinine has doubled and potassium is 6.1.
+Q: What is your approach?
+A: Treat potassium first: ECG, calcium, insulin with glucose, salbutamol | Is the output low? Echo, lactate, mixed venous oxygen | Is he full or empty? | Stop harmful drugs, check the catheter, check for bleeding, infection and tamponade
+Q: When do you start filtration?
+A: Now if potassium, acid or fluid do not respond, or there are signs of uraemia | Without these, starting early does not save lives (STARRT-AKI, AKIKI) | Agree with intensive care and kidney teams | Choose an anticoagulant that fits a fresh operation: citrate is common
+Q: The belly is swollen and lactate climbs to 8. What now?
+A: Gut ischaemia until ruled out | CT angiogram even with poor kidneys; early surgical opinion | Causes: low flow, clot, pressors | Laparotomy if dead gut is likely | Mortality is over half, so speak with the family early
+Q: There are four organs failing on day 12. How do you decide on goals?
+A: Ask what the patient would want, with family as a source, not as the decider | Joint view of all teams, second opinion | Time-limited trial with clear points to review | If treatment cannot work, say so; best interests under the Mental Capacity Act in England and Wales | Good symptom control and presence
+R: Bagshaw 2020 timing of initiation of renal-replacement therapy in acute kidney injury (STARRT-AKI) ; Gaudry 2016 initiation strategies for renal-replacement therapy in the intensive care unit
+K: acute kidney injury after cardiac surgery renal replacement timing mesenteric ischaemia
+
+T: Crushing pain, then shock
+P: A 70-year-old has an inferior infarct on day 3. She is suddenly breathless with a soft murmur and BP 75/50.
+Q: What could it be and how do you find out?
+A: Papillary muscle rupture, septal rupture, free wall rupture, new infarct or right ventricular failure | Echo now, TOE if unclear | A soft murmur does not rule out torrential mitral regurgitation | Oxygen step-up in the right heart suggests septal rupture
+Q: It is a ruptured posteromedial papillary muscle. Why that one, and what do you do?
+A: It has a single blood supply, from the posterior descending artery; the anterolateral has two | Lower afterload if pressure allows, ventilate, balloon pump or other support | Emergency surgery: do not wait for recovery
+Q: Repair or replace?
+A: Replacement with as many chords kept as possible is fast and sure | Repair by reattaching the muscle is for partial rupture and good tissue | Small left atrium makes the view hard: consider a transseptal approach | Graft the important coronaries
+Q: If it had been a septal rupture, would you do the same?
+A: Support first and look at timing: fresh tissue holds stitches badly | Early surgery if shock is not controlled; wait under support if it can be | Patch wide of the edge, or exclude the infarct | Device closure for some | High early mortality in published series, partly due to selection
+R: Byrne 2023 ESC Guidelines for the management of acute coronary syndromes ; Ronco 2021 surgical treatment of postinfarction ventricular septal rupture
+K: papillary muscle rupture posteromedial emergency surgery ventricular septal rupture timing
+
+# thoracic-oral | Thoracic critical conditions, intensive care and trauma
+
+T: Cough and a falling fluid level
+P: Day 9 after right pneumonectomy, a patient coughs up a lot of thin brown fluid. X-ray shows that the fluid level has dropped.
+Q: What is it and what do you do now?
+A: Bronchopleural fistula: the good lung is being flooded | Sit up or lie on the operated side | Oxygen, chest drain with no suction, antibiotics | Theatre: double-lumen tube into the left lung while he breathes for himself if possible
+Q: How do you confirm and treat it?
+A: Bronchoscopy: size of hole, state of the stump | Early with good tissue: reopen, cut back, close again, cover with muscle or omentum | Late or septic: drain, wash, open window, and close later | Fit enough? Feed him and treat infection first
+Q: What raises the risk of this?
+A: Right side, pneumonectomy, long stump, leftover cancer | Radiotherapy, steroids, diabetes, poor nutrition | Ventilation after surgery | Stripped blood supply from a wide node dissection
+Q: He needs a ventilator. What are the dangers?
+A: Pressure blows the stump and gas is lost through the hole | Single-lung ventilation of the left, low pressure and low volumes | High-frequency ventilation or veno-venous ECMO in selected patients | Extubate as soon as it is safe
+R: Deschamps 2001 empyema and bronchopleural fistula after pneumonectomy: factors ; Clagett 1963 a procedure for the management of postpneumonectomy empyema
+K: bronchopleural fistula after pneumonectomy position drain repair muscle flap Clagett
+
+T: Blood from the airway
+P: You are called to a 60-year-old with an old tuberculous cavity who has coughed up 400 ml of blood in an hour.
+Q: What are your first steps?
+A: Airway first: he can drown | Bleeding side down, oxygen, suction, call anaesthetics and theatre | Large tube (8 or more), or rigid bronchoscope; block or isolate the lung | Blood, clotting, reverse blood thinners, tranexamic acid
+Q: How do you find and stop the source?
+A: CT angiogram if stable enough | Most bleeding is from bronchial arteries under high pressure | Embolisation stops most bleeding at first, but it can come back | Check for a spinal artery before injecting: paralysis is a known risk
+Q: When would you operate?
+A: Embolisation failed or cannot be done, with disease in one place and enough lung function | Cavity with a fungus ball: high chance of bleeding again | Better planned than in an emergency | Lobectomy may be very hard because of adhesions; control the hilum first
+Q: He has lung cancer in the main bronchus with a fistula to the pulmonary artery. What now?
+A: Be honest: surgery may not be possible | Radiotherapy or a stent can help some | Plan for a large final bleed: dark towels, sedation ready, someone with him | Palliative care team, family talk, resuscitation decision
+R: Davidson 2020 managing massive hemoptysis ; Panda 2017 bronchial artery embolization in hemoptysis: a systematic review
+K: massive haemoptysis airway isolation embolisation surgery aspergilloma
+
+T: Tear in the gullet
+P: A 49-year-old has severe chest pain after vomiting. There is air in the neck. He is pale with a pulse of 130.
+Q: How do you approach this?
+A: Resuscitate and diagnose together | Nothing by mouth, antibiotics and antifungal, oxygen, fluids, pain relief | CT of neck, chest and belly with oral contrast | Tell theatre and intensive care
+Q: Who can be treated without surgery?
+A: Contained leak that drains back, no sepsis, little soiling, no blockage or cancer | Needs close watch, drains placed by radiology, feeding tube, early repeat scan | Stent or vacuum therapy with drainage in centres that do them | Ready to change course
+Q: Describe your repair.
+A: Left chest, seventh space, for a low tear | Clean the chest, open the muscle up and down until both ends of the lining tear are seen | Close in two layers over a bougie, cover with muscle or stomach | Drains, drainage of the stomach and a feeding tube into the small bowel | Free the lung
+Q: Thirty hours have passed and tissue is poor. What then?
+A: Time alone does not rule out repair: judge the tissue | Choices: repair over a large T-tube, cut out the oesophagus, or divert in the neck and close the bottom end | Save life first; rebuild in months | Wide drainage whatever you choose
+R: Chirica 2019 esophageal emergencies: WSES guidelines
+K: Boerhaave late presentation T-tube diversion repair reinforcement
+
+T: High-speed crash
+P: A 35-year-old was hit by a car. Saturation is 82%, BP 85/50. The right chest moves in the wrong direction.
+Q: Go through your first five minutes.
+A: Airway with neck protected | Breathing: feel, listen, look for tension, open chest, flail | Finger thoracostomy and drain on the right if tension or large blood loss | Massive transfusion, pelvic binder, tranexamic acid within three hours | Ultrasound, then whole-body CT if stable enough
+Q: The drain gives 1,700 ml. What now?
+A: Theatre for thoracotomy | Tell the anaesthetist; isolate the lung if it can be done fast | Side thoracotomy through the fifth space, clamshell if unstable or both sides are hurt | Pack, find, control: chest wall, lung, hilum, great vessels | Damage control if cold, acid and not clotting
+Q: There is a deep lung tear bleeding from the centre. How do you deal with it?
+A: Open the track with a stapler (tractotomy) and tie the vessels | Wedge or lobe if destroyed | Clamp or twist the hilum for massive bleeding | Trauma pneumonectomy kills more than half: last choice
+Q: CT also shows a torn aorta just past the left subclavian. What is your plan?
+A: Grade it: intimal tear, haematoma in the wall, pseudoaneurysm, rupture | Keep pressure and heart rate down if the head injury allows | Stent graft is the first choice for grades 2 to 4; delay over 24 hours if stable | Rupture now: treat now | Cover of the left subclavian: watch arm, brain, cord
+R: Azizzadeh 2009 blunt traumatic aortic injury: initial experience with endovascular repair ; PMID 23188227
+K: massive haemothorax thoracotomy tractotomy blunt aortic injury TEVAR grade
+
+T: Short of breath on day 3
+P: Day 3 after left lower lobectomy. A 72-year-old has oxygen saturation 84% on 60% oxygen, and shadowing in both lungs.
+Q: What might it be?
+A: Pneumonia, sputum plugging with collapse, aspiration | Acute lung injury after resection | Pulmonary embolism | Heart failure, infarct, atrial fibrillation | Lobar torsion, air leak, pneumothorax
+Q: How do you manage her in the next hour?
+A: See her now with intensive care | High-flow oxygen, sit up, good pain relief, physiotherapy | Film, gas, ECG, echo, bloods and cultures; CT angiogram if it can be done safely | Bronchoscopy for plugging | Antibiotics early
+Q: She tires and is intubated. How do you ventilate?
+A: 6 ml/kg of ideal weight or less, because there is less lung | Plateau pressure under 30, driving pressure under 15 | PEEP with care: watch the staple lines and drains | Prone position for a ratio under 150 | Veno-venous ECMO if this fails and there is a way back
+Q: The unit's death rate after lobectomy is above the national line. You are the lead. What do you do?
+A: Check the data and case mix | Look at every death with someone from outside | Look for patterns: selection, pain control, physiotherapy, rescue | Tell the medical director, and change what you can at once | Repeat the count and share it with patients
+R: Licker 2003 risk factors for acute lung injury after thoracic surgery for lung cancer ; Guerin 2013 prone positioning in severe acute respiratory distress syndrome
+K: acute lung injury after lung resection ventilation low tidal volume
+
+T: Milky drain
+P: Day 4 after oesophagectomy. The drain has turned milky and gives 1.4 litres a day.
+Q: How do you confirm it?
+A: Chyle: triglycerides over 1.24 mmol/l (110 mg/dl), or chylomicrons | If unfed it may look clear: give cream or test for chylomicrons | Check also for a leak from the join: amylase, CT with oral contrast | Look at weight, albumin, lymphocytes
+Q: What is your first treatment?
+A: Drain the chest, lung up | Stop fat by mouth: medium-chain feed through the jejunum, or intravenous feed | Replace fluid, salt and protein | Octreotide is used, with weak evidence | Set a time limit
+Q: When do you step in?
+A: Early if the loss is over 1 litre a day, or no better after about five to seven days; sooner if weak | Lymphangiogram with embolisation where skilled, or tie the duct | After oesophagectomy, waiting costs more: poor nutrition and infection
+Q: Where is the duct and how do you tie it?
+A: Enters the chest through the aortic opening at T12 on the right, between aorta and azygos | Crosses to the left at about T5 and ends at the left subclavian and jugular junction | Right VATS: tie all tissue between aorta and azygos just above the diaphragm | Give cream before the operation to show the leak
+R: Nair 2007 aetiology and management of chylothorax in adults ; Agrawal 2022 chylothorax
+K: chylothorax after oesophagectomy triglyceride thoracic duct ligation timing

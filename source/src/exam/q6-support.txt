@@ -1,0 +1,142 @@
+# Support, transplant and heart failure
+
+S: On day 2 of femoral VA-ECMO for infarct shock, the right radial saturation is 78% while the femoral return blood is fully saturated. Arterial pressure is pulsatile and the lungs are wet. What is the problem and the best answer?
++ The heart ejects poorly oxygenated blood: treat the lungs
+- The oxygenator has failed: change it
+- The return cannula is in a vein: resite it
+- Recirculation between cannulas: pull the drainage cannula back
+- Limb ischaemia: add a distal perfusion cannula
+E: This is differential hypoxaemia (north-south or Harlequin syndrome). Blood from sick lungs reaches the coronaries and brain. Read gases from the right arm. Options are better ventilation, V-AV ECMO, central return, or VV ECMO if the heart has recovered. Recirculation is a VV problem.
+R: Lorusso 2021 ELSO interim guidelines for venoarterial extracorporeal membrane oxygenation in adult cardiac patients
+K: differential hypoxaemia north-south harlequin VA-ECMO V-AV
+
+S: A patient on peripheral VA-ECMO has no pulse pressure, a full left ventricle with blood swirling like smoke on echo, and pulmonary oedema. What is the best next step?
++ Unload the left ventricle
+- Raise ECMO flow
+- Give a fluid bolus
+- Stop heparin
+- Add a distal perfusion cannula
+E: Retrograde flow raises afterload so the aortic valve stays shut. The ventricle distends and clots, and the lungs flood. First lower flow if possible, give an inotrope and keep the mean pressure modest. Then use a balloon pump, microaxial pump or surgical vent.
+R: Lorusso 2021 ELSO interim guidelines for venoarterial extracorporeal membrane oxygenation in adult cardiac patients
+K: VA-ECMO left ventricular distension venting unloading
+
+S: Which result from the ECLS-SHOCK trial should you quote for routine early VA-ECMO in infarct-related cardiogenic shock?
++ Equal death at 30 days, with more bleeding
+- Lower death at 30 days, with more bleeding
+- Lower death only in those over 65
+- Higher death at 30 days, with less bleeding
+- No lower death, and no extra complications
+E: Death was 47.8% with ECMO and 49.0% without. Moderate or severe bleeding and leg ischaemia were more common. By contrast, DanGer-Shock found lower 180-day mortality with a microaxial pump in selected STEMI shock, also with more harm.
+R: Thiele 2023 extracorporeal life support in infarct-related cardiogenic shock ; Møller 2024 microaxial flow pump or standard care in infarct-related cardiogenic shock
+K: ECLS-SHOCK 30-day mortality bleeding VA-ECMO
+
+S: This is a pressure trace from a patient with an intra-aortic balloon pump at 1:2. What harm does this timing do?
+X: iabp-early
++ It shuts the aortic valve early and adds load
+- It lowers diastolic pressure and coronary flow only
+- It has no effect on the ventricle
+- It lowers end-diastolic aortic pressure too far
+- It causes clot on the balloon
+E: Early inflation cuts ejection short. Late deflation is the other dangerous error, because the ventricle ejects against a full balloon. Late inflation and early deflation waste the benefit but are less harmful.
+R: PMID 21724636
+K: balloon pump timing early inflation dicrotic notch afterload
+
+S: After LVAD implant the pump shows suction events and low flow. CVP is 20 mmHg, the left ventricle is small and the septum bows to the left. What is the cause and first treatment?
++ Right ventricular failure: slow the pump
+- Hypovolaemia: give 1 litre of fluid
+- Pump thrombosis: give thrombolysis
+- Aortic regurgitation: raise the pump speed
+- Hypertension: start a vasodilator only
+E: High CVP with an empty left ventricle means the right side cannot fill the pump. Lower speed to bring the septum back, give an inotrope and a pulmonary vasodilator, and act early on a temporary right ventricular device. Low CVP would suggest hypovolaemia.
+R: Lampert 2015 right ventricular failure after left ventricular assist devices
+K: LVAD suction event right ventricular failure septum low flow CVP high
+
+S: In MOMENTUM 3, what was the main advantage of the magnetically levitated HeartMate 3 over the axial HeartMate II?
++ Fewer pump replacements and strokes
+- Fewer driveline infections
+- No need for warfarin
+- Less right ventricular failure
+- No gastrointestinal bleeding
+E: Survival free of disabling stroke or reoperation to replace the pump was better at two years (76.9% against 64.8%), mainly because pump thrombosis almost vanished. Driveline infection and right heart failure stayed common. ARIES later showed aspirin can be left out.
+R: Mehra 2019 fully magnetically levitated left ventricular assist device final report ; Mehra 2023 aspirin and hemocompatibility events with a left ventricular assist device in advanced heart failure
+K: MOMENTUM 3 HeartMate 3 pump thrombosis stroke
+
+S: A patient referred for heart transplant has a transpulmonary gradient of 18 mmHg and pulmonary vascular resistance of 6 Wood units. With a vasodilator, resistance falls to 2.3 units and systolic pressure stays at 95 mmHg. What does this mean?
++ The resistance is reversible, so he can be listed
+- Transplant is ruled out for life
+- He needs a heart-lung transplant
+- The donor heart must be smaller than usual for him
+- He needs pulmonary endarterectomy first
+E: A donor right ventricle fails against high fixed resistance. Reversal to under about 3 Wood units without hypotension makes transplant possible. If it is not reversible, months of LVAD support can bring it down.
+R: Mehra 2016 the 2016 International Society for Heart Lung Transplantation listing criteria for heart transplantation ; Peled 2024 International Society for Heart and Lung Transplantation Guidelines for the Evaluation and Care of Cardiac Transplant Candidates
+K: heart transplant pulmonary vascular resistance Wood units reversible vasodilator challenge
+
+S: Six hours after heart transplant there is low output with a CVP of 18, wedge pressure 9 and a dilated, poorly moving right ventricle. Tamponade is ruled out. What should be started first?
++ Inotrope with inhaled nitric oxide
+- Pulsed methylprednisolone
+- Two litres of crystalloid
+- Beta-blocker
+- Immediate relisting for a second heart
+E: This is primary graft dysfunction of the right ventricle. Support it, keep pacing at around 90 to 100, avoid hypoxia and acidosis, and go to mechanical support early if it fails. Rejection this early would be hyperacute and affects both ventricles.
+R: Kobashigawa 2014 report from a consensus conference on primary graft dysfunction after cardiac transplantation
+K: primary graft dysfunction right ventricle heart transplant inhaled nitric oxide
+
+S: Eight years after heart transplant a man has breathlessness without chest pain, a falling ejection fraction and diffuse, concentric narrowing of all three coronary arteries. What is the diagnosis?
++ Cardiac allograft vasculopathy
+- Acute cellular rejection
+- Recurrent ischaemic heart disease from the donor
+- Takotsubo syndrome
+- Constrictive pericarditis
+E: Vasculopathy is diffuse and concentric and is often painless because the heart has lost its nerves. It is a leading cause of late graft failure. Statins and a change to sirolimus or everolimus slow it, and retransplant is the only cure.
+R: Mehra 2010 International Society for Heart and Lung Transplantation working formulation of a standardized nomenclature for cardiac allograft vasculopathy
+K: cardiac allograft vasculopathy diffuse concentric denervated
+
+S: Which finding in a potential lung donor is a strong reason to decline both lungs?
++ A 4 cm spiculated mass in the right upper lobe
+- Age 58 years
+- Smoking history of 15 pack-years
+- Clot in the left lower lobe bronchus that clears with suction
+- PaO2 of 38 kPa on 100% oxygen
+E: Cancer in the donor is an absolute bar. Age, moderate smoking and a clearable plug are features of an extended-criteria donor, not a refusal. A PaO2 above 40 kPa (300 mmHg) is the usual ideal, and ex vivo perfusion can test doubtful lungs.
+R: Orens 2003 a review of lung transplant donor acceptability criteria
+K: lung donor acceptability criteria PaO2 300 mmHg extended criteria
+
+S: Ten hours after bilateral lung transplant, PaO2/FiO2 is 150 mmHg with diffuse shadowing in both grafts. Wedge pressure is 10 and the venous anastomoses look normal on TOE. What is the diagnosis?
++ Primary graft dysfunction grade 3
+- Primary graft dysfunction grade 1
+- Acute cellular rejection
+- Pulmonary venous obstruction
+- Cytomegalovirus pneumonitis
+E: Grade 3 means a ratio under 200 with shadowing. It is reperfusion injury in the first 72 hours. Treatment is protective ventilation, a dry patient, inhaled nitric oxide and early VV ECMO. Venous obstruction must be looked for every time, and here it was.
+R: Snell 2017 report of the ISHLT Working Group on Primary Lung Graft Dysfunction, part I: definition and grading
+K: primary graft dysfunction lung grade 3 PaO2/FiO2 200
+
+S: Which patient with bronchiectasis-related respiratory failure needs a double rather than a single lung transplant, and why?
++ Every suitable candidate, because the remaining infected lung would infect the graft
+- Only those under 40, because of survival figures
+- Only those with pulmonary hypertension, because of the right heart
+- Only those on home oxygen, because of gas exchange
+- None, because single lung transplant gives the same result
+E: Suppurative disease (cystic fibrosis and bronchiectasis) rules out leaving a native lung in place. Single transplant remains an option in fibrosis and some emphysema.
+R: Leard 2021 consensus document for the selection of lung transplant candidates: an update from the International Society for Heart and Lung Transplantation
+K: single or bilateral lung transplant suppurative bronchiectasis cystic fibrosis
+
+S: Two months after bilateral lung transplant a patient has a fixed wheeze and falling FEV1. Bronchoscopy shows a tight scar at the right bronchial join with healthy lung beyond it. What is the first treatment?
++ Balloon dilatation at bronchoscopy
+- Permanent uncovered metal stent
+- Right pneumonectomy
+- Retransplant
+- Antifungal treatment alone
+E: The donor bronchus loses its bronchial artery supply, so ischaemia leads to narrowing. Dilate first, repeat as needed, and use a removable stent if it returns. Uncovered metal stents grow into the wall and are hard to take out.
+R: Crespo 2018 ISHLT consensus statement on adult and pediatric airway complications after lung transplantation
+K: airway complications lung transplant bronchial stenosis balloon dilatation stent
+
+S: Before implanting a durable LVAD, which valve lesion must be corrected at the same operation?
++ Moderate or worse aortic regurgitation
+- Mild aortic stenosis
+- Moderate secondary mitral regurgitation
+- Mild tricuspid regurgitation
+- Mild pulmonary regurgitation
+E: With aortic regurgitation, pump output runs round in a circle back to the ventricle. Use a bioprosthesis or close the valve, because a mechanical valve may clot if it hardly opens. Mitral regurgitation usually improves once the ventricle is emptied.
+R: Saeed 2023 the 2023 International Society for Heart and Lung Transplantation guidelines for mechanical circulatory support
+K: LVAD aortic regurgitation correct at implant bioprosthesis mitral regurgitation

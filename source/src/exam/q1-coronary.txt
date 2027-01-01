@@ -1,0 +1,242 @@
+# Coronary
+
+S: A 61-year-old man with type 2 diabetes has stable angina and three-vessel disease including the proximal LAD. SYNTAX score 24, LVEF 50%, low surgical risk. What is the best advice on revascularisation?
++ CABG, because it lowers death and infarction compared with PCI
+- PCI with drug-eluting stents, because his SYNTAX score is under 33
+- PCI to the LAD and medical treatment of the other two vessels
+- Medical treatment alone, because his ventricle is preserved
+- CABG, because it lowers the risk of stroke compared with PCI
+E: FREEDOM randomised people with diabetes and multivessel disease. CABG lowered death and infarction at five years. The price was more strokes, not fewer, so the last option gives the right operation for the wrong reason.
+R: Farkouh 2012 strategies multivessel revascularization diabetes
+K: FREEDOM diabetes multivessel CABG PCI
+
+S: You plan to graft a dominant right coronary artery with a 60% mid-vessel stenosis. Which conduit is the poorest choice?
++ Radial artery
+- Long saphenous vein harvested by the no-touch technique
+- Long saphenous vein harvested endoscopically
+- Long saphenous vein harvested by open technique
+- Short saphenous vein
+E: An artery with muscle in its wall narrows or closes when native flow competes with it. The radial is best kept for tight stenoses: over 70% on the left and over 90% on the right. Vein tolerates competitive flow better.
+R: Gaudino 2018 radial-artery or saphenous-vein grafts in coronary-artery bypass surgery
+K: radial artery target stenosis competitive flow right coronary 90%
+
+S: A 66-year-old without diabetes has an isolated distal left main stenosis with a SYNTAX score of 20. Anatomy suits either treatment and surgical risk is low. Which statement to the patient is best supported by randomised trials?
++ Five-year survival is similar, but PCI brings more repeat procedures
+- PCI gives better survival at five years
+- CABG halves mortality at five years
+- PCI brings fewer spontaneous infarctions after the first year
+- CABG brings more repeat procedures
+E: The pooled individual data from SYNTAX, PRECOMBAT, NOBLE and EXCEL showed no significant difference in five-year death. Spontaneous infarction and repeat revascularisation were more common after PCI.
+R: Sabatine 2021 percutaneous coronary intervention drug-eluting stents versus coronary artery bypass grafting left main meta-analysis individual patient data
+K: left main PCI CABG five-year mortality meta-analysis Sabatine
+
+S: Four days after an inferior infarct a 70-year-old develops pulmonary oedema and a soft systolic murmur. Echo shows a flail mitral leaflet with a mobile mass attached to the cords. Which papillary muscle has most likely ruptured, and why?
++ Posteromedial, because it usually has a single arterial supply
+- Posteromedial, because it carries cords to the anterior leaflet only
+- Anterolateral, because it usually has a single arterial supply
+- Anterolateral, because the right coronary supplies it
+- Either, because both have a dual supply
+E: The posteromedial muscle is usually fed by one vessel, the posterior descending artery. The anterolateral muscle usually has a dual supply from the LAD and circumflex. Each muscle sends cords to both leaflets. The murmur can be soft because the pressures equalise quickly.
+R: Estes 1966 papillary muscles blood supply ; Voci 1995 papillary muscle perfusion pattern
+K: papillary muscle rupture posteromedial single blood supply
+
+S: Five days after an anterior infarct a patient has a new pansystolic murmur, BP 85/50 and a rise in oxygen saturation from right atrium to pulmonary artery. What is the main benefit of an intra-aortic balloon pump here?
++ Lower afterload, so less left-to-right shunt and more forward flow
+- Higher afterload, so better coronary perfusion in systole
+- Lower right ventricular preload, so less tricuspid regurgitation
+- Closure of the defect by raising septal pressure in diastole
+- Lower pulmonary vascular resistance, so less pulmonary oedema
+E: The step-up in saturation shows a ventricular septal rupture. Deflation just before systole lowers aortic impedance, so more blood leaves through the aortic valve and less through the hole. It is a bridge to closure, not a treatment.
+R: Ronco 2021 surgical treatment of postinfarction ventricular septal rupture
+K: post-infarction ventricular septal rupture IABP afterload shunt
+
+S: Three weeks after a lateral infarct, echo shows an outpouching of the left ventricle joined by a narrow neck, with flow to and fro. The patient is well. What is the best plan?
++ Surgical repair, because this is a contained rupture
+- Repeat echo in six months, because most of these close
+- Anticoagulation for three months, then repeat imaging
+- Surgical repair only if it grows or causes heart failure
+- Cardiac MRI at one year to plan a ventricular reconstruction
+E: A narrow neck suggests a false aneurysm: a free wall rupture held by pericardium. It can rupture without warning, so a fit patient is offered surgery. A true aneurysm has a wide neck, contains myocardium and is operated on for symptoms.
+R: Frances 1998 left ventricular pseudoaneurysm
+K: left ventricular pseudoaneurysm narrow neck contained rupture surgery
+
+S: After an off-pump LITA to LAD graft, transit-time flow is 9 ml/min, pulsatility index 7.2 and diastolic fraction 38%. Mean arterial pressure is 80 mmHg and there is no spasm. What should you do?
++ Revise the anastomosis
+- Accept it, because arterial grafts carry low flow at first
+- Give intravenous nitrate and recheck in the intensive care unit
+- Accept it, because the diastolic fraction is under 50%
+- Give protamine and remeasure after chest closure
+E: Flow under 20 ml/min with a pulsatility index over 5 suggests a technical fault, and a left-sided graft should fill mainly in diastole. Once pressure and spasm are dealt with, look at the graft again before leaving theatre.
+R: Kieser 2010 transit-time flow predicts outcomes in coronary artery bypass graft patients
+H: c5--coronary-surgery-indications-conduits-complications-and-the-mechanical
+K: transit time flow measurement pulsatility index 5 flow 20 ml/min
+
+S: Three hours after CABG a patient has new ST elevation in II, III and aVF. Pressure is stable on low-dose noradrenaline and there is a new inferior wall motion abnormality. What is the best next step?
++ Urgent coronary angiography
+- Repeat the troponin in six hours
+- Start glyceryl trinitrate and repeat the ECG next morning
+- Cardiac MRI
+- Thrombolysis
+E: New regional ECG change with a matching wall motion abnormality means graft or native vessel occlusion until proved otherwise. If stable enough to move, angiography shows the cause and lets you choose PCI or re-grafting. In collapse, reopen the chest. Fresh surgery rules out thrombolysis.
+R: Thielmann 2017 ESC joint working groups perioperative myocardial injury and infarction coronary artery bypass grafting
+K: early graft failure after CABG ST elevation angiography
+
+S: A man on aspirin and ticagrelor after an NSTEMI needs CABG. He is stable and pain free. What is the minimum time to wait after stopping ticagrelor, according to European guidance?
++ 3 days
+- 12 hours
+- 24 hours
+- 7 days
+- 10 days
+E: European guidance is at least 3 days for ticagrelor, 5 for clopidogrel and 7 for prasugrel. Aspirin continues. With ongoing ischaemia you go earlier and accept more bleeding.
+R: Jeppsson 2024 EACTS Guidelines on perioperative medication in adult cardiac surgery
+K: ticagrelor stop before CABG days clopidogrel prasugrel
+
+S: A 58-year-old has LVEF 28%, three-vessel disease suitable for grafting and NYHA II symptoms. Which statement about STICH and its ten-year extension is correct?
++ CABG with medical treatment lowered all-cause mortality at ten years
+- CABG lowered all-cause mortality significantly at five years only
+- Benefit was limited to patients with viable myocardium on testing
+- PCI and CABG had equal survival at ten years
+- Adding ventricular reconstruction improved survival
+E: The five-year difference in all-cause death was not significant. At ten years it was (58.9% against 66.1%). Viability testing did not pick out who would gain. STICH did not test PCI, and the separate reconstruction arm showed no gain.
+R: Velazquez 2016 coronary-artery bypass surgery in patients with ischemic cardiomyopathy
+K: STICH ten-year all-cause mortality CABG ischaemic cardiomyopathy
+
+S: At sternotomy for CABG, epiaortic ultrasound shows diffuse calcium and mobile atheroma through the ascending aorta. What is the best strategy?
++ Off-pump grafting with in-situ arterial inflow and no aortic contact
+- Side-biting clamp on the softest palpable area for the top ends
+- Single cross-clamp technique with antegrade cardioplegia
+- Femoral cannulation and cross-clamping of the distal ascending aorta
+- Abandon surgery and refer for thrombolysis
+E: Stroke risk rises with each manipulation of a diseased aorta. Off-pump surgery with both mammary arteries and composite grafts avoids the aorta completely. Femoral cannulation alone does not solve the clamp.
+R: Zhao 2017 coronary artery bypass grafting manipulation ascending aorta
+K: porcelain aorta off-pump no-touch aorta anaortic CABG stroke
+
+S: Which patient has the strongest reason to avoid bilateral internal thoracic artery grafting?
++ A 72-year-old woman, BMI 41, on insulin, with COPD
+- A 55-year-old man with HbA1c 48 mmol/mol on metformin
+- A 60-year-old man with a previous inferior infarct
+- A 64-year-old woman with a tight circumflex stenosis
+- A 58-year-old man with LVEF 45%
+E: Taking both arteries reduces sternal blood supply. Obesity, insulin-treated diabetes and severe lung disease add up to a high risk of deep sternal infection. Harvesting the arteries as skeletonised vessels lowers the risk but does not remove it.
+R: Taggart 2019 bilateral versus single internal-thoracic-artery grafts at 10 years
+K: bilateral internal thoracic artery sternal wound infection diabetes obesity skeletonised
+
+S: A 69-year-old awaiting CABG for stable three-vessel disease has a right carotid stenosis of 75% found on routine duplex. He has never had a stroke or TIA, and the left carotid is normal. What is the best plan?
++ CABG without carotid intervention
+- Carotid endarterectomy first, then CABG in six weeks
+- Combined carotid endarterectomy and CABG
+- Carotid stent, then CABG after three months of dual antiplatelets
+- Cancel CABG and offer PCI
+E: A one-sided stenosis without symptoms causes few strokes at CABG, and routine endarterectomy has not been shown to help. Recent symptoms change the answer, and severe disease on both sides needs a joint discussion.
+R: Weimar 2017 safety of simultaneous coronary artery bypass grafting and carotid endarterectomy versus isolated CABG
+K: asymptomatic carotid stenosis CABG endarterectomy unilateral
+
+S: Eight years after CABG with a LITA to LAD graft, a woman gets angina when she hangs out washing. BP is 145/80 in the right arm and 105/70 in the left. What is the most likely cause?
++ Stenosis of the left subclavian artery
+- Stenosis at the LITA to LAD anastomosis
+- Unligated first intercostal branch of the LITA
+- Occlusion of the left vertebral artery
+- Thoracic outlet compression of the axillary artery
+E: This is coronary-subclavian steal. Arm exercise drops pressure beyond the stenosis and flow reverses in the LITA. The arm pressure difference is the clue, and stenting the subclavian usually treats it.
+R: Cua 2017 review of coronary subclavian steal syndrome
+K: coronary subclavian steal LITA left arm pressure difference
+
+S: A patient cannot be weaned from the ventilator after CABG with LITA harvest. The left hemidiaphragm is high and moves upwards on sniffing. Where was the nerve most likely injured during harvest?
++ Near the first rib, where it lies close to the top of the LITA
+- At the hilum, where it runs behind the lung root
+- At the level of the sixth rib, where the LITA divides
+- In the aortopulmonary window, where it loops under the arch
+- At the diaphragm, where it enters the central tendon
+E: The left phrenic nerve crosses close to the proximal LITA behind the first rib. Cautery there, or topical ice slush against the pericardium, can injure it. It runs in front of the lung root. The nerve that loops under the arch is the recurrent laryngeal.
+R: Deng 2006 phrenic nerve injury after internal mammary artery harvesting
+K: phrenic nerve LITA harvest first rib injury
+
+S: At CABG for three-vessel disease a patient has moderate ischaemic mitral regurgitation. What did the CTSN randomised trial find when annuloplasty was added to CABG?
++ No smaller ventricle, and more neurological events
+- Better survival at two years
+- Smaller ventricles at one year, with equal survival
+- Fewer heart failure admissions at one year
+- No change in the amount of regurgitation at two years
+E: The ring left less regurgitation, but left ventricular end-systolic volume index and survival were no better at two years. There were more neurological events and supraventricular arrhythmias early on.
+R: Michler 2016 two-year outcomes of surgical treatment of moderate ischemic mitral regurgitation
+K: CTSN moderate ischaemic mitral regurgitation annuloplasty CABG
+
+S: A patient had CABG for an NSTEMI and has no bleeding on day 2. Which antithrombotic treatment do European guidelines favour for the next 12 months if bleeding risk is not high?
++ Aspirin and a P2Y12 inhibitor
+- Aspirin alone
+- A P2Y12 inhibitor alone
+- Warfarin and aspirin
+- Low-dose rivaroxaban alone
+E: After an acute coronary syndrome, dual antiplatelet treatment is restarted after CABG as soon as it is safe and completed to 12 months. High bleeding risk shortens it.
+R: Byrne 2023 ESC Guidelines for the management of acute coronary syndromes
+K: dual antiplatelet after CABG acute coronary syndrome 12 months
+
+S: A stable patient is referred for grafts to the LAD and circumflex. The circumflex lesion looks 55% on angiography with an FFR of 0.88. What should you do about the circumflex?
++ Leave it ungrafted
+- Graft it with a radial artery
+- Graft it with the right internal thoracic artery
+- Graft it with vein, because vein never fails at low flow
+- Stent it before surgery
+E: An FFR above 0.80 means the lesion does not limit flow. A graft to it competes with good native flow and is more likely to close, above all if arterial.
+R: Botman 2007 stenosis severity native vessels bypass graft patency
+K: FFR 0.80 graft patency non-significant stenosis
+
+S: A vein graft to an obtuse marginal is found blocked 10 days after CABG. What is the most likely process?
++ Thrombosis from a technical fault or poor run-off
+- Intimal hyperplasia
+- Atherosclerosis with plaque rupture
+- Vasospasm
+- Vasculitis of the vein wall
+E: Graft failure in the first month is thrombosis, helped by endothelial injury, a poor anastomosis or poor run-off. Intimal hyperplasia dominates from a month to a year, and atherosclerosis after that.
+R: Xenogiannis 2021 saphenous vein graft failure: from pathophysiology to prevention and treatment strategies
+K: vein graft failure thrombosis intimal hyperplasia atherosclerosis timing
+
+S: PCI for an anterior STEMI fails and the LAD stays blocked. It is 3 hours since pain began. Pain and ST elevation persist, and the distal LAD fills late and looks graftable. What is the best option?
++ Emergency CABG
+- CABG after 3 to 7 days to let the infarct settle
+- Thrombolysis, then CABG if it fails
+- Medical treatment and a viability scan
+- Balloon pump and repeat angiography next day
+E: Ongoing ischaemia with a large area at risk and a vessel that can be grafted is the reason for emergency CABG when PCI fails. Waiting days suits patients without ongoing ischaemia.
+R: Byrne 2023 ESC Guidelines for the management of acute coronary syndromes
+K: emergency CABG STEMI failed PCI ongoing ischaemia
+
+S: A patient with LVEF 30%, an anterior scar and graftable vessels is offered CABG with surgical ventricular reconstruction. What did the randomised STICH comparison show?
++ Smaller ventricle, but no fall in deaths
+- Fewer deaths, but no change in volume
+- Fewer heart failure admissions at four years
+- More deaths with reconstruction
+- Better exercise tolerance and quality of life, with fewer readmissions
+E: End-systolic volume fell by 19% with reconstruction against 6% with CABG alone, but symptoms, death and cardiac admission were the same. It is now kept for selected patients with a large scar.
+R: Jones 2009 coronary bypass surgery surgical ventricular reconstruction
+K: surgical ventricular reconstruction STICH hypothesis 2
+
+S: What did the REGROUP trial show about endoscopic compared with open vein harvest for CABG by expert harvesters?
++ Equal cardiac events, with fewer leg wound infections
+- More major cardiac events, with fewer leg wound infections
+- Fewer major cardiac events and fewer leg wound infections
+- No difference in cardiac events or in leg wounds
+- More vein graft failure on routine angiography at one year
+E: Major adverse cardiac events were 13.9% and 15.5% over a median of 2.8 years. Leg wound infections were about half as common. The trial used experienced harvesters and did not do routine angiography.
+R: Zenati 2019 randomized trial of endoscopic or open vein-graft harvesting for coronary-artery bypass
+K: REGROUP endoscopic vein harvest
+
+S: Under the fourth universal definition, what is needed to diagnose a type 5 myocardial infarction within 48 hours of CABG in a patient with a normal baseline troponin?
++ Troponin over 10 times the limit, plus new ECG or imaging change
+- Troponin over 10 times the upper reference limit alone
+- Troponin over 5 times the upper reference limit, plus chest pain
+- Troponin over 70 times the upper reference limit alone
+- Any rise of troponin, plus new atrial fibrillation
+E: Troponin rises after every cardiac operation, so a number alone is not enough under this definition. The 5-times limit belongs to type 4a infarction after PCI. The 70-times limit comes from other definitions.
+R: Thygesen 2018 fourth universal definition of myocardial infarction
+K: type 5 myocardial infarction 10 times upper reference limit CABG
+
+S: In a right-dominant heart, blockage of the right coronary artery just before its bend at the crux most often causes which conduction problem?
++ Atrioventricular block at the level of the node
+- Left anterior fascicular block
+- Left bundle branch block
+- Right bundle branch block with a long QRS
+- Infra-Hisian complete heart block
+E: The AV nodal artery arises near the crux from the dominant vessel, the right coronary in most people. Nodal block is usually narrow-complex and often recovers. Bundle branch and infra-Hisian block go with septal infarction from the LAD.
+R: PMID 18652764
+K: AV node artery right coronary crux dominant

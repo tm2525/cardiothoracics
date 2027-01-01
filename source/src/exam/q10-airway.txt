@@ -1,0 +1,270 @@
+# Emphysema and lung transplant
+
+S: A 64-year-old who stopped smoking has severe breathlessness after rehabilitation. FEV1 is 28%, TLCO 34% and residual volume 220%. CT shows upper lobe emphysema, complete fissures and no nodule. Chartis shows no collateral flow. Which treatment should be discussed at the MDT?
++ Valves or volume reduction surgery
+- Lobectomy with mediastinal node dissection
+- Long-term high-dose oral steroids
+- Bilateral talc pleurodesis
+- Tracheostomy and home ventilation
+E: Marked trapping, upper lobe disease and function above the danger limits suit volume reduction. Valves need an intact fissure, because collateral flow refills the lobe. Surgery does not. Both can be offered, and the choice is for an emphysema MDT.
+R: PMID 29787288 ; PMID 12759479
+K: lung volume reduction valves fissure collateral ventilation Chartis selection
+
+S: In the NETT trial, which patients lived longer after lung volume reduction surgery than with medical care?
++ Upper lobe emphysema with low exercise capacity
+- Even emphysema with high exercise capacity
+- FEV1 under 20% with TLCO under 20%
+- Lower lobe emphysema with high exercise capacity
+- All patients, whatever the pattern
+E: Overall survival was equal. Upper lobe disease with low exercise capacity had the survival gain. FEV1 of 20% or less with either even disease or TLCO of 20% or less carried a 16% death rate at 30 days, so these patients were excluded.
+R: PMID 12759479 ; PMID 16888872
+K: NETT upper lobe low exercise capacity survival FEV1 20% TLCO 20%
+
+S: Six hours after endobronchial valves go into the left upper lobe, the patient has sudden chest pain and worse breathlessness. What is the most likely cause?
++ Pneumothorax
+- Valve-related lobar pneumonia
+- Pulmonary embolism
+- Haemothorax
+- Myocardial infarction
+E: Pneumothorax followed valves in about a quarter to a third of patients in the trials, mostly within three days, as the other lobe expands quickly and tears. That is why patients stay in hospital for about three nights and staff are ready to put in a drain.
+R: PMID 29787288
+K: endobronchial valve complication pneumothorax first three days
+
+S: A 35-year-old heavy smoker has a bulla that fills half of the right chest. The lung beside it is compressed but looks healthy, and he is breathless. What is the best operation?
++ Stapled removal of the bulla
+- Right pneumonectomy
+- Talc slurry through a drain
+- Right upper lobectomy as the first choice
+- Single lung transplant
+E: The best results follow removal of a bulla filling a third or more of the chest with healthy compressed lung beside it. Support the staple line, and look for cancer in the wall. Spread emphysema and low TLCO predict less gain.
+R: Greenberg 2003 giant bullous lung disease: evaluation, selection, techniques, and outcomes ; Schipper 2004 outcomes after resection of giant emphysematous bullae
+K: giant bulla bullectomy indication one third hemithorax compressed lung
+
+S: Which patient should be referred for assessment for lung transplant now?
++ A 52-year-old with newly found pulmonary fibrosis
+- A 60-year-old with COPD, FEV1 65% and no flare-ups
+- A 40-year-old with breast cancer treated last year
+- A 50-year-old with sarcoidosis and normal lung function
+- A 45-year-old who smokes, with FEV1 40%
+E: Idiopathic pulmonary fibrosis is unpredictable, with a median survival of about three to five years, so guidance is to refer at diagnosis. Recent cancer and present smoking are barriers that must be dealt with first.
+R: Leard 2021 consensus document for the selection of lung transplant candidates: an update from the International Society for Heart and Lung Transplantation
+K: lung transplant referral idiopathic pulmonary fibrosis at diagnosis ISHLT 2021
+
+S: Four years after bilateral lung transplant, FEV1 has fallen by 30% from its best value and stayed there for three months. TLC is normal. CT shows trapped gas, and infection and a narrowed join have been ruled out. What is the diagnosis?
++ Bronchiolitis obliterans syndrome
+- Primary graft dysfunction
+- Restrictive allograft syndrome
+- Hyperacute rejection
+- Recurrence of emphysema
+E: A lasting fall in FEV1 of 20% or more from baseline is chronic lung allograft dysfunction. Airflow obstruction without a fall in TLC is the obstructive form. The restrictive form has a lower TLC and shadowing on CT, and a worse outlook. Azithromycin is often tried first.
+R: Verleden 2019 chronic lung allograft dysfunction: definition, diagnostic criteria, and approaches to treatment
+H: k9--lung-rejection-and-clad
+K: CLAD
+
+# Mediastinum
+
+S: A 45-year-old with double vision that gets worse in the evening has a 4 cm smooth anterior mediastinal mass. AFP and beta-hCG are normal. What is the best next step?
++ Test receptor antibodies and get a neurology opinion
+- CT-guided biopsy before any other step
+- Book the thymectomy and test only if breathing fails after
+- Chemotherapy for a germ cell tumour
+- Observe with CT in a year
+E: This is probably a thymoma with myasthenia. Undiagnosed myasthenia puts the patient at risk of a breathing crisis after anaesthesia. If the mass looks resectable and typical on scan, biopsy is not needed. Biopsy if lymphoma is likely or it cannot be resected.
+R: Girard 2015 thymic epithelial tumours: ESMO Clinical Practice Guidelines ; Detterbeck 2014 the IASLC/ITMIG thymic epithelial tumors staging project: proposal for an evidence-based stage classification system for the forthcoming (8th) edition
+K: thymoma myasthenia acetylcholine receptor antibody before surgery biopsy not needed resectable
+
+S: The MGTX trial compared thymectomy and prednisolone with prednisolone alone. Who was studied?
++ Adults with receptor antibodies and no thymoma
+- Adults with thymoma of any stage
+- Patients with eye symptoms only
+- Children with muscle-specific kinase antibodies
+- Patients over 70 with crisis
+E: Thymectomy by sternotomy gave better strength scores and less need for steroids at three years, and the gain held at five. It does not prove benefit in eye-only disease, MuSK antibody disease or older patients.
+R: Wolfe 2016 randomized trial of thymectomy in myasthenia gravis ; Wolfe 2019 long-term effect of thymectomy plus prednisone versus prednisone alone in patients with non-thymomatous myasthenia gravis
+K: MGTX trial thymectomy entry criteria acetylcholine receptor antibody
+
+S: A man of 24 has a large anterior mediastinal mass. AFP is 4,000 and beta-hCG is raised. What should happen first?
++ Platinum-based chemotherapy
+- Sternotomy and resection
+- Radiotherapy to the mediastinum
+- Mediastinoscopy, then observation
+- High-dose steroids
+E: A raised AFP means non-seminoma, and treatment can start without a biopsy when the patient is ill. Surgery removes what is left after the markers settle. Bleomycin harms the lung, so many units avoid it when a big chest operation is planned. Check the testes too.
+R: Kesler 2008 primary mediastinal nonseminomatous germ cell tumors: the influence of postchemotherapy pathology on long-term survival after surgery
+K: mediastinal nonseminomatous germ cell tumour AFP chemotherapy first residual mass
+
+S: A 30-year-old with a huge anterior mediastinal mass cannot lie flat. CT shows the trachea narrowed to less than half its normal area. A tissue diagnosis is needed. What is the safest approach?
++ Needle core biopsy under local anaesthetic, sitting up
+- General anaesthesia with muscle relaxation for mediastinoscopy
+- Sternotomy under general anaesthesia
+- Rigid bronchoscopy and stent before any biopsy in all cases
+- Steroids for a week, then biopsy
+E: Loss of muscle tone can close the airway or great veins, below the level a tube can reach. Use a node or needle biopsy awake. If general anaesthesia cannot be avoided, keep the patient breathing and have rigid bronchoscopy and ECMO ready. Steroids can hide lymphoma.
+R: Blank 2011 anesthetic management of the patient with an anterior mediastinal mass: continuing professional development ; Erdos 2003 perioperative anaesthetic management of mediastinal mass
+K: anterior mediastinal mass anaesthesia airway collapse local anaesthetic biopsy
+
+S: CT shows a 5 cm smooth mass beside the spine at T5 in a well 35-year-old. What must be known before resection?
++ Whether it enters the spinal canal
+- Whether AFP is raised
+- Whether the thymus is large
+- The FEV1/FVC ratio after a bronchodilator
+- The calcium level
+E: Nerve sheath tumours are the usual posterior mass in adults. About one in ten goes through the foramen (dumbbell tumour). MRI shows it, and the operation is then planned with a spinal surgeon, or cord damage and bleeding can follow.
+R: Nakazono 2011 MRI findings of mediastinal neurogenic tumors
+K: posterior mediastinal neurogenic tumour dumbbell foramen MRI
+
+S: Two days after a dental abscess, a patient has sepsis, neck swelling and gas in the mediastinum below the carina. What is the best treatment?
++ Urgent drainage of the neck and chest
+- Antibiotics with a repeat CT in 72 hours
+- Drainage of the neck only
+- Needle aspiration of the neck
+- Oesophageal stent
+E: Descending necrotising mediastinitis below the carina needs chest drainage, by VATS or thoracotomy, as well as the neck. Repeat CT early, because more than one operation is common. Mortality is high if drainage is late or limited.
+R: Endo 1999 guideline of surgical management based on diffusion of descending necrotizing mediastinitis ; Sugio 2021 descending necrotizing mediastinitis in Japan
+K: descending necrotising mediastinitis drainage below carina neck and chest
+
+S: Which step best protects the left recurrent nerve at mediastinoscopy?
++ Avoid diathermy along the left side of the trachea
+- Divide the thymus first
+- Biopsy the subcarinal nodes before all others
+- Keep the neck flexed
+- Enter in front of the great vessels
+E: The left nerve runs in the groove between trachea and oesophagus beside the 4L nodes. Heat and pulling injure it. The plane is under the pretracheal fascia, behind the great vessels. Aspirate before biopsy so a vessel is not mistaken for a node.
+R: Benouaich 2012 recurrent laryngeal nerve mediastinoscopy ; Lemaire 2006 nine-year single center experience with cervical mediastinoscopy: complications and false negative rate
+H: t10--cervical-mediastinoscopy
+K: mediastinoscopy left recurrent laryngeal nerve 4L diathermy complication
+
+S: A woman of 60 has high calcium, raised parathyroid hormone and a gland in the aortopulmonary window on sestamibi and CT. What is the best way to remove it?
++ Left VATS
+- Collar incision alone
+- Full sternotomy as the first choice
+- Right VATS
+- Repeat neck exploration with removal of all four glands
+E: Glands in the thymus can often be lifted out through the neck, but the aortopulmonary window cannot be reached that way. Left-sided thoracoscopy gives a direct view. Mind the left recurrent and phrenic nerves, and check that hormone falls by more than half in theatre.
+R: Said 2016 video-assisted thoracoscopic surgery ectopic mediastinal parathyroid ; Iihara 2012 thoracoscopic removal of ectopic mediastinal parathyroid
+K: ectopic mediastinal parathyroid adenoma aortopulmonary window VATS
+
+# Airway
+
+S: This flow-volume loop is from a 50-year-old with noisy breathing four months after a long stay on a ventilator. What is the diagnosis?
+X: flowvol-fixed
++ Fixed narrowing of the upper airway
+- Asthma
+- Moving narrowing inside the chest
+- Moving narrowing outside the chest
+- Pulmonary fibrosis
+E: Both the breathing-out and breathing-in limbs are flat, so the narrowing does not change with pressure. This is typical of tracheal stenosis after a tube. Narrowing outside the chest flattens breathing in only, and inside the chest breathing out only.
+R: Miller 1973 evaluation of obstructing lesions of the trachea and larynx by flow-volume loops ; Grillo 1995 postintubation tracheal stenosis: treatment and results
+K: flow volume loop fixed upper airway obstruction tracheal stenosis
+
+S: A 38-year-old has a 2.5 cm tight tracheal stenosis after intubation. She is fit and off steroids. What gives the best long-term result?
++ Resection and end-to-end joining
+- Dilatation every six weeks
+- A long-term metal stent
+- Permanent tracheostomy
+- Laser treatment of the whole length
+E: Resection succeeds in over 90% of benign stenosis. Metal stents make more scar and can turn a short lesion into a long one. Wait until swelling has settled, and dilate to gain time.
+R: Grillo 1995 postintubation tracheal stenosis: treatment and results ; Wright 2004 anastomotic complications after tracheal resection: prognostic factors and management
+K: tracheal resection stenosis postintubation metal stent avoid benign
+
+S: About how much of an adult trachea can usually be removed and joined directly, with neck flexion and release?
++ Half, about 5 cm
+- One tenth, about 1 cm
+- One fifth, about 2 cm
+- Three quarters, about 8 cm
+- All of it
+E: Half is the usual upper limit in a young, mobile neck. It is less in older, stiff or irradiated patients. Free the front and back, and keep the side attachments because the blood supply enters there.
+R: Grillo 1995 postintubation tracheal stenosis: treatment and results ; Mulliken 1968 the limits of tracheal resection with primary anastomosis: further anatomical studies in man ; Wright 2004 anastomotic complications after tracheal resection: prognostic factors and management
+K: tracheal resection maximum length half lateral blood supply release
+
+S: Three weeks after tracheostomy, 20 ml of fresh blood comes from around the tube and then stops. What should you assume?
++ A fistula to the innominate artery
+- Irritation from suction, so give saline nebulisers
+- Bleeding thyroid veins, so change the dressing
+- Pneumonia, so start antibiotics
+- Haemophilia, so send factor levels
+E: A small warning bleed comes before a massive one in up to half of cases. Look in theatre. For massive bleeding, overinflate the cuff, press the artery forwards against the sternum with a finger, and divide the artery through a sternotomy away from the infected field.
+R: Allan 2003 tracheoinnominate artery fistula after tracheostomy ; Jones 1976 tracheo-innominate artery erosion: successful surgical management of a devastating complication
+K: tracheo-innominate fistula sentinel bleed cuff overinflation finger pressure
+
+S: A 70-year-old is coughing up large amounts of fresh blood, and CT suggests the right upper lobe. He is losing his airway. What do you do first?
++ Right side down, then secure the airway
+- Turn him right side up
+- Immediate right upper lobectomy
+- CT bronchial angiogram before any airway step
+- Nebulised tranexamic acid and observation on the ward
+E: People die of drowning, not blood loss. Keep the bleeding side down, then use a large tube or rigid bronchoscope, and block or isolate the lung. Bronchial artery embolisation usually follows. Emergency surgery has a high mortality and is kept for failures.
+R: Davidson 2020 managing massive hemoptysis ; Panda 2017 bronchial artery embolization in hemoptysis: a systematic review
+K: massive haemoptysis bleeding side down airway isolation bronchial artery embolisation
+
+S: A 72-year-old with inoperable cancer has severe stridor. Tumour fills most of the lower trachea. What is the best urgent treatment?
++ Rigid bronchoscopy and tumour removal
+- External radiotherapy started the same day
+- Surgical tracheostomy
+- Carinal resection
+- Steroids and outpatient clinic
+E: A rigid scope ventilates, cores out tumour and presses on bleeding. Radiotherapy acts slowly and can cause swelling. A tracheostomy does not reach past a low blockage. A stent suits outside pressure or quick regrowth.
+R: Ernst 2004 central airway obstruction ; Ost 2015 therapeutic bronchoscopy for malignant central airway obstruction: success rates and impact on dyspnea and quality of life
+K: malignant central airway obstruction rigid bronchoscopy core out stent
+
+S: Which tracheal tumour typically spreads along nerves under a normal lining, and can come back many years later?
++ Adenoid cystic carcinoma
+- Typical carcinoid
+- Squamous papilloma
+- Hamartoma
+- Mucoepidermoid tumour of low grade
+E: Margins are often positive because of hidden spread, and survival can still be long. Accept a microscopic margin rather than put the join under too much tension, and add radiotherapy. Follow-up is lifelong.
+R: Gaissert 2004 long-term survival after resection of primary adenoid cystic and squamous cell carcinoma of the trachea and carina
+K: adenoid cystic carcinoma trachea perineural submucosal spread margin radiotherapy
+
+S: After a difficult intubation for a hip operation there is a 2 cm tear in the back wall of the upper trachea. The patient breathes on his own, is stable and has only mild surgical emphysema. What is the best treatment?
++ Antibiotics and close watch
+- Immediate right thoracotomy
+- Covered stent placed today for six months
+- Tracheostomy above the tear
+- Oesophagectomy
+E: Small tears (under about 2 to 4 cm) in a patient who breathes freely usually heal. Repair if air leak prevents ventilation, the oesophagus bulges in, there is mediastinitis, or the tear is long and near the carina. Look at the oesophagus too.
+R: Cardillo 2010 tracheal lacerations after endotracheal intubation: a proposed morphological classification to guide non-surgical treatment ; Minambres 2009 tracheal rupture after endotracheal intubation: a literature systematic review
+K: iatrogenic tracheal laceration conservative management length 2 cm
+
+# Oesophagus
+
+S: Ten hours after forceful vomiting, a 55-year-old has chest pain, surgical emphysema and a left effusion. CT with oral contrast shows a wide leak low in the chest. He needs noradrenaline. What is the best treatment?
++ Left thoracotomy, repair and drainage
+- Stent alone with no drainage
+- Nil by mouth with antibiotics and repeat CT in 48 hours
+- Chest drain and early oral feeding
+- Right VATS and pleurodesis
+E: Boerhaave syndrome with a free leak and sepsis needs control of the source now. Open the muscle to see the whole mucosal tear, close in two layers, cover it, drain widely and plan feeding. Conservative care is for small, contained leaks without sepsis.
+R: Chirica 2019 esophageal emergencies: WSES guidelines ; Abbas 2009 contemporaneous management of esophageal perforation
+K: Boerhaave oesophageal perforation repair left thoracotomy myotomy mucosal tear
+
+S: A patient has a small contained leak after a balloon dilatation. Contrast drains back into the oesophagus. He has no fever and normal observations. Which plan fits?
++ Nil by mouth, antibiotics and early imaging
+- Emergency oesophagectomy
+- Primary repair through a right thoracotomy
+- Discharge with a soft diet
+- Blind nasogastric tube and high suction
+E: Early diagnosis, a contained leak that drains back, little sign of infection and no blockage or cancer below are the classic features for care without surgery. Any sign of sepsis changes the plan. Place tubes only under vision.
+R: Altorjay 1997 nonoperative management of esophageal perforations. Is it justified? ; Chirica 2019 esophageal emergencies: WSES guidelines
+K: oesophageal perforation conservative criteria contained leak Cameron Altorjay
+
+S: Which blood supply keeps a stomach tube alive after oesophagectomy?
++ Right gastroepiploic artery
+- Left gastric artery
+- Short gastric arteries
+- Left gastroepiploic artery
+- Left inferior phrenic artery
+E: The left gastric and short gastric vessels are divided. The tube lives on the right gastroepiploic arcade, with a little from the right gastric, so the top end has the poorest supply and is where leaks happen.
+R: Liebermann-Meffert 1992 vascular anatomy of the gastric tube used for esophageal reconstruction
+K: gastric conduit right gastroepiploic artery oesophagectomy blood supply
+
+S: Endoscopy in a 60-year-old shows an 8 mm T1a oesophageal adenocarcinoma in Barrett's mucosa, well differentiated and with no vessel invasion. What is the best treatment?
++ Endoscopic resection, then ablation
+- Ivor Lewis oesophagectomy
+- Chemoradiotherapy
+- Observation every year
+- Ablation alone without any resection
+E: The risk of nodes in low-risk T1a disease is about 1 to 2%, which is less than the risk of oesophagectomy. Resection gives the true depth. Ablating what is left lowers new cancers. Deep submucosal spread or vessel invasion changes this.
+R: Weusten 2023 diagnosis and management of Barrett esophagus: European Society of Gastrointestinal Endoscopy (ESGE) Guideline ; Pech 2014 long-term efficacy and safety of endoscopic resection for patients with mucosal adenocarcinoma of the esophagus
+K: T1a oesophageal adenocarcinoma endoscopic resection Barrett ablation

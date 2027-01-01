@@ -1,0 +1,317 @@
+# Lung cancer
+
+S: A 79-year-old with severe COPD (FEV1 32%) has a growing 1.8 cm peripheral cancer, node-negative on PET. He is judged too high risk for any resection. What is the best treatment?
++ Stereotactic ablative radiotherapy
+- Conventional radiotherapy of 60 Gy in 30 fractions
+- Platinum chemotherapy
+- Observation until symptoms appear
+- Palliative radiotherapy in one fraction
+E: SABR controls about 90% of small peripheral tumours with little effect on lung function, and beat conventional radiotherapy for local control in CHISEL. Central tumours need gentler schedules because of bronchial and vascular injury.
+R: Ball 2019 stereotactic ablative radiotherapy versus standard radiotherapy in stage 1 non-small-cell lung cancer (TROG 09.02 CHISEL)
+K: SABR medically inoperable stage I lung cancer CHISEL local control
+
+S: A patient with unresectable stage III lung cancer has responded to concurrent chemoradiotherapy. PD-L1 is 40%, with no EGFR or ALK change. What should follow?
++ Durvalumab for up to one year
+- Observation
+- Two more cycles of chemotherapy
+- Salvage lobectomy for all
+- Osimertinib until progression
+E: PACIFIC showed better overall survival with durvalumab, about 43% against 33% at five years. Osimertinib after chemoradiotherapy is for EGFR-mutated disease (LAURA).
+R: Spigel 2022 five-year survival outcomes from the PACIFIC trial: durvalumab after chemoradiotherapy in stage III non-small-cell lung cancer
+K: PACIFIC durvalumab five-year survival chemoradiotherapy stage III
+
+S: At left upper lobectomy, which vein must be recognised before stapling the superior pulmonary vein?
++ A common trunk with the lower vein
+- The azygos vein
+- A middle lobe vein
+- The left superior intercostal vein
+- The inferior phrenic vein
+E: In some patients both left veins join outside the pericardium. Stapling the trunk takes the drainage of the lower lobe too and ends in pneumonectomy. See the inferior vein separately before dividing. The middle lobe vein is the matching trap on the right.
+R: Marom 2004 variations in pulmonary venous drainage to the left atrium: implications for radiofrequency ablation ; PMID 32879286
+K: left common pulmonary venous trunk lobectomy superior vein identify inferior vein
+
+# Pleura
+
+S: A 23-year-old has a first primary spontaneous pneumothorax. He is mildly breathless, with normal saturation and no high-risk features. He wants to avoid a procedure. What does BTS 2023 support?
++ Conservative care with early review
+- Chest drain and admission if the rim is over 2 cm
+- Needle aspiration if the rim is over 1 cm
+- VATS at the first episode
+- High-flow oxygen in hospital until the lung is up
+E: The 2023 guideline works from symptoms, high-risk features and patient choice, not size alone. In a randomised trial, conservative care was no worse for lung re-expansion at 8 weeks, with fewer adverse events.
+R: Brown 2020 conservative versus interventional treatment for spontaneous pneumothorax ; Roberts 2023 British Thoracic Society Guideline for pleural disease
+K: BTS 2023 spontaneous pneumothorax conservative management minimal symptoms size
+
+S: In which patient is surgery advised after a first pneumothorax?
++ A commercial airline pilot
+- A 20-year-old student who smokes
+- A 30-year-old teacher whose lung re-expanded in two days
+- A 25-year-old with asthma and a small apical rim
+- A 19-year-old who wants to play football
+E: High-risk work (pilots, divers), a second pneumothorax, both sides at once, a tension event or a leak that will not stop are the usual reasons. Smoking is the risk to remove. Divers need surgery on both sides or must give up diving.
+R: Roberts 2023 British Thoracic Society Guideline for pleural disease ; Walker 2024 joint ERS/EACTS/ESTS clinical practice guidelines on adults with spontaneous pneumothorax
+K: pneumothorax surgery indications first episode pilot diver tension bilateral
+
+S: A woman of 36 with pelvic pain has had three right-sided pneumothoraces, each within two days of her period. What should you look for at VATS?
++ Holes in the central tendon of the diaphragm
+- Apical blebs only
+- Thickened parietal pleura and bands over the apex
+- Cysts throughout the lung
+- Enlarged mediastinal nodes
+E: This is catamenial pneumothorax from thoracic endometriosis. Remove the affected diaphragm and repair it, do a pleurodesis, and add hormonal treatment because recurrence is common. Cysts throughout the lung suggest lymphangioleiomyomatosis.
+R: Alifano 2007 thoracic endometriosis: current knowledge ; Bagan 2003 catamenial pneumothorax: retrospective study of surgical treatment
+K: catamenial pneumothorax diaphragm fenestration hormonal treatment
+
+S: A patient with pneumonia has an effusion. Diagnostic tap shows clear fluid, pH 7.12 and glucose 1.8 mmol/l. What should you do?
++ Insert a chest drain
+- Continue antibiotics and repeat the tap in 48 hours
+- Needle aspiration to dryness without a drain
+- Go straight to thoracotomy
+- Talc pleurodesis
+E: pH of 7.2 or less in infected fluid predicts failure without drainage, even if it looks clear. Pus or a positive culture also needs a drain. Measure it in a blood gas machine, and beware of lidocaine, which lowers the reading.
+R: Roberts 2023 British Thoracic Society Guideline for pleural disease
+K: pleural infection pH 7.2 chest drain parapneumonic effusion
+
+S: After 5 days of drainage and antibiotics for empyema, the patient still has fever and a large split collection on CT. He is fit. Which statement is correct?
++ Plasminogen activator with DNase cuts surgery
+- DNase alone works as well as the combination
+- Streptokinase lowers mortality
+- Surgery should wait for six weeks of antibiotics
+- Talc should be put in to close the space
+E: MIST2 showed that only the combination improved drainage and cut surgical referral. MIST1 found no gain from streptokinase. Failure of drainage should prompt an early surgical opinion, because late disease needs decortication.
+R: Rahman 2011 intrapleural use of tissue plasminogen activator and DNase in pleural infection ; PMID 15745977
+K: MIST2 tPA DNase pleural infection surgery VATS
+
+S: At decortication for chronic empyema, what marks the correct plane?
++ The peel lifts off and the lung surface is left intact and expands
+- The parietal pleura comes off the ribs and the peel stays on the lung
+- The visceral pleura is removed with the first centimetre of lung
+- The intercostal muscles are exposed throughout
+- The diaphragm is divided at its central tendon
+E: The aim is to free the lung by removing the fibrous peel from the visceral pleura, so that the space is filled. Too deep a plane leaves air leaks. Do it with the lung partly inflated, and free the diaphragm too.
+R: Molnar 2007 current surgical treatment of thoracic empyema in adults ; Scarci 2015 EACTS expert consensus statement for surgical management of pleural empyema
+K: decortication technique plane visceral pleura peel empyema
+
+S: A man with a previous asbestos exposure has pleural effusion and nodular thickening. What is the best way to confirm mesothelioma and its type?
++ Thoracoscopic pleural biopsy
+- Pleural fluid cytology alone
+- Serum mesothelin
+- CT-guided aspiration for cells
+- Bronchoscopy with washings
+E: Cytology misses most cases and cannot show invasion or reliably give the type. Deep biopsies show invasion of fat, and the type (epithelioid, sarcomatoid or biphasic) guides treatment. Pleurodesis can be done at the same time.
+R: Woolhouse 2018 British Thoracic Society Guideline for the investigation and management of malignant pleural mesothelioma ; Kindler 2018 treatment of malignant pleural mesothelioma: ASCO
+K: mesothelioma diagnosis thoracoscopic biopsy histological subtype
+
+S: What did MARS 2 show about extended pleurectomy decortication with chemotherapy for resectable mesothelioma?
++ Worse early survival and more harm
+- Better median survival than chemotherapy alone
+- Equal survival with better quality of life
+- Better survival in epithelioid disease only
+- Fewer serious adverse events with surgery
+E: Median survival was 19.3 months with surgery and 24.8 months without. Serious adverse events were far more common. Critics point to variable staging and 90-day mortality of about 9%. Surgery is now mainly for trials, symptoms and diagnosis.
+R: Lim 2024 extended pleurectomy decortication and chemotherapy versus chemotherapy alone for pleural mesothelioma (MARS 2)
+K: MARS 2 extended pleurectomy decortication survival
+
+S: A woman with metastatic breast cancer has a large effusion that fills again two weeks after drainage. The lung does not re-expand after the drain. What is the best long-term treatment?
++ Indwelling pleural catheter
+- Talc slurry through the drain
+- Repeat aspiration every week
+- VATS talc poudrage
+- Pleuropneumonectomy
+E: A trapped lung cannot meet the chest wall, so pleurodesis fails. A tunnelled catheter controls symptoms at home. When the lung expands, a catheter and talc give similar relief of breathlessness and the patient can choose.
+R: Davies 2012 effect of an indwelling pleural catheter vs chest tube and talc pleurodesis for relieving dyspnea in patients with malignant pleural effusion ; Roberts 2023 British Thoracic Society Guideline for pleural disease
+K: malignant pleural effusion trapped lung indwelling pleural catheter talc
+
+S: CT shows an 11 cm well-defined mass on a stalk from the visceral pleura. The patient has low blood sugar. Biopsy shows spindle cells that stain for STAT6 and CD34. What is the best treatment?
++ Excision with a margin at the stalk
+- Extrapleural pneumonectomy
+- Chemotherapy with pemetrexed
+- Radiotherapy alone
+- Observation, because all are harmless
+E: This is a solitary fibrous tumour. Low blood sugar comes from insulin-like growth factor 2 and goes after removal. Most are benign, but size over 10 cm, many mitoses, necrosis or no stalk predict recurrence, so follow up for years.
+R: de Perrot 2002 solitary fibrous tumors of the pleura
+K: solitary fibrous tumour pleura STAT6 CD34 hypoglycaemia Doege-Potter
+
+S: After draining 2.5 litres of an effusion that had been present for a month, a patient coughs and becomes hypoxic, with shadowing on that side only. What happened and how could it be prevented?
++ Re-expansion oedema: stop at 1.5 litres
+- Haemothorax: use ultrasound
+- Air embolism: use a smaller needle
+- Pneumothorax: always use suction
+- Cardiac failure: give furosemide before the tap
+E: Rapid filling of a lung that has been collapsed for some time causes leaky capillaries. Treatment is oxygen, positive pressure and time. Control the rate of drainage and do not start with suction.
+R: Feller-Kopman 2007 large-volume thoracentesis and the risk of reexpansion pulmonary edema ; Roberts 2023 British Thoracic Society Guideline for pleural disease
+K: re-expansion pulmonary oedema drain 1.5 litres stop cough
+
+S: Where is the safest place for a standard chest drain, and which side of the rib do you follow?
++ Within the triangle of safety, just above the rib below
+- Second space in the mid-clavicular line, just below the rib above
+- Seventh space behind, just below the rib above
+- Fifth space at the sternal edge, just above the rib below
+- Within the triangle of safety, just below the rib above
+E: The triangle lies between the edge of pectoralis major, the edge of latissimus dorsi and a line at nipple level, with its tip below the armpit. The main vessels and nerve run under each rib, so go over the top of the lower one. Use ultrasound for fluid.
+R: Laws 2003 BTS guidelines for the insertion of a chest drain ; Asciak 2023 British Thoracic Society clinical statement on pleural procedures
+K: triangle of safety chest drain insertion above the rib
+
+# Trauma
+
+S: A 27-year-old is stabbed to the left of the sternum. He is talking, BP 85/60, neck veins are full and FAST shows pericardial fluid. What is the best treatment?
++ Theatre now for sternotomy or thoracotomy
+- Needle pericardiocentesis and observation
+- CT chest with contrast
+- Two litres of saline, then repeat FAST
+- Thoracotomy in the emergency department now
+E: Penetrating tamponade is clotted blood from a cardiac wound, and needs opening and repair. Emergency department thoracotomy is for loss of output. A needle is a temporary measure only when there is no surgeon.
+R: Burlew 2012 Western Trauma Association critical decisions in trauma: resuscitative thoracotomy ; Seamon 2015 an evidence-based approach to patient selection for emergency department thoracotomy
+K: penetrating cardiac injury tamponade theatre sternotomy pericardiocentesis
+
+S: Which patient has the best chance of survival from resuscitative thoracotomy?
++ Stab wound to the heart, output lost 4 minutes ago, pupils reacting
+- Fall from height, asystolic for 20 minutes
+- Gunshot to the head and chest, output lost 15 minutes ago
+- Crush injury with pelvic bleeding, no output at the scene
+- Blunt chest injury with no signs of life on arrival after 12 minutes of compressions
+E: The best results are in cardiac stab wounds with recent signs of life, around one in five or more. Survival after blunt arrest is 1 to 2%. Usual limits are 15 minutes of compressions for penetrating and 10 for blunt injury.
+R: Seamon 2015 an evidence-based approach to patient selection for emergency department thoracotomy ; Burlew 2012 Western Trauma Association critical decisions in trauma: resuscitative thoracotomy
+K: resuscitative thoracotomy survival stab signs of life 15 minutes 10 minutes
+
+S: A chest drain after blunt injury gives 1,600 ml of blood at once. Pulse is 125 and BP 95/60 after two units of blood. What is the next step?
++ Urgent thoracotomy
+- Clamp the drain to let clot form
+- CT angiography on the next list
+- A second drain and observation
+- Tranexamic acid and repeat X-ray in four hours
+E: More than 1,500 ml at once, or 200 ml/h for 2 to 4 hours, or continuing need for blood means surgery. The state of the patient matters more than the number. Clamping hides the loss and may cause tension.
+R: Mowery 2011 practice management guidelines for management of hemothorax and occult pneumothorax
+K: massive haemothorax 1500 ml thoracotomy 200 ml/h
+
+S: After a motorbike crash a young man has a pneumothorax, a large continuous air leak and a lung that stays down despite two drains. What confirms the diagnosis?
++ Bronchoscopy
+- Echocardiography
+- Contrast swallow
+- V/Q scan
+- Repeat chest X-ray with suction
+E: Suspect rupture of a main airway, mostly within 2.5 cm of the carina. The tube can be passed beyond the tear under direct vision. Early repair through a right thoracotomy reaches the trachea, carina and right main bronchus.
+R: Karmy-Jones 2003 traumatic injury to the trachea and bronchus ; Kiser 2001 blunt tracheobronchial injuries: treatment and outcomes
+K: tracheobronchial injury bronchoscopy persistent air leak 2.5 cm carina
+
+S: A 48-year-old with fractures of ribs 4 to 9 on the left in two places, with paradoxical movement, cannot be weaned from ventilation on day 3. There is little lung contusion and no head injury. What does trial evidence support?
++ Surgical fixation of the ribs
+- Steroids
+- Strapping the chest
+- Routine tracheostomy on day 1 in place of fixation
+- Delayed fixation after six weeks
+E: Fixing a flail segment shortens ventilation and intensive care stay and lowers pneumonia in small trials, and the gain is clearest in ventilated patients. Operate early, within about 72 hours if possible. Heavy contusion and head injury reduce the benefit.
+R: Dehghan 2022 operative vs nonoperative treatment of acute unstable chest wall injuries: a randomized clinical trial ; Marasco 2013 prospective randomized controlled trial of operative rib fixation in traumatic flail chest
+K: flail chest rib fixation randomised trial ventilation pneumonia
+
+S: A stab wound under the left nipple was treated without surgery. Two years later the patient has colic and a bowel gas shadow in the left chest. What was missed?
++ Injury to the left diaphragm
+- Rupture of the oesophagus
+- A lung cyst
+- Splenic rupture
+- Congenital posterolateral hernia
+E: Wounds between the nipple line and the costal margin can cross the diaphragm, and small holes grow because of the pressure difference. CT misses many. Laparoscopy or VATS is advised for left thoracoabdominal stabs even when the patient is well.
+R: McDonald 2018 evaluation and management of traumatic diaphragmatic injuries: a Practice Management Guideline from the Eastern Association for the Surgery of Trauma
+K: thoracoabdominal stab wound diaphragm injury missed laparoscopy left
+
+S: Six days after a road crash a patient has a retained collection of 600 ml in the chest despite a drain. What is the best treatment?
++ Early VATS evacuation
+- A second chest drain
+- Thoracotomy and decortication at six weeks
+- Observation, because blood always clears
+- Streptokinase as first choice in all
+E: Clot left behind leads to empyema and trapped lung. VATS in the first few days is easier and shortens stay compared with another drain. Fibrinolysis is for those who cannot have surgery.
+R: Patel 2021 traumatic hemothorax Eastern Association
+K: retained haemothorax VATS early
+
+S: Needle decompression for tension pneumothorax in an adult fails in the second space. What does current ATLS teaching advise?
++ Fifth space by the mid-axillary line, then a thoracostomy
+- A longer needle in the same place, then wait for an X-ray
+- Second space at the sternal edge
+- Seventh space behind
+- Below the xiphoid towards the left shoulder
+E: The chest wall is often too thick at the front for a standard cannula. The 10th edition moved the adult site to the side. In a ventilated patient a finger thoracostomy is quick and reliable. Children still have the second space.
+R: Laan 2016 chest wall thickness and decompression failure: a systematic review and meta-analysis comparing anatomic locations in needle thoracostomy
+K: needle decompression ATLS 10th edition fifth space mid-axillary
+
+# Chest wall and diaphragm
+
+S: A 15-year-old with pectus excavatum has a Haller index of 4.1 and is short of breath on exercise. Which statement about the Nuss operation is correct?
++ The bar stays for two to three years
+- The bar is removed at six weeks
+- The deformed cartilages are removed first
+- It is not suitable for teenagers
+- The bar passes in front of the sternum
+E: A Haller index over 3.25 is the usual CT criterion. Thoracoscopy lowers the chance of cardiac injury, the most feared complication. Removal of cartilages with a bone cut is the Ravitch operation.
+R: Kelly 2010 twenty-one years of experience with minimally invasive repair of pectus excavatum by the Nuss procedure in 1215 patients ; Nuss 1998 a 10-year review of a minimally invasive technique for the correction of pectus excavatum
+K: Nuss procedure Haller index 3.25 bar removal three years
+
+S: A 7 cm mass in the sixth rib is a grade 2 chondrosarcoma on biopsy. What is the best treatment?
++ Wide excision with a 4 cm margin
+- Chemotherapy, then excision
+- Curettage with bone cement
+- Radiotherapy alone
+- Excision of the lump with a 5 mm margin
+E: Chondrosarcoma responds poorly to drugs and radiotherapy, so a clear first operation decides the outcome. Include the rib above and below as needed. Ewing sarcoma and osteosarcoma are different: they have chemotherapy first.
+R: PMID 19258076 ; Fong 2004 chondrosarcoma chest wall
+K: chondrosarcoma chest wall wide excision margin 4 cm
+
+S: When is rigid reconstruction most needed after removing part of the chest wall?
++ After an anterior defect of 8 cm across four ribs
+- After a defect of 3 cm behind the scapula
+- After removal of one rib
+- After a posterior defect of two ribs under the scapula
+- After any biopsy of a rib
+E: Defects over about 5 cm in front, or of four or more ribs, move in and out and harm breathing. Defects under the scapula can be larger before they matter, but the tip may catch at the level of ribs 5 and 6. Cover with muscle.
+R: Mansour 2002 chest wall resections and reconstruction: a 25-year experience ; Sanna 2017 reconstruction chest wall defects
+K: chest wall reconstruction indication 5 cm four ribs scapula
+
+S: A man of 30 has lasting breathlessness a year after a viral illness. The right hemidiaphragm is raised and moves up on sniffing. FVC falls by 30% when he lies down. What operation may help?
++ Plication of the diaphragm
+- Phrenic nerve division
+- Lung volume reduction
+- Thoracoplasty
+- Right lower lobectomy
+E: Plication stops the paradoxical movement and gives the lung room to expand. Wait at least 6 to 12 months for the nerve to recover. Rule out a tumour on the nerve first. Muscle disease and heavy obesity predict a poor result.
+R: Groth 2010 diaphragm plication for eventration or paralysis: a review of the literature ; Freeman 2009 long-term follow-up of the functional and physiologic results of diaphragm plication in adults with unilateral diaphragm paralysis
+K: diaphragm plication paralysis indication wait recovery
+
+S: At which vertebral levels do the vena cava, oesophagus and aorta pass the diaphragm?
++ T8, T10 and T12
+- T6, T8 and T10
+- T10, T8 and T12
+- T8, T12 and T10
+- T9, T11 and L1
+E: The cava goes through the central tendon at T8 with the right phrenic nerve. The oesophagus passes the muscle at T10 with the vagi. The aorta passes behind at T12 with the thoracic duct and azygos vein.
+R: Downey 2011 anatomy of the normal diaphragm
+K: diaphragm openings T8 T10 T12 vena cava oesophagus aorta
+
+S: To get a large opening low in the chest while sparing the phrenic nerve, how is the diaphragm best divided?
++ Around the edge, 2 to 3 cm from the chest wall
+- In a straight line from the front to the oesophageal opening
+- Through the central tendon
+- Along the line of the phrenic nerve
+- From the caval opening outwards
+E: The phrenic nerve enters near the centre and branches outwards, so cuts from the centre to the edge paralyse muscle. A rim at the edge is needed for closure. Mark it with stitches so the two sides match.
+R: Merendino 1956 the intradiaphragmatic distribution of the phrenic nerve with particular reference to the placement of diaphragmatic incisions and controlled segmental paralysis
+K: diaphragm incision circumferential phrenic nerve branches
+
+S: A 32-year-old painter has pain and wasting of the small hand muscles with tingling along the inner forearm. Nerve studies suggest lower trunk compression and X-ray shows a cervical rib. What does surgery aim to remove?
++ The cervical rib and usually the first rib
+- The clavicle
+- The second rib
+- The lower trunk of the plexus and its scar tissue
+- The transverse process of C5
+E: This is true neurogenic thoracic outlet syndrome. Decompression can be through the armpit, above the clavicle or by VATS. Most neurogenic cases have no such hard signs and start with physiotherapy. Arterial and venous forms are less common.
+R: Illig 2016 reporting standards of the Society for Vascular Surgery for thoracic outlet syndrome
+K: neurogenic thoracic outlet syndrome cervical rib first rib resection
+
+S: Before sympathectomy for sweating of the palms, which side effect must be stressed most when taking consent?
++ Lasting sweating of the trunk and legs
+- Loss of feeling in the hands for some months
+- Weakness of the grip
+- Loss of sweating on the feet
+- Permanent hoarseness
+E: Compensatory sweating is common, and severe in a minority, and is the main cause of regret. It is less after a lower, limited block (R3 or R4). Horner syndrome and pneumothorax are rare but are mentioned too.
+R: Cerfolio 2011 the Society of Thoracic Surgeons expert consensus for the surgical treatment of hyperhidrosis
+K: sympathectomy palmar hyperhidrosis compensatory sweating R3

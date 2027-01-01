@@ -1,0 +1,275 @@
+# Fitness and care around thoracic surgery
+
+S: A 70-year-old is considered for right lower lobectomy. FEV1 is 1.4 l (52% predicted) and DLCO 50%. All 19 segments work and none is blocked. What is his predicted postoperative FEV1 by segment counting?
++ 38% of predicted
+- 26% of predicted
+- 32% of predicted
+- 44% of predicted
+- 48% of predicted
+E: The right lower lobe has 5 of 19 segments. 52 × (14 ÷ 19) = 38%. Predicted values of 30 to 60% call for an exercise test. Under 30% calls for a cardiopulmonary exercise test before deciding.
+R: Brunelli 2013 physiologic evaluation of the patient with lung cancer being considered for resectional surgery ; Brunelli 2009 ERS/ESTS clinical guidelines on fitness for radical therapy in lung cancer patients
+K: predicted postoperative FEV1 segment counting 19 segments right lower lobe
+
+S: A candidate for pneumonectomy has a peak oxygen uptake of 9 ml/kg/min on exercise testing. What does this mean?
++ High risk: discuss a smaller or other treatment
+- Low risk: go ahead with pneumonectomy
+- Moderate risk: go ahead without further discussion
+- The test must be repeated on oxygen
+- It matters only if FEV1 is under 40%
+E: Under 10 ml/kg/min is high risk on every scale. ERS/ESTS 2025 already counts under 12 as a high-risk marker and 15 or more as lower risk. The older bands (10 and 20) come from 2009 and 2013. High risk does not mean no treatment: discuss it with the patient and the MDT.
+R: PMID 41232938 ; Brunelli 2013 physiologic evaluation of the patient with lung cancer being considered for resectional surgery
+K: VO2 max 10 ml/kg/min 20 ml/kg/min lung resection risk
+
+S: Five minutes after starting one-lung ventilation for a right lobectomy, saturation falls to 84%. What is the best first step after giving 100% oxygen?
++ Check the double-lumen tube position with a bronchoscope
+- Clamp the right pulmonary artery
+- Raise tidal volume to 10 ml/kg
+- Go back to two-lung ventilation and abandon surgery
+- Give inhaled nitric oxide
+E: Tube malposition is the most common cause. Then recruit the ventilated lung and adjust PEEP, give oxygen or CPAP to the lung being operated on, and check cardiac output. Clamping the artery is a late option. Re-inflate at any time if it is severe.
+R: PMID 29361458 ; Karzai 2009 hypoxemia during one-lung ventilation: prediction, prevention, and treatment
+K: hypoxia one-lung ventilation double lumen tube malposition bronchoscope first
+
+S: Which step lowers the risk of lung injury after pneumonectomy?
++ Small breaths on one lung and restricted fluid
+- Tidal volume of 10 ml/kg with no PEEP
+- Three litres of crystalloid during surgery
+- Strong suction on the pneumonectomy space
+- Routine inhaled nitric oxide
+E: Large breaths and fluid overload are the modifiable risks. Mortality of lung injury after pneumonectomy is high, so prevention matters most. Suction on the empty side pulls the mediastinum across and can stop the heart.
+R: Licker 2003 risk factors for acute lung injury after thoracic surgery for lung cancer
+K: post-pneumonectomy pulmonary oedema lung injury tidal volume fluid restriction
+
+S: An hour after right pneumonectomy through the pericardium, the patient is turned on his right side and collapses with a raised neck vein pressure and ST change. What should be done?
++ Turn him left side down and go to theatre
+- Needle decompression of the right chest at once
+- Thrombolysis for pulmonary embolism
+- Put the right drain on high suction
+- Urgent CT of the chest
+E: This is cardiac herniation through the pericardial defect. On the right the heart twists on the cavae. Put the operated side up, stop suction, and reopen. It is prevented by closing or patching the defect.
+R: PMID 17721344
+K: cardiac herniation after intrapericardial pneumonectomy position operated side up
+
+S: Nine days after right pneumonectomy a patient coughs up a lot of thin, brown fluid. The fluid level on X-ray has dropped by two rib spaces. What is the first step?
++ Sit him up with the operated side down and drain the space
+- Lay him with the operated side up and do a bronchoscopy tomorrow
+- Start oral antibiotics and repeat the X-ray in a week
+- Immediate completion thoracoplasty
+- Put a double-lumen tube in on the ward
+E: A falling fluid level with watery sputum means bronchopleural fistula. The danger is flooding the only lung. Protect it with position and a drain, then bronchoscopy, antibiotics, and early repair with muscle or omentum if the stump broke down early.
+R: Deschamps 2001 empyema and bronchopleural fistula after pneumonectomy: factors affecting incidence
+K: bronchopleural fistula after pneumonectomy fluid level falls drain position
+
+S: On day 2 after right upper lobectomy there is fever, blood-stained sputum and a dense, enlarged middle lobe on X-ray. What is the key investigation and likely cause?
++ Bronchoscopy and contrast CT for middle lobe torsion
+- Sputum culture for hospital-acquired pneumonia only
+- V/Q scan for pulmonary embolism
+- Repeat X-ray in 48 hours for lobar collapse
+- Echo for cardiac failure
+E: The middle lobe can twist after the upper lobe is removed. Bronchoscopy shows a fish-mouth, pinched opening. Return to theatre: a dead lobe is removed without untwisting it. Fixing the middle lobe to the lower lobe prevents it.
+R: Cable 1999 lobar torsion after pulmonary resection: presentation and outcome
+K: middle lobe torsion after right upper lobectomy bronchoscopy fish-mouth
+
+S: An air leak goes on for 7 days after left upper lobectomy. The patient is well, the lung is up without suction and the drain shows 60 ml/min on a digital system. What is the best plan?
++ Discharge with a one-way valve
+- Immediate thoracotomy
+- High suction at −40 cmH2O
+- Clamp the drain and remove it later the same day
+- Completion pneumonectomy
+E: Most prolonged leaks stop by themselves. If the lung stays up on water seal, a portable valve lets the patient go home. Autologous blood patch or reoperation is for a large or long-lasting leak. A drain that is still leaking must not be clamped and pulled.
+R: Brunelli 2010 evaluation of a new chest tube removal protocol using digital air leak monitoring after lobectomy ; PMID 38723882
+K: prolonged air leak Heimlich valve discharge water seal blood patch
+
+S: On day 3 after oesophagectomy the chest drain gives 1.6 litres a day of milky fluid. Triglycerides are 3.1 mmol/l and chylomicrons are present. After three days of parenteral nutrition output is still 1.3 litres a day. What is the best next step?
++ Duct ligation or embolisation now
+- Keep to parenteral nutrition for four more weeks
+- A medium-chain triglyceride diet and discharge
+- Talc pleurodesis through the drain as the only treatment
+- Radiotherapy to the mediastinum
+E: Triglycerides above 1.24 mmol/l (110 mg/dl) or chylomicrons confirm chyle. Over about 1 litre a day for several days is unlikely to stop, and protein and lymphocytes are being lost. Ligate the duct low on the right side just above the diaphragm, or embolise it.
+R: Nair 2007 aetiology and management of chylothorax in adults ; Agrawal 2022 chylothorax
+K: chylothorax after surgery output 1 litre per day thoracic duct ligation embolisation triglycerides 1.24
+
+S: Which treatment best controls pain after VATS lobectomy while sparing opioids, according to PROSPECT recommendations?
++ Paracetamol, ibuprofen and a paravertebral block
+- Thoracic epidural for every patient
+- Intravenous morphine by pump alone
+- Gabapentin and ketamine as routine for every patient
+- Intrapleural bupivacaine alone
+E: For VATS, regional blocks with simple analgesics work well and avoid the low pressure and urinary retention of an epidural. Serratus plane block is the alternative. Opioids are for rescue.
+R: Feray 2022 PROSPECT guidelines for video-assisted thoracoscopic surgery
+K: VATS analgesia paravertebral erector spinae block PROSPECT
+
+# Lung cancer
+
+S: A healthy 66-year-old has a peripheral 1.7 cm adenocarcinoma with a consolidation to tumour ratio of 0.8, and no nodes on PET. What do the two large randomised trials support?
++ Segmentectomy with node sampling is at least as good
+- Lobectomy gives clearly better overall survival
+- Wedge without node sampling is enough for every tumour under 3 cm
+- SABR is better than surgery in fit patients
+- Pneumonectomy is needed if there is pleural tail
+E: JCOG0802 found better overall survival after segmentectomy, though more local recurrence. CALGB 140503 found sublobar resection non-inferior for disease-free survival. Both took peripheral tumours of 2 cm or less, with hilar and mediastinal nodes checked.
+R: Saji 2022 segmentectomy versus lobectomy in small-sized peripheral non-small-cell lung cancer (JCOG0802/WJOG4607L) ; Altorki 2023 lobar or sublobar resection for peripheral stage IA non-small-cell lung cancer
+K: JCOG0802 CALGB 140503 segmentectomy lobectomy 2 cm
+
+S: A 4.5 cm squamous cancer invades the parietal pleura and one rib. No nodes or metastases are found. What is the T category in the 9th edition of TNM?
++ T3
+- T2a
+- T2b
+- T4
+- T1c
+E: Chest wall invasion is T3 whatever the size up to 7 cm. Size over 7 cm, or invasion of the diaphragm, heart, great vessels, trachea, carina, oesophagus or a vertebral body, is T4. The 9th edition left the T categories as they were and split N2 and M1c.
+R: Rami-Porta 2024 The International Association for the Study of Lung Cancer Lung Cancer Staging Project: proposals for revision of the TNM stage groups in the forthcoming (ninth) edition ; PMID 38070600
+K: TNM 9 T3 chest wall invasion T4 7 cm N2a N2b
+
+S: EBUS in a fit 60-year-old with a right upper lobe adenocarcinoma shows cancer in station 4R only. Stations 7 and 4L are clear and there are no metastases. What is the N category in TNM 9?
++ N2a
+- N1
+- N2b
+- N3
+- N2c
+E: N2a is one ipsilateral mediastinal or subcarinal station. N2b is more than one. N3 is the other side, supraclavicular or scalene. Station 4R is on the same side here. The split matters because outcome and the choice of treatment before surgery differ.
+R: Huang 2024 The International Association for the Study of Lung Cancer Staging Project for Lung Cancer: proposals for the revision of the N descriptors in the forthcoming ninth edition
+H: t1--mediastinal-staging-of-lung-cancer-tsra-ch-5
+K: TNM 9 N2a single station N2b multiple station
+
+S: PET-CT shows a central tumour and a 14 mm hilar node with uptake, and normal mediastinal nodes. EBUS of stations 4 and 7 shows lymphocytes only. What matters most before you go on to lobectomy without mediastinoscopy?
++ That the endosonography was systematic and took adequate samples
+- Nothing more, because PET is clear in the mediastinum
+- A repeat PET in three months
+- A raised serum tumour marker
+- That the hilar node shrinks with antibiotics
+E: Central tumours, cN1 disease and tumours over 3 cm carry a real risk of hidden N2 nodes. MEDIASTrial found that leaving out mediastinoscopy after good negative endosonography was non-inferior for unforeseen N2, so a thorough EBUS, with EUS if needed, may be enough. Older ESTS advice was to confirm with mediastinoscopy. NICE still differs, so agree it at the MDT.
+R: PMID 37018653 ; De Leyn 2014 revised ESTS guidelines for preoperative mediastinal lymph node staging for non-small-cell lung cancer
+K: mediastinoscopy after negative EBUS cN1 central tumour MEDIASTrial ESTS
+
+S: Which lymph node stations can be sampled at standard cervical mediastinoscopy?
++ 2R, 2L, 4R, 4L and anterior 7
+- 5, 6 and 4L
+- 8, 9 and posterior 7
+- 10R, 11R and 12R
+- 5, 7 and 9
+E: Stations 5 and 6 need an anterior mediastinotomy, VATS or extended mediastinoscopy. Stations 8 and 9 are reached by EUS or VATS. EBUS reaches 2, 4, 7, 10 and 11.
+R: Rusch 2009 the IASLC lung cancer staging project: a proposal for a new international lymph node map in the forthcoming seventh edition
+K: mediastinoscopy stations 2 4 7 aortopulmonary window 5 6 EBUS EUS
+
+S: During mediastinoscopy, biopsy at the right tracheobronchial angle causes brisk dark bleeding. Which vessel is most likely injured and what is the first step?
++ Azygos vein: pack the wound and wait
+- Innominate artery: remove the scope and clamp from outside
+- Left pulmonary artery: open the left chest
+- Aorta: give protamine
+- Right internal mammary artery: tie it through the neck
+E: The azygos arches over the right main bronchus at station 4R, and the first branch of the right pulmonary artery lies just in front. Packing controls most venous bleeding and gives time to prepare. If it does not stop, a sternotomy or right thoracotomy is chosen by the likely vessel.
+R: Park 2003 management of major hemorrhage during mediastinoscopy
+K: bleeding at mediastinoscopy azygos vein pack sternotomy right thoracotomy
+
+S: A 58-year-old has resectable stage IIIA (T2N2a) squamous lung cancer, PD-L1 60% and no EGFR or ALK change. Performance status is 0. What is the best-supported approach?
++ Platinum chemotherapy with immunotherapy before surgery
+- Surgery first, then radiotherapy to the mediastinum
+- Immunotherapy alone for two years
+- Osimertinib before surgery
+- SABR to the primary and node
+E: CheckMate 816 and the trials of treatment before and after surgery, such as KEYNOTE-671, showed better event-free survival than chemotherapy alone, with an overall survival gain in both. Test for EGFR and ALK first, because immunotherapy works poorly there.
+R: Forde 2022 neoadjuvant nivolumab plus chemotherapy in resectable lung cancer ; Wakelee 2023 perioperative pembrolizumab for early-stage non-small-cell lung cancer
+K: neoadjuvant chemoimmunotherapy CheckMate 816 KEYNOTE-671 resectable stage III
+
+S: After complete resection of a 4.2 cm adenocarcinoma with one N1 node, testing shows an EGFR exon 19 deletion. Which drug after chemotherapy improves overall survival?
++ Osimertinib for three years
+- Erlotinib for one year
+- Pembrolizumab for one year
+- Alectinib for two years
+- Atezolizumab for one year
+E: In ADAURA, five-year overall survival in stage II to IIIA was 85% with osimertinib and 73% with placebo (88% and 78% with stage IB included). Alectinib is for ALK-positive disease (ALINA). Checkpoint inhibitors add little in EGFR-mutated cancer.
+R: PMID 37272535
+K: ADAURA osimertinib overall survival EGFR adjuvant
+
+S: Lung ART tested radiotherapy to the mediastinum after complete resection of N2 disease. What did it find?
++ No clear gain, with more heart and lung deaths
+- Better overall survival in all patients
+- Better disease-free survival with no extra heart deaths
+- Worse local control with radiotherapy
+- Benefit only in squamous cancer
+E: Radiotherapy halved mediastinal relapse, but this was cancelled by late heart and lung toxicity. It is no longer routine after an R0 resection. It may still be discussed for an R1 resection or spread outside the nodes.
+R: Le Pechoux 2022 postoperative radiotherapy versus no postoperative radiotherapy in patients with completely resected non-small-cell lung cancer and proven mediastinal N2 involvement (Lung ART)
+K: Lung ART postoperative radiotherapy N2
+
+S: A 57-year-old has shoulder and inner arm pain, a small pupil and a 5 cm apical cancer invading the first rib and T1 root. Nodes are clear. What is the standard treatment?
++ Chemoradiotherapy, then resection of lobe, chest wall and T1 root
+- Immediate resection, then observation
+- Radiotherapy alone to 30 Gy
+- Immunotherapy alone
+- No treatment, because Horner syndrome means it cannot be removed
+E: SWOG 9416 gave chemoradiotherapy then surgery: complete resection in 94% of those operated on and about 44% alive at five years. Losing T1 is tolerated. C8 loss affects the hand, and wider plexus invasion or N2 disease usually rules out surgery.
+R: Rusch 2007 induction chemoradiation and surgical resection for superior sulcus non-small-cell lung carcinomas: long-term results of Southwest Oncology Group trial 9416
+K: superior sulcus tumour Pancoast chemoradiotherapy then surgery T1 root C8
+
+S: A 42-year-old has haemoptysis and a smooth, cherry-red polyp in the bronchus intermedius. Biopsy shows a typical carcinoid, and CT shows no nodes and healthy lung beyond it. What is the best operation?
++ Sleeve resection of the bronchus with lymph node dissection
+- Right pneumonectomy
+- Endoscopic removal as the only treatment
+- Chemotherapy, then right lower bilobectomy
+- Right middle and lower bilobectomy without node dissection
+E: Aim for complete removal while saving lung, because the outlook is excellent and a narrow margin is enough. Nodes matter because about one in ten typical carcinoids has nodal spread. Endoscopic removal can open the airway first or serve the unfit.
+R: Baudin 2021 lung and thymic carcinoids: ESMO Clinical Practice Guidelines
+K: typical carcinoid sleeve resection bronchus lung sparing lymph nodes
+
+S: Central squamous cancer at the left upper lobe opening spreads 5 mm into the main bronchus. FEV1 is 55%. Nodes are clear. Which operation is best?
++ Left upper sleeve lobectomy
+- Left pneumonectomy
+- Left upper lobectomy with a stapled stump
+- Carinal resection
+- Upper trisegmentectomy
+E: Sleeve lobectomy gives equal cancer control with lower operative mortality and better function than pneumonectomy. Check frozen section of both bronchial margins, and cover the join with living tissue if there has been radiotherapy.
+R: PMID 23231962
+H: t9--sleeve-resection
+K: sleeve lobectomy versus pneumonectomy mortality outcome
+
+S: A 9 mm solid nodule is found by chance in a 64-year-old smoker. Under British Thoracic Society guidance, what comes next?
++ Brock score, then PET-CT if 10% or more
+- CT at 12 months without a risk assessment
+- Immediate wedge resection
+- PET-CT for every nodule over 4 mm
+- Discharge, because it is under 1 cm
+E: Nodules of 8 mm or 300 mm³ and above get a Brock score. Under 10% has CT follow-up. At 10% or more PET-CT is done and the risk is worked out again with the Herder model. Above 70% favours removal.
+R: Callister 2015 British Thoracic Society guidelines for the investigation and management of pulmonary nodules
+K: BTS nodule guideline Brock 10% Herder 70% 8 mm
+
+S: A patient has a resected 2.6 cm adenocarcinoma with a second 8 mm adenocarcinoma deposit in the same lobe, judged by pathology to be a metastasis. What is the T category?
++ T3
+- T1c
+- T2a
+- T4
+- M1a
+E: A separate tumour nodule in the same lobe is T3, in another lobe on the same side T4, and on the other side M1a. Two separate primary cancers are each staged on their own, so histology and molecular profile matter.
+R: Detterbeck 2016 the IASLC Lung Cancer Staging Project: background data and proposals for the classification of lung cancer with separate tumor nodules
+K: separate tumour nodule same lobe T3 different lobe T4 contralateral M1a
+
+S: A right upper lobectomy by VATS: while freeing the anterior trunk the pulmonary artery tears and bleeds freely. What is the best first step?
++ Press with a sponge stick and tell the team
+- Fire a stapler across the bleeding point at once
+- Clip blindly in the pool of blood
+- Turn up suction until the hole is seen
+- Ask for protamine
+E: Pressure controls most bleeding from a low-pressure artery and gives time for blood, help and a plan. Then get control above and below, often the main artery first, by open surgery if needed. Blind clips and staplers make the tear bigger.
+R: Decaluwe 2015 major intraoperative complications during video-assisted thoracoscopic anatomical lung resections: an intention-to-treat analysis ; PMID 31903243
+K: VATS lobectomy pulmonary artery injury pressure sponge stick conversion
+
+S: A 63-year-old has two lung metastases 6 years after a colon cancer resection. No disease is found elsewhere. What can you truthfully say about metastasectomy?
++ Selected patients do well, but no large trial proves it
+- Randomised trials prove a large survival gain
+- It is contraindicated with more than one lesion
+- Chemotherapy cures most such patients without surgery
+- It is allowed only if CEA is raised
+E: PulMiCC closed early with 93 randomised patients. Survival without surgery was better than expected, and the trial could not show a difference. Favourable features are a long interval, few lesions, normal CEA and no nodes. Discuss ablation and SABR as well.
+R: Milosevic 2020 pulmonary metastasectomy in colorectal cancer: updated analysis of 93 randomized patients - control survival is much better than previously assumed
+K: PulMiCC pulmonary metastasectomy colorectal trial
+
+S: A fit 68-year-old is found by chance at frozen section during a wedge to have small-cell cancer, 1.8 cm, with no nodes seen on PET. What is the best course?
++ Lobectomy with nodes, then chemotherapy
+- Stop and give chemotherapy only
+- Close and give whole brain radiotherapy only
+- Pneumonectomy
+- Observation if the wedge margin is clear
+E: Very early small-cell cancer (T1 to T2, N0) is one of the few settings for surgery. Platinum-etoposide follows. Node-positive disease also gets mediastinal radiotherapy, and brain imaging is needed to plan prophylactic treatment or surveillance.
+R: Dingemans 2021 small-cell lung cancer: ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up ; Yang 2016 role of adjuvant therapy in a population-based cohort of patients with early-stage small-cell lung cancer
+K: small-cell lung cancer T1-2N0 surgery lobectomy adjuvant chemotherapy
