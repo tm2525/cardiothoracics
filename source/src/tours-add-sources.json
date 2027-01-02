@@ -168,5 +168,229 @@
     "https://doi.org/10.1136/thorax-2022-219371"
    ]
   ]
+ },
+ "Danger: where the bundle is close": {
+  "t": {
+   "Start at the node": [
+    1
+   ],
+   "Follow the bundle": [
+    1,
+    2
+   ],
+   "A short septum is a warning": [
+    1,
+    4
+   ],
+   "Aortic valve: shallow here": [
+    1,
+    3
+   ],
+   "Mitral valve: the back corner": [
+    1,
+    5
+   ],
+   "Tricuspid valve: leave a gap": [
+    1
+   ]
+  },
+  "R": [
+   [
+    "Danger anatomy, these notes: what lies next to the stitch, with every source",
+    "https://tm2525.github.io/cardiothoracics/#notes-k38"
+   ],
+   [
+    "Paiocchi 2021",
+    "https://doi.org/10.3390/jcdd8050051"
+   ],
+   [
+    "Teofilovski-Parapid 1991",
+    "https://doi.org/10.1007/BF01623136"
+   ],
+   [
+    "Nakashima 2024",
+    "https://doi.org/10.1016/j.jss.2023.11.043"
+   ],
+   [
+    "Leo 2020",
+    "https://doi.org/10.3390/jcdd7040049"
+   ]
+  ]
+ },
+ "Danger: the circumflex and the mitral ring": {
+  "t": {
+   "Closest at P1": [
+    1,
+    2
+   ],
+   "The whole ring at a glance": [
+    1,
+    4
+   ],
+   "Look for this on the angiogram": [
+    1,
+    3
+   ],
+   "The calcified ring": [
+    1,
+    5
+   ],
+   "If the side wall stops moving": [
+    1
+   ]
+  },
+  "R": [
+   [
+    "Danger anatomy, these notes: what lies next to the stitch, with every source",
+    "https://tm2525.github.io/cardiothoracics/#notes-k38"
+   ],
+   [
+    "Caruso 2020",
+    "https://doi.org/10.1016/j.xjtc.2020.09.013"
+   ],
+   [
+    "McCarthy 2020",
+    "https://doi.org/10.1016/j.xjtc.2020.10.019"
+   ],
+   [
+    "Leo 2020",
+    "https://doi.org/10.3390/jcdd7040049"
+   ],
+   [
+    "Jenkins 2025",
+    "https://doi.org/10.21037/acs-2025-mac-0117"
+   ]
+  ]
+ },
+ "Danger: the phrenic nerve, neck to diaphragm": {
+  "t": {
+   "In the neck": [
+    3
+   ],
+   "Beside the mammary artery": [
+    1,
+    2
+   ],
+   "The edge of a thymectomy": [
+    1
+   ],
+   "On the pericardium": [
+    1,
+    2
+   ],
+   "Beside the SVC": [
+    1
+   ],
+   "Into the diaphragm": [
+    4
+   ]
+  },
+  "R": [
+   [
+    "Danger anatomy, these notes: what lies next to the stitch, with every source",
+    "https://tm2525.github.io/cardiothoracics/#notes-k38"
+   ],
+   [
+    "Barner 2012",
+    "https://doi.org/10.5090/kjtcs.2012.45.6.351"
+   ],
+   [
+    "Thoracic outlet: the phrenic nerve on the scalene, these notes",
+    "https://tm2525.github.io/cardiothoracics/#notes-t19"
+   ],
+   [
+    "Thoracoabdominal repair, these notes",
+    "https://tm2525.github.io/cardiothoracics/#notes-c6"
+   ]
+  ]
+ },
+ "Danger: the recurrent nerves, left and right": {
+  "t": {
+   "The left loop": [
+    1
+   ],
+   "Nodes at 4L, 5 and 6": [
+    1,
+    2
+   ],
+   "Under the duct": [
+    4
+   ],
+   "Crossing the arch": [
+    1
+   ],
+   "The right loop": [
+    1,
+    3
+   ],
+   "In the neck": [
+    1
+   ]
+  },
+  "R": [
+   [
+    "Danger anatomy, these notes: what lies next to the stitch, with every source",
+    "https://tm2525.github.io/cardiothoracics/#notes-k38"
+   ],
+   [
+    "Hanaoka 2022",
+    "https://doi.org/10.21037/jtd-22-537"
+   ],
+   [
+    "Varaldo 2014",
+    "https://doi.org/10.3389/fendo.2014.00108"
+   ],
+   [
+    "Ductus and VSD: two traps, these notes",
+    "https://tm2525.github.io/cardiothoracics/#notes-g9"
+   ]
+  ]
+ },
+ "Danger: round the aortic root": {
+  "t": {
+   "Right and non-coronary: the bundle": [
+    1,
+    2
+   ],
+   "Left and non-coronary: the curtain": [
+    1,
+    2,
+    3
+   ],
+   "The coronary openings": [
+    1
+   ],
+   "In front: the first septal artery": [
+    1,
+    4
+   ],
+   "Behind: where the root is opened": [
+    1,
+    3,
+    5
+   ]
+  },
+  "R": [
+   [
+    "Danger anatomy, these notes: what lies next to the stitch, with every source",
+    "https://tm2525.github.io/cardiothoracics/#notes-k38"
+   ],
+   [
+    "Paiocchi 2021",
+    "https://doi.org/10.3390/jcdd8050051"
+   ],
+   [
+    "Jahanyar 2024",
+    "https://doi.org/10.21037/acs-2024-aae-25"
+   ],
+   [
+    "Mehta 2021",
+    "https://doi.org/10.1016/j.case.2021.07.009"
+   ],
+   [
+    "Yang 2024",
+    "https://doi.org/10.21037/acs-2023-aae-0151"
+   ]
+  ]
  }
 }

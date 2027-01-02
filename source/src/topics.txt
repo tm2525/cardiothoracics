@@ -6,14 +6,14 @@
 mitral | Mitral valve | Cardiac
  n: c1, k1, c19--fibrous-skeleton-and-the-valves, em4--av-groove-rupture-after-mitral-valve-replacement, k37--mitral-tricuspid-pulmonary-and-combined-valves, k38--mitral-valve-the-circumflex-and-the-node, k39--transcatheter-mitral-valve-in-a-calcified-annulus, k41--ctsn-severe-ischaemic-mitral-regurgitation-repair-or-replace, k41--ctsn-moderate-ischaemic-mitral-regurgitation-leave-it-or-mend-it, k41--coapt-and-mitra-fr-same-clip-opposite-results, k41--matterhorn-clip-or-surgery-for-secondary-mitral-regurgitation, k41--uk-mini-mitral-small-incision-or-sternotomy, k45--examining-a-heart-patient
  c: c1, k1, em4, k38, k39, k41, k45
- a: Emergency: AV groove rupture; Mitral repair; Mitral prolapse: triangular resection; Mitral prolapse: sliding repair; Edge-to-edge mitral repair; Calcified annulus and replacement; Ways into the left atrium; Around the mitral annulus; Rheumatic mitral valve; Papillary muscles and cords
+ a: Danger: the circumflex and the mitral ring; Danger: where the bundle is close; Emergency: AV groove rupture; Mitral repair; Mitral prolapse: triangular resection; Mitral prolapse: sliding repair; Edge-to-edge mitral repair; Calcified annulus and replacement; Ways into the left atrium; Around the mitral annulus; Rheumatic mitral valve; Papillary muscles and cords
  l: dissect.html#field/27; dissect.html#field/28; dissect.html#field/29; dissect.html#field/38; dissect.html#field/36; dissect.html#field/37; skills.html#echo/2; skills.html#echo/3; skills.html#echo/4; skills.html#motion; reconstruction.html#mitral; lab.html#mitral
  i: lvoto, vsd/5
  x: xc--wilkins-echo-score, xc--nunes-score-pmc
 tricuspid | Tricuspid valve | Cardiac
  n: c2, k37--mitral-tricuspid-pulmonary-and-combined-valves, k41--ctsn-tricuspid-add-a-ring-at-mitral-surgery, k41--triluminate-and-tric-i-hf-tricuspid-clip
  c: c2, k41
- a: Tricuspid annuloplasty; Tricuspid leaflet patch; Ebstein malformation; Cone repair
+ a: Danger: where the bundle is close; Tricuspid annuloplasty; Tricuspid leaflet patch; Ebstein malformation; Cone repair
  l: skills.html#echo/10; skills.html#echo/11; skills.html#echo/22
  i: vent/3
  x: xc--tri-score
@@ -25,14 +25,14 @@ pulmonaryvalve | Pulmonary valve | Cardiac
 aorticvalve | Aortic valve and root | Cardiac
  n: c4, fc2, k1, k37--aortic-valve, k38--the-aortic-root-sinus-by-sinus, k38--root-enlargement-four-cuts-four-hazards, k39--leaflet-cutting-before-a-transcatheter-valve, k41--partner-3-balloon-expandable-tavi-in-low-risk-patients, k41--evolut-low-risk-self-expanding-tavi-and-the-seven-year-signal, k41--notion-and-notion-2-ten-year-data-and-bicuspid-valves, k41--dedicate-and-uk-tavi-trials-not-run-by-valve-makers, k41--recovery-and-early-tavr-severe-aortic-stenosis-without-symptoms, k41--re-align-no-dabigatran-with-a-mechanical-valve, k44--what-valves-are-made-of-and-how-they-fail, k45--examining-a-heart-patient
  c: c4, fc2, k38, k39, k41, k44, k45
- a: Aortic valve replacement; Root enlargement compared; Y-incision, step by step; Ross procedure; Root replacement; Valve-sparing root: David; Transcatheter aortic valve: what CT measures; Aortic root and fibrous skeleton; Bicuspid, unicuspid, quadricuspid
+ a: Danger: round the aortic root; Danger: where the bundle is close; Aortic valve replacement; Root enlargement compared; Y-incision, step by step; Ross procedure; Root replacement; Valve-sparing root: David; Transcatheter aortic valve: what CT measures; Aortic root and fibrous skeleton; Bicuspid, unicuspid, quadricuspid
  l: dissect.html#field/22; dissect.html#field/23; dissect.html#field/24; dissect.html#field/25; dissect.html#field/26; dissect.html#field/30; skills.html#echo/9; skills.html#echo/5; reconstruction.html#root; lab.html#root
  i: lvoto
  g: grafts
 coronary | Coronary surgery | Cardiac
  n: c5, fc1, k10, k37--coronary-surgery, k38--coronary-surgery-finding-the-artery-and-laying-the-graft, k39--coronary-surgery-jump-grafts-and-a-torn-coronary-sinus, k41--syntax-stents-or-surgery-for-three-vessel-and-left-main-disease, k41--freedom-diabetes-with-multivessel-disease, k41--excel-and-noble-left-main-disease-two-answers, k41--fame-3-modern-stents-guided-by-pressure-wire, k41--ischemia-stable-disease-tablets-first-or-angiogram-first, k41--stich-surgery-for-the-failing-ischaemic-ventricle, k41--art-one-mammary-artery-or-two, k41--radial-radial-artery-or-vein-as-the-second-graft, k41--rooby-coronary-and-gopcabe-off-pump-surgery
  c: c5, fc1, k38, k39, k41
- a: Coronary bypass; Internal thoracic artery harvest; Coronary grafts: configurations; Off-pump exposure; Radial artery harvest; Saphenous vein harvest; Coronary circulation; Coronary dominance; Coronary anomalies
+ a: Danger: the phrenic nerve, neck to diaphragm; Coronary bypass; Internal thoracic artery harvest; Coronary grafts: configurations; Off-pump exposure; Radial artery harvest; Saphenous vein harvest; Coronary circulation; Coronary dominance; Coronary anomalies
  l: dissect.html#field/0; dissect.html#field/32; dissect.html#field/33
  i: stemi, crash/13
  g: theatre, grafts, significance, syntax, evidence, redo
@@ -48,7 +48,7 @@ angiogram | Reading an angiogram | Cardiac
 ecg | ECG | Cardiac
  n: c5, k16
  c: k16
- a: Conduction system; Electrical activation; Arrhythmia circuits
+ a: Danger: where the bundle is close; Conduction system; Electrical activation; Arrhythmia circuits
  i: arr, pace/7
  g: ecg, territory
  k: ecgbasic, rhythm, mi, ecgother, postop
@@ -63,7 +63,7 @@ mechanical | Rupture, VSD and shock after infarction | Cardiac
 aorta | Aorta and dissection | Cardiac
  n: c6, c6--type-a-dissection-how-far-to-go-in-the-arch-hemiarch-amds-frozen-eleph, k36--circulatory-arrest-which-operations-how-cold-how-long, k2, fc2, em4--aortic-dissection-at-cannulation, k37--aorta-root-and-ascending, k37--aorta-arch-and-type-a-dissection, k37--aorta-descending-and-thoracoabdominal, k42--instead-xl-and-adsorb-stent-a-quiet-type-b-dissection, k42--got-ice-how-cold-for-the-arch, k44--blood-supply-of-the-spinal-cord, k45--aortic-mri-and-catheter-aortography
  c: c6, k2, k36, k37, fc2, em4, k42, k44, k45
- a: Emergency: dissection at cannulation; Aortic dissection, root to iliacs; Naming a dissection; Dissected root and malperfusion; Type A repair: hemiarch and root; Total arch and elephant trunk; Arterial inflow and brain perfusion; Thoracoabdominal repair; Aortic zones 0 to 4; Aortic zones 5 to 11; Blood supply of the spinal cord
+ a: Danger: the recurrent nerves, left and right; Emergency: dissection at cannulation; Aortic dissection, root to iliacs; Naming a dissection; Dissected root and malperfusion; Type A repair: hemiarch and root; Total arch and elephant trunk; Arterial inflow and brain perfusion; Thoracoabdominal repair; Aortic zones 0 to 4; Aortic zones 5 to 11; Blood supply of the spinal cord
  l: dissect.html#field/40; skills.html#echo/6; skills.html#echo/24; skills.html#echo/26
  i: tamp
  x: xc--add-rs-aortic-dissection-detection
@@ -165,7 +165,7 @@ pe | Pulmonary embolism and CTEPH | ICU
 nodules | Nodules, lung cancer and staging | Thoracic
  n: t1, k6, k35, t16, t3, t4, k38--lymph-node-stations-the-lines-that-matter, k43--nlst-and-nelson-ct-screening, k43--aster-and-mediastrial-do-we-still-need-mediastinoscopy, k43--checkmate-816-chemo-immunotherapy-before-surgery, k43--keynote-671-and-checkmate-77t-treatment-before-and-after, k43--adaura-osimertinib-after-resection, k43--intergroup-0139-surgery-after-chemoradiotherapy-for-n2, k43--pacific-durvalumab-when-surgery-is-not-possible, k43--stars-and-rosel-sabr-against-surgery
  c: t1, k6, k35, t16, k38, k43
- a: Mediastinal nodal stations; Reaching the mediastinal nodes; Where each lobe drains; Mediastinal node dissection
+ a: Danger: the recurrent nerves, left and right; Mediastinal nodal stations; Reaching the mediastinal nodes; Where each lobe drains; Mediastinal node dissection
  l: dissect.html#field/63; dissect.html#field/64; dissect.html#field/65; dissect.html#field/66; dissect.html#field/67; dissect.html#field/68
  x: xt--brock-pancan-nodule-model, xt--herder-model-mayo-plus-pet
 fitness | Fitness for lung resection | Thoracic
@@ -197,7 +197,7 @@ airway | Airway | Thoracic
 mediastinum | Mediastinum and thymus | Thoracic
  n: t5, k8, k39--rare-things-in-the-mediastinum-and-great-vessels, k43--mgtx-thymectomy-for-myasthenia-without-thymoma, k45--myasthenia-grading-and-tests
  c: t5, k8, k39, k43, k45
- a: Extended thymectomy; Thymectomy from the left; Posterior and anterior mediastinal masses; Nerves at risk; Brachiocephalic and thymic veins; Finding your way: right mediastinum; Finding your way: left mediastinum
+ a: Danger: the phrenic nerve, neck to diaphragm; Danger: the recurrent nerves, left and right; Extended thymectomy; Thymectomy from the left; Posterior and anterior mediastinal masses; Nerves at risk; Brachiocephalic and thymic veins; Finding your way: right mediastinum; Finding your way: left mediastinum
  l: dissect.html#field/10; dissect.html#field/11; dissect.html#field/12; dissect.html#field/13; skills.html#pathology
 chestwall | Chest wall and diaphragm | Thoracic
  n: t13, k39--slipping-rib, k45--chest-wall-pain-infection-and-poland-syndrome
@@ -219,7 +219,7 @@ oesophagus | Oesophagus | Thoracic
 shunts | Septal defects and shunts | Congenital
  n: g9, g3, k37--children-holes-and-right-heart
  c: g9
- a: Atrial septal defects; Ventricular septal defects; Atrioventricular septal defect: one valve; Repair of complete AVSD: two patches; Patent foramen and septal pouches; Pulmonary venous anomalies; Coarctation and duct repair
+ a: Danger: the recurrent nerves, left and right; Atrial septal defects; Ventricular septal defects; Atrioventricular septal defect: one valve; Repair of complete AVSD: two patches; Patent foramen and septal pouches; Pulmonary venous anomalies; Coarctation and duct repair
  l: skills.html#echo/12
 arch | Arch and left heart obstruction | Congenital
  n: g10, k37--children-great-arteries-arch-and-single-ventricle
