@@ -277,7 +277,7 @@ def load_pages():
             base = slug[:-4] if slug.endswith(('zadd', 'yadd')) else slug[:-3]
             _, intro, secs = md_to_sections(base, text)
             add = ''.join(sec_html(base, h, b) for h, b in secs)
-            pages[base] = pages[base] + f'<div class="grp">Added 25 December 2026</div>' + intro + add
+            pages[base] = pages[base] + f'<div class="grp">Added from 25 December 2026 on</div>' + intro + add
         else:
             title, intro, secs = md_to_sections(slug, text)
             body = ''.join(sec_html(slug, h, b) for h, b in secs)
