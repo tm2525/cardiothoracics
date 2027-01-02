@@ -181,3 +181,45 @@ Added 1 January 2027. "Standard teaching" means usual practice that we did not t
 - **Waqanivavalagi 2024.** Waqanivavalagi SWFR. Temporary pacing following cardiac surgery - a reference guide for surgical teams. J Cardiothorac Surg 2024;19:115. [Open](https://doi.org/10.1186/s13019-024-02619-9). Read: open full text, searched for the points used.
 
 Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Myectomy, pacing faults and resynchronisation: the last exam points
+
+- **Coronary fistula after myectomy.** Cutting a septal branch can leave a jet from a coronary artery into the left ventricle in diastole. It is usually small, seen on colour Doppler, and harmless ([Al Maluli 2015](https://doi.org/10.1111/echo.12989)). Do not mistake it for a septal defect, which flows in systole from left to right ventricle (standard teaching).
+- **Loss of capture: spikes, no beat.** Look at the patient first. Turn the output up, check every connection, and swap the poles or the lead. Causes are a moved lead, a rising threshold, a broken wire, a flat battery, high potassium, acidosis and drugs ([Sabbagh 2020](https://doi.org/10.19102/icrm.2020.110207)). Pace through the skin meanwhile.
+- **When resynchronisation does not work.** About 30% do not respond ([Naqvi 2018](https://doi.org/10.1007/s11897-018-0407-7)). Check the ECG (left bundle branch block, QRS width), lead position, percentage of paced beats (aim for nearly all), AF, ectopics, scar, and the drugs.
+- **A lead at the time of surgery.** If the patient already meets criteria, or may soon, place an epicardial lead on the lateral wall at the same operation. Test the threshold, and tunnel the end for later use (standard teaching).
+
+**References for this section**
+
+- **Al Maluli 2015.** Al Maluli H, et al. Multiple Septal Coronary-Cameral Fistulae after Septal Myectomy. Echocardiography 2015;32:1736-7. [Open](https://doi.org/10.1111/echo.12989). Read: title only, no abstract available.
+- **Naqvi 2018.** Naqvi SY, et al. Non-response to Cardiac Resynchronization Therapy. Curr Heart Fail Rep 2018;15:315-321. [Open](https://doi.org/10.1007/s11897-018-0407-7). Read: abstract.
+- **Sabbagh 2020.** Sabbagh E, et al. Causes of Failure to Capture in Pacemakers and Implantable Cardioverter-defibrillators. J Innov Card Rhythm Manag 2020;11:4013-4017. [Open](https://doi.org/10.19102/icrm.2020.110207). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Left bundle or right ventricular pacing: LEAP-Block and OptimPacing
+
+- **Why it matters to a surgeon.** Heart block follows valve surgery and TAVI. Pacing the right ventricle most of the time makes the left beat out of step, and some hearts then fail.
+- **The idea.** The lead is screwed deep into the septum to catch the left bundle, so the QRS stays narrow.
+
+| | LEAP-Block 2026 | OptimPacing 2026 |
+|---|---|---|
+| Patients | 499 randomised, 14 Chinese hospitals, ejection fraction 50% or more | 702 randomised, several countries |
+| Follow-up | 24 months | Median 35.1 months |
+| Main end point | Death, heart failure event or upgrade: 5.0 against 13.2% (estimated at 24 months) | Main composite outcome: 8.5 against 19.2% at 4 years |
+| Hazard ratio | 0.37 (95% CI 0.19 to 0.73) | 0.41 (95% CI 0.23 to 0.75) |
+| Source | ([Li 2026b](https://doi.org/10.1001/jama.2026.18146)) | ([Qian 2026](https://doi.org/10.1056/NEJMoa2612972)) |
+
+- **Both agree, but read the detail.** The gain is mainly in heart failure. A meta-analysis of 12 trials (2,337 patients) found 72% fewer heart failure admissions, and no clear difference in deaths (risk ratio 0.92, 95% CI 0.52 to 1.64) ([Usman 2026](https://doi.org/10.1111/pace.70539)).
+- **Weaknesses (our reading).** Open label, with end points that doctors partly decide (admission, upgrade). In LEAP-Block, left bundle capture was confirmed in only 79.7%. Patients had atrioventricular block in general; neither abstract reports a group paced after valve surgery.
+- **What to do with it.** For a patient with block after surgery and a good ventricle who will be paced most of the time, ask the pacing team about left bundle pacing. The [ESC 2021 guideline](#c18/c18--esc-2021-pacing-guideline-bradycardia-indications-pacing-mode-and-resy) came before these trials.
+
+**Viva line:** "Two randomised trials in 2026 showed fewer heart failure events with left bundle pacing than right ventricular pacing. Survival has not been shown to differ."
+
+**References for this section**
+
+- **Li 2026b.** Li X, et al. Left Bundle-Branch Area Pacing vs Right Ventricular Pacing for Atrioventricular Block and Preserved Left Ventricular Function: The LEAP-Block Randomized Clinical Trial. JAMA 2026;336:2154-2163. [Open](https://doi.org/10.1001/jama.2026.18146). Read: abstract.
+- **Qian 2026.** Qian Z, et al. Left Bundle-Branch Pacing versus Right Ventricular Pacing for Atrioventricular Block. N Engl J Med 2026. [Open](https://doi.org/10.1056/NEJMoa2612972). Read: abstract.
+- **Usman 2026.** Usman HT, et al. Left Bundle Branch Pacing and Pacing-Induced Cardiomyopathy Prevention: A Meta-Analysis With Trial Sequential Analysis. Pacing Clin Electrophysiol 2026. [Open](https://doi.org/10.1111/pace.70539). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

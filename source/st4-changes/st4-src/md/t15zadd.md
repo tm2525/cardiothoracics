@@ -271,3 +271,23 @@ Added 1 January 2027. "Standard teaching" means usual practice that we did not t
 - **Jansen 2023.** Jansen JO, et al. Emergency Department Resuscitative Endovascular Balloon Occlusion of the Aorta in Trauma Patients With Exsanguinating Hemorrhage: The UK-REBOA Randomized Clinical Trial. JAMA 2023;330:1862-1871. [Open](https://doi.org/10.1001/jama.2023.20850). Read: abstract.
 
 Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Chest trauma: the last exam points
+
+- **Order of work.** ABC, or cABC when bleeding pours. Airway with the cervical spine held still, breathing, circulation. Holding the neck in line makes intubation harder, so have a video laryngoscope ready ([Manoach 2007](https://doi.org/10.1016/j.annemergmed.2007.01.009)).
+- **Pneumothorax you can see only on CT.** Watch it if it is small and the patient is stable, with a drain set by the bed. On a ventilator, a trial found no difference in deaths, but watching failed in a quarter, and in 40% of those ventilated for over five days ([Clements 2021](https://doi.org/10.1016/j.amjsurg.2021.02.012)). So have a low threshold if long ventilation is likely.
+- **Transmediastinal wounds.** 78.9% died in one trauma centre series, and 24.3% of those who arrived with vital signs ([Okoye 2013](https://doi.org/10.1016/j.injury.2012.12.014)). Unstable: theatre. Stable: CT angiogram, then scope the gullet and airway if the track is close.
+- **Position.** Supine with arms out, prepped from neck to knees, for the patient who is dying. Lateral only when you know the target and the patient is stable. You cannot reach the other side from a lateral position.
+- **Access.** Two wide, short cannulas above the diaphragm. If you fail, go into bone (intraosseous): first-attempt success was higher, and it was faster than a vein ([Wang 2023](https://doi.org/10.1186/s13017-023-00487-7)). Use a rapid warmed infuser. Put the arterial line in the right radial, as the left may be lost to an aortic clamp or injury.
+- **Posterolateral thoracotomy.** Right side for the trachea, right bronchus and most of the gullet. Left side for the descending aorta, left subclavian and lower gullet.
+- **Adenosine for a stitch.** A dose into a vein gives a few seconds of stillness to stitch a beating heart ([Lim 2001](https://doi.org/10.1016/s0003-4975%2801%2902457-2)). Have pads on.
+
+**References for this section**
+
+- **Clements 2021.** Clements TW, et al. OPTICC: A multicentre trial of Occult Pneumothoraces subjected to mechanical ventilation: The final report. Am J Surg 2021;221:1252-1258. [Open](https://doi.org/10.1016/j.amjsurg.2021.02.012). Read: abstract.
+- **Lim 2001.** Lim R, et al. The use of adenosine for repair of penetrating cardiac injuries: a novel method. Ann Thorac Surg 2001;71:1714-5. [Open](https://doi.org/10.1016/s0003-4975%2801%2902457-2). Read: abstract.
+- **Manoach 2007.** Manoach S, et al. Manual in-line stabilization for acute airway management of suspected cervical spine injury: historical review and current questions. Ann Emerg Med 2007;50:236-45. [Open](https://doi.org/10.1016/j.annemergmed.2007.01.009). Read: abstract.
+- **Okoye 2013.** Okoye OT, et al. Transmediastinal gunshot wounds in a mature trauma centre: changing perspectives. Injury 2013;44:1198-203. [Open](https://doi.org/10.1016/j.injury.2012.12.014). Read: abstract.
+- **Wang 2023.** Wang D, et al. Efficacy of intraosseous access for trauma resuscitation: a systematic review and meta-analysis. World J Emerg Surg 2023;18:17. [Open](https://doi.org/10.1186/s13017-023-00487-7). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

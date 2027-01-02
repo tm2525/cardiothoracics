@@ -4674,5 +4674,26 @@
   "sec": "Marfan criteria, giant cell aortitis, infected aneurysm and wrapping",
   "src": "Li 2024 (abstract)",
   "tag": "advanced"
+ },
+ {
+  "q": "Unilateral or bilateral antegrade cerebral perfusion: does it matter?",
+  "a": "Same mortality and stroke in pooled studies. Add the left side if saturation falls, the circle of Willis is incomplete or arrest is long.",
+  "sec": "Aortic surgery: the last exam points",
+  "src": "Tian 2019 (abstract); standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Felt between the layers plus glue at the aortic root in type A: what happened?",
+  "a": "40% reoperated against 12% with glue alone (redissection or pseudoaneurysm).",
+  "sec": "Aortic surgery: the last exam points",
+  "src": "Miazza 2024 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Sellers grades of aortic regurgitation?",
+  "a": "1: clears each beat. 2: faint whole ventricle. 3: as dense as the aorta. 4: denser, in one beat.",
+  "sec": "Aortic surgery: the last exam points",
+  "src": "Standard teaching",
+  "tag": "advanced"
  }
 ]

@@ -803,7 +803,7 @@ Added 15 December 2026 from the guideline currency check (see Guideline check, 1
     - "Rejection, CLAD and causes of respiratory failure after lung transplant": new ISHLT consensus on acute lung allograft dysfunction (ALAD), J Heart Lung Transplant, 13 May 2026; pulmonary AMR scientific statement, 11 June 2026; baseline lung allograft dysfunction (BLAD), 11 August 2026. Content not read.
     - Candidate selection (ISHLT 2021): frailty in candidates consensus, 20 August 2026; short telomere syndrome, 8 January 2026; paediatric referral and selection, 8 October 2025. The 2021 adult document is not replaced.
     - ECMO lines: ISHLT consensus on perioperative ECLS in lung transplantation, 1 January 2026. Not read.
-- **AATS 2026 expert consensus on donor/recipient size matching in lung transplantation** (20 recommendations; 3 May 2026). New. Affects "Size matching" (ISHLT registry 2019). Not read. Source: [Guideline Central rundown](https://www.guidelinecentral.com/insights/may-2026-aats-annualmeeting-guideline-rundown/). How read: secondary list page only.
+- **AATS 2026 expert consensus on donor/recipient size matching in lung transplantation** (20 recommendations; 3 May 2026). New. Affects "Size matching" (ISHLT registry 2019). Updated 2 January 2027: [abstract now read](#t14/t14--emphysema-and-bullae-the-last-exam-points); it supports a donor to recipient ratio of 0.8 to 1.2. Source: [Guideline Central rundown](https://www.guidelinecentral.com/insights/may-2026-aats-annualmeeting-guideline-rundown/). How read: secondary list page only.
 
 ## Viva case: secondary pneumothorax in COPD, LVRS or transplant (TSRA Clinical Scenarios ch. 15)
 

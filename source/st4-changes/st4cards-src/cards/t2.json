@@ -593,5 +593,19 @@
   "sec": "Risk scores for lung surgery, and how to grade complications",
   "src": "Taylor 2021, 2025 (abstracts)",
   "tag": "advanced"
+ },
+ {
+  "q": "Adjuvant osimertinib: main result of ADAURA on survival?",
+  "a": "Five-year survival 88 against 78% in resected EGFR-mutated cancer, hazard ratio 0.49.",
+  "sec": "Lung cancer: the last exam points",
+  "src": "Tsuboi 2023 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Collapse with a stroke just after CT lung biopsy. What is it and what do you do?",
+  "a": "Air embolism. 100% oxygen, flat, hyperbaric oxygen if possible.",
+  "sec": "Lung cancer: the last exam points",
+  "src": "Pietersen 2022 (abstract); standard teaching",
+  "tag": "advanced"
  }
 ]

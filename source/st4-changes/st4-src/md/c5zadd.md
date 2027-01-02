@@ -1294,3 +1294,27 @@ Added 2 January 2027. "Standard teaching" means usual practice that we did not t
 - **Urso 2012.** Urso S, et al. Impact of off-pump to on-pump conversion rate on post-operative results in patients undergoing off-pump coronary artery bypass. Interact Cardiovasc Thorac Surg 2012;14:188-93. [Open](https://doi.org/10.1093/icvts/ivr071). Read: abstract.
 
 Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Coronary surgery: the last exam points
+
+- **Drugs for angina after the first two.** Start with a beta-blocker or calcium blocker and a nitrate. Add ivabradine (only in sinus rhythm), ranolazine or nicorandil. None lowers mortality; they treat symptoms ([Patel 2026](https://doi.org/10.1007/s40256-025-00766-5)).
+- **Ventricular tachycardia or fibrillation after infarction.** In the first 48 hours it reflects ischaemia, and prompt shock is the treatment. Later events go with a poor ventricle: each 5-point fall in ejection fraction below 40% raised the odds by 1.67, and late events raised the odds of death in hospital by 6.4 ([Rymer 2024](https://doi.org/10.1001/jamanetworkopen.2024.10288)). Correct potassium and magnesium, give a beta-blocker and amiodarone, and look again at the coronaries.
+- **MIDCAB graft patency.** In a meta-analysis 4.2% of grafts were blocked straight after surgery and 3.6% at six months ([Kettering 2008](https://pubmed.ncbi.nlm.nih.gov/19043393/)). Ask for the angiogram or flow reading, not just how the patient feels.
+- **Wedge pressure and v waves.** A tall v wave means a stiff or overfilled left atrium: acute mitral regurgitation, a ruptured septum, or failure. With big v waves read the wedge at the a wave, or it overstates end-diastolic pressure. In mitral stenosis the wedge is higher than LVEDP (standard teaching).
+- **No long saphenous vein.** Use the second mammary, the radial, the short saphenous, or last the arm (cephalic) vein. For the short saphenous, small reports give 77% patency at two years and 65% at six ([Jacob 2007](https://doi.org/10.1510/icvts.2007.163956)).
+- **Mammary hypoperfusion.** The heart fails suddenly because the mammary cannot meet demand. In one unit 1.4% needed a rescue vein graft to the same area, and 79% of them lived ([Caldeira 1997](https://doi.org/10.1253/jcj.61.1011)). Think of spasm, kink, dissection, a small conduit, or a tight subclavian. Act early: give a vasodilator, check flow, then add a vein.
+- **Complete revascularisation.** Graft every important vessel with a tight narrowing. In pooled, mostly non-randomised studies it went with lower mortality after CABG (relative risk 0.70) ([Garcia 2013](https://doi.org/10.1016/j.jacc.2013.05.033)). Sicker patients are left incomplete more often, so part of that gap is selection.
+- **Mortality to quote.** About 1 to 2% for elective first-time CABG (standard teaching). Give the patient their own EuroSCORE II and your unit's audited result.
+- **Heparin for off-pump surgery.** Units use 1.5 to 2 mg/kg or the full 3 mg/kg. Transfusion and stay did not differ ([Khalil 2024](https://doi.org/10.1177/02676591231159506)). Common targets are an ACT over 250 to 300 seconds, or over 400 to 480 if conversion is likely (standard teaching).
+
+**References for this section**
+
+- **Caldeira 1997.** Caldeira CC, et al. Internal mammary hypoperfusion syndrome--diagnosis and treatment. Jpn Circ J 1997;61:1011-4. [Open](https://doi.org/10.1253/jcj.61.1011). Read: abstract.
+- **Garcia 2013.** Garcia S, et al. Outcomes after complete versus incomplete revascularization of patients with multivessel coronary artery disease: a meta-analysis of 89,883 patients enrolled in randomized clinical trials and observational studies. J Am Coll Cardiol 2013;62:1421-31. [Open](https://doi.org/10.1016/j.jacc.2013.05.033). Read: abstract.
+- **Jacob 2007.** Jacob S, et al. What is the patency of the short saphenous vein when used for coronary artery bypass grafting? Interact Cardiovasc Thorac Surg 2007;6:783-5. [Open](https://doi.org/10.1510/icvts.2007.163956). Read: abstract.
+- **Kettering 2008.** Kettering K. Minimally invasive direct coronary artery bypass grafting: a meta-analysis. J Cardiovasc Surg (Torino) 2008;49:793-800. [Open](https://pubmed.ncbi.nlm.nih.gov/19043393/). Read: abstract.
+- **Khalil 2024.** Khalil MA, et al. Optimum heparin dose in off-pump coronary artery bypass grafting: A systematic review and meta-analysis. Perfusion 2024;39:675-683. [Open](https://doi.org/10.1177/02676591231159506). Read: abstract.
+- **Patel 2026.** Patel S, et al. Contemporary Antianginal Therapy. Am J Cardiovasc Drugs 2026;26:137-155. [Open](https://doi.org/10.1007/s40256-025-00766-5). Read: abstract.
+- **Rymer 2024.** Rymer JA, et al. Ventricular Arrhythmias After Primary Percutaneous Coronary Intervention for STEMI. JAMA Netw Open 2024;7:e2410288. [Open](https://doi.org/10.1001/jamanetworkopen.2024.10288). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

@@ -612,3 +612,31 @@ Added 2 January 2027. "Standard teaching" means usual practice that we did not t
 - **Krassas 2010.** Krassas A, et al. Current indications and results for thoracoplasty and intrathoracic muscle transposition. Eur J Cardiothorac Surg 2010;37:1215-20. [Open](https://doi.org/10.1016/j.ejcts.2009.11.049). Read: abstract.
 
 Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Pleura: the last exam points
+
+- **The pulmonary ligament.** A fold of pleura below the inferior vein, holding station 9. Dividing it after upper lobectomy did not improve lung expansion or function in pooled studies ([Chen 2025](https://doi.org/10.1186/s12957-025-03669-6)). It is a choice, not a rule.
+- **LENT score.** Pleural fluid LDH, ECOG performance, neutrophil to lymphocyte ratio and tumour type. Median survival was about 9.4 months in the low, 5.4 in the middle and 0.6 in the high risk group ([Alawneh 2024](https://doi.org/10.2144/fsoa-2023-0168)). Use it to choose between a drain for home and a pleurodesis.
+- **Cystic lung diseases behind a pneumothorax.** LAM in young women. Birt-Hogg-Dubé with basal cysts, skin lumps and kidney tumours: over half have a pneumothorax, and about 30% a kidney tumour ([Daccord 2020](https://doi.org/10.1183/16000617.0042-2020)). Offer early pleurodesis, genetic testing and kidney scans.
+- **Mesothelioma TNM, ninth edition.** T now uses thickness. The sum of three pleural measurements (Psum) has cut-offs at 12 and 30 mm ([Gill 2024](https://doi.org/10.1016/j.jtho.2024.03.007)). The M groups are unchanged ([Kindler 2024](https://doi.org/10.1016/j.jtho.2024.08.022)). Stage I is T1N0, II is T1N1 or T2N0, IIIA includes any T3, IIIB is any T4, IV is any M1 ([Nowak 2024](https://doi.org/10.1016/j.jtho.2024.05.002)).
+- **Haemothorax.** Fluid haematocrit at least half that of blood (standard teaching). A lower value with red fluid suggests cancer or trauma with effusion.
+- **Above or below the diaphragm?** A subphrenic abscess lifts the diaphragm and often brings a small clear effusion. CT got it right in 100% of abscesses and 96% of effusions when the diaphragm could be placed ([Alexander 1983](https://doi.org/10.2214/ajr.140.1.47)).
+- **Talc.** 4 g of graded talc, as slurry or as poudrage. They failed equally often, and slurry costs less ([Bhatnagar 2020](https://doi.org/10.3310/hta24260)). Ungraded talc can cause lung injury.
+- **Trapped lung.** Talc needs the two layers to touch. If the lung does not fill the chest after drainage, use a tunnelled drain. Decortication is for benign disease in a fit patient.
+- **Clots after pleural surgery.** Cancer plus surgery is a high VTE risk, so give thromboprophylaxis, and ask about longer cover after major resection.
+- **Frozen section.** It can confirm cancer so that you can give talc at once. It cannot reliably tell mesothelioma from reactive pleura, or type it. Wait for the full report before any plan for radical treatment (standard teaching).
+- **TB empyema.** Drain, and give TB drugs, before surgery. Recurrence after decortication was lower with a total drug course of three months or more ([Chen 2026](https://doi.org/10.1186/s12879-026-14393-1)). Calcified pleura means old TB, blood or asbestos plaque. A thick calcified shell makes decortication slow and bloody.
+
+**References for this section**
+
+- **Alawneh 2024.** Alawneh A, et al. Validating LENT score in malignant pleural effusion. Future Sci OA 2024;10:FSO958. [Open](https://doi.org/10.2144/fsoa-2023-0168). Read: abstract.
+- **Alexander 1983.** Alexander ES, et al. CT differentiation of subphrenic abscess and pleural effusion. AJR Am J Roentgenol 1983;140:47-51. [Open](https://doi.org/10.2214/ajr.140.1.47). Read: abstract.
+- **Bhatnagar 2020.** Bhatnagar R, et al. Thoracoscopy and talc poudrage compared with intercostal drainage and talc slurry infusion to manage malignant pleural effusion: the TAPPS RCT. Health Technol Assess 2020;24:1-90. [Open](https://doi.org/10.3310/hta24260). Read: abstract.
+- **Chen 2025.** Chen B, et al. Division of the inferior pulmonary ligament during upper lobectomy does not improve postoperative pulmonary function: a systematic review and meta-analysis of observational studies and randomized controlled trials. World J Surg Oncol 2025;23:25. [Open](https://doi.org/10.1186/s12957-025-03669-6). Read: abstract.
+- **Chen 2026.** Chen L, et al. Perioperative predictors of recurrence after decortication for tuberculous empyema. BMC Infect Dis 2026;26. [Open](https://doi.org/10.1186/s12879-026-14393-1). Read: abstract.
+- **Daccord 2020.** Daccord C, et al. Birt-Hogg-Dubé syndrome. Eur Respir Rev 2020;29. [Open](https://doi.org/10.1183/16000617.0042-2020). Read: abstract.
+- **Gill 2024.** Gill RR, et al. The International Association for the Study of Lung Cancer Mesothelioma Staging Project: Proposals for Revisions of the "T" Descriptors in the Forthcoming Ninth Edition of the TNM Classification for Pleural Mesothelioma. J Thorac Oncol 2024;19:1310-1325. [Open](https://doi.org/10.1016/j.jtho.2024.03.007). Read: abstract.
+- **Kindler 2024.** Kindler HL, et al. The International Association for the Study of Lung Cancer Mesothelioma Staging Project: Proposals for the M Descriptors in the Forthcoming Ninth Edition of the TNM Classification for Pleural Mesothelioma. J Thorac Oncol 2024;19:1564-1577. [Open](https://doi.org/10.1016/j.jtho.2024.08.022). Read: abstract.
+- **Nowak 2024.** Nowak AK, et al. The International Association for the Study of Lung Cancer Pleural Mesothelioma Staging Project: Proposal for Revision of the TNM Stage Groupings in the Forthcoming (Ninth) Edition of the TNM Classification for Pleural Mesothelioma. J Thorac Oncol 2024;19:1339-1351. [Open](https://doi.org/10.1016/j.jtho.2024.05.002). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

@@ -260,3 +260,32 @@ Added 2 January 2027. "Standard teaching" means usual practice that we did not t
 - **Rega 2024.** Rega F, et al. Hypothermic oxygenated perfusion of the donor heart in heart transplantation: the short-term outcome from a randomised, controlled, open-label, multicentre clinical trial. Lancet 2024;404:670-682. [Open](https://doi.org/10.1016/S0140-6736%2824%2901078-X). Read: abstract.
 
 Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Emphysema and bullae: the last exam points
+
+- **Very brief advice on smoking.** Ask, advise, act, in 30 seconds. Ask if they smoke. Say that the best way to stop is a drug plus support. Refer today. In pooled trials (26,437 people) advice of three minutes or less raised long-term quitting by about 17% ([Cheng 2024](https://doi.org/10.1007/s11606-024-08786-8)).
+- **Home oxygen.** Give it for a PaO2 at or under 7.3 kPa when stable, or under 8 kPa with cor pulmonale, high red cells or ankle swelling. Use at least 15 hours a day. Not for breathlessness alone, and not for a current smoker without a fire risk check ([Hardinge 2015](https://doi.org/10.1136/thoraxjnl-2015-206865)).
+- **BODE.** Body mass index, Obstruction (FEV1), Dyspnoea, Exercise (six-minute walk). 0 to 10; higher is worse. Used in transplant referral.
+- **Inflammation after coils.** In RENEW, pneumonia was more common after coils (20 against 4.5%) ([Sciurba 2016](https://doi.org/10.1001/jama.2016.6261)). Some of it is a sterile reaction around the coil and not infection.
+- **Vapour.** STEP-UP treated the worst segments with steam in stages: FEV1 rose 14.7% over control at six months, with exacerbations in 24 against 4% ([Herth 2016](https://doi.org/10.1016/S2213-2600%2816%2900045-X)).
+- **Exacerbations.** 22% of stage 2, 33% of stage 3 and 47% of stage 4 patients had two or more in a year. The best predictor is a past one ([Hurst 2010](https://doi.org/10.1056/NEJMoa0909883)). Count them before offering lung volume reduction.
+- **Vanishing lung.** Giant bullae filling a third or more of the chest, often in young male smokers. CT tells a bulla from a pneumothorax, so scan before you put in a drain ([Sharma 2009](https://doi.org/10.1097/RTI.0b013e31819b9f2a)).
+- **Cancer in a bulla.** Look for a wall that thickens, a nodule or fluid. A cancer can arise in the scar next to the wall ([Ogawa 1999](https://doi.org/10.1159/000029436)). Send every bulla for histology.
+- **Secondary pneumothorax.** In one series, most treated with a drain, 3% died and 9% recurred ([Değirmenci 2023](https://doi.org/10.14744/tjtes.2023.20566)). In national data a procedure to prevent recurrence went with fewer deaths and far fewer recurrences, though fitter patients get surgery ([Wang 2020](https://doi.org/10.1016/j.chest.2020.06.032)). Joint European guidance came out in 2024 ([Walker 2024](https://doi.org/10.1183/13993003.00797-2023)).
+- **Matching lung size.** The 2026 AATS consensus uses the ratio of donor to recipient predicted total lung capacity, and supports 0.8 to 1.2 ([Chang 2026](https://doi.org/10.1016/j.jtcvs.2026.03.620)). Lean larger for emphysema, and not for fibrosis (standard teaching).
+
+**References for this section**
+
+- **Chang 2026.** Chang S, et al. The American Association for Thoracic Surgery (AATS) 2026 Expert Consensus Document: Guidelines for donor/recipient size-matching in lung transplantation. J Thorac Cardiovasc Surg 2026;172:715-730.e2. [Open](https://doi.org/10.1016/j.jtcvs.2026.03.620). Read: abstract.
+- **Cheng 2024.** Cheng CCW, et al. Effectiveness of Very Brief Advice on Tobacco Cessation: A Systematic Review and Meta-Analysis. J Gen Intern Med 2024;39:1721-1734. [Open](https://doi.org/10.1007/s11606-024-08786-8). Read: abstract.
+- **Değirmenci 2023.** Değirmenci M. Morbidity, mortality, and surgical treatment of secondary spontaneous pneumothorax. Ulus Travma Acil Cerrahi Derg 2023;29:909-919. [Open](https://doi.org/10.14744/tjtes.2023.20566). Read: abstract.
+- **Hardinge 2015.** Hardinge M, et al. British Thoracic Society guidelines for home oxygen use in adults. Thorax 2015;70 Suppl 1:i1-43. [Open](https://doi.org/10.1136/thoraxjnl-2015-206865). Read: abstract.
+- **Herth 2016.** Herth FJ, et al. Segmental volume reduction using thermal vapour ablation in patients with severe emphysema: 6-month results of the multicentre, parallel-group, open-label, randomised controlled STEP-UP trial. Lancet Respir Med 2016;4:185-93. [Open](https://doi.org/10.1016/S2213-2600%2816%2900045-X). Read: abstract.
+- **Hurst 2010.** Hurst JR, et al. Susceptibility to exacerbation in chronic obstructive pulmonary disease. N Engl J Med 2010;363:1128-38. [Open](https://doi.org/10.1056/NEJMoa0909883). Read: abstract.
+- **Ogawa 1999.** Ogawa D, et al. Lung cancer associated with pulmonary bulla. case report and review of literature. Respiration 1999;66:555-8. [Open](https://doi.org/10.1159/000029436). Read: abstract.
+- **Sciurba 2016.** Sciurba FC, et al. Effect of Endobronchial Coils vs Usual Care on Exercise Tolerance in Patients With Severe Emphysema: The RENEW Randomized Clinical Trial. JAMA 2016;315:2178-89. [Open](https://doi.org/10.1001/jama.2016.6261). Read: abstract.
+- **Sharma 2009.** Sharma N, et al. Vanishing lung syndrome (giant bullous emphysema): CT findings in 7 patients and a literature review. J Thorac Imaging 2009;24:227-30. [Open](https://doi.org/10.1097/RTI.0b013e31819b9f2a). Read: abstract.
+- **Walker 2024.** Walker S, et al. Joint ERS/EACTS/ESTS clinical practice guidelines on adults with spontaneous pneumothorax. Eur Respir J 2024;63. [Open](https://doi.org/10.1183/13993003.00797-2023). Read: abstract.
+- **Wang 2020.** Wang Y, et al. Recurrence Prophylaxis in Secondary Spontaneous Pneumothorax: A Nationwide Readmission Database Analysis. Chest 2020;158:2474-2484. [Open](https://doi.org/10.1016/j.chest.2020.06.032). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

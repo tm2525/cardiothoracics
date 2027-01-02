@@ -831,5 +831,19 @@
   "sec": "Chest trauma: access, blows to the heart and balloon in the aorta",
   "src": "Dickey 2026 (abstract)",
   "tag": "advanced"
+ },
+ {
+  "q": "Transmediastinal gunshot, stable patient. Plan?",
+  "a": "CT angiogram to see the track. If it is close, scope the gullet and airway. Unstable: theatre.",
+  "sec": "Chest trauma: the last exam points",
+  "src": "Okoye 2013 (abstract); standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Occult pneumothorax on a ventilator: always a drain?",
+  "a": "No. Watching failed in about 25%, and 40% if ventilated over 5 days, with no difference in deaths.",
+  "sec": "Chest trauma: the last exam points",
+  "src": "Clements 2021 (abstract)",
+  "tag": "advanced"
  }
 ]

@@ -1041,3 +1041,25 @@ Added 2 January 2027. "Standard teaching" means usual practice that we did not t
 - **Rindone 1992.** Rindone JP, et al. Cyanide toxicity from sodium nitroprusside: risks and management. Ann Pharmacother 1992;26:515-9. [Open](https://doi.org/10.1177/106002809202600413). Read: abstract.
 
 Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Critical care: the last exam points
+
+- **Mixed blood on VA ECMO.** With a femoral return, a recovering heart sends badly oxygenated blood from the lungs to the coronaries and brain. So measure saturation in the right arm. Treat with better ventilation, a return to the venous side as well, or a change to central cannulas.
+- **ARDS and injury: what it looks like.** Diffuse alveolar damage: leaky and full of exudate in the first week, then repair, then scar ([Verma 2025](https://doi.org/10.1097/RTI.0000000000000820)).
+- **The four types of shock.** Hypovolaemic, cardiogenic, obstructive and distributive ([Vincent 2013](https://doi.org/10.1056/NEJMra1208943)). Use echo first to tell them apart, and expect a mixed picture after heart surgery. The European guideline of 2025 has 50 statements on diagnosis and monitoring ([Monnet 2025](https://doi.org/10.1007/s00134-025-08137-z)).
+- **Levosimendan.** It makes the filament more sensitive to calcium and opens potassium channels in vessels. The effect of a 24-hour infusion lasts at least seven days ([Antila 2007](https://doi.org/10.2165/00003088-200746070-00001)), through a long-acting metabolite that varies with how fast the patient acetylates ([Antila 2004](https://doi.org/10.1016/j.ejps.2004.07.005)). It lowers pressure, so skip the loading dose in a shocked patient.
+- **Line infection.** Full barriers, chlorhexidine in alcohol, a subclavian site if safe, daily review, and out when not needed. Bundles cut it from 4 to 1.6 per 1,000 line days ([Stewart 2023](https://doi.org/10.1097/MCC.0000000000001082)).
+- **Ventilator pneumonia (VAP).** Avoid the tube if you can, sedate lightly, walk early, sit up 30 to 45 degrees, clean teeth without chlorhexidine, and wean daily ([Klompas 2022](https://doi.org/10.1017/ice.2022.88)).
+- **New atrial fibrillation in intensive care.** Look for the cause first: low potassium or magnesium, sepsis, overload, a line in the atrium, a clot behind the heart. Shock if unstable, amiodarone if not. See [the 2027 update](#c17/c17--intensive-care-update-1-january-2027-new-trials-and-guidelines) for when to anticoagulate.
+
+**References for this section**
+
+- **Antila 2004.** Antila S, et al. Pharmacokinetics of levosimendan and its active metabolite OR-1896 in rapid and slow acetylators. Eur J Pharm Sci 2004;23:213-22. [Open](https://doi.org/10.1016/j.ejps.2004.07.005). Read: abstract.
+- **Antila 2007.** Antila S, et al. Clinical pharmacology of levosimendan. Clin Pharmacokinet 2007;46:535-52. [Open](https://doi.org/10.2165/00003088-200746070-00001). Read: abstract.
+- **Klompas 2022.** Klompas M, et al. Strategies to prevent ventilator-associated pneumonia, ventilator-associated events, and nonventilator hospital-acquired pneumonia in acute-care hospitals: 2022 Update. Infect Control Hosp Epidemiol 2022;43:687-713. [Open](https://doi.org/10.1017/ice.2022.88). Read: abstract.
+- **Monnet 2025.** Monnet X, et al. ESICM guidelines on circulatory shock and hemodynamic monitoring 2025. Intensive Care Med 2025;51:1971-2012. [Open](https://doi.org/10.1007/s00134-025-08137-z). Read: abstract.
+- **Stewart 2023.** Stewart AG, et al. Central line associated and primary bloodstream infections. Curr Opin Crit Care 2023;29:423-429. [Open](https://doi.org/10.1097/MCC.0000000000001082). Read: abstract.
+- **Verma 2025.** Verma N, et al. Acute Lung Injury. J Thorac Imaging 2025;40. [Open](https://doi.org/10.1097/RTI.0000000000000820). Read: abstract.
+- **Vincent 2013.** Vincent JL, et al. Circulatory shock. N Engl J Med 2013;369:1726-34. [Open](https://doi.org/10.1056/NEJMra1208943). Read: title only, no abstract available.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

@@ -509,3 +509,20 @@ This tab already holds TSRA ch. 42 and 43, the ESMO 2015 thymic guideline in ful
 - **Zhang 2022.** Zhang J, et al. Thymectomy in ocular myasthenia gravis-prognosis and risk factors analysis. Orphanet J Rare Dis 2022;17:309. [Open](https://doi.org/10.1186/s13023-022-02454-y). Read: abstract.
 
 Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Mediastinum: the last exam points
+
+- **HIV and a mediastinal mass.** Think of lymphoma, TB and Kaposi sarcoma as well as thymoma. Test for HIV before biopsy of a node mass, and send tissue for culture (standard teaching).
+- **QMG score.** 13 items, each 0 to 3, so 0 to 39. It measures strength on the day. For new trials a task force advises a weighted score that includes what patients report, such as the MG Composite ([Benatar 2012](https://doi.org/10.1002/mus.23330)).
+- **Pericardial cyst.** At the right heart angle, clear fluid, thin wall. Watch it if there are no symptoms. Remove or aspirate if it presses or the diagnosis is in doubt (standard teaching).
+- **Mature teratoma.** Fat, fluid, calcium or a tooth on CT. Remove it whole, as it can rupture into the lung or pericardium. In 35 patients one died and 14.3% had a long air leak; rupture predicted trouble ([Pulle 2025](https://doi.org/10.1007/s12055-024-01882-8)). Check AFP and HCG first.
+- **Fatigue on examination.** Hold the gaze up for a minute, count to 50, hold the arms out for two minutes, and watch for weakness that grows. An ice pack lifts a droopy lid for a while (standard teaching).
+- **Pleural spread of thymoma (stage IVA).** In selected patients, chemotherapy then removal of the main mass and all pleural deposits gives long survival ([Shapiro 2014](https://doi.org/10.3389/fonc.2013.00332)).
+
+**References for this section**
+
+- **Benatar 2012.** Benatar M, et al. Recommendations for myasthenia gravis clinical trials. Muscle Nerve 2012;45:909-17. [Open](https://doi.org/10.1002/mus.23330). Read: abstract.
+- **Pulle 2025.** Pulle MV, et al. Surgical outcomes in mediastinal mature teratoma. Indian J Thorac Cardiovasc Surg 2025;41:541-551. [Open](https://doi.org/10.1007/s12055-024-01882-8). Read: abstract.
+- **Shapiro 2014.** Shapiro M, et al. Surgical Approaches for Stage IVA Thymic Epithelial Tumors. Front Oncol 2014;3:332. [Open](https://doi.org/10.3389/fonc.2013.00332). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

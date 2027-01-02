@@ -284,3 +284,34 @@ All standard teaching unless linked.
 - **van Braak 2025.** van Braak H, et al. 15 Years of Vacuum Bell Therapy for Pectus Excavatum: Long-term Outcomes and Influencing Factors. J Pediatr Surg 2025;60:161891. [Open](https://doi.org/10.1016/j.jpedsurg.2024.161891). Read: abstract.
 
 Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Chest wall and diaphragm: the last exam points
+
+- **Radiation injury to the chest wall.** Ulcer, dead bone, fracture, or a new sarcoma years later. Biopsy first. Cut back to healthy bleeding tissue, and cover with muscle or omentum from outside the field ([Raz 2017](https://doi.org/10.1016/j.thorsurg.2017.01.011)).
+- **TB and actinomycosis.** A cold abscess over a rib, or a hard mass with sinuses. TB drugs come with the surgery; in one series 6 of 10 needed part of a rib out ([Gözübüyük 2009](https://doi.org/10.2310/7750.2008.07084)). Actinomycosis crosses tissue planes and needs months of penicillin.
+- **Planning a chest wall resection.** CT for bone, MRI for nerve, spine and marrow, and a bone scan or PET for spread. Add an angiogram if the subclavian vessels are close or a flap depends on a previous operation. The 2026 AATS document (34 statements) stresses tissue diagnosis, team planning and clear margins ([Raymond 2026](https://doi.org/10.1016/j.jtcvs.2026.02.039)).
+- **Rib tumours with a haematoma.** A blood collection can hide a tumour. If it does not shrink, scan and biopsy it. Ask whether the pleura is involved, since that means taking it en bloc.
+- **Spine.** A chest wall resection in a growing child leads to scoliosis, curving toward the resected side in most. Look for kyphosis before pectus surgery (standard teaching).
+- **After resection: breathing.** In 262 patients death was 3.8% and respiratory failure 3.1% ([Weyant 2006](https://doi.org/10.1016/j.athoracsur.2005.07.001)). Rigid repair helps avoid flail and the ventilator. Palliative resection is fair for pain, bleeding or an ulcer, if recovery is likely to be shorter than the life left.
+- **Hiatus hernia types.** Type I sliding, type II stomach beside the oesophagus (paraoesophageal), type III both, type IV another organ too. In one CT series the shares were 83, 4, 11 and 1% ([Fuchs 2024](https://doi.org/10.3390/life14091145)).
+- **Testing the diaphragm.** Supine vital capacity falls. In one phrenic palsy series it fell by a mean of 23%, with a low maximum inspiratory pressure ([McEnery 2017](https://doi.org/10.1007/s00408-016-9972-2)). Then SNIP, ultrasound for thickening, and fluoroscopy. CT finds a mass on the nerve, and MRI the neck and roots.
+- **Infants.** They depend on the diaphragm, so a palsy matters. After heart surgery 1.2% had one, and 49.9% of those had a plication ([Fraser 2021](https://doi.org/10.1016/j.athoracsur.2020.05.175)).
+- **After plication.** Watch for atelectasis, pneumonia and ileus. A nasogastric tube keeps the stomach off the repair. Patients with paradoxical movement gained about 27% in FEV1, and those without gained almost nothing ([Patel 2021](https://doi.org/10.1016/j.athoracsur.2020.07.049)).
+- **Repairing the phrenic nerve.** Decompression, or a graft (often sural) around the damaged part. In one series X-ray movement improved in 71% ([Kaufman 2025](https://doi.org/10.1097/PRS.0000000000011901)). It takes a year or more, and needs a muscle that still responds.
+- **Ruptured diaphragm on CT.** Collar sign: the organ is pinched at the tear. Dependent viscera sign: the organ lies against the back ribs. Both were seen only after blunt trauma in one study ([Panda 2014](https://doi.org/10.5152/dir.2013.13248)). The dependent sign was present in 100% on the left and 83% on the right ([Bergin 2001](https://doi.org/10.2214/ajr.177.5.1771137)).
+
+**References for this section**
+
+- **Bergin 2001.** Bergin D, et al. The "dependent viscera" sign in CT diagnosis of blunt traumatic diaphragmatic rupture. AJR Am J Roentgenol 2001;177:1137-40. [Open](https://doi.org/10.2214/ajr.177.5.1771137). Read: abstract.
+- **Fraser 2021.** Fraser CD, et al. Diaphragm Paralysis After Pediatric Cardiac Surgery: An STS Congenital Heart Surgery Database Study. Ann Thorac Surg 2021;112:139-146. [Open](https://doi.org/10.1016/j.athoracsur.2020.05.175). Read: abstract.
+- **Fuchs 2024.** Fuchs KH, et al. Hiatal Hernias Revisited-A Systematic Review of Definitions, Classifications, and Applications. Life (Basel) 2024;14. [Open](https://doi.org/10.3390/life14091145). Read: abstract.
+- **Gözübüyük 2009.** Gözübüyük A, et al. Surgical management of chest wall tuberculosis. J Cutan Med Surg 2009;13:33-9. [Open](https://doi.org/10.2310/7750.2008.07084). Read: abstract.
+- **Kaufman 2025.** Kaufman MR, et al. Phrenic Nerve Reconstruction with Short-Term Diaphragm Pacing Corrects Diaphragm Paralysis Due to Intrathoracic Nerve Injury. Plast Reconstr Surg 2025;156:124e-131e. [Open](https://doi.org/10.1097/PRS.0000000000011901). Read: abstract.
+- **McEnery 2017.** McEnery T, et al. Phrenic Nerve Palsy Secondary to Parsonage-Turner Syndrome: A Diagnosis Commonly Overlooked. Lung 2017;195:173-177. [Open](https://doi.org/10.1007/s00408-016-9972-2). Read: abstract.
+- **Panda 2014.** Panda A, et al. Traumatic diaphragmatic injury: a review of CT signs and the difference between blunt and penetrating injury. Diagn Interv Radiol 2014;20:121-8. [Open](https://doi.org/10.5152/dir.2013.13248). Read: abstract.
+- **Patel 2021.** Patel DC, et al. Paradoxical Motion on Sniff Test Predicts Greater Improvement Following Diaphragm Plication. Ann Thorac Surg 2021;111:1820-1826. [Open](https://doi.org/10.1016/j.athoracsur.2020.07.049). Read: abstract.
+- **Raymond 2026.** Raymond DP, et al. The 2026 American Association for Thoracic Surgery (AATS) expert consensus document: Surgical management of primary chest wall malignancies. J Thorac Cardiovasc Surg 2026;172:789-809.e2. [Open](https://doi.org/10.1016/j.jtcvs.2026.02.039). Read: abstract.
+- **Raz 2017.** Raz DJ, et al. Surgical Management of the Radiated Chest Wall and Its Complications. Thorac Surg Clin 2017;27:171-179. [Open](https://doi.org/10.1016/j.thorsurg.2017.01.011). Read: abstract.
+- **Weyant 2006.** Weyant MJ, et al. Results of chest wall resection and reconstruction with and without rigid prosthesis. Ann Thorac Surg 2006;81:279-85. [Open](https://doi.org/10.1016/j.athoracsur.2005.07.001). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

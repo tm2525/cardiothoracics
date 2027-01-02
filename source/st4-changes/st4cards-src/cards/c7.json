@@ -740,5 +740,26 @@
   "sec": "Stand-alone thoracoscopic ablation: FAST and CASA-AF",
   "src": "Castellá 2019 (abstract)",
   "tag": "advanced"
+ },
+ {
+  "q": "Define entrance and exit block after pulmonary vein isolation.",
+  "a": "Entrance: no atrial signal reaches the vein.\nExit: pacing the vein captures it but does not drive the atrium.",
+  "sec": "Rhythm surgery: block tests, freedom from AF and WPW",
+  "src": "Standard teaching; Nakashima 2023 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Pre-excited AF in WPW: what do you avoid?",
+  "a": "Digoxin, verapamil, adenosine and beta-blockers. Shock if unstable, then ablate the pathway.",
+  "sec": "Rhythm surgery: block tests, freedom from AF and WPW",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "ASYM 2026: what did it show, and what did it not?",
+  "a": "60 patients with AF and no symptoms: recurrence at 1 year 40% with ablation, 97% without.\nNot powered for stroke, failure or death.",
+  "sec": "Ablation for AF without symptoms: the ASYM trial",
+  "src": "Miyamoto 2026 (abstract)",
+  "tag": "advanced"
  }
 ]

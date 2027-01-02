@@ -124,3 +124,49 @@ Added 1 January 2027. "Standard teaching" means usual practice that we did not t
 - **Amro 2021.** Amro A, et al. A Comprehensive Systemic Literature Review of Pericardial Decompression Syndrome: Often Unrecognized and Potentially Fatal Syndrome. Curr Cardiol Rev 2021;17:101-110. [Open](https://doi.org/10.2174/1573403X16666200607184501). Read: abstract.
 
 Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Reduced-dose alteplase for intermediate-risk PE: PEITHO-3
+
+- **Question.** Full-dose thrombolysis in PE with a strained right heart prevents collapse but causes bleeding. Does a smaller dose keep the gain and lose the harm?
+- **Trial.** 800 patients, 58 hospitals, ten countries, double blind. All had a right to left ventricular ratio over 1, a raised troponin, and a sign of severity such as systolic pressure under 110 mmHg, fast breathing or low oxygen. Alteplase 0.6 mg/kg (most 50 mg) over 15 minutes, or placebo, both with an anticoagulant ([Sanchez 2026](https://doi.org/10.1016/S0140-6736%2826%2902412-8)).
+- **Result at 30 days.** Death, collapse or recurrent PE: 14 of 399 (4%) against 20 of 399 (5%). Odds ratio 0.69 (95.1% CI 0.34 to 1.38), p = 0.29. Not significant.
+- **Bleeding.** Severe, life-threatening or fatal: 6 of 395 (2%) against none of 400.
+- **Detail from a second-hand summary.** [Critical Care Reviews](https://criticalcarereviews.com/trial-summaries-critiques/peitho-3) gives collapse in 6 against 16 patients, rescue treatment in 6 against 25, two brain bleeds against none, and a warning that patients of 75 or over did not seem to gain. We did not open the full paper, so treat these as leads, not facts to quote.
+- **Weaknesses (our reading).** Far fewer events than planned, so the trial cannot rule out a modest benefit or harm.
+- **What it changes.** Do not give low-dose alteplase as a routine. Anticoagulate, watch closely, and keep rescue ready: systemic lysis, catheter treatment, surgery or ECMO. Patients in shock were not studied, and still need reperfusion at once. Recent major surgery makes any lysis dangerous. Compare [catheter trials and embolectomy](#k17/k17--embolectomy-and-catheter-outcomes).
+
+**Viva line:** "PEITHO-3 tested half-dose lysis in normotensive PE with right heart strain. It missed its end point and had more severe bleeds, so I anticoagulate, monitor, and rescue if the patient falls."
+
+**References for this section**
+
+- **Sanchez 2026.** Sanchez O, et al. Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial. Lancet 2026. [Open](https://doi.org/10.1016/S0140-6736%2826%2902412-8). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Pericardium: the last exam points
+
+- **Missing pericardium.** Born absent, usually on the left. The heart sits far to the left and swings. A complete defect is harmless. A partial one can trap the left atrial appendage or a ventricle, and is then closed or widened ([Lopez 2017](https://doi.org/10.1016/j.pcad.2016.12.002)).
+- **Cysts and tumours.** A cyst is clear fluid at the right heart angle. Spread from lung, breast, lymphoma or melanoma is far commoner than a primary tumour. CT, MRI and PET usually show which it is ([Tyebally 2020](https://doi.org/10.1016/j.jaccao.2020.05.009)).
+- **Localised tamponade after surgery.** Clot sits behind one chamber, often the right atrium or the back of the left ventricle. The usual signs may be missing, and surface echo can miss it. In ventilated patients, a review found that surface echo missed much and that TOE changed treatment more often ([Santangelo 2026](https://doi.org/10.31083/RCM49283)). Late posterior collections came between day 13 and day 210 in one series ([Yilmaz 1996](https://pubmed.ncbi.nlm.nih.gov/9016978/)). If output falls with no other reason, scan from the oesophagus or reopen.
+- **Giving an anaesthetic in tamponade.** Keep it fast, full and tight: heart rate up, filling up, resistance up. Prep and drape first, with the surgeon scrubbed. Use ketamine, keep the patient breathing if you can, and keep positive pressure low, since it cuts filling (standard teaching).
+- **Constriction or restriction?** Both have high, equal filling pressures. Constriction: thick pericardium, septal bounce, ventricles that disagree with breathing, and only a modest BNP. Restriction: normal pericardium, big atria, lung hypertension and a high BNP. BNP was lower in constriction in pooled studies, but only fairly good at telling them apart (area under the curve 0.81) ([Diaz-Arocutipa 2022](https://doi.org/10.1002/clc.23772)).
+- **Low output after pericardiectomy.** The freed ventricle is thin and wasted, and it dilates. Strip both ventricles, limit fluid, and support early. Levosimendan went with a shorter stay, but not fewer deaths, in one cohort ([Fang 2024](https://doi.org/10.2147/TCRM.S496574)).
+- **Drain slowly.** Fast drainage of a big effusion can cause collapse or lung oedema ([Alerhand 2022](https://doi.org/10.1016/j.ajem.2022.05.001)).
+- **Causes to send for.** Cytology for cancer, and culture, PCR and adenosine deaminase for TB. TB needs four drugs, six months in all. Operate if constriction has not improved after 4 to 8 weeks of drugs, or earlier if calcified ([Mayosi 2005](https://doi.org/10.1161/CIRCULATIONAHA.105.543066)).
+- **On an anticoagulant.** Stop and reverse it if there is tamponade: prothrombin complex for apixaban or rivaroxaban, idarucizumab for dabigatran ([Gabarin 2023](https://pubmed.ncbi.nlm.nih.gov/37381939/)). Do not delay drainage for it.
+- **Tamponade from aortic dissection.** Go to theatre. If the patient is dying, take off a few millilitres at a time to a systolic pressure of about 90. In one series, ten patients needed 30 mL or less ([Hayashi 2012](https://doi.org/10.1161/CIRCULATIONAHA.111.082685)).
+
+**References for this section**
+
+- **Alerhand 2022.** Alerhand S, et al. Pericardial tamponade: A comprehensive emergency medicine and echocardiography review. Am J Emerg Med 2022;58:159-174. [Open](https://doi.org/10.1016/j.ajem.2022.05.001). Read: abstract.
+- **Diaz-Arocutipa 2022.** Diaz-Arocutipa C, et al. Natriuretic peptides to differentiate constrictive pericarditis and restrictive cardiomyopathy: A systematic review and meta-analysis. Clin Cardiol 2022;45:251-257. [Open](https://doi.org/10.1002/clc.23772). Read: abstract.
+- **Fang 2024.** Fang L, et al. Effect of Levosimendan on Low Cardiac Output Syndrome After Pericardiectomy. Ther Clin Risk Manag 2024;20:861-869. [Open](https://doi.org/10.2147/TCRM.S496574). Read: abstract.
+- **Gabarin 2023.** Gabarin M, et al. Cardiac Tamponade in Patients Treated with Direct Oral Anticoagulants. Isr Med Assoc J 2023;25:430-433. [Open](https://pubmed.ncbi.nlm.nih.gov/37381939/). Read: abstract.
+- **Hayashi 2012.** Hayashi T, et al. Impact of controlled pericardial drainage on critical cardiac tamponade with acute type A aortic dissection. Circulation 2012;126:S97-S101. [Open](https://doi.org/10.1161/CIRCULATIONAHA.111.082685). Read: abstract.
+- **Lopez 2017.** Lopez D, et al. Congenital Absence of the Pericardium. Prog Cardiovasc Dis 2017;59:398-406. [Open](https://doi.org/10.1016/j.pcad.2016.12.002). Read: abstract.
+- **Mayosi 2005.** Mayosi BM, et al. Tuberculous pericarditis. Circulation 2005;112:3608-16. [Open](https://doi.org/10.1161/CIRCULATIONAHA.105.543066). Read: abstract.
+- **Santangelo 2026.** Santangelo S, et al. Cardiac Tamponade Under Positive-Pressure Ventilation: Pathophysiological Insights and Implications for Diagnosis. Rev Cardiovasc Med 2026;27:49283. [Open](https://doi.org/10.31083/RCM49283). Read: abstract.
+- **Tyebally 2020.** Tyebally S, et al. Cardiac Tumors: JACC CardioOncology State-of-the-Art Review. JACC CardioOncol 2020;2:293-311. [Open](https://doi.org/10.1016/j.jaccao.2020.05.009). Read: abstract.
+- **Yilmaz 1996.** Yilmaz AT, et al. Late posterior cardiac tamponade after open heart surgery. J Cardiovasc Surg (Torino) 1996;37:615-20. [Open](https://pubmed.ncbi.nlm.nih.gov/9016978/). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

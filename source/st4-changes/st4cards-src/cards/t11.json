@@ -1111,5 +1111,26 @@
   "sec": "Filling a space in the chest: muscle, omentum and ribs",
   "src": "Standard teaching",
   "tag": "advanced"
+ },
+ {
+  "q": "LENT: what are the four parts?",
+  "a": "LDH in the fluid, ECOG performance, neutrophil to lymphocyte ratio, tumour type.",
+  "sec": "Pleura: the last exam points",
+  "src": "Alawneh 2024 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Mesothelioma ninth edition: what is new in T?",
+  "a": "Measured thickness. The sum of three sites (Psum) has cut-offs at 12 and 30 mm.",
+  "sec": "Pleura: the last exam points",
+  "src": "Gill 2024 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Cysts at the lung bases, facial skin lumps, pneumothorax. Diagnosis and next checks?",
+  "a": "Birt-Hogg-Dubé. Early pleurodesis, gene test, kidney imaging.",
+  "sec": "Pleura: the last exam points",
+  "src": "Daccord 2020 (abstract)",
+  "tag": "advanced"
  }
 ]

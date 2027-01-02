@@ -1629,5 +1629,19 @@
   "sec": "Small drug points examiners use",
   "src": "Cannom 1975 (abstract)",
   "tag": "advanced"
+ },
+ {
+  "q": "Femoral VA ECMO: why measure saturation in the right arm?",
+  "a": "It shows what the heart is sending to the coronaries and brain. Low means mixed blood from bad lungs.",
+  "sec": "Critical care: the last exam points",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Why does levosimendan last a week after a 24-hour infusion?",
+  "a": "A long-acting active metabolite.",
+  "sec": "Critical care: the last exam points",
+  "src": "Antila 2007 (abstract)",
+  "tag": "advanced"
  }
 ]

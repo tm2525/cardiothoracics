@@ -1316,3 +1316,57 @@ Added 2 January 2027. "Standard teaching" means usual practice that we did not t
 - **Yan 2025.** Yan W, et al. Effects of pulsatile flow on postoperative recovery in adult cardiac surgery with cardiopulmonary bypass: A systematic review and meta-analysis of randomized controlled trials. Heliyon 2025;11:e41630. [Open](https://doi.org/10.1016/j.heliyon.2025.e41630). Read: abstract.
 
 Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Bypass and balloon pump: the last exam points
+
+These are single points the line by line check found missing. Each is short, because the main sections cover the rest.
+
+- **Thermodilution and its errors.** Cold saline goes into the right atrium and the temperature fall is read in the pulmonary artery. Tricuspid regurgitation sends the cold back and forth, so the output reads falsely: in 27 patients severe regurgitation made it read about 1.9 L/min too low ([Balik 2002](https://doi.org/10.1007/s00134-002-1352-0)). A shunt also spoils it, because flow through the lungs is no longer the flow to the body (standard teaching). Use the Fick method or echo instead.
+- **Coronary perfusion pressure.** Diastolic aortic pressure minus left ventricular end-diastolic pressure. The left ventricle is fed mostly in diastole, so a fast rate, a low diastolic pressure and a high filling pressure all starve it. That is the case for the balloon pump, and for a slow rate in aortic stenosis (standard teaching).
+- **Protamine dose.** The usual rule is 1 mg for each 100 units of the heparin given, but less works. A fixed 250 mg gave the same clotting time and chest drain loss as a full 1 to 1 dose ([Jain 2025](https://doi.org/10.1097/ALN.0000000000005256)). Dosing by a model used 180 mg against 280 mg, with no more bleeding ([Miles 2021](https://doi.org/10.1371/journal.pmed.1003658)). Too much protamine itself impairs clotting.
+- **Protamine reactions.** Low pressure from fast injection, true anaphylaxis, and lung vessel spasm with right heart failure. Protamine and its complex with heparin also switch on complement ([Levy 2023](https://doi.org/10.1016/j.jtha.2023.04.005)). Stop it, give adrenaline, and go back on bypass with fresh heparin if the heart fails. See [protamine reactions: one drill](#k29/k29--protamine-reactions-three-types-one-drill).
+- **Topical sealants and glues.** They help a dry suture line stay dry. They do not replace a stitch, and they do not treat a clotting fault (standard teaching).
+- **Platelets.** Give them to a bleeding patient with a count under 50 × 10⁹/L, or to one bleeding on antiplatelet drugs. See [blood management after surgery](#c17/c17--patient-blood-management-2024-eacts-eactaic-ebcp-procoagulant-drugs-bl).
+- **Saving blood is a bundle.** Treat anaemia first, stop drugs in time, give tranexamic acid, use a small circuit and retrograde priming, wash shed blood, accept a lower haemoglobin, and test clotting at the bedside.
+- **Pulsatile flow has a cost.** With roller pumps it raised circuit pressure (257 against 191 mmHg) and broke more red cells, so haemolysis was higher ([Tan 2020](https://doi.org/10.1097/MAT.0000000000001154)). The evidence on death, stroke and kidney failure is too weak to advise for or against it ([Alghamdi 2006](https://doi.org/10.1111/j.1540-8191.2006.00269.x)).
+- **How bypass harms the brain.** Emboli (gas, fat, aortic debris), low flow or pressure causing hypoperfusion, and inflammation. Rewarming too fast adds to all three (standard teaching).
+- **Thinking after CABG.** Decline was found in 36% at six weeks, 24% at six months and 42% at five years ([Newman 2001](https://doi.org/10.1056/NEJM200102083440601)). Off-pump surgery did not protect cognition: with a strict definition, 33.3% off-pump and 35.0% on-pump had declined at five years ([van Dijk 2007](https://doi.org/10.1001/jama.297.7.701)).
+- **Low pressure on bypass.** Check the flow, line and cannulas first, then think of vasoplegia: full flow, low resistance. Treat with noradrenaline, then vasopressin. See [vasoplegia](#em3/em3--11-vasoplegia).
+- **Balloon pump and platelets.** The count often falls, from contact with the balloon and from heparin. Check it daily with a free haemoglobin or urine colour for haemolysis. A fall of more than half should raise heparin-induced thrombocytopenia (standard teaching). In 159 patients on heparin, 33% bled and 2.5% had limb ischaemia ([Nuti 2024](https://doi.org/10.1016/j.hlc.2024.01.032)).
+- **Balloon pump in atrial fibrillation.** Trigger on the ECG, in the setting that deflates on the next R wave. If the beat is too irregular or fast, control the rate or use 1 to 2. In arrest, trigger on pressure, or use the internal trigger with no native beat (standard teaching).
+- **Aspirin with a HeartMate 3.** Leave it out. In ARIES-HM3 (589 analysed), 74% on placebo and 68% on aspirin were alive and free of clotting or bleeding events at 12 months. Bleeding fell by a third (relative risk 0.66) with no more clots ([Mehra 2023](https://doi.org/10.1001/jama.2023.23204)). Warfarin still continues.
+- **Cold and clotting.** Between 33 and 37 °C the fault is platelet adhesion. Below 33 °C both platelet function and the clotting enzymes fail ([Wolberg 2004](https://doi.org/10.1097/01.ta.0000064328.97941.fc)). Laboratory tests run at 37 °C miss this.
+- **Cold and rhythm.** Atrial fibrillation comes first, then ventricular fibrillation. The risk of arrest is real below 30 °C in the young and below 32 °C in the old or ill ([Paal 2022](https://doi.org/10.3390/ijerph19010501)). So keep the heart decompressed, or the clamp ready, before cooling a patient whose ventricle will distend (standard teaching).
+
+**References for this section**
+
+- **Alghamdi 2006.** Alghamdi AA, et al. Pulsatile versus nonpulsatile cardiopulmonary bypass flow: an evidence-based approach. J Card Surg 2006;21:347-54. [Open](https://doi.org/10.1111/j.1540-8191.2006.00269.x). Read: abstract.
+- **Balik 2002.** Balik M, et al. Effect of the degree of tricuspid regurgitation on cardiac output measurements by thermodilution. Intensive Care Med 2002;28:1117-21. [Open](https://doi.org/10.1007/s00134-002-1352-0). Read: abstract.
+- **Jain 2025.** Jain P, et al. Protamine Dosing for Heparin Reversal after Cardiopulmonary Bypass: A Double-blinded Prospective Randomized Control Trial Comparing Two Strategies. Anesthesiology 2025;142:98-106. [Open](https://doi.org/10.1097/ALN.0000000000005256). Read: abstract.
+- **Levy 2023.** Levy JH, et al. What's fishy about protamine? Clinical use, adverse reactions, and potential alternatives. J Thromb Haemost 2023;21:1714-1723. [Open](https://doi.org/10.1016/j.jtha.2023.04.005). Read: abstract.
+- **Mehra 2023.** Mehra MR, et al. Aspirin and Hemocompatibility Events With a Left Ventricular Assist Device in Advanced Heart Failure: The ARIES-HM3 Randomized Clinical Trial. JAMA 2023;330:2171-2181. [Open](https://doi.org/10.1001/jama.2023.23204). Read: abstract.
+- **Miles 2021.** Miles LF, et al. Optimal protamine dosing after cardiopulmonary bypass: The PRODOSE adaptive randomised controlled trial. PLoS Med 2021;18:e1003658. [Open](https://doi.org/10.1371/journal.pmed.1003658). Read: abstract.
+- **Newman 2001.** Newman MF, et al. Longitudinal assessment of neurocognitive function after coronary-artery bypass surgery. N Engl J Med 2001;344:395-402. [Open](https://doi.org/10.1056/NEJM200102083440601). Read: abstract.
+- **Nuti 2024.** Nuti O, et al. Evaluating the Use of Unfractionated Heparin with Intra-Aortic Balloon Counterpulsation. Heart Lung Circ 2024;33:975-982. [Open](https://doi.org/10.1016/j.hlc.2024.01.032). Read: abstract.
+- **Paal 2022.** Paal P, et al. Accidental Hypothermia: 2021 Update. Int J Environ Res Public Health 2022;19. [Open](https://doi.org/10.3390/ijerph19010501). Read: abstract.
+- **Tan 2020.** Tan Z, et al. Pulsatile Versus Nonpulsatile Flow During Cardiopulmonary Bypass: Extent of Hemolysis and Clinical Significance. ASAIO J 2020;66:1025-1030. [Open](https://doi.org/10.1097/MAT.0000000000001154). Read: abstract.
+- **van Dijk 2007.** van Dijk D, et al. Cognitive and cardiac outcomes 5 years after off-pump vs on-pump coronary artery bypass graft surgery. JAMA 2007;297:701-8. [Open](https://doi.org/10.1001/jama.297.7.701). Read: abstract.
+- **Wolberg 2004.** Wolberg AS, et al. A systematic evaluation of the effect of temperature on coagulation enzyme activity and platelet function. J Trauma 2004;56:1221-8. [Open](https://doi.org/10.1097/01.ta.0000064328.97941.fc). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Protecting the heart: oxygen use, and the clamp without cardioplegia
+
+- **Why stopping the heart matters most.** In piglet hearts, oxygen use in mL/min/100 g was 6.7 working, 3.2 beating empty, 3.7 fibrillating, 1.3 stopped warm and 0.3 stopped at 15 °C ([Jessen 1996](https://doi.org/10.1016/0003-4975%2895%2900905-1)). In dogs, stopped hearts used 70 to 80% less than beating empty or fibrillating ones at any temperature ([Buckberg 1977](https://pubmed.ncbi.nlm.nih.gov/831012/)).
+- **Three lessons.** Emptying the heart halves demand. Fibrillation is not rest. Cold adds to arrest, but arrest does most of the work.
+- **Fibrillation starves the inner layer.** Flow to the inner wall falls if the heart is distended or thick, so vent it and keep the pressure up (standard teaching).
+- **Oedema and the endothelium.** Cardioplegia is made slightly hyperosmolar, and given at low pressure, to limit swelling and protect the endothelium. High pressure in a flaccid heart damages it. Blood cardioplegia adds oncotic pressure and buffers (standard teaching).
+- **Intermittent clamp and fibrillation against blood cardioplegia.** In one randomised trial, CK-MB2 was lower with fibrillation (19.5 against 26.5 U/L), and troponin T did not differ significantly (1.6 against 2.2 ng/mL) ([Anderson 1994](https://doi.org/10.1016/0003-4975%2894%2990745-5)). It works for short clamp periods in good hands. It is a poor choice with a diseased aorta, since each clamp can shed debris, or with aortic regurgitation (standard teaching).
+
+**References for this section**
+
+- **Anderson 1994.** Anderson JR, et al. Comparison of two strategies for myocardial management during coronary artery operations. Ann Thorac Surg 1994;58:768-72; discussion 772-3. [Open](https://doi.org/10.1016/0003-4975%2894%2990745-5). Read: abstract.
+- **Buckberg 1977.** Buckberg GD, et al. Studies of the effects of hypothermia on regional myocardial blood flow and metabolism during cardiopulmonary bypass. I. The adequately perfused beating, fibrillating, and arrested heart. J Thorac Cardiovasc Surg 1977;73:87-94. [Open](https://pubmed.ncbi.nlm.nih.gov/831012/). Read: abstract.
+- **Jessen 1996.** Jessen ME, et al. Neonatal myocardial oxygen consumption during ventricular fibrillation, hypothermia, and potassium arrest. Ann Thorac Surg 1996;61:82-7. [Open](https://doi.org/10.1016/0003-4975%2895%2900905-1). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

@@ -985,5 +985,33 @@
   "sec": "Pericardium: signs, layers and the traps after drainage",
   "src": "Standard teaching",
   "tag": "advanced"
+ },
+ {
+  "q": "PEITHO-3 (Lancet 2026): dose, result, bleeding?",
+  "a": "Alteplase 0.6 mg/kg, most 50 mg, in intermediate-risk PE.\nPrimary end point 4% against 5%: not significant. Severe bleeds 6 against 0.",
+  "sec": "Reduced-dose alteplase for intermediate-risk PE: PEITHO-3",
+  "src": "Sanchez 2026 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Anaesthetic in tamponade: three words and two rules?",
+  "a": "Fast, full, tight.\nPrep and drape first; avoid high positive pressure.",
+  "sec": "Pericardium: the last exam points",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Tamponade with a type A dissection, patient dying. What do you do?",
+  "a": "Take off a few mL at a time to a systolic of about 90, then theatre. In one series ten patients needed 30 mL or less.",
+  "sec": "Pericardium: the last exam points",
+  "src": "Hayashi 2012 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "BNP in constriction against restriction?",
+  "a": "Lower in constriction. Only fairly good alone (area under the curve 0.81).",
+  "sec": "Pericardium: the last exam points",
+  "src": "Diaz-Arocutipa 2022 (abstract)",
+  "tag": "advanced"
  }
 ]

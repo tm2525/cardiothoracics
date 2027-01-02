@@ -90,11 +90,11 @@ for s,items in by.items():
             tags=[]
             tg=res.MAP[ks[0]]
             if tg[0][:3] in('k44','k45'): tags.append('added now')
-            if any(t in NS for t in tg[:6]): tags.append('deeper')
+            if any(t in NS for t in tg[:7]): tags.append('deeper')
             if '†' in fl: tags.append('new 2026')
             if 'CC' in fl: tags.append('critical')
             if 'Index' in fl: tags.append('index')
-            u=list(dict.fromkeys(lk(i) for i in tg))[:6]
+            u=list(dict.fromkeys(lk(i) for i in tg))[:7]
             o.append(f"- **{lab}**"+(f" ({', '.join(tags)})" if tags else '')+': '+'; '.join(u))
         o.append('')
     m=[i for i in h if i.startswith(f'frcs--syllabus-map-part-{SH[s]}')][0]

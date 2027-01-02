@@ -2161,5 +2161,26 @@
   "sec": "Triple valve surgery, newer tissue, blocked coronaries and scans",
   "src": "Machii 2024 (abstract); standard teaching",
   "tag": "advanced"
+ },
+ {
+  "q": "After TAVI with no reason for an anticoagulant: which antithrombotic?",
+  "a": "Aspirin alone. Clopidogrel on top means more bleeding.",
+  "sec": "Valve surgery: the last exam points",
+  "src": "Brouwer 2020 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "How do you avoid outflow obstruction at tissue mitral replacement?",
+  "a": "Do not oversize, straddle the outflow tract with the struts, low profile, deal with the anterior leaflet, check on echo.",
+  "sec": "Valve surgery: the last exam points",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Degenerative mitral repair at 20 years: reoperation, and freedom from severe recurrence?",
+  "a": "5.9% and 90.7%. Moderate or severe recurs in about 3 in 10.",
+  "sec": "Valve surgery: the last exam points",
+  "src": "David 2013 (abstract)",
+  "tag": "advanced"
  }
 ]

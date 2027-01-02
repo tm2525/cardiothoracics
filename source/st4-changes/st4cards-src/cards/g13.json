@@ -628,5 +628,26 @@
   "sec": "Neck cannulation for ECMO in a baby: the operation",
   "src": "Zens 2023; Cain-Trivette 2026 (abstracts)",
   "tag": "advanced"
+ },
+ {
+  "q": "Arrest in a child: first step for a trained team, and the ratio?",
+  "a": "Five breaths, because lack of oxygen is the usual cause. Then 15 compressions to 2 breaths.",
+  "sec": "Babies and children with heart disease: the last exam points",
+  "src": "Djakow 2025 (abstract); Resuscitation Council UK 2025",
+  "tag": "advanced"
+ },
+ {
+  "q": "Pulmonary atresia with intact septum: what must you rule out before opening the right ventricle?",
+  "a": "Coronary flow that depends on right ventricular pressure. Decompression would cause infarction.",
+  "sec": "Babies and children with heart disease: the last exam points",
+  "src": "Jaggers 2025 (abstract); standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Which babies with heart disease get necrotising enterocolitis?",
+  "a": "Those with poor diastolic run-off to the gut: duct-dependent, truncus, HLHS, and the preterm.",
+  "sec": "Babies and children with heart disease: the last exam points",
+  "src": "Kelleher 2021 (abstract); standard teaching",
+  "tag": "advanced"
  }
 ]
