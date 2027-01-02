@@ -87,3 +87,18 @@ Added 20 November 2026 after comparing the FRCS Atlas HTML builds (Master Update
 - **Kobirumaki-Shimozawa 2014.** Kobirumaki-Shimozawa F, et al. Cardiac thin filament regulation and the Frank-Starling mechanism. J Physiol Sci 2014;64:221-32. [Open](https://doi.org/10.1007/s12576-014-0314-y). Read: open full text, searched for the points used.
 
 Added 1 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Cardiac output without a pulmonary artery catheter, and the Hakki shortcut
+- **Arterial waveform methods** estimate stroke volume from the shape of the pressure trace. They come in three sorts: calibrated by an outside measurement, self-calibrating, and uncalibrated ([Saugel 2021](https://doi.org/10.1016/j.bja.2020.09.049)).
+- **Do not trust them** with a balloon pump, aortic regurgitation, an irregular rhythm, a poor trace or fast-changing vessel tone (standard teaching). That covers many hearts just off bypass.
+- **Oesophageal Doppler** measures speed in the descending aorta. Stroke volume = aortic area × distance travelled per beat. It assumes a fixed share of flow goes down the body, so a cross-clamp, a balloon pump or coarctation upsets it (standard teaching).
+- **Hakki formula:** valve area (cm²) = cardiac output (L/min) ÷ square root of the gradient (mmHg). It matched the full Gorlin formula well in 100 patients (r = 0.96 for aortic and 0.94 for mitral stenosis) ([Hakki 1981](https://doi.org/10.1161/01.cir.63.5.1050)).
+- **Worked example:** output 4 L/min, gradient 64 mmHg. 4 ÷ 8 = **0.5 cm²**, severe.
+- **Trap:** both formulas mislead at low flow, and a fast or slow heart rate upsets the shortcut. Check with echo and, if they disagree, CT calcium score.
+
+**References for this section**
+
+- **Hakki 1981.** Hakki AH, et al. A simplified valve formula for the calculation of stenotic cardiac valve areas. Circulation 1981;63:1050-5. [Open](https://doi.org/10.1161/01.cir.63.5.1050). Read: abstract.
+- **Saugel 2021.** Saugel B, et al. Cardiac output estimation using pulse wave analysis-physiology, algorithms, and technologies: a narrative review. Br J Anaesth 2021;126:67-76. [Open](https://doi.org/10.1016/j.bja.2020.09.049). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

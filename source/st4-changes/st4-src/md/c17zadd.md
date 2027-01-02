@@ -970,3 +970,74 @@ The same points, with the bedside detail, are in the ICU tab (module numbers in 
 - **Limb ischaemia consensus 2026.** Said, et al. Ann Thorac Surg 2026;122:1451-1461. [Open](https://doi.org/10.1016/j.athoracsur.2026.03.077). Read: abstract.
 
 Added 1 January 2027. Not checked by a consultant.
+
+## Brain injury after heart surgery: types, names and trials
+- **Type 1 and type 2.** In 2,108 coronary patients, 3.1% had type 1 (stroke, coma, death from brain injury) and 3.0% had type 2 (new loss of intellect, or seizures). Hospital deaths were 21% and 10%, against 2% with neither ([Roach 1996](https://doi.org/10.1056/NEJM199612193352501)).
+- **New names replace "POCD".** Delirium is the acute event. **Delayed neurocognitive recovery** means decline up to 30 days. **Postoperative neurocognitive disorder** means decline up to 12 months ([Evered 2018](https://doi.org/10.1016/j.bja.2017.11.087)).
+- **Is it the pump?** At 7 days and 2 months, coronary patients had more neurological or thinking problems than patients having other major surgery. Pulsatile flow made no difference ([Murkin 1995](https://doi.org/10.1016/S0022-5223%2895%2970230-X)). Existing vascular disease in the brain also matters (standard teaching).
+- **Dexmedetomidine does not prevent delirium.** In DECADE (798 randomised) delirium was 17% with it and 12% with placebo, not significant, and atrial fibrillation was not reduced. The authors advise against it for this purpose ([Turan 2020](https://doi.org/10.1016/S0140-6736%2820%2930631-0)).
+- **What helps:** pressure above the patient's own limit on bypass (delirium 38% v 53% in one trial) ([Brown 2019](https://doi.org/10.1001/jamasurg.2019.1163)), scanning the ascending aorta before handling it, slow rewarming, and ordinary care: sleep, glasses, hearing aids, early walking, few sedatives (standard teaching).
+- **New weakness on waking:** note the time last well, then urgent CT with angiography and call the stroke team. A large vessel clot can be pulled out. Thrombolysis is usually ruled out by recent major surgery (standard teaching).
+
+**References for this section**
+
+- **Brown 2019.** Brown CH, et al. Effect of Targeting Mean Arterial Pressure During Cardiopulmonary Bypass by Monitoring Cerebral Autoregulation on Postsurgical Delirium Among Older Patients: A Nested Randomized Clinical Trial. JAMA Surg 2019;154:819-826. [Open](https://doi.org/10.1001/jamasurg.2019.1163). Read: abstract.
+- **Evered 2018.** Evered L, et al. Recommendations for the nomenclature of cognitive change associated with anaesthesia and surgery-2018. Br J Anaesth 2018;121:1005-1012. [Open](https://doi.org/10.1016/j.bja.2017.11.087). Read: abstract.
+- **Murkin 1995.** Murkin JM, et al. A randomized study of the influence of perfusion technique and pH management strategy in 316 patients undergoing coronary artery bypass surgery. II. Neurologic and cognitive outcomes. J Thorac Cardiovasc Surg 1995;110:349-62. [Open](https://doi.org/10.1016/S0022-5223%2895%2970230-X). Read: abstract.
+- **Roach 1996.** Roach GW, et al. Adverse cerebral outcomes after coronary bypass surgery. Multicenter Study of Perioperative Ischemia Research Group and the Ischemia Research and Education Foundation Investigators. N Engl J Med 1996;335:1857-63. [Open](https://doi.org/10.1056/NEJM199612193352501). Read: abstract.
+- **Turan 2020.** Turan A, et al. Dexmedetomidine for reduction of atrial fibrillation and delirium after cardiac surgery (DECADE): a randomised placebo-controlled trial. Lancet 2020;396:177-185. [Open](https://doi.org/10.1016/S0140-6736%2820%2930631-0). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Concentrates for bleeding: what the trials showed
+- **Low factors after bypass (FARES-II, 2025):** prothrombin complex concentrate stopped bleeding better than frozen plasma, with fewer units (6.6 v 9.3) and less kidney injury (10.3% v 18.8%). It was not blinded ([Karkouti 2025](https://doi.org/10.1001/jama.2025.3501)).
+- **Low fibrinogen (FIBRES, 2019):** fibrinogen concentrate was as good as cryoprecipitate for units given in 24 hours. Clots: 7.0% v 9.6% ([Callum 2019](https://doi.org/10.1001/jama.2019.17312)). So choose on supply, speed and cost.
+- **Fibrinogen for bleeding without a proven low level (REPLACE, 2016):** patients got more blood products (5 v 3 units), not fewer ([Rahe-Meyer 2016](https://doi.org/10.1093/bja/aew169)). **Measure first, then replace.**
+- **Order at the table:** warm, pH and calcium corrected, heparin reversed, surgical bleeding excluded, then fibrinogen, platelets and factors guided by a clot test (standard teaching).
+
+**References for this section**
+
+- **Callum 2019.** Callum J, et al. Effect of Fibrinogen Concentrate vs Cryoprecipitate on Blood Component Transfusion After Cardiac Surgery: The FIBRES Randomized Clinical Trial. JAMA 2019;322:1966-1976. [Open](https://doi.org/10.1001/jama.2019.17312). Read: abstract.
+- **Karkouti 2025.** Karkouti K, et al. Prothrombin Complex Concentrate vs Frozen Plasma for Coagulopathic Bleeding in Cardiac Surgery: The FARES-II Multicenter Randomized Clinical Trial. JAMA 2025;333:1781-1792. [Open](https://doi.org/10.1001/jama.2025.3501). Read: abstract.
+- **Rahe-Meyer 2016.** Rahe-Meyer N, et al. Randomized evaluation of fibrinogen vs placebo in complex cardiovascular surgery (REPLACE): a double-blind phase III study of haemostatic therapy. Br J Anaesth 2016;117:41-51. [Open](https://doi.org/10.1093/bja/aew169). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Inherited and acquired bleeding disorders before heart surgery
+- **Ask everyone:** bleeding after teeth, surgery or childbirth, family history, nosebleeds. A normal clotting screen does not rule out von Willebrand disease (standard teaching).
+- **Haemophilia A (factor VIII) and B (factor IX):** long APTT, normal prothrombin time. Plan with the haemophilia centre, and check for inhibitors first, because they change everything.
+- **Target level:** 80 to 100% of normal just before a major operation ([Ferraris 2015](https://doi.org/10.1097/CRD.0000000000000045)). Keep above about 80% through the first days, by bolus or infusion ([Kanellopoulou 2018](https://doi.org/10.1111/jocs.13530)).
+- **Heparin is still needed on bypass** and appears safe with replacement; use the cell saver ([Kanellopoulou 2018](https://doi.org/10.1111/jocs.13530)).
+- **Results:** in a review of cases of haemophilia A, one in five had a complication ([Lin 2021](https://doi.org/10.1053/j.jvca.2020.06.074)). In a series of 17 patients with inherited disorders, two returned to theatre for bleeding, one of them as late as day 20 ([Bhave 2015](https://doi.org/10.1111/jocs.12464)). Tell the patient that the risk lasts for weeks.
+- **Valve choice:** avoid lifelong warfarin where you can, so favour repair or a tissue valve (standard teaching).
+- **Von Willebrand disease:** the 2021 guideline covers a trial of desmopressin to see who responds, and target levels of von Willebrand factor and factor VIII for major surgery ([Connell 2021](https://doi.org/10.1182/bloodadvances.2020003264)). Use concentrate for major surgery if the response is poor. Desmopressin can provoke clots in people with coronary disease ([Ferraris 2015](https://doi.org/10.1097/CRD.0000000000000045)).
+- **Acquired von Willebrand syndrome:** high shear in aortic stenosis unrolls the largest multimers, which are then cut. Large multimers were reduced in 33 of 41 patients (80.5%) with severe stenosis in one study ([Casonato 2011](https://doi.org/10.1160/TH10-10-0634)). Loss tracks severity and **normalises after valve replacement** ([Hamiko 2024](https://doi.org/10.1016/j.thromres.2024.109094)).
+- **It rarely makes the operation bleed more** ([Casonato 2011](https://doi.org/10.1160/TH10-10-0634)) ([Mazur 2021](https://doi.org/10.1016/j.thromres.2020.12.005)). The same mechanism causes bleeding with pumps such as an LVAD or ECMO.
+- **Heyde syndrome** is aortic stenosis with bleeding from gut angiodysplasia. The treatment that works best is to replace the valve (standard teaching).
+
+**References for this section**
+
+- **Bhave 2015.** Bhave P, et al. Guide to performing cardiac surgery in patients with hereditary bleeding disorders. J Card Surg 2015;30:61-9. [Open](https://doi.org/10.1111/jocs.12464). Read: abstract.
+- **Casonato 2011.** Casonato A, et al. von Willebrand factor abnormalities in aortic valve stenosis: Pathophysiology and impact on bleeding. Thromb Haemost 2011;106:58-66. [Open](https://doi.org/10.1160/TH10-10-0634). Read: abstract.
+- **Connell 2021.** Connell NT, et al. ASH ISTH NHF WFH 2021 guidelines on the management of von Willebrand disease. Blood Adv 2021;5:301-325. [Open](https://doi.org/10.1182/bloodadvances.2020003264). Read: abstract.
+- **Ferraris 2015.** Ferraris VA, et al. Consensus review of the treatment of cardiovascular disease in people with hemophilia A and B. Cardiol Rev 2015;23:53-68. [Open](https://doi.org/10.1097/CRD.0000000000000045). Read: open full text, searched for the points used.
+- **Hamiko 2024.** Hamiko M, et al. Investigation of von Willebrand factor multimer abnormalities before and after aortic valve replacement using the Hydragel-5 assay. Thromb Res 2024;241:109094. [Open](https://doi.org/10.1016/j.thromres.2024.109094). Read: abstract.
+- **Kanellopoulou 2018.** Kanellopoulou T, et al. Replacement therapy for coronary artery bypass surgery in patients with hemophilia A and B. J Card Surg 2018;33:76-82. [Open](https://doi.org/10.1111/jocs.13530). Read: abstract.
+- **Lin 2021.** Lin PS, et al. Perioperative Management of Hemophilia A Patients Undergoing Cardiac Surgery: A Literature Review of Published Cases. J Cardiothorac Vasc Anesth 2021;35:1341-1350. [Open](https://doi.org/10.1053/j.jvca.2020.06.074). Read: abstract.
+- **Mazur 2021.** Mazur P, et al. Von Willebrand factor in aortic or mitral valve stenosis and bleeding after heart valve surgery. Thromb Res 2021;198:190-195. [Open](https://doi.org/10.1016/j.thromres.2020.12.005). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Small drug points examiners use
+- **Nitroprusside and cyanide:** each molecule carries cyanide. Think of it with a long or high-dose infusion, needing more drug for the same effect, unexplained acidosis and a high venous saturation (standard teaching). **Stop the drug**; give a cyanide antidote if severe. Sodium thiosulphate given alongside may prevent it ([Rindone 1992](https://doi.org/10.1177/106002809202600413)).
+- **Nitrates** mainly open veins, so preload falls. Tolerance builds within a day. Never combine with sildenafil (standard teaching).
+- **A transplanted heart has no nerves.** Atropine does nothing. Drugs that act on the heart's own receptors still work: isoprenaline and noradrenaline raised the rate of denervated human hearts ([Cannom 1975](https://doi.org/10.1016/0002-9149%2875%2990074-0)). Use isoprenaline or pacing for a slow donor heart.
+- **Cangrelor as a bridge:** in patients who had stopped a P2Y12 drug before bypass surgery, it kept platelets blocked in 98.8% against 19.0% with placebo. Surgical bleeding was similar (11.8% v 10.4%) ([Angiolillo 2012](https://doi.org/10.1001/jama.2011.2002)). The trial was not sized to show fewer stent clots.
+
+**References for this section**
+
+- **Angiolillo 2012.** Angiolillo DJ, et al. Bridging antiplatelet therapy with cangrelor in patients undergoing cardiac surgery: a randomized controlled trial. JAMA 2012;307:265-74. [Open](https://doi.org/10.1001/jama.2011.2002). Read: abstract.
+- **Cannom 1975.** Cannom DS, et al. Electrophysiologic studies in the denervated transplanted human heart. II. Response to norepinephrine, isoproterenol and propranolol. Am J Cardiol 1975;36:859-66. [Open](https://doi.org/10.1016/0002-9149%2875%2990074-0). Read: abstract.
+- **Rindone 1992.** Rindone JP, et al. Cyanide toxicity from sodium nitroprusside: risks and management. Ann Pharmacother 1992;26:515-9. [Open](https://doi.org/10.1177/106002809202600413). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

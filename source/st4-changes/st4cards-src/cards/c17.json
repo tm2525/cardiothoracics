@@ -1566,5 +1566,68 @@
   "sec": "How a divided sternum heals",
   "src": "Bitkover 1999 (abstract)",
   "tag": "advanced"
+ },
+ {
+  "q": "What are type 1 and type 2 brain injuries after CABG?",
+  "a": "- **Type 1** (3.1%): stroke, coma, fatal injury. Hospital mortality 21%\n- **Type 2** (3.0%): loss of intellect, seizures. Mortality 10%\n- Neither: 2%",
+  "sec": "Brain injury after heart surgery: types, names and trials",
+  "src": "Roach 1996 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "What replaced the term POCD?",
+  "a": "- Up to 30 days: **delayed neurocognitive recovery**\n- Up to 12 months: **postoperative neurocognitive disorder**\n- Delirium stays separate",
+  "sec": "Brain injury after heart surgery: types, names and trials",
+  "src": "Evered 2018 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Should dexmedetomidine be given to prevent delirium or AF after heart surgery?",
+  "a": "- **No**. DECADE: delirium 17 v 12%, AF not reduced",
+  "sec": "Brain injury after heart surgery: types, names and trials",
+  "src": "Turan 2020 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "What did FARES-II show?",
+  "a": "- Prothrombin complex beat frozen plasma for bleeding after bypass\n- Fewer units: **6.6 v 9.3**\n- Kidney injury **10.3 v 18.8%**\n- Unblinded",
+  "sec": "Concentrates for bleeding: what the trials showed",
+  "src": "Karkouti 2025 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Fibrinogen concentrate or cryoprecipitate?",
+  "a": "- **Equal** for units transfused (FIBRES)\n- Without a proven low level it did not help (REPLACE)",
+  "sec": "Concentrates for bleeding: what the trials showed",
+  "src": "Callum 2019; Rahe-Meyer 2016 (abstracts)",
+  "tag": "advanced"
+ },
+ {
+  "q": "What factor VIII level do you want for a patient with haemophilia A having CABG?",
+  "a": "- **80 to 100%** just before, and over about 80% in the first days\n- Check for **inhibitors** first\n- Heparin for bypass as usual",
+  "sec": "Inherited and acquired bleeding disorders before heart surgery",
+  "src": "Ferraris 2015; Kanellopoulou 2018",
+  "tag": "advanced"
+ },
+ {
+  "q": "Why do patients with severe aortic stenosis lose large von Willebrand multimers?",
+  "a": "- **High shear** unrolls them and they are cut\n- Found in about 80% in one series\n- Corrects after valve replacement",
+  "sec": "Inherited and acquired bleeding disorders before heart surgery",
+  "src": "Casonato 2011; Hamiko 2024 (abstracts)",
+  "tag": "advanced"
+ },
+ {
+  "q": "A patient on nitroprusside becomes acidotic with a high venous saturation. What is it?",
+  "a": "- **Cyanide toxicity**\n- Stop the drug, give an antidote, 100% oxygen",
+  "sec": "Small drug points examiners use",
+  "src": "Rindone 1992 (abstract); standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Which drug speeds up a newly transplanted heart?",
+  "a": "- **Isoprenaline**, or pacing\n- Atropine does not work: no vagus",
+  "sec": "Small drug points examiners use",
+  "src": "Cannom 1975 (abstract)",
+  "tag": "advanced"
  }
 ]

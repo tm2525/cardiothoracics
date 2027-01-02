@@ -1174,3 +1174,100 @@ Added 1 January 2027. "Standard teaching" means usual practice that we did not t
 - **Vedel 2018.** Vedel AG, et al. High-Target Versus Low-Target Blood Pressure Management During Cardiopulmonary Bypass to Prevent Cerebral Injury in Cardiac Surgery Patients: A Randomized Controlled Trial. Circulation 2018;137:1770-1780. [Open](https://doi.org/10.1161/CIRCULATIONAHA.117.030308). Read: abstract.
 
 Added 1 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## What bypass does to the body, organ by organ
+An examiner often asks "what are the effects of bypass?" This is one answer, in a fixed order: blood, hormones, kidney, brain, lung, gut.
+
+- **Start with the cause.** Blood meets plastic and air, flow is usually non-pulsatile, blood is diluted and cooled, and organs are reperfused. Everything below follows from those five (standard teaching).
+- **Roller pump:** squeezes a fixed volume per turn. Flow does not depend on the pressure ahead, so a clamped line can burst, and an empty reservoir pumps air (standard teaching).
+- **Centrifugal pump:** a spinning cone. Flow falls if outlet pressure rises, it needs a flow meter, and blood can run backwards if it stops with the line open (standard teaching). Pooled trials found no significant difference in haemoglobin release, bleeding, transfusion, neurological outcome or death ([Saczkowski 2012](https://doi.org/10.1111/j.1525-1594.2012.01497.x)).
+- **Stress hormones and glucose:** cortisol, adrenaline and noradrenaline rise, insulin works less well, and glucose climbs (standard teaching). The hormone response was smaller when patients were cooled to 20°C than to 28°C ([Taggart 1989](https://doi.org/10.1016/1010-7940%2889%2990036-5)). A high peak glucose on bypass went with more deaths, both in diabetic patients (odds ratio 1.20) and in non-diabetic ones (1.12) ([Doenst 2005](https://doi.org/10.1016/j.jtcvs.2005.05.049)).
+- **Kidney:** the medulla lives close to hypoxia, so dilution and low flow hurt it first ([Evans 2018](https://doi.org/10.1111/apha.12995)). The lowest oxygen delivery predicted renal failure best, with a critical value of **272 mL/min/m²**; the haematocrit cut-off was 26% ([Ranucci 2005](https://doi.org/10.1016/j.athoracsur.2005.05.069)).
+- **More flow helps the kidney's oxygen balance.** At 2.4 L/min/m² the kidney extracted 30% more oxygen than before bypass. Raising flow to 2.7 and 3.0 improved its supply-to-demand ratio by 14% and 30% ([Lannemyr 2019](https://doi.org/10.1016/j.athoracsur.2018.08.085)). In a small trial, 20% more flow lowered injury markers, but kidney injury itself (16% v 25%) was not significantly different ([Wijk 2026](https://doi.org/10.1213/ANE.0000000000008196)).
+- **Haemolysis:** free haemoglobin mops up nitric oxide, so vessels constrict. It went with markers of kidney and gut damage ([Vermeulen Windsant 2014](https://doi.org/10.3389/fphys.2014.00340)). Causes you control: strong suction, long runs, high shear (standard teaching).
+- **Brain and pressure:** between its limits the brain keeps its own flow constant. In a randomised trial, keeping pressure above each patient's own lower limit cut delirium from 53% to 38% ([Brown 2019](https://doi.org/10.1001/jamasurg.2019.1163)). Turning flow up did not move that lower limit ([Desebbe 2025](https://doi.org/10.1007/s10877-025-01290-2)). So treat low pressure as pressure, not only as flow.
+- **Capillary leak:** complement, white cells and a damaged vessel lining let water and protein out. Expect weight gain, stiff lungs and falling filling pressures for about a day (standard teaching).
+- **Emboli:** gas, fat from shed blood and aortic debris. Limit them with a filter, no large temperature gap between water and blood, less pump suction, and little handling of a diseased aorta (standard teaching).
+
+**References for this section**
+
+- **Brown 2019.** Brown CH, et al. Effect of Targeting Mean Arterial Pressure During Cardiopulmonary Bypass by Monitoring Cerebral Autoregulation on Postsurgical Delirium Among Older Patients: A Nested Randomized Clinical Trial. JAMA Surg 2019;154:819-826. [Open](https://doi.org/10.1001/jamasurg.2019.1163). Read: abstract.
+- **Desebbe 2025.** Desebbe O, et al. Impact of cardiopulmonary bypass flow on the lower limit of cerebral autoregulation during cardiac surgery: a randomized cross-over pilot study. J Clin Monit Comput 2025;39:571-580. [Open](https://doi.org/10.1007/s10877-025-01290-2). Read: abstract.
+- **Doenst 2005.** Doenst T, et al. Hyperglycemia during cardiopulmonary bypass is an independent risk factor for mortality in patients undergoing cardiac surgery. J Thorac Cardiovasc Surg 2005;130:1144. [Open](https://doi.org/10.1016/j.jtcvs.2005.05.049). Read: abstract.
+- **Evans 2018.** Evans RG, et al. Renal haemodynamics and oxygenation during and after cardiac surgery and cardiopulmonary bypass. Acta Physiol (Oxf) 2018;222. [Open](https://doi.org/10.1111/apha.12995). Read: abstract.
+- **Lannemyr 2019.** Lannemyr L, et al. Impact of Cardiopulmonary Bypass Flow on Renal Oxygenation in Patients Undergoing Cardiac Operations. Ann Thorac Surg 2019;107:505-511. [Open](https://doi.org/10.1016/j.athoracsur.2018.08.085). Read: abstract.
+- **Ranucci 2005.** Ranucci M, et al. Oxygen delivery during cardiopulmonary bypass and acute renal failure after coronary operations. Ann Thorac Surg 2005;80:2213-20. [Open](https://doi.org/10.1016/j.athoracsur.2005.05.069). Read: abstract.
+- **Saczkowski 2012.** Saczkowski R, et al. Centrifugal pump and roller pump in adult cardiac surgery: a meta-analysis of randomized controlled trials. Artif Organs 2012;36:668-76. [Open](https://doi.org/10.1111/j.1525-1594.2012.01497.x). Read: abstract.
+- **Taggart 1989.** Taggart DP, et al. Hypothermia and the stress response to cardiopulmonary bypass. Eur J Cardiothorac Surg 1989;3:359-63; discussion 364. [Open](https://doi.org/10.1016/1010-7940%2889%2990036-5). Read: abstract.
+- **Vermeulen Windsant 2014.** Vermeulen Windsant IC, et al. Hemolysis during cardiac surgery is associated with increased intravascular nitric oxide consumption and perioperative kidney and intestinal tissue damage. Front Physiol 2014;5:340. [Open](https://doi.org/10.3389/fphys.2014.00340). Read: abstract.
+- **Wijk 2026.** Wijk J, et al. Elevated Cardiopulmonary Bypass Flow for Renal Protection in Cardiac Surgery: A Randomized Trial. Anesth Analg 2026. [Open](https://doi.org/10.1213/ANE.0000000000008196). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Priming, dilution and viscosity: the sums
+- **Predicted haematocrit on bypass** = patient's blood volume × haematocrit ÷ (blood volume + prime + other clear fluid). Blood volume is about 70 mL/kg in a man and 65 in a woman (standard teaching).
+- **Worked example:** 50 kg woman, haematocrit 0.33, prime 1,400 mL. Blood volume 3,250 mL. 3,250 × 0.33 ÷ 4,650 = **0.23**. That is low before you give any cardioplegia.
+- **Why it matters:** mostly observational studies link a lowest haematocrit under about 24% with later renal failure ([Vermeer 2008](https://doi.org/10.1177/0267659109105398)).
+- **Why some dilution is useful when cold:** in a laboratory model, cooling from 37 to 6°C raised the viscosity of fluid at 38% haematocrit by 249%, and of fluid with no red cells by 192% ([Stammers 2003](https://pubmed.ncbi.nlm.nih.gov/12939024/)).
+- **What to do about it, in order:** treat anaemia first, use a short circuit with a small prime, retrograde autologous priming, remove water with a filter, and then transfuse (standard teaching).
+- **Retrograde autologous priming:** the patient's own blood pushes the clear prime out before bypass starts. In pooled randomised trials fewer patients were transfused (risk ratio 0.58) ([Gupta 2021](https://doi.org/10.1093/ejcts/ezab334)). The price is brief low pressure, so the anaesthetist must be ready (standard teaching).
+- **Taking blood off before bypass (normovolaemic haemodilution):** in a trial of 2,010 patients it did not reduce transfusion (27.3% v 29.2%) ([Monaco 2025](https://doi.org/10.1056/NEJMoa2504948)).
+
+**References for this section**
+
+- **Gupta 2021.** Gupta S, et al. Retrograde autologous priming in cardiac surgery: a systematic review and meta-analysis. Eur J Cardiothorac Surg 2021;60:1245-1256. [Open](https://doi.org/10.1093/ejcts/ezab334). Read: abstract.
+- **Monaco 2025.** Monaco F, et al. A Randomized Trial of Acute Normovolemic Hemodilution in Cardiac Surgery. N Engl J Med 2025;393:450-460. [Open](https://doi.org/10.1056/NEJMoa2504948). Read: abstract.
+- **Stammers 2003.** Stammers AH, et al. Quantification of the effect of altering hematocrit and temperature on blood viscosity. J Extra Corpor Technol 2003;35:143-51. [Open](https://pubmed.ncbi.nlm.nih.gov/12939024/). Read: abstract.
+- **Vermeer 2008.** Vermeer H, et al. The effect of hemodilution during normothermic cardiac surgery on renal physiology and function: a review. Perfusion 2008;23:329-38. [Open](https://doi.org/10.1177/0267659109105398). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Alpha-stat and pH-stat: the numbers and the trials
+- **What cooling does:** carbon dioxide dissolves better in cold blood, so its pressure falls. Measured at the patient's temperature, pH rises by about **0.015 for each 1°C** of cooling (standard teaching).
+- **Example:** at 27°C, a true pH is about 7.55 when the machine, warmed to 37°C, reads 7.40.
+- **Alpha-stat:** keep the 37°C reading normal. Nothing is added. Brain blood flow still follows the brain's needs, so fewer emboli are carried in (standard teaching).
+- **pH-stat:** add carbon dioxide until the temperature-corrected value is normal. Brain vessels open, so cooling is faster and more even, but flow is more than needed (standard teaching).
+- **Adults:** 316 coronary patients were randomised. Stroke did not differ. After more than 90 minutes of bypass, thinking problems at 2 months were fewer with alpha-stat (27% v 44%) ([Murkin 1995](https://doi.org/10.1016/S0022-5223%2895%2970230-X)).
+- **Infants at deep hypothermia:** pH-stat gave faster return of brain electrical activity, less low blood pressure and, in transposition, a shorter stay on the ventilator ([du Plessis 1997](https://doi.org/10.1016/S0022-5223%2897%2970013-8)).
+- **Viva answer:** alpha-stat for adults. pH-stat is often used for cooling infants to circulatory arrest. Say which the unit uses and why.
+
+**References for this section**
+
+- **du Plessis 1997.** du Plessis AJ, et al. Perioperative effects of alpha-stat versus pH-stat strategies for deep hypothermic cardiopulmonary bypass in infants. J Thorac Cardiovasc Surg 1997;114:991-1000; discussion 1000-1. [Open](https://doi.org/10.1016/S0022-5223%2897%2970013-8). Read: abstract.
+- **Murkin 1995.** Murkin JM, et al. A randomized study of the influence of perfusion technique and pH management strategy in 316 patients undergoing coronary artery bypass surgery. II. Neurologic and cognitive outcomes. J Thorac Cardiovasc Surg 1995;110:349-62. [Open](https://doi.org/10.1016/S0022-5223%2895%2970230-X). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## What the heart muscle uses: beating, empty, fibrillating, stopped
+- **Stopping the heart saves most.** At every temperature tested in an animal study, the arrested heart used 70 to 80% less oxygen than a beating empty heart or a fibrillating one ([Buckberg 1977](https://pubmed.ncbi.nlm.nih.gov/831012/)).
+- **Usual teaching figures per 100 g each minute:** beating and full about 8 to 10 mL, beating and empty about 5, fibrillating about 6, arrested and warm about 1, arrested and cold under 0.5 (standard teaching).
+- **Fibrillation is not rest.** In warm fibrillating hearts, flow shifted towards the inner layer, which shows its need had gone up ([Buckberg 1977](https://pubmed.ncbi.nlm.nih.gov/831012/)). In a thick or distended ventricle that need cannot be met, so the inner layer suffers (standard teaching).
+- **What you do with this:** keep perfusion pressure up and the ventricle empty during fibrillation, vent early in aortic regurgitation, arrest fast, and treat any return of electrical activity with another dose.
+
+**References for this section**
+
+- **Buckberg 1977.** Buckberg GD, et al. Studies of the effects of hypothermia on regional myocardial blood flow and metabolism during cardiopulmonary bypass. I. The adequately perfused beating, fibrillating, and arrested heart. J Thorac Cardiovasc Surg 1977;73:87-94. [Open](https://pubmed.ncbi.nlm.nih.gov/831012/). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Two problems on bypass: high potassium and a torn coronary sinus
+**High potassium**
+- Common causes: repeated cardioplegia, kidney failure, old stored blood, reperfused limb, haemolysis (standard teaching).
+- **Protect the heart:** calcium. **Move potassium into cells:** insulin with glucose, bicarbonate if acidotic. **Take it out:** zero-balance ultrafiltration, or dialysis ([Heath 2014](https://pubmed.ncbi.nlm.nih.gov/26357794/)).
+- With ultrafiltration, a balanced low-potassium dialysis fluid as the replacement avoids the chloride load of saline ([Heath 2014](https://pubmed.ncbi.nlm.nih.gov/26357794/)).
+- Scavenge further cardioplegia to the cell saver or discard sucker, not back to the reservoir (standard teaching).
+
+**Coronary sinus injury**
+- Rare: 15 cases, 0.49%, in one series ([Smith 2022](https://doi.org/10.1177/15569845211060350)). Causes are a stiff or deep retrograde cannula, an overfilled balloon, high infusion pressure, and lifting the heart (standard teaching).
+- **Prevent it:** confirm by echo which vessel the cannula is in. It can slip into the middle cardiac vein ([Orihashi 2016](https://doi.org/10.1016/j.athoracsur.2016.06.022)). Keep delivery pressure under about 40 mmHg (standard teaching).
+- **Recognise it:** dark blood behind the heart, or a sudden fall in retrograde pressure.
+- **Repair:** stop retrograde and keep the heart empty on bypass. Small tears close with fine sutures that take epicardium, not the circumflex artery. For a ragged tear, sew a pericardial patch to healthy epicardium all round as a roof, rather than stitching the sinus itself. Fourteen of the 15 were repaired this way, with sealant beneath ([Smith 2022](https://doi.org/10.1177/15569845211060350)).
+- **Do not lift the heart again afterwards** (standard teaching).
+
+**References for this section**
+
+- **Heath 2014.** Heath M, et al. Using Zero Balance Ultrafiltration with Dialysate as a Replacement Fluid for Hyperkalemia during Cardiopulmonary Bypass. J Extra Corpor Technol 2014;46:262-6. [Open](https://pubmed.ncbi.nlm.nih.gov/26357794/). Read: abstract.
+- **Orihashi 2016.** Orihashi K, et al. Avoidance of Coronary Sinus Injury During Retrograde Cardioplegia. Ann Thorac Surg 2016;102:e583-e586. [Open](https://doi.org/10.1016/j.athoracsur.2016.06.022). Read: abstract.
+- **Smith 2022.** Smith SP, et al. A Reproducible and Effective Technique for Coronary Sinus Injury Repair. Innovations (Phila) 2022;17:37-41. [Open](https://doi.org/10.1177/15569845211060350). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

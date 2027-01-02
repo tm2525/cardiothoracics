@@ -1,0 +1,34 @@
+1 k4/cooling c14/cpb-guideline-2024-part-2
+2 c19/reading-pressure-traces-part-2
+3 c17/aats-2026-heparin k29/protamine-reactions
+4 em3/11-vasoplegia
+7 c10/eacts-2024-perioperative-medication-guideline-part-3
+8 k4/cooling
+13 c14/patient-blood-management-2024-eacts-eactaic-ebcp-heparin
+15 c14/deep-hypothermic-circulatory-arrest-in-diagrams-2
+16 k41/rooby
+17 c14/patient-blood-management-2024-eacts-eactaic-ebcp-surg
+18 c1/minimally-invasive-mitral-repair
+23 c14/pump-emergencies-on-bypass-4
+24 em3/10-acute
+28 k36/the-solutions c14/gaps-filled-13-december-2026-cardioplegia
+29 c14/custodiol
+31 em3/12-new c17/procedure-related-mi
+32 c14/cannulation-for-bypass-6
+35 c15/scai
+37 c15/mechanical-circulatory-support-in-the-icu
+41 c15/mechanical-circulatory-support-in-the-icu
+42 c15/mechanical-circulatory-support-in-the-icu
+45 c17/fifth-universal
+47 c20/minimally-invasive
+48 k25/coronary c5/2024-esc-chronic-coronary-syndromes-guideline-part-3
+49 c5/conduit-harvest-in-drawings-5
+50 c5/coronary-surgery-evidence-2025
+53 c10/secondary-prevention
+54 c16/recurrent-pericarditis
+56 c15/ishlt-2023-mcs-guidelines-task-force-4
+57 c5/conduit-harvest-in-drawings-3
+59 c10/frailty-before c5/2024-esc-chronic-coronary-syndromes-guideline-part-3
+61 g5/shunts g5/pulmonary-vascular-resistance
+62 c9/ultrasound k1/tricuspid
+63 c18/esc-2026-heart-failure-guideline-part-4

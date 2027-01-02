@@ -1,0 +1,167 @@
+@ 47
+ROOBY 5-yr, CORONARY, GOPCABE | ROOBY
+CORONARY | CORONARY
+GOPCABE elderly | GOPCABE
+Conversion mortality | conver
+Who benefits: no-touch aorta, porcelain, cirrhosis | no.touch|anaortic|calcified
+Positioning, shunts, stabiliser order of grafting | shunt|stabili
+Haemodynamic management of positioning | Trendelenburg|pericardial (stitch|suture)|deep
+MIDCAB/hybrid | hybrid
+Graft patency lower | patency
+@ 48
+Operative mortality UK/US | (1|2)(\.\d)? ?%
+Vein patency 1 and 10 years | (vein|SVG).{0,200}(10 years|ten)
+LIMA patency >90% 10 y | (LIMA|LITA|mammary).{0,200}9\d ?%
+SYNTAXES 10-year | SYNTAXES
+STICHES | STICH
+Stroke, AF, renal, sternal figures | sternal
+FREEDOM | FREEDOM
+Repeat revascularisation | repeat revasc
+Secondary prevention statin/DAPT | statin
+@ 49
+Radial target stenosis >70/90% | (70|80|90) ?%
+RADIAL pooled | RADIAL
+No-touch vein | no.touch
+BIMA who not | (diabet|obes)
+Gastroepiploic | gastroepiploic
+Allen test/duplex | Allen|duplex
+Competitive flow | competitive
+Radial spasm calcium antagonist | calcium (channel|antag)|diltiazem|spasm
+Arm/short saphenous, cryovein | short saphenous|small saphenous|cephalic|arm vein
+@ 50
+ART 10-year, as treated | \bART\b
+ROMA status | ROMA
+Skeletonised v pedicled, COMPASS secondary | skeletoni
+T/Y grafts, sequential | (T|Y)[- ]graft|composite
+Guideline recommendation class | class
+Total arterial evidence | total arterial
+Sternal infection with BIMA | sternal
+RITA in situ via transverse sinus | transverse sinus
+RAPCO | RAPCO
+@ 51
+Indication redo v PCI | PCI
+Patent LIMA prevalence injury | (LIMA|mammary)
+Operative mortality 3-5x | mortal
+Diseased vein graft no touch, atheroembolism | (atheroembol|embol|no.touch)
+Retrograde cardioplegia | retrograde
+Conduits left | conduit
+Left thoracotomy off-pump | thoracotomy
+CT planning | CT
+Replace old vein graft >5 years? | (old|diseased).{0,60}(graft|vein)
+@ 52
+ISCHEMIA | ISCHEMIA
+SYNTAX 5/10 | SYNTAX
+FAME 3 | FAME 3
+Left main EXCEL NOBLE | NOBLE
+FREEDOM | FREEDOM
+ORBITA | ORBITA
+Antianginals | ivabradine|ranolazine|nicorandil
+Complete revasc STEMI COMPLETE | COMPLETE
+REVIVED | REVIVED
+CTO | CTO|chronic total
+@ 53
+LDL target 1.4/1.0 | 1\.4
+Ezetimibe/PCSK9/inclisiran/bempedoic | PCSK9|inclisiran
+BP target | blood pressure
+Diabetes SGLT2/GLP1 | GLP-1|SGLT2
+Smoking varenicline/cytisine | vareniclin|cytisin
+Low-dose rivaroxaban COMPASS | COMPASS
+Colchicine CLEAR SYNERGY LoDoCo | colchicine
+Lp(a) | Lp\(a\)|lipoprotein\(a\)
+HbA1c preop cut-off | HbA1c
+@ 54
+VSR timing & mortality, anterior v posterior | (ventricular septal|VSR|VSD)
+Papillary rupture posteromedial | posteromedial
+Free wall rupture, sutureless patch | sutureless|free.wall
+MCS bridge to delay | (ECMO|IABP|Impella)
+RV infarct | right ventricular infarct
+Exclusion v patch repair | exclusion|infarct.exclu
+Percutaneous closure | percutaneous|transcatheter
+Dressler | Dressler|post-cardiac injury
+Cardiogenic shock revasc SHOCK/CULPRIT | CULPRIT|SHOCK
+Ventricular arrhythmia | ventricular (tachy|arrhythm|fibrill)
+@ 55
+Ischaemic MR CTSN severe 2-year recurrence 59 v 4% | CTSN|58\.8|recurren
+Moderate MR add | moderate
+Dor/STICH | STICH
+Aneurysm v pseudoaneurysm | pseudoaneurysm
+COAPT | COAPT
+Chronic VSD | septal
+Indications for aneurysmectomy | indicat
+Papillary approximation | papillary
+@ 56
+Phases 1-4 | phase
+Sternal precautions/keep your move in the tube | sternal
+Exercise prescription intensity | (VO2|heart rate|Borg|intensity)
+Driving DVLA 4 weeks | DVLA|driv
+Return to work, sex, flying | (work|sex|fly)
+Psychological/depression | depress
+Evidence mortality reduction Cochrane | Cochrane|mortality|readmission
+Uptake | %
+@ 57
+REGROUP | REGROUP
+Patency concerns PREVENT IV | PREVENT
+CO2 embolism | (CO2|CO₂|carbon diox).{0,80}embol|embol.{0,80}(CO2|CO₂)
+Infection reduction | infection
+Open-tunnel v closed-tunnel | (open|closed).{0,15}(tunnel|system)
+Steps landmarks knee | knee|medial
+Conversion/contraindications | conver|contraindic
+Learning curve | learning
+@ 58
+MIDCAB steps 4th/5th space | (4th|5th|fourth|fifth)
+MIST trial | MIST
+Hybrid | hybrid
+TECAB robotics | robot|TECAB
+Patient selection | (select|contraindic|unsuitable)
+Single lung ventilation | (single|one).lung
+Evidence LIMA patency | patency
+POPular / MIDCAB v PCI | PCI
+@ 59
+Angina CCS/NYHA | CCS
+Allen test | Allen
+Varicose veins/strip, duplex | varicos|duplex
+Carotid bruit/duplex indications | carotid
+Drug history stop antiplatelets | (clopidogrel|ticagrelor)
+Peripheral pulses, subclavian stenosis BP both arms | subclavian|both arms
+Frailty | frail
+Left subclavian bruit/LIMA | subclavian
+Consent BRAN/Montgomery | Montgomery|BRAN
+@ 60
+Views LAO/RAO | LAO
+FFR 0.80 iFR 0.89 | 0\.89
+IVUS MLA 6 left main | IVUS
+SYNTAX score | SYNTAX
+Quantify stenosis 50/70 | 70 ?%
+Collaterals Rentrop | Rentrop|collateral
+Dominance | dominan
+TIMI flow | TIMI
+QFR/DEFINE-FLAIR or FAVOUR | QFR|FLAIR
+@ 61
+Gorlin | Gorlin
+Oximetry run, step-up | step.up
+Qp:Qs | Qp
+Simultaneous LV/RV constriction discordance | discordan|interdependence
+PVR WU and vasoreactivity | Wood
+LVEDP / wedge v waves | v wave
+Mean gradient peak-to-peak | peak.to.peak
+Hakki | Hakki
+@ 62
+AS gradings low flow dobutamine | dobutamine
+Simpson EF, GLS | Simpson|strain
+Diastolic E/e | E\/e
+PISA EROA | PISA|EROA
+RV TAPSE | TAPSE
+TOE mitral scallops | (P2|A2)
+3D en face | 3D
+Stress echo criteria | stress echo|wall motion
+Continuity equation | continuity
+Artefacts | artefact|reverberat
+@ 63
+Tracers thallium/technetium/Tl redistribution | technetium|thallium
+PET perfusion & FDG mismatch | mismatch|FDG
+Ischaemia 10% | 10 ?%
+False negatives balanced | balanced
+MUGA | MUGA|radionuclide ventric
+Viability threshold | viab
+Amyloid DPD | DPD|amyloid
+V/Q | V/Q|ventilation

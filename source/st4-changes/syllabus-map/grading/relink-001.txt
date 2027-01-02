@@ -1,0 +1,39 @@
+1 c14/what-bypass c14/cpb-guideline-2024-eacts-eactaic-ebcp-sections-9-3
+2 c19/cardiac-output-without
+3 c17/inherited-and c17/patient-blood-management-2024
+4 c17/small-drug k4/tranexamic
+5 c17/small-drug
+6 c17/concentrates-for k42/atacas k42/bart
+7 c17/small-drug
+8 c14/priming-dilution c10/cardiopulmonary-bypass-the-2024
+9 c10/cardiopulmonary-bypass-the-2024 c14/what-bypass
+10 c14/cpb-guideline-2024-eacts-eactaic-ebcp-sections-9-3
+12 c14/cpb-guideline-2024-eacts-eactaic-ebcp-sections-9-3 c14/what-bypass
+13 c10/eacts-2024-perioperative-medication-guideline-part-6
+14 c14/priming-dilution
+15 c14/alpha-stat-and
+16 c17/brain-injury-after
+17 c14/priming-dilution k42/titre2
+20 c11/nerve-blocks
+23 c14/two-problems
+26 c11/re-entry-through
+27 c14/ischaemia-and c14/what-the-heart
+29 c14/cardioplegia-in-depth-3
+30 c14/what-the-heart
+32 k39/blood-and
+33 c14/two-problems
+35 c15/balloon-pump-before k42/danger
+36 c15/balloon-pump-before k42/iabp
+38 c15/total-artificial
+39 k42/rematch
+40 c15/temporary-mcs-guideline-2025-eacts-sts-aats-part-2 k42/danger
+41 c15/balloon-pump-before
+43 c15/balloon-pump-before
+47 k41/rooby
+48 k41/syntax k41/freedom
+50 k41/art k41/radial
+52 k41/excel c5/right-ventricular-infarction k41/ischemia
+53 c5/esc-2024-chronic-coronary-syndromes-antithrombotic
+54 c5/right-ventricular-infarction
+59 k12/consent-law
+61 c19/cardiac-output-without

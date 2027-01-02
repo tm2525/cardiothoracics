@@ -901,5 +901,19 @@
   "sec": "From electrical signal to squeeze: action potential, calcium and Frank-Starling",
   "src": "Bers 2002 (abstract); our summary",
   "tag": "advanced"
+ },
+ {
+  "q": "What is the Hakki formula?",
+  "a": "- Area = **cardiac output ÷ √gradient**\n- Output 4, gradient 64: 0.5 cm²\n- r = 0.96 v Gorlin in aortic stenosis",
+  "sec": "Cardiac output without a pulmonary artery catheter, and the Hakki shortcut",
+  "src": "Hakki 1981 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "When do arterial waveform cardiac output monitors mislead?",
+  "a": "- Balloon pump, aortic regurgitation, irregular rhythm\n- Poor trace, **fast-changing vessel tone**",
+  "sec": "Cardiac output without a pulmonary artery catheter, and the Hakki shortcut",
+  "src": "Standard teaching",
+  "tag": "advanced"
  }
 ]

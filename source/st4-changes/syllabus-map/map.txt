@@ -1,64 +1,64 @@
-1 c14/types-of-bypass-and-extracorporeal-support-1 c14/the-circuit ~bypass
-2 c19/determinants-of-cardiac k3/output-resistance k3/derived ~output
-3 c19/haemostasis-on-bypass k4/post-op-bleeding ~clot|fibrin
-4 c14/pharmacokinetics k13/heparin k4/heparin-and-act ~heparin
-5 c17/inotropes-and-pressors k13/inotropes c17/drugs ~noradrenaline
-6 k4/tranexamic k13/haemostatic ~tranexamic
-7 k13/antiplatelets k13/anticoagulants-stopping k13/thrombolysis ~ticagrelor|rivaroxaban
-8 c14/cpb-guideline-2024-part-1 c14/the-circuit ~flow
-9 c14/cpb-guideline-2024-part-2 c14/the-circuit ~oxygenator
-10 c14/cpb-guideline-2024-part-3 c14/blood-pressure-on ~pressure
+1 c14/types-of-bypass-and-extracorporeal-support-1 c14/the-circuit c14/what-bypass c14/cpb-guideline-2024-eacts-eactaic-ebcp-sections-9-3 k4/cooling c14/cpb-guideline-2024-part-2 ~bypass
+2 c19/determinants-of-cardiac k3/output-resistance k3/derived c19/cardiac-output-without c19/reading-pressure-traces-part-2 ~output
+3 c19/haemostasis-on-bypass k4/post-op-bleeding c17/inherited-and c17/patient-blood-management-2024 c17/aats-2026-heparin k29/protamine-reactions ~clot|fibrin
+4 c14/pharmacokinetics k13/heparin k4/heparin-and-act c17/small-drug k4/tranexamic em3/11-vasoplegia ~heparin
+5 c17/inotropes-and-pressors k13/inotropes c17/drugs c17/small-drug ~noradrenaline
+6 k4/tranexamic k13/haemostatic c17/concentrates-for k42/atacas k42/bart ~tranexamic
+7 k13/antiplatelets k13/anticoagulants-stopping k13/thrombolysis c17/small-drug c10/eacts-2024-perioperative-medication-guideline-part-3 ~ticagrelor|rivaroxaban
+8 c14/cpb-guideline-2024-part-1 c14/the-circuit c14/priming-dilution c10/cardiopulmonary-bypass-the-2024 k4/cooling ~flow
+9 c14/cpb-guideline-2024-part-2 c14/the-circuit c10/cardiopulmonary-bypass-the-2024 c14/what-bypass ~oxygenator
+10 c14/cpb-guideline-2024-part-3 c14/blood-pressure-on c14/cpb-guideline-2024-eacts-eactaic-ebcp-sections-9-3 ~pressure
 11 c14/systemic-inflammatory ~complement|cytokine
-12 c10/cardiopulmonary-bypass-the-2024 k4/pump-flow ~pulsat
-13 c14/pharmacokinetics ~volume of distribution|protein
-14 k4/haemodilution c14/cpb-guideline-2024-eacts-eactaic-ebcp-sections-7-8 ~prim|haematocrit
-15 k4/cooling c19/hypothermia k44/reading-acid ~alpha
-16 c14/cpb-guideline-2024-part-6 c17/complications ~stroke|delirium|neuro
-17 c10/patient-blood-management-the c10/patients-who-refuse ~cell sal|cell sav
-18,21 c20/minimally-invasive k37/how-to-read c14/cannulation-for-bypass-6 ~mini
-20 k21/1-isolated-first-time-cabg-indications c17/sternal-dehiscence c17/deep-sternal-wound-infection-and ~stern
+12 c10/cardiopulmonary-bypass-the-2024 k4/pump-flow c14/cpb-guideline-2024-eacts-eactaic-ebcp-sections-9-3 c14/what-bypass ~pulsat
+13 c14/pharmacokinetics c10/eacts-2024-perioperative-medication-guideline-part-6 c14/patient-blood-management-2024-eacts-eactaic-ebcp-heparin ~volume of distribution|protein
+14 k4/haemodilution c14/cpb-guideline-2024-eacts-eactaic-ebcp-sections-7-8 c14/priming-dilution ~prim|haematocrit
+15 k4/cooling c19/hypothermia k44/reading-acid c14/alpha-stat-and c14/deep-hypothermic-circulatory-arrest-in-diagrams-2 ~alpha
+16 c14/cpb-guideline-2024-part-6 c17/complications c17/brain-injury-after k41/rooby ~stroke|delirium|neuro
+17 c10/patient-blood-management-the c10/patients-who-refuse c14/priming-dilution k42/titre2 c14/patient-blood-management-2024-eacts-eactaic-ebcp-surg ~cell sal|cell sav
+18,21 c20/minimally-invasive k37/how-to-read c14/cannulation-for-bypass-6 c1/minimally-invasive-mitral-repair ~mini
+20 k21/1-isolated-first-time-cabg-indications c17/sternal-dehiscence c17/deep-sternal-wound-infection-and c11/nerve-blocks ~stern
 22 c14/cannulation-for-bypass-1 c14/cannulation-for-bypass-2 k37/how-to-read ~cannul
-23 c14/troubleshooting c14/pump-emergencies-on-bypass-1 em4/air-in ~air|drill
-24 k28/difficult k28/separation c14/coming-off ~wean|separat
+23 c14/troubleshooting c14/pump-emergencies-on-bypass-1 em4/air-in c14/two-problems c14/pump-emergencies-on-bypass-4 ~air|drill
+24 k28/difficult k28/separation c14/coming-off em3/10-acute ~wean|separat
 25 c14/cannulation-for-bypass-4 k21/gaps-filled ~femoral
-26 em3/5-injury c11/re-entry c11/before-theatre k38/opening-the-chest ~stern|saw
-27 c14/cardioplegia-in-depth-1 k36/choosing ~potassium|arrest
-28 c14/myocardial-protection k36/choosing ~cardioplegia
-29 k36/the-solutions c14/cardioplegia-in-depth-4 ~retrograde|del Nido
-30 c14/myocardial-protection-without ~fibrillat
-31 c14/ischaemia-and c14/cpb-guideline-2024-part-5 c10/perioperative-myocardial ~cardioplegia|injury
-32 k36/by-operation-coronary k36/by-operation-valves k36/by-operation-redo ~cardioplegia
-33 c14/cannulation-for-bypass-5 k36/the-solutions ~cardioplegia
+26 em3/5-injury c11/re-entry c11/before-theatre k38/opening-the-chest c11/re-entry-through ~stern|saw
+27 c14/cardioplegia-in-depth-1 k36/choosing c14/ischaemia-and c14/what-the-heart ~potassium|arrest
+28 c14/myocardial-protection k36/choosing k36/the-solutions c14/gaps-filled-13-december-2026-cardioplegia ~cardioplegia
+29 k36/the-solutions c14/cardioplegia-in-depth-4 c14/cardioplegia-in-depth-3 c14/custodiol ~retrograde|del Nido
+30 c14/myocardial-protection-without c14/what-the-heart ~fibrillat
+31 c14/ischaemia-and c14/cpb-guideline-2024-part-5 c10/perioperative-myocardial em3/12-new c17/procedure-related-mi ~cardioplegia|injury
+32 k36/by-operation-coronary k36/by-operation-valves k36/by-operation-redo k39/blood-and c14/cannulation-for-bypass-6 ~cardioplegia
+33 c14/cannulation-for-bypass-5 k36/the-solutions c14/two-problems ~cardioplegia
 34 c17/inotropes-and-pressors k13/inotropes c17/drugs k3/vasoactive-and ~milrinone
-35 c15/mechanical-circulatory c15/protected-cardiac c15/post-cardiotomy ~ECMO|ECLS|Impella
-36 k3/intra-aortic c15/intra-aortic ~aortic regurg|contraind
-37 c19/reading-pressure-traces-part-4 c15/intra-aortic ~diastol
-38 c15/mechanical-circulatory k3/impella ~Impella
-39 c15/durable-ventricular c15/temporary-ventricular k9/lvad-candidacy ~LVAD|bridge
-40 c15/temporary-mcs-guideline-2025-eacts-sts-aats-part-1 k9/lvad-candidacy ~shock
-41 c19/reading-pressure-traces-part-4 em3/16-balloon ~timing|early
-42 em3/16-balloon c15/intra-aortic ~limb|leg
-43 k21/gaps-filled c15/intra-aortic ~femoral|insert
+35 c15/mechanical-circulatory c15/protected-cardiac c15/post-cardiotomy c15/balloon-pump-before k42/danger c15/scai ~ECMO|ECLS|Impella
+36 k3/intra-aortic c15/intra-aortic c15/balloon-pump-before k42/iabp ~aortic regurg|contraind
+37 c19/reading-pressure-traces-part-4 c15/intra-aortic c15/mechanical-circulatory-support-in-the-icu ~diastol
+38 c15/mechanical-circulatory k3/impella c15/total-artificial ~Impella
+39 c15/durable-ventricular c15/temporary-ventricular k9/lvad-candidacy k42/rematch ~LVAD|bridge
+40 c15/temporary-mcs-guideline-2025-eacts-sts-aats-part-1 k9/lvad-candidacy c15/temporary-mcs-guideline-2025-eacts-sts-aats-part-2 k42/danger ~shock
+41 c19/reading-pressure-traces-part-4 em3/16-balloon c15/balloon-pump-before c15/mechanical-circulatory-support-in-the-icu ~timing|early
+42 em3/16-balloon c15/intra-aortic c15/mechanical-circulatory-support-in-the-icu ~limb|leg
+43 k21/gaps-filled c15/intra-aortic c15/balloon-pump-before ~femoral|insert
 44 c19/coronary-arteries k22/coronary-arteries g12/coronary-artery-anomalies ~circumflex
-45 c5/2024-esc-chronic-coronary-syndromes-guideline-part-2 k10/coronary-which ~FFR|ischaemia
+45 c5/2024-esc-chronic-coronary-syndromes-guideline-part-2 k10/coronary-which c17/fifth-universal ~FFR|ischaemia
 46 k25/* k12/adult-cardiac c10/risk-models ~EuroSCORE
-47 c5/coronary-surgery-indications k21/1-isolated-first-time-cabg-indications ~off-pump|off pump
-48 k21/1-isolated-first-time-cabg-complications k10/coronary-conduit ~patency
-49 c5/coronary-surgery-indications c5/conduit-harvest-and ~radial|mammary
-50 c5/composite k38/coronary-surgery ~mammary|radial|composite
+47 c5/coronary-surgery-indications k21/1-isolated-first-time-cabg-indications k41/rooby c20/minimally-invasive ~off-pump|off pump
+48 k21/1-isolated-first-time-cabg-complications k10/coronary-conduit k41/syntax k41/freedom k25/coronary c5/2024-esc-chronic-coronary-syndromes-guideline-part-3 ~patency
+49 c5/coronary-surgery-indications c5/conduit-harvest-and c5/conduit-harvest-in-drawings-5 ~radial|mammary
+50 c5/composite k38/coronary-surgery k41/art k41/radial c5/coronary-surgery-evidence-2025 ~mammary|radial|composite
 51 c11/viva-case-redo-coronary c11/alternatives c11/myocardial-protection-with c11/frcs-atlas ~graft
-52 c5/esc-2024-chronic-coronary-syndromes-revascularisation k10/coronary-syntax ~PCI
-53 c5/esc-2024-chronic-coronary-syndromes-lipid c5/cardiac-rehabilitation-and ~LDL
-54 c5/post-infarction-septal c5/free-wall em3/8-post ~rupture
+52 c5/esc-2024-chronic-coronary-syndromes-revascularisation k10/coronary-syntax k41/excel c5/right-ventricular-infarction k41/ischemia ~PCI
+53 c5/esc-2024-chronic-coronary-syndromes-lipid c5/cardiac-rehabilitation-and c5/esc-2024-chronic-coronary-syndromes-antithrombotic c10/secondary-prevention ~LDL
+54 c5/post-infarction-septal c5/free-wall em3/8-post c5/right-ventricular-infarction c16/recurrent-pericarditis ~rupture
 55 c18/rebuilding c18/left-ventricular-aneurysm k19/* c5/post-infarction-septal ~aneurysm
-56 c5/cardiac-rehabilitation-in c5/cardiac-rehabilitation-and ~rehabilitation
-57,69 c5/conduit-harvest-in-drawings-4 c5/conduit-harvest-and ~endoscopic
+56 c5/cardiac-rehabilitation-in c5/cardiac-rehabilitation-and c15/ishlt-2023-mcs-guidelines-task-force-4 ~rehabilitation
+57,69 c5/conduit-harvest-in-drawings-4 c5/conduit-harvest-and c5/conduit-harvest-in-drawings-3 ~endoscopic
 58,70 c20/minimally-invasive k37/coronary-surgery ~MIDCAB|thoracotomy
-59 k45/examining-a-heart c10/who-is-high-risk c5/conduit-harvest-in-drawings-1 ~murmur|Allen
+59 k45/examining-a-heart c10/who-is-high-risk c5/conduit-harvest-in-drawings-1 k12/consent-law c10/frailty-before c5/2024-esc-chronic-coronary-syndromes-guideline-part-3 ~murmur|Allen
 60 c5/reading-a-coronary-angiogram-part-1 k27/coronary-angiogram c5/catheter-laboratory ~FFR|view
-61 c19/reading-pressure-traces-part-3 k3/normal-pressures ~wedge|pressure
-62 k31/tte c9/reading-a-toe-study-in-theatre-part-1 k33/* c9/echocardiography-views ~view
-63 c5/nuclear ~SPECT
+61 c19/reading-pressure-traces-part-3 k3/normal-pressures c19/cardiac-output-without g5/shunts g5/pulmonary-vascular-resistance ~wedge|pressure
+62 k31/tte c9/reading-a-toe-study-in-theatre-part-1 k33/* c9/echocardiography-views c9/ultrasound k1/tricuspid ~view
+63 c5/nuclear c18/esc-2026-heart-failure-guideline-part-4 ~SPECT
 64 k20/6- c17/the-first-hours c17/complications ~hour
 65 k21/1-isolated-first-time-cabg-complications em3/12-new k20/9- ~graft|infarction
 66 c5/conduit-harvest-in-drawings-3 ~saphenous
