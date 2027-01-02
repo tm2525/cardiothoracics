@@ -686,6 +686,16 @@ except ImportError:
     pass
 
 try:
+    from figs_trialbars import *  # noqa: F401,F403  one result chart per landmark trial, 2 January 2027
+except ImportError:
+    pass
+
+try:
+    from figs_jan2 import *  # noqa: F401,F403  drawings for the newest sections, 2 January 2027
+except ImportError:
+    pass
+
+try:
     from figs_trials import *  # noqa: F401,F403  forest charts on the landmark trial pages, 1 January 2027
 except ImportError:
     pass

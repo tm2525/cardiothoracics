@@ -1,4 +1,4 @@
-// ---- suite: six tours added 1 January 2027 for the emergency and lung ultrasound notes pages.
+// ---- suite: six tours added 1 January 2027 for the emergency and lung ultrasound notes pages; five danger tours added 2 January 2027 (below).
 // Every one is built from models Hilum already has, so they add no model files. build.py appends this file to hilum/scenes.js.
 {const from=(tour,step,more)=>{const s=tours.find(t=>t.n==tour)?.s.find(s=>s.n==step);if(!s)throw Error('tours-add: '+tour+' / '+step);const c={...s};delete c.nx;delete c.oi;delete c.pic;return{...c,...more}};
 const off=(list,...ids)=>list.filter(x=>!ids.includes(x)),BY='Bypass set-up',AI='Arterial inflow and brain perfusion',CA='Calcified annulus and replacement',H='Heart failure and emergencies';
@@ -42,4 +42,40 @@ tours.push(
  {n:'Base: look for fluid',t:'Posterior axillary line, just above the diaphragm. Find the diaphragm first, then the deepest safe pocket, in the position you will use for the drain.',sel:'dia',show:['ribs','ccar','ster','spine','rll','rml','rul','dia','zspal','zsmal'],hide:['@branches'],ghost:['ribs','ccar','ster','spine','rul','rml'],dir:[-1,0,-0.35],focus:['ribs'],lm:['zspal','rll'],plain:1},
  {n:'Under the ribs: is the dome moving?',t:'Point the probe up at the dome. With the patient breathing alone, a sniff should bring the diaphragm toward the probe. Moving away means paralysis. Compare both sides.',sel:'dia',show:['dia','phr','heart','ribs','ccar','ster','spine'],hide:['cond','valves'],ghost:['ribs','ccar','ster','spine','heart'],hot:['phr'],dir:[0.1,-0.35,1],focus:['dia'],lm:['phr'],plain:1},
  {n:'Low output: look at the heart',t:'A clear lung scan does not explain low output. Small clots behind the heart are easily missed through the chest wall, so go to TOE or CT if tamponade is likely.',sel:'effs',show:['effs','heart','aao','arch','pt','svc','ivc','lspv','rspv','dia','spine'],hide:ward.hide,ghost:['effs','spine'],dir:[0.9,0.1,-0.5],focus:['heart'],lm:['lab','lv5'],plain:1}]});
+// ---- five danger tours added 2 January 2027, for notes pages k38 and the nerve sections. Same rules: no new models.
+const NV='Nerves at risk',L='Landmarks';
+tours.push(
+{n:'Danger: where the bundle is close',d:'Node, membranous septum, aortic, mitral and tricuspid stitches',g:'tour',h:L,s:[
+ from('Conduction system','Triangle of Koch',{n:'Start at the node',t:'The AV node sits at the apex of this triangle. Know it from the right atrium first. Every later danger point is its bundle running on from here.'}),
+ from('Conduction system','AV node and His',{n:'Follow the bundle',t:'It passes below the membranous septum. About half run on the right side and 30% on the left. In 20% it lies bare, just under the lining.'}),
+ from('Membranous septum: short and long','Bundle under a short one',{n:'A short septum is a warning',t:'The shorter the septum, the closer the bundle is to the valve ring. Measure it on CT before replacing the valve, and look for right bundle branch block on the ECG.'}),
+ from('Aortic valve replacement','3 to 5 o’clock: the bundle',{n:'Aortic valve: shallow here',t:'Between the right and non-coronary cusps the septum starts 1 to 2 mm from the leaflets. Keep the bites shallow on both sides of this commissure.'}),
+ from('Around the mitral annulus','AV node',{n:'Mitral valve: the back corner',t:'The node is above the posteromedial commissure. Take care with stitches there.'}),
+ from('Tricuspid annuloplasty','Ring with a gap',{n:'Tricuspid valve: leave a gap',t:'The ring is open over the septal hinge, so that no stitch goes near the node.'})]},
+{n:'Danger: the circumflex and the mitral ring',d:'Where it is closest, what catches it, what to do next',g:'tour',h:L,s:[
+ from('Around the mitral annulus','Circumflex artery',{n:'Closest at P1',t:'From the anterolateral commissure to the middle of P1 the average gap is 5.5 mm. At the far end it is 12 mm. In one heart in four it is under 3 mm.'}),
+ from('Mitral repair','What the ring can catch',{n:'The whole ring at a glance',t:'Circumflex at the side, coronary sinus behind, node at the back corner, aortic leaflets in front. At the back stitch 2 mm outside the hinge, aimed at the ventricle.'}),
+ from('Coronary anomalies','Retroaortic circumflex',{n:'Look for this on the angiogram',t:'A circumflex that runs behind the aorta lies under aortic and mitral stitches alike. Check the dominance too: with left dominance P2 is also at risk.'}),
+ from(CA,'Its neighbours',{n:'The calcified ring',t:'Leave some calcium and an intact capsule at the back. That protects the groove and the artery in it.'}),
+ from('Coronary bypass','Vein to obtuse marginal',{n:'If the side wall stops moving',t:'A new lateral wall motion problem after a mitral repair: think circumflex first. Take out the stitch, or graft an obtuse marginal.',show:step('Coronary bypass','Vein to obtuse marginal').show.filter(x=>x!='gsvr')})]},
+{n:'Danger: the phrenic nerve, neck to diaphragm',d:'Scalene, mammary artery, thymus, hilum, diaphragm',g:'tour',h:L,s:[
+ from('Thoracic inlet','Phrenic nerve',{n:'In the neck',t:'Down the front of the anterior scalene. Look for it here in a carotid to subclavian bypass and in first rib surgery.'}),
+ from('Internal thoracic artery harvest','Top end',{n:'Beside the mammary artery',t:'High up, the nerve and the artery lie together. See the nerve before you divide anything near the inlet, and keep heat away from it.'}),
+ from('Extended thymectomy','The whole field',{n:'The edge of a thymectomy',t:'The field runs from one phrenic nerve to the other. They are its side borders.'}),
+ from(NV,'Phrenic nerves',{n:'On the pericardium',t:'In front of both lung roots. A sideways cut in the pericardium for a mammary graft stops 1 cm short of it.'}),
+ from('Pulmonary endarterectomy','Hold the SVC aside',{n:'Beside the SVC',t:'The right nerve runs on the outer side of the superior vena cava. Watch it when you pass tapes or free the vein.'}),
+ from('Diaphragm and lower oesophagus','Phrenic branches',{n:'Into the diaphragm',t:'It divides near its entry and the branches spread outward. That is why a cut round the edge of the diaphragm spares more of it than a cut through the middle.'})]},
+{n:'Danger: the recurrent nerves, left and right',d:'Arch, duct, nodes 4L and 5, subclavian, neck',g:'tour',h:L,s:[
+ from(NV,'Left recurrent nerve',{n:'The left loop',t:'It hooks under the arch beside the arterial ligament, then climbs between trachea and oesophagus. A new hoarse voice with a left lung cancer points here.'}),
+ from('Left upper lobectomy','Clear stations 5 and 6',{n:'Nodes at 4L, 5 and 6',t:'In 139 left upper lobe resections 20 patients had a palsy. Clearing 4L, and using an energy device near the nerve, were the risks.'}),
+ from('Coarctation and duct repair','Tie the duct',{n:'Under the duct',t:'In a child the nerve turns round the duct. See it before you tie or clip.'}),
+ from('Total arch and elephant trunk','Nerves on the arch',{n:'Crossing the arch',t:'Phrenic, vagus and recurrent nerves all cross the field of an arch replacement. Find them before you divide the aorta.'}),
+ from('Nodes along the recurrent nerves','Right recurrent nerve',{n:'The right loop',t:'Higher, round the subclavian artery. With an aberrant right subclavian artery there is no loop, and the nerve runs straight to the larynx.'}),
+ from('Extended thymectomy','Neck',{n:'In the neck',t:'Both nerves lie beside the trachea. Bring the upper poles of the thymus down gently.'})]},
+{n:'Danger: round the aortic root',d:'What lies next to each sinus and each cut',g:'tour',h:L,s:[
+ from('Aortic valve replacement','3 to 5 o’clock: the bundle',{n:'Right and non-coronary: the bundle',t:'Membranous septum and the conduction bundle. Shallow bites.'}),
+ from('Aortic valve replacement','6 to 9 o’clock: the mitral leaflet',{n:'Left and non-coronary: the curtain',t:'Fibrous, with no muscle, and only a couple of millimetres thick. Next door is the anterior mitral leaflet.'}),
+ from('Aortic valve replacement','The coronary openings',{n:'The coronary openings',t:'Know the height of each before you size the valve. A tall valve or a deep stitch can shut one.'}),
+ from('Konno, step by step','Stop at the septal branch',{n:'In front: the first septal artery',t:'A Konno cut goes into the right sinus, between the right coronary and the pulmonary valve. The first septal artery is the hazard, so find it on imaging first.'}),
+ from('Root enlargement compared','Y-incision',{n:'Behind: where the root is opened',t:'Nicks goes through the non-coronary sinus. Manouguian goes through the commissure onto the mitral leaflet. The Y-incision runs under the ring to both trigones and stops 2 to 3 mm short at each end.'})]});
 }

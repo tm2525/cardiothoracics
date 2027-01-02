@@ -1,0 +1,362 @@
+[
+ {
+  "fig": "n2_mvo2",
+  "slug": "c14",
+  "h2": "Protecting the heart: oxygen use, and the clamp without cardioplegia",
+  "caption": "Oxygen use of the heart working, empty, fibrillating and stopped. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_prime",
+  "slug": "c14",
+  "h2": "Priming, dilution and viscosity: the sums",
+  "caption": "How the prime lowers the haematocrit: the worked example as bars. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_bypass_body",
+  "slug": "c14",
+  "h2": "What bypass does to the body, organ by organ",
+  "caption": "What bypass does to each organ. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_reperfusion",
+  "slug": "c14",
+  "h2": "Ischaemia and reperfusion injury",
+  "caption": "Ischaemia and reperfusion: how the cell dies, and the four results. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_cs_tear",
+  "slug": "c14",
+  "h2": "Two problems on bypass: high potassium and a torn coronary sinus",
+  "caption": "Repair of a torn coronary sinus with a pericardial patch. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_arrest_stroke",
+  "slug": "k36",
+  "h2": "Safe arrest times, and when the clock runs over",
+  "caption": "Stroke rate against minutes of deep circulatory arrest. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_myxoma",
+  "slug": "c16",
+  "h2": "Operating on a cardiac tumour, and what comes back",
+  "caption": "Excising a left atrial myxoma with its base, and the septal patch. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_tah_fit",
+  "slug": "c15",
+  "h2": "Total artificial heart: when, and what to quote",
+  "caption": "Chest depth at T10 for a total artificial heart. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_pick_drug",
+  "slug": "c17",
+  "h2": "Inotropes and pressors: receptors, trials and a way to choose",
+  "caption": "Choosing a drug for low pressure by what you see. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_sternum_heal",
+  "slug": "c17",
+  "h2": "How a divided sternum heals",
+  "caption": "Share of sternums healed on CT over time. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_brain_types",
+  "slug": "c17",
+  "h2": "Brain injury after heart surgery: types, names and trials",
+  "caption": "Hospital deaths by type of brain injury after coronary surgery. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_shock4",
+  "slug": "k44",
+  "h2": "Critical care: shock types, tissue damage and infection in one place",
+  "caption": "Four kinds of shock: filling, output and resistance. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_repair_clock",
+  "slug": "k44",
+  "h2": "Critical care: shock types, tissue damage and infection in one place",
+  "caption": "Heart muscle after infarction and a healing wound, by time. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_taco_trali",
+  "slug": "k44",
+  "h2": "Transfusion reactions",
+  "caption": "Overload and lung injury after transfusion, side by side. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_ecc",
+  "slug": "c19",
+  "h2": "From electrical signal to squeeze: action potential, calcium and Frank-Starling",
+  "caption": "Calcium through one heartbeat in a single muscle cell. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_hakki",
+  "slug": "c19",
+  "h2": "Cardiac output without a pulmonary artery catheter, and the Hakki shortcut",
+  "caption": "The Hakki formula as curves of output, gradient and valve area. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_murmurs",
+  "slug": "c4",
+  "h2": "At the bedside: signs that tell you how bad the valve is",
+  "caption": "Shape and timing of six murmurs. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_west",
+  "slug": "k44",
+  "h2": "Matching air to blood, and why oxygen falls",
+  "caption": "The three zones of the upright lung. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_odc",
+  "slug": "k44",
+  "h2": "How blood carries oxygen",
+  "caption": "The oxygen dissociation curve and what moves it. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_closing",
+  "slug": "k44",
+  "h2": "Closing capacity and the chemoreceptors",
+  "caption": "Closing capacity against resting lung volume by age. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_vent_modes",
+  "slug": "k44",
+  "h2": "Ventilator modes in plain words",
+  "caption": "Pressure and volume traces in volume control and pressure control. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_peak_plateau",
+  "slug": "k44",
+  "h2": "Breathing equations you may be asked to write down",
+  "caption": "Peak and plateau pressure, and how radius changes resistance. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_gamblegram",
+  "slug": "k44",
+  "h2": "Acid and base, the harder questions",
+  "caption": "Ion columns: normal, after saline and in lactic acidosis. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_clot_tests",
+  "slug": "k44",
+  "h2": "Clotting as it happens in the body, the tests, and DIC",
+  "caption": "Which factors the PT, APTT and thrombin time see. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_abx_curve",
+  "slug": "k44",
+  "h2": "Antibiotics: how they kill, and how they harm",
+  "caption": "Peak, time above the MIC and total exposure on one curve. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_af_triggers",
+  "slug": "k44",
+  "h2": "Why atrial fibrillation starts and why it stays",
+  "caption": "Starting points of atrial fibrillation in the lung veins, and why it stays. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_explant",
+  "slug": "c20",
+  "h2": "Taking out a TAVI valve: who, how and what to quote",
+  "caption": "Where to clamp, open and free a short and a tall TAVI frame. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_ramt",
+  "slug": "c20",
+  "h2": "Aortic valve through the right chest: who suits it, and the traps",
+  "caption": "CT rules for aortic valve replacement through the right chest. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_endart",
+  "slug": "c5",
+  "h2": "Difficult coronary targets: endarterectomy, deep arteries and a failing mammary graft",
+  "caption": "Open and closed coronary endarterectomy. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_taaa_stage",
+  "slug": "c6",
+  "h2": "Open thoracoabdominal repair: the operation, and care after it",
+  "caption": "Moving the clamp down in open thoracoabdominal repair. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_carotid_subclav",
+  "slug": "c6",
+  "h2": "Left subclavian, trauma timing, and frozen elephant trunk in numbers",
+  "caption": "Left carotid to subclavian bypass before covering the subclavian. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_block",
+  "slug": "c7",
+  "h2": "Have the lines worked? Testing block in theatre",
+  "caption": "Entrance and exit block after isolating a lung vein. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_vt",
+  "slug": "c7",
+  "h2": "Surgery for ventricular tachycardia",
+  "caption": "The scar circuit of ventricular tachycardia, and resection with freezing. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_parasternal",
+  "slug": "c11",
+  "h2": "Nerve blocks for sternotomy pain",
+  "caption": "Planes of the superficial and deep parasternal block. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_hcm_levels",
+  "slug": "c18",
+  "h2": "Myectomy away from the outflow: midventricular and apical",
+  "caption": "Obstruction at the outflow, middle and apex, and the way in to each. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_root_near",
+  "slug": "k38",
+  "h2": "The aortic root, sinus by sinus",
+  "caption": "What lies next to each part of the aortic root. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_bundle",
+  "slug": "k38",
+  "h2": "Heart block: the membranous septum",
+  "caption": "The conduction bundle below the membranous septum. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_root_cuts",
+  "slug": "k38",
+  "h2": "Root enlargement: four cuts, four hazards",
+  "caption": "Nicks, Manouguian, Konno and Y-incision on one ring. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_mitral_near",
+  "slug": "k38",
+  "h2": "Mitral valve: the circumflex and the node",
+  "caption": "Circumflex, coronary sinus and AV node round the mitral ring. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_lad",
+  "slug": "k38",
+  "h2": "Coronary surgery: finding the artery and laying the graft",
+  "caption": "How deep to look for a buried LAD. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_ita_phrenic",
+  "slug": "k38",
+  "h2": "Coronary surgery: finding the artery and laying the graft",
+  "caption": "The mammary artery, the phrenic nerve and the cut in the pericardium. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_basilica",
+  "slug": "k39",
+  "h2": "Leaflet cutting before a transcatheter valve",
+  "caption": "How splitting a leaflet keeps a coronary open. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_stats",
+  "slug": "k39",
+  "h2": "Statistics that catch people out",
+  "caption": "Immortal time, competing risks and crossing curves. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_lr",
+  "slug": "k45",
+  "h2": "Examining a heart patient",
+  "caption": "How much each valve sign changes the odds. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_driving",
+  "slug": "k45",
+  "h2": "Going home: driving and lifting",
+  "caption": "Weeks before driving a car again in the UK. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_fetal",
+  "slug": "g5",
+  "h2": "From fetus to newborn: the flow figures and the switch",
+  "caption": "Share of the fetal output in each vessel. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_tga_lvoto",
+  "slug": "g6",
+  "h2": "Transposition with a ventricular defect and a narrow left outflow: Rastelli, REV and Nikaidoh",
+  "caption": "Rastelli, REV and Nikaidoh, with freedom from reoperation. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_vsd_cusp",
+  "slug": "g9",
+  "h2": "Ductus and VSD: two traps and two decisions",
+  "caption": "Aortic cusp drawn into a subarterial defect. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_neck_ecmo",
+  "slug": "g13",
+  "h2": "Neck cannulation for ECMO in a baby: the operation",
+  "caption": "Neck cannulation for ECMO in a baby: vessels and tip positions. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_bronch_light",
+  "slug": "t1",
+  "h2": "Finding and sampling the lesion by bronchoscope: light, navigation and robots",
+  "caption": "Sensitivity and specificity of each kind of bronchoscope light. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_ribs_move",
+  "slug": "t13",
+  "h2": "Chest wall and diaphragm: anatomy and movement to draw",
+  "caption": "Pump handle, bucket handle and diaphragm. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_hyperinfl",
+  "slug": "t14",
+  "h2": "Emphysema: what goes wrong in the lung, and why surgery can help",
+  "caption": "Normal lung, emphysema, and after volume reduction. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_bulla",
+  "slug": "t14",
+  "h2": "Giant bulla: who to operate on, and how",
+  "caption": "Who does well after bullectomy, and the gain in FEV1. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_preserve",
+  "slug": "t14",
+  "h2": "Keeping donor hearts and lungs alive: cold, less cold, and warm",
+  "caption": "Temperatures and methods for keeping donor lungs and hearts. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_hlt",
+  "slug": "t14",
+  "h2": "Heart-lung transplant: who still needs it, and the operation",
+  "caption": "Passing the heart-lung block behind the phrenic nerves. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_reboa",
+  "slug": "t15",
+  "h2": "Chest trauma: access, blows to the heart and balloon in the aorta",
+  "caption": "When an aortic balloon must not be used, and the UK trial. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_fluid_source",
+  "slug": "t11",
+  "h2": "When the fluid comes from somewhere else, and X-ray signs of pleural trouble",
+  "caption": "Causes of pleural fluid outside the chest. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_film_signs",
+  "slug": "t5",
+  "h2": "A mediastinal mass at the clinic: questions, signs, bloods, and newer myasthenia drugs",
+  "caption": "Silhouette, hilum overlay and cervicothoracic signs. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_node_lines",
+  "slug": "k38",
+  "h2": "Lymph node stations: the lines that matter",
+  "caption": "The five lines that separate the node stations. Drawn for these notes from the text and sources of this section"
+ },
+ {
+  "fig": "n2_vein_variants",
+  "slug": "k38",
+  "h2": "Pulmonary veins that go to the wrong place",
+  "caption": "How often each lobe has an unexpected vein. Drawn for these notes from the text and sources of this section"
+ }
+]
