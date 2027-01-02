@@ -1,0 +1,166 @@
+@ 103
+Access: ministernotomy J, RAT, right mini-thoracotomy | ministernotomy|hemisternotomy|thoracotomy
+Peripheral cannulation CT planning | CT\b|femoral
+Endoaortic balloon v transthoracic clamp | endoaortic|transthoracic|Chitwood
+UK Mini Mitral | UK Mini
+Contraindications: AR, lung, aorta | contraind|unsuitable|avoid
+Conversion | conver
+Evidence for AVR transfusions, pain MAVRIC | MAVRIC|transfus
+Vacuum drainage, CO2 | vacuum|CO2|CO₂
+Lung oedema/phrenic | oedema|phrenic
+@ 104
+Aortotomy transverse/oblique | aortotomy
+Debridement, conduction at membranous septum | debrid|membranous
+Suture technique interrupted pledget, semicontinuous | pledget|interrupted
+Sizing, tilt, PPM | siz|mismatch
+Cardioplegia in AR: direct ostial, vent | ostial|direct
+Coronary ostia check | ostia
+Root enlargement options | Nicks|Manouguian|enlarg
+Mortality isolated AVR | mortality
+Calcium embolism washout | wash|irrigat
+LVOT septal hypertrophy myectomy | myectomy|septal
+Aortotomy closure, Teflon | Teflon|closure
+@ 105
+Approaches Sondergaard, transseptal | Sondergaard|transsept|interatrial
+Chordal preservation: why | chord
+Avoid circumflex, AV node, aortic valve, AV groove | circumflex
+Annular calcification | calcif
+Suture everting; valve orientation | evert|orientation|pledget
+Sizing and LVOT obstruction | LVOT
+AV groove rupture avoidance | groove
+LAA closure/AF | appendage
+Mortality | mortality
+Rheumatic | rheumatic
+@ 106
+Indication at left-sided: severe or 40 mm | 40 mm
+Ring: gap at AV node, size, rigid | ring
+De Vega | De Vega
+Beating heart | beating
+Bicuspidisation/edge-edge | bicuspid|edge|clover
+Replacement: tissue v mech, lead | replac
+CTSN trial pacemaker 14% | CTSN|pacemaker
+Endocarditis valvectomy, AngioVac | valvectomy|vacuum|AngioVac
+RV function risk | RV|right ventric
+Isolated TR mortality | mortality
+@ 107
+Sequence distals, AVR, proximals | distal|proximal|sequence|order
+Cardioplegia down grafts | cardiopleg
+Graft threshold | 70%|50%|threshold
+LIMA clamp | mammary|LIMA
+Mortality | mortality
+TAVI+PCI alternative | TAVI
+Aortotomy and proximals placement | aortotomy
+Moderate AS at CABG | moderate
+@ 108
+Severe ischaemic MR at CABG | ischaemic|secondary
+Ring restrict vs replacement | replac
+Posterior distals first before rigid valve | distal
+Rupture if lift heart after MVR | lift|groove
+Mortality | mortality
+CTSN moderate | CTSN|moderate
+Cardioplegia strategy | retrograde|antegrade|cardiopleg
+Papillary rupture | papillary
+@ 109
+iEOA definitions severe 0.65 | 0\.65
+Nicks, Manouguian, Y-incision (Yang), Konno | Nicks|Manouguian|Konno|Y-incision
+Steps what each cuts | non-coronary|commissure
+Patch choice | patch
+Supra-annular, stentless, sutureless, Ross | stentless|supra-annular|sutureless
+Outcomes mortality added | mortality
+Anterior mitral leaflet risk / conduction | mitral
+Lifetime management VIV | valve-in-valve|lifetime
+Predicted EOA calc | predicted|calculat
+@ 110
+CT, adhesion | CT\b
+VIV alternative & outcomes | valve-in-valve
+Explant technique | explant|remov
+Mortality | mortality
+Patent grafts | LIMA|mammary|graft
+Transseptal / right thoracotomy beating | thoracotomy|transsept
+Mechanical valve redo: pannus, thrombus | pannus|thromb
+TAVI explant | TAVI explant|transcatheter.{0,40}explant|explant.{0,60}transcatheter
+Root redo | root
+@ 111
+Radical debridement, samples | debrid|samples|culture
+Root abscess: homograft v others | homograft|abscess
+Commando / aorto-mitral curtain | commando|curtain|intervalvular
+Repair v replace mitral | repair
+Tricuspid IVDU options | tricuspid
+Fistula | fistul
+Timing with stroke | stroke
+Mortality | mortality
+Heart block pacing | block|pac
+Antibiotics after | weeks|antibiotic
+@ 112
+Lesion set | lesion
+Conduction block test | block
+Clip v excision v suture, residual stump | clip|stump|excis
+LAAOS III | LAAOS
+CTSN ablation trial | CTSN|trial
+Pacemaker rate | pacemaker
+Anticoag after | anticoag
+Transmural energy | transmural|bipolar|cryo
+Coronary injury: circumflex cryo | circumflex
+@ 113
+Carpentier resection, sliding | sliding|quadrangular|triangular
+Neochords PTFE | neochord|PTFE|Gore-?Tex
+Ring choice and size | ring
+SAM prevention | SAM\b|systolic anterior
+Edge-to-edge Alfieri | Alfieri|edge-to-edge
+Saline test, echo coaptation 8 mm | saline|coaptation
+Anterior leaflet | anterior
+Barlow | Barlow
+Recurrence/volume outcomes | recurren|durab
+Commissural, calcified annulus | commissur|calcif
+Acceptable residual MR | residual|mild
+@ 114
+Perceval, Intuity design | Perceval|Intuity
+Indications | indicat|small root|high risk
+Contraindication bicuspid Sievers 0, annulus/STJ ratio | bicuspid|contraind|sinotubular
+Pacemaker rate | pacemaker
+Steps collapsing guiding sutures | suture|balloon
+PVL | leak
+PERSIST-AVR | PERSIST
+Clamp time | clamp
+Thrombocytopenia | platelet|thrombocytop
+@ 115
+J mini to 3rd/4th space | fourth|third|4th|3rd|J-shaped|J incision
+RAT criteria: aorta right of sternum, distance | right of the stern|10 cm
+Cannulation central or femoral | femoral|cannul
+Vent, CO2 | vent|CO2|CO₂
+Pacing wire before unclamping | wire
+Conversion | conver
+Evidence trials | trial|random
+Intercostal/RIMA injury | RIMA|internal (mammary|thoracic)
+Longer clamp | longer|clamp time
+@ 116
+4th ICS working port | fourth|4th
+Femoral cannulation, SVC | femoral|jugular
+Endoballoon or Chitwood; aorta <40 | 40 mm|endoaortic|Chitwood
+Contraindications AR, lung, PVD, MAC | contraind|unsuitable|calcif
+UK Mini Mitral result | UK Mini|12 weeks
+Complications: phrenic, leg, dissection, lung oedema | phrenic|dissection
+Robotic | robot
+Stroke retrograde | stroke
+Conversion | conver
+@ 117
+Age/ risk indications | 70|risk
+CT sizing: annulus perimeter, coronary height 10 mm | coronary height|10 mm|perimeter
+Access: femoral 5.5 mm, axillary, carotid, transapical, transaortic, transcaval | transapical|carotid|axillary|transcaval
+Complications: PVL, PPM, annular rupture, coronary obstruction | annular rupture|coronary obstruct
+PARTNER 3, Evolut | PARTNER|Evolut
+Bicuspid | bicuspid
+AR off label JenaValve | regurgitation
+Emergency surgery role | emergency|conversion|bail
+VIV, BASILICA | BASILICA|valve-in-valve
+Antithrombotic | antiplatelet|aspirin
+@ 118
+Mitral TEER criteria | TEER|edge-to-edge
+COAPT, MITRA-FR, RESHAPE | COAPT|RESHAPE
+TMVR, LVOT obstruct | LVOT|neo-LVOT
+PMC Wilkins | Wilkins|commissurotomy
+Tricuspid TRILUMINATE, EVOQUE TRISCEND | TRILUMINATE|TRISCEND|EVOQUE
+Pulmonary Melody/Sapien | Melody|pulmonary
+PVL plugging | paravalvular
+Valve in ring/MAC | ring|MAC
+Surgery after failed TEER | failed|after

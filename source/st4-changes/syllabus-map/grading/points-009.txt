@@ -1,0 +1,186 @@
+@ 145
+Infraclavicular incision, pectoralis | pectoralis|infraclavic
+Brachial plexus protect | plexus
+Graft 8 mm side graft v direct | 8 mm|side graft|side-arm
+Right arm pressure overestimate | left radial|hyperperfus|arm
+Contra: dissected, small | dissect|small|contraind
+Steps and repair | purse|suture|clamp
+Innominate/carotid options | innominate|carotid
+@ 146
+Cannulation choice | axillary|femoral
+Resect entry, open distal | open distal|entry
+Root: resuspend, Bentall, glue | resuspen|commissur|glue
+Felt neomedia | felt|neomedia
+Total arch criteria | total arch
+Malperfusion check after clamp | malperfusion|false lumen
+Brain protection | cerebral|brain
+Mortality 17% UK | mortality
+Bleeding | bleed|haemosta
+AMDS/FET options | AMDS|frozen|stent
+@ 147
+Bentall button | button
+Cabrol | Cabrol
+Homograft / biologic conduit | homograft|bioprosth|Bio-?Bentall
+Sizing | siz
+Coronary button bleeding/kinking | kink|tension|bleed
+Proximal suture everted/pledget | pledget|interrupted|annul
+Mortality | mortality
+Conduction & relation | membranous|conduct
+Redo root mobilise | redo|mobil
+@ 148
+Total arch: island v branched | island|branched
+Elephant trunk | elephant
+Zone 2 | zone 2
+Recurrent nerve | recurrent
+Order of anastomoses brain first | first|order
+Cannulation/temperature | °C|axillary
+Cerebral perfusion | cerebral
+Stroke and mortality rates | stroke|mortality
+LSA | subclavian
+@ 149
+Thresholds 55 / with AVR 45 | 55|45
+Supracoronary graft STJ sizing | sinotubular|STJ|supracoronary
+Hemiarch open distal | hemiarch
+Wrap/reduction | wrap|aortoplasty
+Cannulation beyond | cannul|arch
+Graft length/kink | length|kink
+Mortality | mortality
+Bleeding/felt | felt|bleed|haemosta
+@ 150
+David reimplant v Yacoub remodel | reimplant|remodel
+Selection: cusps quality, effective height | effective height|cusp
+Graft size calc | graft siz|size
+Cusp repair plication | plicat|free margin
+Freedom from reop | freedom
+Marfan | Marfan
+Annular dissection steps | annul
+Bicuspid | bicuspid
+Testing by echo: coapt above annulus | coaptation
+@ 151
+Myxoma site septum, Carney | Carney|septum|fossa
+Embolism/urgent | embol|urgent
+Technique no-touch, biatrial, septal cuff | septal|biatrial|margin
+Papillary fibroelastoma indications | fibroelastoma
+Sarcoma angiosarcoma right atrium | sarcoma
+Secondary; renal cell IVC | renal|metasta|secondary
+Lymphoma | lymphoma
+Recurrence rate | recurr
+Children rhabdomyoma, fibroma | rhabdomyoma|fibroma
+Imaging CMR | CMR|MRI
+@ 152
+Risk classes ESC high/intermediate | intermediate|high.risk
+Systemic lysis dose | alteplase|thrombolysis
+Contraindicated lysis | contraind
+Embolectomy indications/mortality | embolectomy
+Catheter-directed HI-PEITHO | catheter
+ECMO | ECMO
+Anticoag duration | 3 months|three months
+IVC filter | filter
+RV strain troponin | troponin|RV
+Echo signs | McConnell|echo|TAPSE
+@ 153
+Definition mPAP >20, PVR >2, 3 months anticoag | 3 months|20 mmHg|PVR
+VQ | V/Q|perfusion scan
+PEA: DHCA 20 min, plane | endarterectomy
+Levels Jamieson/San Diego | level|type I
+Mortality UK Papworth | mortality|Papworth
+Riociguat | riociguat
+BPA | balloon
+Reperfusion oedema; airway bleeding ECMO | reperfusion
+Residual PH | residual
+@ 154
+Epicardial, leadless, S-ICD | leadless|subcutaneous
+Coronary sinus CRT LV lead fail: surgical | resynch|left ventricular lead|LV lead
+Pocket haematoma/ infection | infection|haematoma
+Perforation & tamponade | perforat|tamponade
+Extraction laser mortality | extract|laser
+Twiddler, fracture | twiddler|fracture|dislodge
+Conduction system pacing | His|left bundle|conduction system
+Upgrade | upgrade|pacing-induced
+@ 155
+Gradients 30 / 50 mmHg | 50 mmHg|30 mmHg
+Medical beta, mavacamten | mavacamten|aficamten
+SAM mechanism Venturi | systolic anterior|drag
+Alcohol ablation v myectomy | alcohol
+ICD risk | sudden|ICD
+Genetics sarcomere | sarcomer|gene
+Mitral abnormalities | mitral
+Apical/mid ventricular | apical|mid.?ventric
+Septum under 18 mm | thickness|15 mm|18 mm|thin
+@ 156
+Triggers pulmonary vein | pulmonary vein
+Substrate fibrosis | fibrosis
+Autonomic | autonomic|vagal
+Electrical remodelling AF begets AF | begets|remodel
+Atrial size, mitral | stretch|size|mitral
+Inflammation post op | inflamm|surgery
+Rotors/re-entry | re-?entr
+@ 159
+Pocket infection: total extraction | extract|remov
+Lead endocarditis vegetations size | vegetation|20 mm|2 cm
+Re-implant timing 72 h | 72|14 days|re-?implant
+Haematoma don't aspirate | haematoma|aspirat
+Lead perforation mgmt | perforat
+SVC stenosis | vena cava|SVC|venous
+Antibiotics durations | weeks|days|antibiotic
+TR lead related | tricuspid
+Loss of capture algorithm | capture|threshold
+Theatre standby | standby|surgical|sternotomy
+@ 161
+Bicaval cannulation, no handling | bicaval|manipul|handling
+Full thickness septum with stalk | septum|full.thickness|stalk
+Patch | patch
+Examine all chambers | chambers|inspect
+Fibroelastoma shave | fibroelastoma
+Sarcoma autotransplant | autotransplant|sarcoma
+IVC tumour thrombus approach | IVC|cava|renal
+Minimally invasive | minimal|thoracotomy|robot
+Recurrence follow-up | recurr|follow
+@ 162
+Indications | contraind|shock|failed
+Normothermic beating | beating|normotherm
+Arteriotomy main PA, right between aorta and SVC | SVC|superior vena cava|main pulmonary
+Extract under vision, no Fogarty blind | forceps|Fogarty|vision
+RA/RV/PFO check | foramen|PFO|right atri
+RV support after, ECMO | ECMO|right ventric
+Mortality | mortality
+Anticoag after; filter | filter|heparin|anticoag
+@ 163
+Approach: thoracotomy, subxiphoid, VATS | thoracotomy|subxiph|VATS|thoracoscop
+Steroid lead suture-on v screw | steroid|screw|suture
+LV lateral wall target | lateral|obtuse|marginal
+Thresholds | threshold|V\b
+Indications venous access, child, prosthetic TV | venous access|child|tricuspid
+Lead fracture/longevity | fracture|longev|surviv
+Tunnel/pocket | pocket|tunnel|abdom
+Coronary strangulation kids | strangul|coronary
+@ 164
+Indication class I | infection|indicat
+Risk dwell >1y | year|dwell
+Laser, mechanical, femoral snare | laser|snare
+Complication SVC tear, 1-2% major; balloon bridge | SVC|superior|tear
+Vegetation >2 cm open or aspiration | vegetation|aspirat
+Standby surgeon, sternotomy | surg|sternotomy
+Timing of reimplant | re-?implant|contralateral
+Blood cultures & TOE | culture|TOE
+Leadless temp bridging | temporary|leadless
+@ 165
+Aortotomy view | aortotomy
+Resection start below right cusp nadir, leftward | right coronary|nadir|commissur
+Depth / length to papillary base | papillary|apex|length
+Avoid conduction - LBBB, VSD | bundle|septal defect|block
+Mitral secondary chords, plication | chord|plicat|mitral
+TOE after gradient; isoprenaline | gradient|provoc|isoprenaline
+Results mortality <1% | mortality
+Apical approach | apical
+Coronary fistula | fistula
+@ 166
+Cox IV stand-alone | Cox
+Thoracoscopic FAST trial | FAST|thoracoscop
+Hybrid convergent CONVERGE | CONVERGE|convergent|hybrid
+CASA-AF | CASA
+Guideline class | class|recommend
+LAA clip | appendage
+Anticoag after | anticoag
+Complications conversions, phrenic, oesophagus | phrenic|complic|oesophag|atrio-oesoph
+Freedom AF | freedom

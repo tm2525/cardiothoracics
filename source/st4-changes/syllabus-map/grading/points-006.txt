@@ -1,0 +1,213 @@
+@ 82
+Degenerative: Barlow v fibroelastic | Barlow|fibroelastic
+Carpentier types I, II, IIIa, IIIb | Carpentier|type III
+Rheumatic features commissural fusion | rheumatic|commissur
+Calcific AS and bicuspid | bicuspid|calcific
+AR: leaflet v root El Khoury | El Khoury|root dilat
+Functional TR mechanism | functional|secondary TR|annular dilat
+Carcinoid, radiation, drugs | carcinoid|radiation|ergot
+Endocarditis | endocarditis
+Atrial functional MR | atrial functional
+@ 83
+Concentric v eccentric hypertrophy, wall stress | concentric|eccentric|wall stress
+AS: diastolic dysfunction, subendocardial ischaemia | diastolic|subendocard
+Chronic AR: volume and pressure, LVESD | LVESD|end-systolic
+Chronic MR: EF masks dysfunction | ejection fraction|masks|overestimat
+MS: LA pressure, PH, RV | pulmonary hypertension|left atrial pressure
+Acute v chronic regurgitation | acute
+Low-flow low-gradient AS, dobutamine | low.flow|dobutamine
+Fibrosis and recovery after surgery | fibrosis|recover|remodel
+Natural history survival after symptoms | symptom
+@ 84
+AS plus MR: when to treat both | mitral regurg
+Combined AS/AR: gradients, area | mixed|peak
+MS hides AS severity | underestim|low.flow|mask
+Secondary MR improves after AVR | improve
+Operative mortality double valve | mortality
+Order of operation | order|first
+TAVI plus TEER staged | TEER|staged|transcatheter
+TR at left sided surgery 40 mm | 40 mm|annul
+Triple valve | triple|three valves
+@ 85
+Coronary angiography before valve surgery / CT | angiogra|CT
+Threshold stenosis to graft 70%/50% | 70%|50%
+AVR+CABG v TAVI+PCI NOTION-3, ACTIVATION | NOTION-3|ACTIVATION|TCW|TAVI
+Cardioplegia order, distals first | distal|order|cardiopleg
+Moderate AS at CABG | moderate
+Mortality combined | mortality
+Ischaemic MR at CABG | ischaemic
+Mammary delivery | mammary
+@ 86
+Classification paroxysmal, persistent | paroxysmal|persistent
+Mechanism pulmonary veins, remodelling | pulmonary vein|re-entry|remodel
+CHA2DS2-VA | CHA
+Rate v rhythm | rate control|rhythm control
+Anticoag with mitral stenosis/mech valve | mitral stenosis|mechanical|INVICTUS
+Postop AF incidence and timing | 30%|day 2|incidence|third|postoperative
+Ablation indications | ablation|maze
+VT/other, WPW | ventricular tachy|WPW|accessory|flutter
+LAA closure LAAOS III | LAAOS|appendage
+@ 87
+Duke 2023 criteria | Duke
+Organisms; culture negative | staphyl|culture.negative|Coxiella
+Indications: HF, uncontrolled, embolic >10 mm | 10 mm|uncontrolled
+Timing emergency, urgent | urgent|emergency
+Stroke and timing of surgery | stroke|haemorrhag
+PET-CT prosthetic | PET
+Early v late PVE | prosthetic
+POET oral step-down | POET|oral
+Right sided | right.sided|tricuspid|20 mm
+Prophylaxis | prophyla
+Endocarditis team | endocarditis team|team
+@ 88
+AS severe: Vmax 4, mean 40, AVA 1.0 | 40 mmHg|4 m/s|4.0 m/s|1\.0 cm
+MR severe: EROA 40, RVol 60 | EROA|60 mL
+MS severe area 1.5 | 1\.5 cm
+AR severe VC 6 | vena contracta
+TR grading torrential | torrential|massive
+Dobutamine, CT calcium 2000/1200 | calcium score|1,?200|dobutamine
+Exercise test, BNP | exercise|BNP
+Cath when discordant | cathet|discordan
+CMR | CMR|magnetic resonance
+@ 89
+AS symptoms; asymptomatic Vmax 5, BNP, LVEF 50/55 | asymptomatic
+AR LVESD 50, LVEF 50/55, LVESDi 22-25 | 50 mm|LVESD
+Primary MR LVESD 40, LVEF 60, AF, SPAP 50 | 60%|40 mm
+MS area 1.5 & PMC | 1\.5|commissurotomy
+TR | tricuspid
+Early surgery trials: RECOVERY, EARLY TAVR, AVATAR | RECOVERY|EARLY TAVR|AVATAR|EVOLVED
+TAVI v SAVR age 70 2025 | 70 years|age
+Secondary MR TEER criteria | TEER|secondary
+@ 90
+EuroSCORE II variables | EuroSCORE II
+STS PROM | STS
+TRI-SCORE | TRI-SCORE
+Discrimination AUC, calibration | calibration|AUC|c-statistic
+Frailty | frail
+Limitations: not for TAVI / liver | overestimat|underestimat|limit
+Endocarditis scores | endocarditis
+Low/intermediate/high cut-offs | 4%|8%
+@ 91
+Mechanical v tissue age thresholds 60/65 | 60|65
+Ross | Ross
+Repair v replace mitral survival | repair
+Reop valve-in-valve strategy | valve-in-valve
+Anticoagulation implications, pregnancy | pregnan|warfarin|INR
+Structural deterioration risk by age | deteriorat
+Homograft | homograft
+PPM iEOA 0.65, 0.85 | 0\.65|0\.85|mismatch
+PARTNER/evidence tissue v mech | trial|hazard|survival
+Aortic repair | aortic.{0,20}repair|valve-sparing
+@ 92
+Pyrolytic carbon | pyrolytic
+Bileaflet hinge, washing jets | hinge|washing
+Bovine pericardium v porcine, glutaraldehyde, anticalcification | glutaraldehyde|pericardi
+Supra-annular, stented, stentless | supra-annular|stentless
+EOA, sizing labelling | effective orifice|EOA|label
+On-X, INR target | On-X
+Nitinol/ cobalt TAVI frames | nitinol|cobalt
+Ball and cage, tilting disc | tilting|ball
+MRI safety | MRI
+New RESILIA tissue/polymer | RESILIA|polymer
+@ 93
+SVD/definitions VARC-3 BVD | structural|BVD|VARC
+Thrombosis: fluoroscopy, thrombolysis v surgery | thromboly|fluoroscop
+Slow-infusion tPA | slow|low-dose|alteplase
+Leaflet thrombosis HALT | HALT|hypoatten|subclinical
+Paravalvular leak closure | paravalvular|leak
+Pannus | pannus
+PVE rate | endocarditis
+Bleeding rate per year | per year|bleed
+Haemolysis | haemoly
+@ 94
+Epicardial wire positions, thresholds | threshold|wire
+Mode DDD, AAI, VOO | DDD|VVI|VOO
+Pacing indications after AVR/TAVI; day | TAVI|after valve|5 days|7 days
+CRT indications | CRT|resynch|LBBB
+ICD | ICD|defibrill
+Leads and tricuspid, extraction | extraction|lead
+Leadless, conduction system pacing | leadless|His|left bundle
+Complications pneumothorax, perforation | pneumothorax|perforat
+Loss of capture, sensing troubleshooting | capture|sens
+@ 95
+Maze lesion set Cox IV | Cox
+Energy bipolar RF, cryo | cryo|radiofrequency|bipolar
+Box lesion, mitral isthmus, cavotricuspid | box|isthmus
+Freedom from AF | freedom
+Pacemaker risk | pacemaker
+Concomitant recommendation class | class I|Class
+Thoracoscopic stand-alone, hybrid CONVERGE | thoracoscop|CONVERGE|hybrid
+LAA occlusion | appendage
+Test block exit/entrance | entrance|exit|conduction block
+VT surgery | ventricular tachycard|aneurysm
+@ 96
+Murmur of AS and severity signs | slow.rising|second sound|ejection systolic
+AR signs | Corrigan|collapsing|wide pulse
+MS signs opening snap | opening snap
+MR | pansystolic
+TR: v waves, pulsatile liver | V wave|v wave|pulsatile liver|neck vein
+Dynamic manoeuvres, HOCM | Valsalva|squat|stand
+Endocarditis stigmata | splinter|Janeway|Osler
+NYHA, frailty, dental | dental|frail|NYHA
+Risk scoring | EuroSCORE
+@ 97
+Dominance | dominan
+Views LAO RAO cranial caudal | caudal|cranial
+Anomalous circumflex with valve surgery | anomal
+Anterior LMS / ostial disease | ostial|left main
+FFR/iFR in AS | FFR|iFR
+CT coronary instead | CT
+Calcium/ porcelain aorta seen | calcif|porcelain
+Grafts patency redo | graft
+@ 98
+Peak-to-peak gradient v mean | peak-to-peak|mean gradient
+Gorlin, Hakki | Gorlin|Hakki
+V wave MR | v wave|V wave
+Wide pulse, LVEDP AR | LVEDP|end-diastolic
+PVR, reversibility | PVR|resistance
+Square root, constrict v restrict | square root|dip|restrict
+Low output calc pitfalls | low output|low flow|thermodilution|Fick
+LVOT obstruction pullback Brockenbrough | Brockenbrough|pullback|LVOT
+@ 99
+Repair assessment: coaptation 8 mm, gradient | coaptation
+SAM | SAM\b|systolic anterior
+PVL post bypass | paravalvular|leak
+Views ME LAX, commissural, TG | commissural|transgastric|long.axis
+Annulus sizing | annul
+PISA/EROA | PISA|EROA
+AR pre: pressure half time | half.time
+Continuity eq | continuity|LVOT
+RV/TV: annulus, TAPSE | TAPSE|tricuspid
+De-airing | air
+@ 100
+Empirical regimen | empiric|empirical
+Strep: penicillin/ceftriaxone 4 wk | ceftriaxone|penicillin
+MSSA flucloxacillin, MRSA vanc/dapto | flucloxacillin|vancomycin|daptomycin
+PVE rifampicin gentamicin | rifampicin|gentamicin
+Enterococcus amox+ceftriaxone | enterococc|ampicillin|amoxicillin
+Oral step POET; OPAT | oral|OPAT|outpatient
+Duration count from surgery | weeks
+Fungal | fung|candida
+Monitoring: failure triggers | repeat|blood cultures|echo
+@ 101
+AV groove rupture | groove
+LV free wall / posterior | rupture
+SAM after repair management | SAM\b|systolic anterior
+Circumflex injury | circumflex
+Heart block | block|pacemaker
+PVL/haemolysis | paravalvular|haemolys
+Stroke | stroke
+Root/annulus rupture, LVOT obstruction | LVOT|annular
+Pannus thrombosis stuck leaflet | stuck|leaflet|thrombos
+Coronary ostial obstruction after AVR | ostial|ostium
+@ 102
+INR targets by valve/position | 2\.5|3\.0
+Bioprosthetic 3 months | 3 months|three months
+DOAC contraindicated in mech: RE-ALIGN, PROACT Xa | RE-ALIGN|PROACT|dabigatran|apixaban
+High INR management vitamin K | vitamin K
+PCC dose | PCC|prothrombin complex
+Bridging | bridg
+Pregnancy warfarin 5 mg | pregnan
+ICH restart timing | intracranial|restart
+TAVI single antiplatelet POPular | POPular|TAVI
+DOAC with tissue valve AF: RIVER, ENAVLE | RIVER|ENAVLE|bioprosthe

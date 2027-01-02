@@ -1,0 +1,34 @@
+64 = k20/6- c17/the-first-hours c17/complications c17/patient-blood-management-2024-eacts-eactaic-ebcp-post em3/1- c10/enhanced
+65 c5/conduit-harvest-in-drawings-2 c5/difficult
+67 k22/nerves-course c12/mammary c5/difficult
+71 c6/eacts-2026-iatrogenic-aortic-dissection-consensus-1 c14/cannulation-for-bypass-1
+72 c5/composite c5/difficult k10/coronary-conduit
+73 c12/mammary c5/conduit-harvest-in-drawings-1
+74 c5/converting k41/rooby
+75 c5/converting
+76 c5/converting c5/coronary-surgery-indications
+77 c5/right-ventricular
+79 g11/ebstein g10/congenital-mitral
+80 c2/tricuspid-valve-anatomy c19/reading-pressure-traces-part-3 c4/aortic-valve-repair-and-valve-sparing
+81 c13/arrhythmias
+82 k25/valve-classifications c1/types-of-mitral
+83 c13/haemodynamic-management c19/reading-pressure-traces-part-3
+84 c4/triple-valve
+92 c4/triple-valve
+93 c10/esc-eacts-2025-valvular-heart-disease-guidelines-pros c9/prosthetic-valves-washing
+94 c18/device-implantation c18/alternatives
+95 c7/surgery-for-ventricular
+96 c4/at-the-bedside
+97 c1/mitral-valve-re-repair-mechanisms
+98 c17/pulmonary-artery-catheter
+99 k1/toe-in-theatre
+100 c8/esc-2023-endocarditis-empirical
+101 c1/mitral-valve-re-repair-mechanisms c4/triple-valve c9/prosthetic-valves-washing
+102 c4/valve-disease-in-pregnancy
+104 c18/hypertrophic-obstructive-cardiomyopathy-part-5
+105 k37/mitral-tricuspid
+109 c4/aortic-root-surgery c9/thresholds-ct
+110 c20/taking-out
+111 c8/surgical-management-of-infective-endocarditis-part-1
+117 c20/tavi-for c20/taking-out
+118 c1/mitral-regurgitation-and-stenosis

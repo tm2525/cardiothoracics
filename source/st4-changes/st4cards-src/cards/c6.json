@@ -4611,5 +4611,68 @@
   "sec": "Type A dissection: how far to go in the arch (hemiarch, AMDS, frozen elephant trunk and the rest)",
   "src": "Hasami 2025, Eur J Cardiothorac Surg",
   "tag": "technique"
+ },
+ {
+  "q": "Results of open thoracoabdominal repair in the largest series?",
+  "a": "- 3,309 repairs: death **7.5%**, paraplegia or weakness **5.4%**\n- Permanent renal failure 5.7%, stroke 2.2%\n- One very large centre",
+  "sec": "Open thoracoabdominal repair: the operation, and care after it",
+  "src": "Coselli 2016 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Evidence for spinal drainage in thoracoabdominal repair?",
+  "a": "- Trial: deficit **13.0% to 2.6%**\n- Cochrane: limited evidence\n- 1,072-patient study: no association",
+  "sec": "Open thoracoabdominal repair: the operation, and care after it",
+  "src": "Coselli 2002; Khan 2012; Yoshitani 2023 (abstracts)",
+  "tag": "advanced"
+ },
+ {
+  "q": "New leg weakness 12 hours after thoracoabdominal repair. What do you do?",
+  "a": "- **Mean pressure over 90**\n- Drain to about 10 mmHg, not too fast\n- Fix haemoglobin, oxygen, output\n- Scan for a spinal haematoma",
+  "sec": "Open thoracoabdominal repair: the operation, and care after it",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Why divide the diaphragm around its edge?",
+  "a": "- Spares the **phrenic nerve** branches\n- Leave a 2 to 3 cm rim to sew back",
+  "sec": "Open thoracoabdominal repair: the operation, and care after it",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Should you revascularise the left subclavian before covering it with a stent?",
+  "a": "- **Yes when you can plan**: one pooled analysis, stroke 5.4 v 7.8%\n- **Must**: LIMA graft, dominant left vertebral, arm fistula, long coverage",
+  "sec": "Left subclavian, trauma timing, and frozen elephant trunk in numbers",
+  "src": "Huang 2018 (abstract); standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Early or delayed stenting for blunt aortic injury?",
+  "a": "- **Delayed** if stable: 4.4 v 8.8% mortality after matching\n- Control pressure meanwhile\n- Ruptured: now",
+  "sec": "Left subclavian, trauma timing, and frozen elephant trunk in numbers",
+  "src": "Romijn 2023 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "How do you diagnose Marfan syndrome with no family history?",
+  "a": "- Root **Z-score 2 or more** plus one of: dislocated lens, FBN1 variant, systemic score 7 or more",
+  "sec": "Marfan criteria, giant cell aortitis, infected aneurysm and wrapping",
+  "src": "von Kodolitsch 2015",
+  "tag": "advanced"
+ },
+ {
+  "q": "The ascending aorta you replaced shows giant cell aortitis. What next?",
+  "a": "- Rheumatology, think about steroids\n- **Image the whole aorta and keep following it**: about 1 in 8 had more aortic surgery by 10 years",
+  "sec": "Marfan criteria, giant cell aortitis, infected aneurysm and wrapping",
+  "src": "Hosseini 2024 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Stent or open repair for an infected aortic aneurysm?",
+  "a": "- Stent: lower early death (6.5 v 15.9%), **more late sepsis**\n- Similar survival at 1 and 5 years\n- Long antibiotics",
+  "sec": "Marfan criteria, giant cell aortitis, infected aneurysm and wrapping",
+  "src": "Li 2024 (abstract)",
+  "tag": "advanced"
  }
 ]

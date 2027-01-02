@@ -1,0 +1,246 @@
+@ 119
+Oxygen use falls about 7% per C, Q10 | Q10|7%|metabolic rate
+Safe arrest times by temperature | 20 min|30 min|safe
+Temperature bands mild/moderate/deep | moderate|profound
+Clotting effect platelets | platelet
+pH strategy | alpha-stat
+Oxyhaemoglobin shift, viscosity | viscos|curve
+Cooling/rewarming rate & gradient | 10 ?°C|gradient|rewarm
+Arrhythmia/VF temperature | fibrillat
+Drug metabolism/glucose | glucose|drug
+@ 120
+Arch branches and variants bovine | bovine|variant
+Pericardial sinuses | oblique sinus|transverse sinus
+Phrenic, vagus and recurrent course | recurrent
+Coronary origins | coronary
+SVC, azygos, innominate vein | azygos|innominate vein
+Zones Ishimaru | zone 2|Ishimaru|zone 0
+Aberrant right subclavian/Kommerell | aberrant|Kommerell
+Ligamentum/isthmus | ligament|isthmus
+@ 121
+Femoral triangle order NAVY | nerve, artery|lateral to medial|triangle|lateral
+Axillary artery parts, brachial plexus | brachial plexus|pectoralis
+Saphenofemoral junction | saphen
+Radial/ulnar | radial|ulnar
+Carotid sheath, hypoglossal | carotid
+Iliac, external retroperitoneal | iliac
+Popliteal/compartments fasciotomy | compartment|fasciotom|poplit
+Intercostal/ internal thoracic | internal thoracic|mammary
+@ 122
+Anterior spinal and posterior spinal arteries | anterior spinal
+Adamkiewicz T8 to L1 | Adamkiewicz|T8|T9
+Collateral network concept | collateral
+Left subclavian/hypogastric contribution | subclavian|hypogastric|iliac
+Perfusion pressure MAP minus CSF | CSF|spinal.{0,20}pressure
+Risk factors paraplegia extent | extent|coverage|length
+Delayed paraplegia | delayed
+CT identification | CT
+@ 123
+Medial degeneration | medial degenerat|cystic medial|elastic
+Marfan FBN1, Loeys-Dietz TGFBR, vEDS COL3A1 | FBN1|TGFBR|COL3A1
+Bicuspid aortopathy | bicuspid
+Atherosclerotic | atheroscl
+Aortitis giant cell, Takayasu, syphilis | giant cell|Takayasu
+Infective/mycotic | mycotic|infective|infected
+Gene panel testing & thresholds | gene panel|genetic test|gene
+Dissection v IMH v PAU | intramural|penetrating
+Turner | Turner
+@ 124
+Growth 1 mm/yr | mm (a|per) year|mm/year
+Size risk 6 cm | 6 cm|60 mm|hinge
+Thresholds 55/50/45 | 55 mm|5\.5 cm
+Indexes height ASI | index|height
+Rapid growth trigger 3 mm/yr | 3 mm|5 mm|rapid
+Descending threshold 55-60 | descending
+Surveillance interval | surveill|every
+Lifestyle/BP/fluoroquinolones | fluoroquinolone|beta.?blocker|blood pressure
+Type B late aneurysm | type B|false lumen
+@ 125
+How to measure: double oblique, leading edge v inner | inner|leading.edge|double.oblique|perpendicular
+ECG gating | gat
+Report segments | segment
+MRI role | MRI|CMR
+Genetic work up | gene|famil
+Preop coronary, carotid, lung | coronary
+Adamkiewicz imaging | Adamkiewicz|spinal
+Malperfusion on CT | malperfusion
+@ 126
+CSF drain pressure 10 | 10 mm|CSF
+MEP/SSEP | evoked
+Left heart bypass / partial | left heart bypass
+Antegrade cerebral 8-12 mL/kg | mL/kg
+NIRS | NIRS|near.infrared
+Temperature | °C
+Staged repair | stage
+Root, arch, descending operations | David|arch|Bentall
+Visceral/renal cold perfusion | renal|visceral
+GOT ICE | GOT ICE
+Reimplant intercostals | intercostal
+@ 127
+Stanford/DeBakey/TEM | TEM|DeBakey
+Immediate therapy HR 60 SBP 120 | 60|120
+Mortality per hour; GERAADA | per hour|GERAADA
+Malperfusion first strategies PENN | Penn|malperfusion
+D-dimer ADD-RS | D-dimer|ADD
+IMH / PAU | intramural|penetrating
+Type B complicated indications | complicated
+Hemiarch v total | hemiarch
+Coma, age | coma|octogen|elder|age
+Iatrogenic | iatrogenic
+Follow up | follow
+@ 128
+Grades I to IV | grade
+Blood pressure control / delay | impulse|beta|blood pressure
+TEVAR v open figures | TEVAR
+LSA cover | subclavian
+CXR signs | mediastinum|apical cap
+Open: clamp and sew v left heart | left heart|clamp
+Timing with brain injury, heparin | heparin|delayed|24 h
+Young patients graft sizing long term | oversiz|young|size
+@ 129
+Crawford/Safi extents | Crawford|extent
+Threshold 60 mm | 60 mm|6\.0|6 cm|55 mm
+Incision 8th space, diaphragm division | diaphragm|thoracoabdominal incision|interspace
+Visceral reattach: island/branches | visceral|celiac|coeliac
+Cold crystalloid renal | cold|renal
+Paraplegia rate/extent | paraplegia
+Mortality | mortality
+Branched endografts | fenestrated|branched
+CSF drain | CSF
+Crush intercostals | intercostal
+@ 130
+Definition arch involvement B | arch
+TEM / SVS-STS zones | zone|TEM
+Entry in the arch | entry|tear
+Management urgent triggers | malperfusion|rupture
+FET/debranch and TEVAR | frozen|debranch|TEVAR
+Mortality medical | mortality
+Retrograde type A | retrograde
+@ 131
+Indications | indicat|entry|arch
+Zone 2 anastomosis | zone 2|zone 3
+Spinal injury and length of stent, T8 | spinal|T8|10 cm
+Sizing by true lumen | siz|true lumen
+LSA handling | subclavian
+Distal reintervention/ dSINE | dSINE|reinterven|new entry
+Evidence trial/outcomes | mortality|%
+Perfusion distal lower body early | lower body|antegrade|perfus
+Thoraflex/Evita devices | Thoraflex|E-vita
+@ 132
+Zone 0,1,2 bypass types | zone 1|zone 0
+Carotid-subclavian technique | carotid.subclavian
+Stroke risk | stroke
+Retrograde type A after zone 0 | retrograde
+Sidebiting clamp | clamp|sternotomy
+LSA revasc indications | indicat|vertebral|LIMA|dialysis
+Chimney/branched devices | chimney|branched
+Landing zone length 2 cm | 20 mm|2 cm|landing
+@ 133
+Mortality elective/emergency root | mortality
+Stroke | stroke
+Paraplegia | paraplegia|spinal
+Recurrent nerve | recurrent
+Survival long-term | survival
+Endoleak types | endoleak
+Graft infection | graft infection
+Reintervention | reinterven|reoperat
+Respiratory/renal | renal|respirat
+@ 134
+Anatomic suitability landing | landing|neck
+Type B INSTEAD-XL | INSTEAD|ADSORB
+Endoleak I-V | type II|endoleak
+Retrograde dissection | retrograde
+Access complications | access|iliac
+Medical therapy beta | beta|blood pressure
+Oversizing 10-20% | oversiz
+Stroke, LSA | subclavian
+Surveillance | surveill|follow-up
+@ 135
+BP target | 130|blood pressure
+Statin LDL | LDL|statin
+Smoking | smok
+Antiplatelet in atheroma | aspirin|antiplatelet
+Diabetes | diabet|SGLT2
+Heritable | gene|herit|famil
+Fluoroquinolone | fluoroquin
+Exercise/lifting | lift|exercise
+@ 136
+Pulse deficit, BP both arms | both arms|pulse
+Marfan features Ghent | Ghent|Marfan|systemic score
+Family | famil
+Scores | EuroSCORE|score
+Lung function for TAA | lung function|FEV1|spirom
+Frailty | frail
+Claudication/ bruits | bruit|claudic|ankle
+Aortic regurg murmur | diastolic
+@ 137
+LAO view opens arch | LAO|left anterior oblique
+False lumen signs | false lumen|true lumen
+Endoleak on DSA | endoleak
+Traumatic | traumatic|isthmus
+AR grading Sellers | Sellers|regurg
+Adamkiewicz | Adamkiewicz|spinal
+Risks contrast | contrast|stroke
+@ 138
+Flap true v false lumen | true lumen|false lumen
+Blind spot | blind
+Mechanism of AR El Khoury | mechanism|prolapse|type II
+Measurements annulus, sinus, STJ | sinotubular|STJ
+Atheroma grading | atheroma
+Pericardial effusion | effusion|tamponade
+Artefact mimic | artefact|artifact|reverberation
+Cannulation check | cannul|wire
+@ 139
+True/false lumen beak, cobweb | beak|cobweb
+Motion artefact gating | gat|motion
+IMH hyperdense | intramural|hyperdens
+Branch static v dynamic | static|dynamic
+Endoleak phases | endoleak|delayed phase
+Measuring | measur|diameter
+Root/coronaries | coronary
+Aberrant arch | aberrant|variant|bovine
+Rupture signs | rupture|haemothorax|crescent
+@ 140
+Black blood / bright blood/ gadolinium | gadolinium|black.blood|angiograph
+MR when: surveillance young, no radiation | radiation|surveill
+4D flow | 4D
+IMH T1 | T1|intramural
+Contra | contraind|pacemaker|claustro
+Wall inflammation aortitis | aortitis|inflamm
+Measurement | measur
+@ 141
+BP targets after dissection/TAAA MAP 80-90 | MAP|mean arterial
+Spinal rescue COPS protocol | COPS|drain
+Neuro obs; paraplegia delayed | delayed|leg
+Bleeding coagulopathy | bleed|coagul
+Renal/visceral ischemia lactate | lactate|renal
+Chest drain CSF complications | haematoma|subdural|CSF
+Beta blocker / antihypertensives | labetalol|esmolol|beta
+@ 142
+Endoleak, mgmt | endoleak
+Paraplegia rescue | paraplegia
+Graft infection: omentum, homograft | omentum|graft infection
+Fistula aorto-oesophageal/bronchial | fistula
+Malperfusion persisting | malperfusion
+Recurrent nerve palsy | recurrent
+Pseudoaneurysm | pseudoaneurysm|false aneurysm
+Stroke after arch | stroke|brain
+dSINE | dSINE|new entry
+@ 143
+LA to femoral circuit | left atri|pulmonary vein
+Flow and pressure targets upper/lower | mL/kg|L/min|mean|pressure
+Heparin dose low, ACT | ACT|heparin
+Advantage and limits | no oxygenator|cannot|advantag
+Partial CPB fem-fem alternative | femoral
+Temperature 32-34 | 3[0-4] ?°C|hypotherm
+Complications/conversion | arrhythm|convers
+@ 144
+Unilateral v bilateral ACP | bilateral
+Flow pressure 10 mL/kg, 50-60 mmHg | mL/kg
+RCP pressure 25 | 25 mm|retrograde
+Times safe DHCA | minutes
+NIRS monitor | NIRS|near.infrared
+Temperature guideline | 2[0-8] ?°C
+Trial evidence | GOT ICE|trial|random
+Innominate cannulation | innominate|axillary
+Ice, steroids | ice|steroid

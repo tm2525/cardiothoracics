@@ -733,5 +733,33 @@
   "sec": "Robotic cardiac surgery: EACTS 2026 minimum standards",
   "src": "EACTS robotic consensus 2026 (ezag187), web extraction",
   "tag": "decision"
+ },
+ {
+  "q": "What mortality do you quote for surgical removal of a TAVI valve?",
+  "a": "- Registry: **11.9% in hospital**, 13.1% at 30 days, 28.5% at 1 year\n- STS database: 18% at 30 days, 2.2 times the predicted figure",
+  "sec": "Taking out a TAVI valve: who, how and what to quote",
+  "src": "Bapat 2021; Fukuhara 2022 (abstracts)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Commonest reasons for removing a TAVI valve?",
+  "a": "- **Endocarditis** 43%\n- Worn out 20%\n- Leak beside the valve 18%\n- Too small 11%",
+  "sec": "Taking out a TAVI valve: who, how and what to quote",
+  "src": "Bapat 2021 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "How do you free a tall self-expanding TAVI valve from the aorta?",
+  "a": "- Clamp and open **above the frame**\n- **Cold saline** softens nitinol\n- Snare the top in, peel down off the wall\n- Check ostia, sinuses, anterior mitral leaflet",
+  "sec": "Taking out a TAVI valve: who, how and what to quote",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "What did ALIGN-AR show?",
+  "a": "- Dedicated TAVI valve for pure AR in **high-risk** patients\n- 1-year mortality 7.7%, almost no residual leak\n- **New pacemaker 21.6%**\n- No surgical comparison",
+  "sec": "TAVI for pure aortic regurgitation",
+  "src": "Makkar 2025 (abstract)",
+  "tag": "advanced"
  }
 ]

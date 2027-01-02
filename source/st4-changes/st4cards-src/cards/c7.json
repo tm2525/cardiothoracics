@@ -719,5 +719,26 @@
   "sec": "Have the lines worked? Testing block in theatre",
   "src": "Benussi 2010 (abstract)",
   "tag": "advanced"
+ },
+ {
+  "q": "What are the steps of surgery for post-infarct ventricular tachycardia?",
+  "a": "- Open the aneurysm, **strip the inner scar**\n- **Freeze the border zone**\n- Rebuild the ventricle, graft arteries\n- Defibrillator afterwards in most",
+  "sec": "Surgery for ventricular tachycardia",
+  "src": "Standard teaching; Liu 2020 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "What did CASA-AF show?",
+  "a": "- Long-standing persistent AF: surgery **no better** than catheter (26 v 28% free of AF at 1 year)\n- More cost, fewer quality-adjusted life years",
+  "sec": "Stand-alone thoracoscopic ablation: FAST and CASA-AF",
+  "src": "Haldar 2020 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "What did long follow-up of FAST show?",
+  "a": "- Better rhythm and fewer repeat ablations with surgery (**13 v 49%**)\n- **No difference** in major events",
+  "sec": "Stand-alone thoracoscopic ablation: FAST and CASA-AF",
+  "src": "Castellá 2019 (abstract)",
+  "tag": "advanced"
  }
 ]

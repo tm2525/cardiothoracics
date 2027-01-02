@@ -2651,5 +2651,40 @@
   "sec": "Right ventricular infarction, and whether to treat the other arteries",
   "src": "Mehta 2019; Böhm 2024 (abstracts)",
   "tag": "advanced"
+ },
+ {
+  "q": "What does coronary endarterectomy add to the risk of CABG?",
+  "a": "- Deaths **risk ratio 1.84**, infarction 1.99, stroke 1.37\n- Another pooled analysis: 5-year survival no different\n- Last resort for a large area with no soft target",
+  "sec": "Difficult coronary targets: endarterectomy, deep arteries and a failing mammary graft",
+  "src": "Hon 2026; Zhang 2024 (abstracts)",
+  "tag": "advanced"
+ },
+ {
+  "q": "What is coronary-subclavian steal and how do you avoid it?",
+  "a": "- Left subclavian narrowing of **75% or more** reverses mammary flow on arm exercise\n- Compare arm pressures before surgery",
+  "sec": "Difficult coronary targets: endarterectomy, deep arteries and a failing mammary graft",
+  "src": "Cua 2017 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "You open the right ventricle while looking for the LAD. What now?",
+  "a": "- Fine pledgeted sutures **under** the artery\n- Check graft flow and the ECG",
+  "sec": "Difficult coronary targets: endarterectomy, deep arteries and a failing mammary graft",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "How dangerous is conversion from off-pump to on-pump CABG?",
+  "a": "- Observed to expected deaths: planned 1.4, **instability 2.7**\n- Do high-risk converters on pump from the start",
+  "sec": "Converting an off-pump case, small-incision results, and second revascularisation",
+  "src": "Keeling 2017 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Patent LIMA to LAD, failed vein grafts, angina. Redo or PCI?",
+  "a": "- **PCI first** if the targets suit\n- Redo if the LAD is unprotected or several grafts failed",
+  "sec": "Converting an off-pump case, small-incision results, and second revascularisation",
+  "src": "Brener 2006 (abstract); standard teaching",
+  "tag": "advanced"
  }
 ]
