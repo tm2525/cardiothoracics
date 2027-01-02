@@ -3141,5 +3141,89 @@
   "sec": "Blood pressure on bypass: high or low target",
   "src": "Vedel 2018 (abstract)",
   "tag": "advanced"
+ },
+ {
+  "q": "Which pump, roller or centrifugal, has better outcomes?",
+  "a": "- Pooled trials: **no significant difference** in haemolysis, bleeding, neurology or death\n- Roller: fixed flow, can burst a clamped line or pump air\n- Centrifugal: flow falls with back pressure, can run backwards if stopped",
+  "sec": "What bypass does to the body, organ by organ",
+  "src": "Saczkowski 2012 (abstract); standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "What oxygen delivery on bypass is the critical value for the kidney?",
+  "a": "- **272 mL/min/m²** (Ranucci 2005)\n- Haematocrit cut-off in that series: 26%\n- Raise flow as well as haematocrit",
+  "sec": "What bypass does to the body, organ by organ",
+  "src": "Ranucci 2005 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Does targeting the patient's own autoregulation limit on bypass help?",
+  "a": "- Delirium **38% v 53%** in a randomised trial of 199 patients\n- Raising flow did not lower the limit, so pressure matters in itself",
+  "sec": "What bypass does to the body, organ by organ",
+  "src": "Brown 2019; Desebbe 2025 (abstracts)",
+  "tag": "advanced"
+ },
+ {
+  "q": "How does haemolysis on bypass injure the kidney?",
+  "a": "- Free haemoglobin **uses up nitric oxide**\n- Vessels constrict\n- Also linked with gut mucosal damage",
+  "sec": "What bypass does to the body, organ by organ",
+  "src": "Vermeulen Windsant 2014 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "How do you predict haematocrit on bypass?",
+  "a": "- Blood volume × Hct ÷ (blood volume + prime + clear fluid)\n- 50 kg woman, Hct 0.33, prime 1,400 mL gives **0.23**",
+  "sec": "Priming, dilution and viscosity: the sums",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Does retrograde autologous priming reduce transfusion?",
+  "a": "- Yes: risk ratio **0.58** in pooled randomised trials\n- Watch for brief low pressure",
+  "sec": "Priming, dilution and viscosity: the sums",
+  "src": "Gupta 2021 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Does acute normovolaemic haemodilution reduce transfusion in heart surgery?",
+  "a": "- **No**: 27.3 v 29.2%, 2,010 patients",
+  "sec": "Priming, dilution and viscosity: the sums",
+  "src": "Monaco 2025 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Alpha-stat or pH-stat: what do the trials show?",
+  "a": "- **Adults:** alpha-stat, less cognitive trouble at 2 months after over 90 minutes (27 v 44%)\n- **Infants, deep hypothermia:** pH-stat, faster brain recovery",
+  "sec": "Alpha-stat and pH-stat: the numbers and the trials",
+  "src": "Murkin 1995; du Plessis 1997 (abstracts)",
+  "tag": "advanced"
+ },
+ {
+  "q": "How much does pH change as blood cools?",
+  "a": "- Rises about **0.015 per 1°C**\n- 27°C: about 7.55 when the 37°C reading is 7.40",
+  "sec": "Alpha-stat and pH-stat: the numbers and the trials",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "How much does arrest cut the heart's oxygen use?",
+  "a": "- **70 to 80% less** than beating empty or fibrillating, at any temperature\n- Cooling adds a smaller saving",
+  "sec": "What the heart muscle uses: beating, empty, fibrillating, stopped",
+  "src": "Buckberg 1977 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "How do you repair a torn coronary sinus?",
+  "a": "- Back on bypass, heart empty, no more retrograde\n- **Pericardial roof** sewn to healthy epicardium around the tear, sealant under it\n- Do not stitch the circumflex",
+  "sec": "Two problems on bypass: high potassium and a torn coronary sinus",
+  "src": "Smith 2022 (abstract); standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Potassium is 7.5 on bypass. What do you do?",
+  "a": "- **Calcium**, insulin with glucose, bicarbonate if acidotic\n- **Zero-balance ultrafiltration** with a low-potassium fluid\n- Stop returning cardioplegia to the reservoir",
+  "sec": "Two problems on bypass: high potassium and a torn coronary sinus",
+  "src": "Heath 2014 (abstract); standard teaching",
+  "tag": "advanced"
  }
 ]

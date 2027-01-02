@@ -1,0 +1,151 @@
+@ 29
+Composition St Thomas, K 16 | 16 ?mmol
+del Nido composition & lidocaine | lidocaine
+HTK single dose 2-3 h and hyponatraemia | hyponatr
+Blood v crystalloid evidence | blood.{0,80}crystalloid
+del Nido trials in adults | (del Nido).{0,400}(trial|random)
+Microplegia | microplegia
+Retrograde pressure <40 and max flow | 40 ?mmHg
+Ostial injury/stenosis | osti
+Warm Heart trial | Warm Heart
+@ 30
+Intermittent cross clamp fibrillation: times | fibrillat.{0,300}min
+Beating-heart on pump (empty) | beating
+Hypothermic fibrillation with no clamp | no.clamp|without (a )?clamp|unclamped
+Contraindications: AR, hypertrophy, calcified aorta | regurg|hypertroph
+Stroke risk of repeated clamping | stroke|atherom
+Evidence v cardioplegia troponin | troponin
+Coronary perfusion during off pump, shunts | shunt
+@ 31
+Optimise before: IABP, statin, continue beta-blocker | statin|IABP|balloon
+Off-pump / timing after MI | after (MI|infarct)|days
+Postop MI definition (Type 5, SCAI) | type 5|SCAI
+ECG, troponin, echo, angiography algorithm | angiograph
+Reperfusion management | reperfus
+Graft failure rates and rescue | graft failure
+Protective volatile evidence | volatile|MYRIAD
+@ 32
+Severe AR: direct ostial + retrograde | ostial
+Patent LIMA redo | (LIMA|mammary)
+Severe LVH | hypertroph
+Acute MI/ischaemia glutamate-aspartate warm | glutamate|aspartate
+RV dysfunction, tricuspid op beating | right ventric
+Persistent left SVC and retrograde | left (superior vena cava|SVC)
+Cold agglutinins | cold agglutin
+Sickle | sickle
+Porcelain aorta | porcelain|calcified aorta
+@ 33
+Cannula types, antegrade needle Y vent | vent
+Retrograde insertion technique and confirmation | coronary sinus
+Coronary sinus injury repair | (sinus).{0,80}(injur|ruptur|tear)
+Pressures for both | mmHg
+Flow rates ml/min | mL/min
+Down the graft delivery | graft
+Direct ostial cannula sizes/injury | osti
+@ 35
+Preop: IABP timing evidence | pre.?op.{0,200}(balloon|IABP)
+Postcardiotomy ECMO survival ~ 30-40% | (surviv|mortal).{0,120}%
+Protected surgery CPMCS definition | protected
+IABP-SHOCK II | IABP-SHOCK
+Escalation ladder and SCAI | SCAI
+LV venting on ECMO | vent(ing)?
+Weaning criteria ECMO VTI | VTI|velocity.time
+ECLS-SHOCK | ECLS-SHOCK
+@ 36
+Contraindications: AR, dissection, PVD | dissection
+SHOCK II and CRISP results | CRISP|IABP-SHOCK
+Limb ischaemia rate/risk factors | limb isch
+Balloon rupture, entrapment | ruptur
+Thrombocytopenia | thrombocytop
+Evidence preoperative in high-risk CABG | (high.risk|pre.?operative)
+Mesenteric/renal malposition | (renal|mesenteric|subclavian)
+@ 37
+Diastolic augmentation & afterload reduction | augment
+Flow increment 0.5 L/min | 0\.5|L/min
+Triggers ECG/pressure | trigger
+Inflation dicrotic notch / deflation before systole | dicrotic
+Timing errors four | early inflation|late deflation
+Effect on TTI/ DPTI supply demand | demand|tension.time|DPTI
+Arrhythmia/AF mode | fibrillation
+Helium | helium
+@ 38
+Impella principle and motor current/placement signals | placement signal|motor current
+Centrifugal maglev HeartMate 3 | maglev|magnetic
+CentriMag | CentriMag
+TandemHeart/ProtekDuo | ProtekDuo|TandemHeart
+Pump parameters: speed, power, PI, flow | pulsatility index|PI event|suction
+TAH | total artificial heart
+ECMO circuit | oxygenator
+@ 39
+INTERMACS profiles | INTERMACS
+MOMENTUM 3 figures | MOMENTUM
+RV failure predictors | right ventric
+Pump thrombosis, LDH | LDH|lactate dehydrogenase
+GI bleed, AVM | gastrointestinal|GI bleed
+Driveline infection | driveline
+Stroke and BP target | stroke
+Aortic regurgitation handling | aortic regurg
+ARIES aspirin | ARIES
+UK: bridge to transplant commissioning | NHS|bridge to (transplant|candidacy)
+@ 40
+SCAI shock stage | SCAI
+Futility/contraindications | contraindic|futil
+Exit strategy: recovery, VAD, transplant | (bridge|recovery).{0,80}(transplant|decision)
+SAVE/RESP score | SAVE score|RESP score|SAVE
+Age, frailty, lactate | lactate
+MDT shock team | shock team
+Consent/family/palliative | palliat|family
+@ 41
+Early/late inflation/deflation waveforms | early inflation
+1:2 to assess | 1:2
+Poor augmentation causes | (poor|low|loss of).{0,40}augment
+Gas leak / blood in tubing | blood in
+Balloon during arrest | arrest
+AF trigger R-wave | fibrillation
+Weaning ratio | wean
+Transport/power failure, 30 min static | static|minutes
+@ 42
+Limb obs, when to remove | limb|pulse
+CXR position tip 2nd ICS, carina | carina|intercostal
+Anticoagulation | heparin|anticoag
+Platelets, haemolysis | platelet
+Bed angle/hip flexion | (30|45) ?(°|degrees)|hip
+Balloon rupture action | ruptur
+Weaning | wean
+Infection, pressure sore | infect
+@ 43
+Size by height (cm) | height|40 mL|50 mL|cm
+Landmark common femoral + ultrasound | ultrasound|common femoral
+TOE/fluoro confirm below left subclavian | subclavian
+Open insertion/aortic transthoracic | transthoracic|ascending aorta|open
+Sheathless | sheathless
+Removal technique pressure, open | remov
+Obstruction to wire: do not force | resist|force
+@ 44
+Dominance % | (85|80|90) ?%.{0,60}|dominan
+SA and AV node supply | (node|nodal).{0,80}(artery|%)
+Septals, Bachmann, Kugel | septal
+Anomalous course interarterial | interarterial
+ALCAPA | ALCAPA
+Myocardial bridge | bridg
+Coronary venous anatomy | great cardiac vein|coronary sinus
+SYNTAX segments/angiographic views | LAO|RAO|segment
+Relationship circumflex/mitral | circumflex.{0,120}(mitral|annul)
+@ 45
+ESC 2024 CCS pre-test RF-CL | pre-test|clinical likelihood
+CTCA SCOT-HEART | SCOT-HEART
+FFR/iFR thresholds | 0\.80
+ISCHEMIA | ISCHEMIA
+Viability CMR LGE, REVIVED | viabil
+ACS definitions universal MI | universal definition|type 2
+INOCA/ANOCA | INOCA|ANOCA|microvascular
+High risk left main | left main
+@ 46
+EuroSCORE II items | EuroSCORE
+STS score | STS (score|risk|PROM)
+SYNTAX II/2020 | SYNTAX (II|2020)
+Calibration v discrimination c-statistic | calibrat
+Frailty | frail
+Limits at extremes, emergency | (limit|over.?estimat|under.?estimat)
+Organ: GFR, lung, liver MELD | MELD|liver|GFR
+National audit 2% mortality | NICOR|UK.{0,60}mortality|national

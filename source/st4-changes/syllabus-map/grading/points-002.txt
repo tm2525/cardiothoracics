@@ -1,0 +1,144 @@
+@ 11
+Contact activation, kallikrein, factor XII | contact (activation|system)|kallikrein|factor XII
+Complement alternative and classical, heparin-protamine | complement
+Cytokines IL-6 IL-8 TNF, endotoxin | IL-6|endotoxin
+Neutrophil-endothelial adhesion, lung injury | neutrophil
+DECS and SIRS numbers | DECS.{0,300}SIRS|SIRS.{0,300}DECS
+Haemadsorption (REMOVE, REFRESH) | REMOVE|CytoSorb|h(a)?emoadsorption
+Ultrafiltration, coated circuits, MiECC | MiECC|heparin-coated|coated
+Vasoplegia mechanism NO, vasopressin deficiency | vasopleg
+@ 12
+Definition by energy equivalent pressure/surplus haemodynamic energy | energy equivalent|surplus h(a)?emodynamic
+Pulsatile adds oxygenator/cannula damping | (oxygenator|cannula).{0,100}(damp|lose|lost|pulsatil)
+Renal evidence | (kidney|renal).{0,200}pulsatil|pulsatil.{0,200}(kidney|renal)
+Guideline class | pulsatil.{0,200}(class|recommend)|(class|recommend).{0,200}pulsatil
+Haemolysis cost | pulsatil.{0,300}h(a)?emoly
+Mechanism: microcirculation, baroreceptor, renin | pulsatil.{0,300}(microcirc|renin|baroreceptor|endotheli)
+@ 13
+Haemodilution and volume of distribution | volume of distribution
+Protein binding | protein binding|albumin
+Sequestration in circuit (fentanyl, propofol) | fentanyl
+Lung sequestration | lung.{0,80}(sequest|trap|isolat)
+Hypothermia slows metabolism | (hypotherm|cold).{0,100}(metaboli|clearance)
+Antibiotic redosing | redos|cefuroxime|cef
+Heparin and protamine kinetics | protamine
+@ 14
+Formula for predicted haematocrit | (predicted|expected|calculat).{0,80}(h(a)?ematocrit|hct)
+Crystalloid v albumin prime (ALBICS) | ALBICS|albumin
+Starch harm | starch
+Retrograde autologous priming | retrograde autologous|RAP
+Lowest safe haematocrit and DO2 | 2[1-4] ?%
+Viscosity at low temperature | viscosity
+Prime additives mannitol bicarbonate | mannitol|bicarbonate
+Mini circuit volume | MiECC|mini
+@ 15
+Solubility rises with cold, pH shift 0.015 per C | 0\.015
+Alpha imidazole histidine | imidazole|histidine
+pH-stat adds CO2, cerebral vasodilation | pH-stat.{0,200}(CO2|CO₂|carbon)
+Adult v paediatric evidence | (child|infant|paediat|neonat).{0,300}pH-stat|pH-stat.{0,300}(child|infant|paediat|neonat)
+Embolic load risk | embol
+Bohr/oxyhaemoglobin curve leftward | dissociation|left
+Combined strategy crossover | crossover|switch|then alpha
+@ 16
+Stroke incidence by operation | stroke.{0,120}%
+Mechanisms embolic, hypoperfusion, inflammation | hypoperfusion
+Delirium prevention (DECADE, dexmedetomidine) | dexmedetomidine
+POCD definition and time-course | cognitive (decline|dysfunction)|POCD
+Epiaortic scan | epiaortic
+Off-pump no better for cognition | off-pump.{0,200}(cognit|neuro|stroke)
+MAP trial / NIRS trial | NIRS
+Type 1 and 2 neurological injury | type (1|I|2|II).{0,60}(neuro|injur|deficit|cerebral)
+@ 17
+TRICS-III numbers and threshold 75 | TRICS
+Preoperative iron PREVENTT/ iron | PREVENTT|intravenous iron
+Cell saver loses platelets/factors | cell (salvage|saver|sav).{0,300}(platelet|factor)
+Contraindications to cell salvage | (malignan|cancer|contamina|infect).{0,200}(salvage|saver)|(salvage|saver).{0,300}(malignan|contamina)
+Acute normovolaemic haemodilution ANH trial | normovol
+Jehovah's Witness | Jehovah
+Retransfusing shed mediastinal blood | (shed|mediastinal) blood|unwashed
+ERACS/PBM bundle | bundle|programme|multimodal
+TITRe2 | TITRe
+@ 18
+Mini-AVR J sternotomy v RAT | anterior (right )?(mini)?thoracotomy
+MIDCAB, TECAB, hybrid | MIDCAB|TECAB
+Mini mitral, UK Mini Mitral trial | UK Mini Mitral
+Contraindications | contraindicat
+Retrograde perfusion, stroke and peripheral disease | peripheral (vascular|arterial)|retrograde
+Endoballoon v Chitwood | Chitwood|endoaortic|endoballoon
+Unilateral pulmonary oedema | unilateral pulmonary (oedema|edema)
+Learning curve | learning curve
+@ 20
+Midline, suprasternal ligament, innominate vein | interclavicular|suprasternal|innominate vein
+Saw, lungs down | deflat|lungs down|stop ventil|ventilation (off|stopp)
+Wire number and technique, figure of eight | figure.of.(eight|8)|wires
+Rigid plate fixation | plate
+Bone wax/ paste | bone wax
+Internal mammary bilateral risk | bilateral.{0,60}(mammary|thoracic)
+Dehiscence management | dehiscence
+Parasternal nerve block | parasternal
+@ 22
+Aortic cannula size and pressure drop | cannula.{0,120}(Fr|mm)
+Epiaortic, calcified aorta options | epiaortic
+Systolic <100 when cannulating | (90|100).{0,10}mmHg|systolic
+Two-stage v bicaval | bicaval
+Axillary side graft | axillary
+Dissection at cannulation recognition | dissection
+Test swing/pulsatile line pressure | swing|pulsatil
+Order: go on, check drainage, pressure | (drain|venous return)
+ACT >480 | 480
+@ 23
+Air embolism drill | air (embol|lock)
+Poor venous return | venous return
+High line pressure | line pressure
+Oxygenator failure change out | oxygenator
+Low pressure/vasoplegia | vasopleg
+LV distension and vent | distens|vent
+Aortic dissection during CPB | dissection
+Hyperkalaemia / low SvO2 handling | potassium|hyperkal
+Massive protamine reaction | protamine
+Clotting of circuit | clot
+@ 24
+Pre-weaning checklist: temp, rhythm, K, Hb, ventilation | checklist|before separation
+TOE checks | TOE
+Failure to wean algorithm LV/RV/vasoplegia | right ventric
+Right ventricular failure management NO | nitric
+Protamine dose and when to take out cannulas | protamine
+Spasm/graft failure: recheck | graft
+ECMO timing | ECMO|mechanical
+SAM after mitral repair as cause of low output | SAM|systolic anterior
+@ 25
+Femoral anatomy: bifurcation, inguinal ligament | inguinal
+Percutaneous with preclose devices | ProGlide|preclos|closure device
+Distal perfusion cannula | distal perfusion
+Venous guide into SVC under TOE | TOE
+Cannula size v flow | Fr
+Retrograde dissection | retrograde
+Limb ischaemia/compartment syndrome | compartment
+Groin lymphocele/infection | lymph|seroma
+CT of iliofemorals | CT
+@ 26
+CT distance to sternum risk | CT
+Peripheral cannulation before | (axillary|femoral).{0,200}(before|first)
+Oscillating saw, wires left | oscillating
+Injury drill: RV, graft, aorta, innominate vein | innominate
+External defib pads | pads|defibrillat
+Patent LIMA handling | (LIMA|mammary)
+Order of dissection: diaphragm first | diaphragm
+Re-entry injury rates | %
+@ 27
+Oxygen use beating, empty, fibrillating, arrested, cold (mL/100g) | mL/100 ?g|mL/min/100
+Reperfusion injury, mPTP | permeability transition
+Stunning and hibernation | hibernat
+Calcium paradox/ no-reflow | no.reflow|calcium (paradox|overload)
+Preconditioning trials | ERICCA
+Membrane potential and sodium window current | (−|-)50 ?mV|depolari
+Endothelial protection/oedema osmolarity | osmol|o?edema
+@ 28
+Intervals 15-20 min, del Nido 60-90 | (60|90) ?min
+Septal/myocardial temperature or monitoring | myocardial temperature|pH
+Retrograde limits for RV | retrograde.{0,300}right ventric
+LV vent and distension | distens|vent
+Topical cooling phrenic injury | phrenic
+Hypertrophy and AR adjustments | regurg
+Warm induction / hot shot | hot shot|warm (blood )?(induction|reperf)
+Root pressure 70-100 | root pressure|50.{0,15}100 ?mmHg|mmHg

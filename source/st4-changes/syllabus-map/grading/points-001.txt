@@ -1,0 +1,102 @@
+@ 1
+Membrane oxygenator hollow fibre, gas exchange governed by sweep and FiO2 | sweep
+Flow index 2.2-2.4 to 2.8 L/min/m2 | 2\.[24].{0,25}L/min/m
+DO2i threshold 280 and goal-directed perfusion | 280 ?mL|DO2i|DO₂i
+Heat exchanger and gaseous microemboli with gradient over 10 C | gradient.{0,60}(10 ?°C|temperature)|10 ?°C.{0,60}gradient
+Neuroendocrine stress response and hyperglycaemia on bypass | (stress|catecholamine|cortisol|insulin resistance).{0,120}(bypass|CPB)|(bypass|CPB).{0,160}(cortisol|catecholamine|insulin resistance)
+Renal effects: haemolysis, free haemoglobin, medullary hypoxia | free h(a)?emoglobin|plasma-free
+LaPlace and roller v centrifugal behaviour | centrifugal.{0,200}(afterload|occlus)
+Cerebral autoregulation limits on bypass | autoregulat
+Third-space fluid, capillary leak | capillary leak|oedema|edema
+@ 2
+Determinants: preload, afterload, contractility, rate | preload.{0,200}contractility|contractility.{0,200}preload
+Fick principle with worked VO2 | Fick
+Thermodilution and its errors (TR, shunt) | thermodilution.{0,300}(tricuspid|shunt|regurg)
+SVR and PVR formula | (SVR|systemic vascular resistance).{0,120}(80|÷|/)
+Pulse contour / oesophageal Doppler | pulse.contour|oesophageal doppler
+Damping and natural frequency of arterial line | damp
+Pressure-volume loop, Ees and Ea coupling | end-systolic elastance|Ees|elastance
+LaPlace law wall stress | la ?place
+Coronary perfusion pressure and diastolic time | coronary perfusion pressure
+PA pulsatility index | PAPi|pulsatility index
+@ 3
+Cell-based model: initiation, amplification, propagation | amplification.{0,120}propagation|cell-based
+Thromboelastography parameters and what they drive | TEG|ROTEM|thromboelasto
+Fibrinogen threshold 1.5-2 g/L | fibrinogen.{0,80}(1\.5|2\.0|2 g)
+Hyperfibrinolysis and tPA release | fibrinoly
+HIT pathophysiology PF4, 4Ts | 4Ts|PF4
+Acquired von Willebrand (AS, MCS) | acquired von Willebrand|Heyde
+Platelet dysfunction on bypass, GPIb IIb/IIIa | platelet.{0,120}(dysfunction|activation|GP)
+Antithrombin deficiency/heparin resistance | heparin resistance
+Haemophilia, factor deficiencies, vWD perioperative | haemophilia|factor VIII
+Protamine rebound and reactions type I-III | heparin rebound
+@ 4
+Heparin dose 300-400 units/kg, ACT 480 | 480
+Protamine ratio, reactions | protamine.{0,200}(reaction|anaphyla)
+Bivalirudin dosing and precautions (stasis) | bivalirudin.{0,400}(stasis|stagn|dose|mg/kg)
+Volatile/propofol, cardioprotection trial MYRIAD | volatile
+Phenylephrine/noradrenaline, vasoplegia and methylene blue | methylene blue
+Mannitol, steroids in prime | mannitol
+Antifibrinolytic seizure risk | seizure
+Potassium/magnesium/calcium on bypass | (calcium|magnesium).{0,200}(bypass|clamp|wean)
+@ 5
+Receptor profile of each agent | (beta|β).{0,4}1.{0,200}(alpha|α)
+Milrinone PDE3 dose and renal | milrinone.{0,300}(renal|kidney)
+Levosimendan trials | LEVO-CTS
+Vasopressin VANCS | VANCS
+Dose ranges mcg/kg/min | (microgram|mcg|µg)/kg/min
+GTN/SNP with cyanide toxicity | cyanide
+Inhaled NO/prostacyclin and methaemoglobin | inhaled.{0,40}(nitric|prostacyclin|NO)
+Isoprenaline after transplant | isoprenaline
+Calcium sensitisation mechanism | troponin C
+Angiotensin II | angiotensin II\b
+@ 6
+TXA dose regimens low v high | tranexamic.{0,300}mg/kg
+ATACAS / OPTIMAL | ATACAS|OPTIMAL
+Aprotinin, BART, indications | BART|aprotinin
+PCC v FFP (FARES) | FARES
+Fibrinogen concentrate REPLACE/FIBRES | FIBRES|REPLACE
+Recombinant VIIa thrombosis risk | VIIa
+Desmopressin | desmopressin|DDAVP
+Topical sealants | sealant
+Platelet transfusion threshold | platelet.{0,80}(50|100) ?(×|x)
+@ 7
+Stop ticagrelor 3-5, clopidogrel 5, prasugrel 7 | prasugrel.{0,60}7
+Cangrelor bridging | cangrelor
+DOAC stop by renal function | (DOAC|apixaban|rivaroxaban).{0,300}(renal|clearance|creatinine)
+Reversal: idarucizumab, andexanet | idarucizumab
+Andexanet blocks heparin | andexanet.{0,200}heparin
+Fondaparinux, argatroban | argatroban
+Alteplase prosthetic valve thrombosis regime | alteplase
+DAPT after ACS CABG | (dual antiplatelet|DAPT).{0,200}(12 months|CABG|graft)
+Mechanical valve bridging | bridging
+@ 8
+Checklist and team brief, safety devices | checklist
+ACT monitoring interval 30 min | every 30
+Arterial line filter 40 micron | (40|µm|micron).{0,60}filter|filter.{0,60}(40|µm)
+MAP 50-80 target | 50.{0,8}80 ?mmHg
+Haematocrit 21-24 | (haematocrit|hematocrit).{0,60}2[14]
+Rewarming limits 37 C, gradient 10 C | rewarm.{0,300}37
+Vacuum-assisted drainage | vacuum
+Minimally invasive ECC | MiECC|minimally invasive (extracorporeal|circuit)|MiECT
+Retrograde autologous priming | retrograde autologous
+@ 9
+Roller v centrifugal | roller
+Cannula pressure drop, size charts | pressure.{0,30}(drop|gradient).{0,80}cannula|cannula.{0,160}pressure (drop|gradient)
+Bubble detector, level sensor, one-way valves | level (sensor|detector|alarm)
+Heater-cooler M chimaera | chimaera
+Oxygenator failure and change-out | oxygenator.{0,60}(fail|change)
+Coated circuits | coated|coating
+Cardiotomy suction effects | cardiotomy
+Haemofilter / ultrafiltration | ultrafiltration
+Line pressure limit 250-300 | (line pressure|300 ?mmHg)
+@ 10
+NIRS baseline drop 20% algorithm | NIRS|near-infrared
+Temperature sites nasopharyngeal/oxygenator outlet | arterial outlet|nasopharyn
+SvO2 on bypass | SvO2|SvO₂|venous saturation
+Lactate on bypass | lactate
+TOE before during after | TOE
+EEG/BIS | BIS|EEG
+Processed ACT limitations, anti-Xa, heparin concentration | anti-Xa|heparin concentration
+Transcranial Doppler | transcranial
+CO2 / VCO2, gas monitoring in line | VCO2|in-line|continuous.{0,30}gas

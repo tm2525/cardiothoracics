@@ -2637,5 +2637,19 @@
   "sec": "ACC/AHA 2025 acute coronary syndromes guideline: what it adds for the surgeon",
   "src": "ACC/AHA 2025 ACS guideline, journal PDF",
   "tag": "viva"
+ },
+ {
+  "q": "How do you recognise and treat right ventricular infarction?",
+  "a": "- Low pressure, high neck veins, **clear lungs**, ST elevation in V4R\n- Open the artery, small volumes, keep atrial rhythm\n- **Avoid nitrates and diuretics**",
+  "sec": "Right ventricular infarction, and whether to treat the other arteries",
+  "src": "Femia 2021 (abstract); standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "COMPLETE and FULL REVASC: what did each show?",
+  "a": "- COMPLETE: death or MI lower, **HR 0.74**\n- FULL REVASC (pressure wire): **no benefit** at 4.8 years",
+  "sec": "Right ventricular infarction, and whether to treat the other arteries",
+  "src": "Mehta 2019; Böhm 2024 (abstracts)",
+  "tag": "advanced"
  }
 ]

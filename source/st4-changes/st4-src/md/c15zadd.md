@@ -2461,3 +2461,35 @@ Added 21 November 2026 after auditing all 54 FRCS Atlas chapters against this si
 - **Wang 2026.** Wang J, et al. Right ventricular assist device support during left ventricular assist device implantation: indications, timing, device selection, and perioperative management. Front Cardiovasc Med 2026;13:1926508. [Open](https://doi.org/10.3389/fcvm.2026.1926508). Read: open full text, searched for the points used.
 
 Added 1 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Balloon pump: before surgery, without a sheath, and through the chest
+- **Before surgery in high-risk coronary patients: the evidence disagrees.** Pooled small trials gave fewer deaths (3.5% v 11%) ([Zangrillo 2015](https://doi.org/10.1186/s13054-014-0728-1)). A trial of stable patients with ejection fraction under 35% found no better outcome, and the authors called it not justified ([Ranucci 2013](https://doi.org/10.1097/CCM.0b013e3182978dfc)). A pilot for a larger trial stopped early because it recruited too slowly ([Litton 2020](https://doi.org/10.1016/j.hlc.2019.04.006)).
+- **Viva answer:** not routine. Consider it for ongoing ischaemia or shock, or critical left main disease that is unstable.
+- **Without a sheath:** limb ischaemia was 5.2% against 12.4% with a sheath, although more of the sheathless group had arterial disease. Prefer it in diabetes with peripheral disease ([Erdogan 2006](https://doi.org/10.1111/j.1540-8191.2006.00268.x)).
+- **Legs not usable:** put it through the ascending aorta, either directly or through a 9 mm graft, with the base of the balloon about 2 cm below the left subclavian on echo ([Datt 2007](https://pubmed.ncbi.nlm.nih.gov/17672190/)). Removal usually needs the chest open again. The axillary artery is another way, and the patient can sit up (standard teaching).
+- **Timing in atrial fibrillation:** use the ECG trigger that deflates on the R wave, because beat length changes each time. Control the rate; over about 120 a minute, go to one in two (standard teaching).
+- **Blood in the gas line** means a burst balloon. Stop it, head down, and take it out within minutes before clot jams it in the artery (standard teaching).
+
+**References for this section**
+
+- **Datt 2007.** Datt B, et al. Trans-aortic counterpulsation: a viable alternative? J Extra Corpor Technol 2007;39:91-5. [Open](https://pubmed.ncbi.nlm.nih.gov/17672190/). Read: abstract.
+- **Erdogan 2006.** Erdogan HB, et al. In which patients should sheathless IABP be used? An analysis of vascular complications in 1211 cases. J Card Surg 2006;21:342-6. [Open](https://doi.org/10.1111/j.1540-8191.2006.00268.x). Read: abstract.
+- **Litton 2020.** Litton E, et al. Prophylactic Intra-Aortic Balloon Counterpulsation in High Risk Cardiac Surgery: The PINBALL Pilot Multicentre, Registry-Linked, Randomised, Controlled Feasibility Trial. Heart Lung Circ 2020;29:710-718. [Open](https://doi.org/10.1016/j.hlc.2019.04.006). Read: abstract.
+- **Ranucci 2013.** Ranucci M, et al. A randomized controlled trial of preoperative intra-aortic balloon pump in coronary patients with poor left ventricular function undergoing coronary artery bypass surgery*. Crit Care Med 2013;41:2476-83. [Open](https://doi.org/10.1097/CCM.0b013e3182978dfc). Read: abstract.
+- **Zangrillo 2015.** Zangrillo A, et al. Preoperative intra-aortic balloon pump to reduce mortality in coronary artery bypass graft: a meta-analysis of randomized controlled trials. Crit Care 2015;19:10. [Open](https://doi.org/10.1186/s13054-014-0728-1). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Total artificial heart: when, and what to quote
+- **When:** both ventricles have failed for good and an LVAD alone will not do: biventricular failure, a large post-infarct septal defect, tumour, failed transplant, clot-filled ventricles, or repeated arrhythmia (standard teaching).
+- **Fit first.** The chest must be big enough. Measure on CT from the front of the spine to the sternum at T10; about 10 cm is the usual limit for the 70 mL device (standard teaching).
+- **Operation in one breath:** take out both ventricles and all four valves, sew atrial cuffs and two outflow grafts, connect, de-air, close over a membrane so the next operation is possible (standard teaching).
+- **Results vary by centre.** In one 20-year series 64.8% died on support, mostly of multi-organ failure, and 35.2% reached transplant. Neurological events 39.3%, gut bleeding 24.6% ([Razumov 2025](https://doi.org/10.1111/aor.14860)).
+- In another series of 100 patients, 30-day survival after the transplant was 96.7%, and 77.5% at 5 years ([Malas 2023](https://doi.org/10.1016/j.athoracsur.2022.11.034)). Those are survivors of the device, so do not quote them as the results of implanting one.
+
+**References for this section**
+
+- **Malas 2023.** Malas J, et al. Experience With SynCardia Total Artificial Heart as a Bridge to Transplantation in 100 Patients. Ann Thorac Surg 2023;115:725-732. [Open](https://doi.org/10.1016/j.athoracsur.2022.11.034). Read: abstract.
+- **Razumov 2025.** Razumov A, et al. Outcomes after SynCardia® temporary total artificial heart implantation: A 20-year single-center experience in 196 patients. Artif Organs 2025;49:266-275. [Open](https://doi.org/10.1111/aor.14860). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

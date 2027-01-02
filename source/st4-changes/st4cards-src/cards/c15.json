@@ -4317,5 +4317,26 @@
   "sec": "Temporary ventricular assist in practice: putting it in, running it, taking it out",
   "src": "Wang 2026",
   "tag": "advanced"
+ },
+ {
+  "q": "Should high-risk CABG patients get a balloon pump before surgery?",
+  "a": "- **Not routinely**\n- Pooled small trials: 3.5 v 11% mortality\n- Trial in stable patients, EF under 35%: no benefit",
+  "sec": "Balloon pump: before surgery, without a sheath, and through the chest",
+  "src": "Zangrillo 2015; Ranucci 2013 (abstracts)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Balloon pump with unusable femoral arteries: options?",
+  "a": "- **Ascending aorta**, direct or through a 9 mm graft\n- Axillary artery\n- Base of the balloon about 2 cm below the left subclavian, seen on echo",
+  "sec": "Balloon pump: before surgery, without a sheath, and through the chest",
+  "src": "Datt 2007 (abstract); standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Main complications and outcome of a total artificial heart?",
+  "a": "- One 20-year series: **65% died** on support, 35% transplanted\n- Neurological events 39%, gut bleeding 25%\n- Main cause of death: multi-organ failure",
+  "sec": "Total artificial heart: when, and what to quote",
+  "src": "Razumov 2025 (abstract)",
+  "tag": "advanced"
  }
 ]
