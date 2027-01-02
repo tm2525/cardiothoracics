@@ -257,3 +257,35 @@ Added 2 January 2027. "Standard teaching" means usual practice that we did not t
 - **Haldar 2020.** Haldar S, et al. Catheter ablation vs. thoracoscopic surgical ablation in long-standing persistent atrial fibrillation: CASA-AF randomized controlled trial. Eur Heart J 2020;41:4471-4480. [Open](https://doi.org/10.1093/eurheartj/ehaa658). Read: abstract.
 
 Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Rhythm surgery: block tests, freedom from AF and WPW
+
+- **Entrance block.** With the atrium beating, no electrical signal is seen in the isolated pulmonary vein. **Exit block.** Pacing the vein captures it locally but does not drive the atrium. Test both after the clamp lesions, and clamp again if either fails (standard teaching).
+- **Is entrance block enough?** In catheter ablation, only 5 of 247 veins that could be tested (2.0%) conducted one way, so entrance block alone is a fair end point there ([Nakashima 2023](https://doi.org/10.1111/pace.14646)). Gaps in surgery may differ, so surgeons still pace.
+- **Results to quote for the Cox-maze IV.** Freedom from AF at three years was 87.5% for paroxysmal, 81.9% for persistent and 78.1% for long-standing AF, with 84% off rhythm drugs ([Gerdisch 2022](https://doi.org/10.1111/jocs.16777)).
+- **What lowers success.** A large atrium, long history, older age, and an incomplete lesion set (standard teaching).
+- **Wolff-Parkinson-White.** An accessory pathway lets beats bypass the AV node: short PR, delta wave, wide QRS. Found in 0.1 to 0.5% of people ([Elendu 2025](https://doi.org/10.1097/MS9.0000000000003068)). The danger is fast AF down the pathway, turning to ventricular fibrillation. Shock if unstable; avoid digoxin, verapamil, adenosine and beta-blockers in pre-excited AF. Catheter ablation is first choice, and surgery is now rare. It goes with Ebstein anomaly.
+
+**References for this section**
+
+- **Elendu 2025.** Elendu C, et al. Risk stratification and management of arrhythmias in patients with Wolff-Parkinson-White syndrome. Ann Med Surg (Lond) 2025;87:2702-2717. [Open](https://doi.org/10.1097/MS9.0000000000003068). Read: abstract.
+- **Gerdisch 2022.** Gerdisch M, et al. Mid-term outcomes of concomitant Cox-Maze IV: Results from a multicenter prospective registry. J Card Surg 2022;37:3006-3013. [Open](https://doi.org/10.1111/jocs.16777). Read: abstract.
+- **Nakashima 2023.** Nakashima T, et al. Revisiting exit block after entrance block: Investigation of ablation index-guided pulmonary vein isolation. Pacing Clin Electrophysiol 2023;46:144-151. [Open](https://doi.org/10.1111/pace.14646). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Ablation for AF without symptoms: the ASYM trial
+
+- **Question.** Should AF that causes no symptoms be ablated?
+- **Trial.** 60 patients in 8 Japanese centres, median age 72, randomised to catheter ablation or usual care ([Miyamoto 2026](https://doi.org/10.1001/jamacardio.2026.5737)).
+- **Result at one year.** Atrial arrhythmia came back in 40.0% after ablation and 96.7% without it (hazard ratio 0.16). Time in AF, left atrial size and BNP also fell more.
+- **Weaknesses (our reading).** Small and open label. The end point is rhythm, not stroke, heart failure or death. Almost everyone in the control group had AF by design. Quality of life gained only 4.7 points, with a confidence interval that touches zero.
+- **What it changes.** Nothing yet for surgery. It supports the idea that "no symptoms" does not mean "no effect on the atrium". Stroke prevention still follows the risk score, not the rhythm.
+
+**Viva line:** "ASYM shows that ablation controls rhythm in asymptomatic AF. It does not show that it prevents strokes, so I would not offer it for that alone."
+
+**References for this section**
+
+- **Miyamoto 2026.** Miyamoto K, et al. Catheter Ablation for Asymptomatic Atrial Fibrillation: The ASYM Randomized Clinical Trial. JAMA Cardiol 2026. [Open](https://doi.org/10.1001/jamacardio.2026.5737). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

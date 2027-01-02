@@ -943,5 +943,19 @@
   "sec": "Keeping donor hearts and lungs alive: cold, less cold, and warm",
   "src": "Standard teaching",
   "tag": "advanced"
+ },
+ {
+  "q": "Lung transplant: which size ratio does the 2026 AATS document support?",
+  "a": "Donor to recipient predicted total lung capacity of 0.8 to 1.2.",
+  "sec": "Emphysema and bullae: the last exam points",
+  "src": "Chang 2026 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Long-term oxygen in COPD: when?",
+  "a": "PaO2 at or under 7.3 kPa when stable, or under 8 with cor pulmonale, polycythaemia or oedema.\nAt least 15 hours a day.",
+  "sec": "Emphysema and bullae: the last exam points",
+  "src": "BTS 2015 (Hardinge); standard teaching",
+  "tag": "advanced"
  }
 ]

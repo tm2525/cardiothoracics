@@ -2686,5 +2686,19 @@
   "sec": "Converting an off-pump case, small-incision results, and second revascularisation",
   "src": "Brener 2006 (abstract); standard teaching",
   "tag": "advanced"
+ },
+ {
+  "q": "Sudden heart failure after CABG with a mammary to the LAD: what is mammary hypoperfusion, and what do you do?",
+  "a": "The mammary cannot meet demand (spasm, kink, dissection, small).\nVasodilator, check flow, then add a vein graft to the LAD.",
+  "sec": "Coronary surgery: the last exam points",
+  "src": "Caldeira 1997 (abstract); standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Short saphenous vein as a graft: patency?",
+  "a": "About 77% at 2 years and 65% at 6, from small reports.",
+  "sec": "Coronary surgery: the last exam points",
+  "src": "Jacob 2007 (abstract)",
+  "tag": "advanced"
  }
 ]

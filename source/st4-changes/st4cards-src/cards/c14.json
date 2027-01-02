@@ -3239,5 +3239,40 @@
   "sec": "Bypass and heart protection: short answers to common follow-up questions",
   "src": "van Dijk 2007 (abstract)",
   "tag": "advanced"
+ },
+ {
+  "q": "Why does thermodilution fail in severe tricuspid regurgitation?",
+  "a": "The cold saline goes back and forth, so output reads too low: about 1.9 L/min low in one study.\nA shunt spoils it too.",
+  "sec": "Bypass and balloon pump: the last exam points",
+  "src": "Balik 2002 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "HeartMate 3: aspirin or not?",
+  "a": "Not. ARIES-HM3: 74% event-free on placebo, 68% on aspirin; bleeding relative risk 0.66.\nWarfarin continues.",
+  "sec": "Bypass and balloon pump: the last exam points",
+  "src": "Mehra 2023 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Bleeding at 34 °C. What is at fault, and what changes below 33 °C?",
+  "a": "Above 33 °C: platelet adhesion. Below it: platelets and clotting enzymes.",
+  "sec": "Bypass and balloon pump: the last exam points",
+  "src": "Wolberg 2004 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Balloon pump in atrial fibrillation: which trigger?",
+  "a": "ECG, with deflation on the next R wave. Control the rate.",
+  "sec": "Bypass and balloon pump: the last exam points",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Heart oxygen use, mL/min/100 g: working, empty, fibrillating, stopped warm, stopped cold?",
+  "a": "About 6.7, 3.2, 3.7, 1.3 and 0.3 (piglet hearts).",
+  "sec": "Protecting the heart: oxygen use, and the clamp without cardioplegia",
+  "src": "Jessen 1996 (abstract)",
+  "tag": "advanced"
  }
 ]

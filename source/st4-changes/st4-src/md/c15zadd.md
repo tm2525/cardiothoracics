@@ -2526,3 +2526,27 @@ Added 2 January 2027. "Standard teaching" means usual practice that we did not t
 - **Schmidt 2015.** Schmidt M, et al. Predicting survival after ECMO for refractory cardiogenic shock: the survival after veno-arterial-ECMO (SAVE)-score. Eur Heart J 2015;36:2246-56. [Open](https://doi.org/10.1093/eurheartj/ehv194). Read: abstract.
 
 Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Transplant and mechanical support: the last exam points
+
+- **Peripartum cardiomyopathy.** New failure late in pregnancy or in the months after, with an ejection fraction under 45%. About half recover fully within six months ([Sliwa 2025](https://doi.org/10.1016/S0140-6736%2825%2901451-5)). So support them, and do not rush to transplant.
+- **Respiratory failure.** Type I: low oxygen, normal or low carbon dioxide. Type II: low oxygen and high carbon dioxide (over 6 kPa). Cystic fibrosis moves from I to II as it gets worse.
+- **Drugs that delay a lung transplant.** For pulmonary arterial hypertension: sildenafil or tadalafil, with bosentan, ambrisentan or macitentan, then prostacyclin. For cystic fibrosis: triple CFTR drugs (ivacaftor, tezacaftor, elexacaftor), which cut sweat chloride by 41.8 mmol/L ([Middleton 2019](https://doi.org/10.1056/NEJMoa1908639)). Listing for cystic fibrosis in the US fell from about 295 to 56 a year ([Pena 2025](https://doi.org/10.1016/j.jhlto.2024.100171)).
+- **Small ventricle or small patient.** A small left ventricle (LVEDD) risks suction on an LVAD. In one series those with an LVEDD of 65 mm or less had right heart failure in 14.7%, and 75.7% lived a year ([Nersesian 2025](https://doi.org/10.1097/MAT.0000000000002370)). Small is a caution, not a bar. Body surface under about 1.2 to 1.5 m² matters more for older pumps.
+- **Quality of life on an LVAD.** The KCCQ score rose by about 28 points with a HeartMate 3 ([Cowger 2018](https://doi.org/10.1016/j.healun.2017.10.019)). Tell the patient about the cable, batteries, no swimming, and wound care.
+- **Phrenic nerve at transplant.** Found in 43.3% of lung recipients when looked for ([Hernández-Hernández 2022](https://doi.org/10.1016/j.healun.2021.09.013)). Suspect it if weaning fails. Avoid slush and traction on the nerve.
+- **Size mismatch in heart transplant.** Predicted heart mass is the preferred method ([Guglin 2023](https://doi.org/10.1007/s10741-023-10299-1)). Too small a donor heart with high lung resistance means right heart failure. Too big means trouble closing the chest. Reperfusion injury adds to both.
+- **Mitral repair in ischaemic failure.** An undersized ring failed often: moderate or severe regurgitation was back in 32.6% at one year, against 2.3% after chordal-sparing replacement, with similar survival ([Acker 2014](https://doi.org/10.1056/NEJMoa1312808)).
+
+**References for this section**
+
+- **Acker 2014.** Acker MA, et al. Mitral-valve repair versus replacement for severe ischemic mitral regurgitation. N Engl J Med 2014;370:23-32. [Open](https://doi.org/10.1056/NEJMoa1312808). Read: abstract.
+- **Cowger 2018.** Cowger JA, et al. Quality of life and functional capacity outcomes in the MOMENTUM 3 trial at 6 months: A call for new metrics for left ventricular assist device patients. J Heart Lung Transplant 2018;37:15-24. [Open](https://doi.org/10.1016/j.healun.2017.10.019). Read: abstract.
+- **Guglin 2023.** Guglin M, et al. Choosing wisely: incorporating appropriate donor-recipient size matching in heart transplantation. Heart Fail Rev 2023;28:967-975. [Open](https://doi.org/10.1007/s10741-023-10299-1). Read: abstract.
+- **Hernández-Hernández 2022.** Hernández-Hernández MA, et al. A prospective evaluation of phrenic nerve injury after lung transplantation: Incidence, risk factors, and analysis of the surgical procedure. J Heart Lung Transplant 2022;41:50-60. [Open](https://doi.org/10.1016/j.healun.2021.09.013). Read: abstract.
+- **Middleton 2019.** Middleton PG, et al. Elexacaftor-Tezacaftor-Ivacaftor for Cystic Fibrosis with a Single Phe508del Allele. N Engl J Med 2019;381:1809-1819. [Open](https://doi.org/10.1056/NEJMoa1908639). Read: abstract.
+- **Nersesian 2025.** Nersesian G, et al. Impact of Left Ventricular Size on Outcomes Following HeartMate 3 Left Ventricular Assist Device Implantation: Analysis of the European Registry for Patients With Mechanical Circulatory Support (EUROMACS). ASAIO J 2025;71:552-559. [Open](https://doi.org/10.1097/MAT.0000000000002370). Read: abstract.
+- **Pena 2025.** Pena TA, et al. Impact of elexacaftor-tezacaftor-ivacaftor in lung transplantation for cystic fibrosis in the United States. JHLT Open 2025;7:100171. [Open](https://doi.org/10.1016/j.jhlto.2024.100171). Read: abstract.
+- **Sliwa 2025.** Sliwa K, et al. Peripartum cardiomyopathy. Lancet 2025;406:2483-2493. [Open](https://doi.org/10.1016/S0140-6736%2825%2901451-5). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

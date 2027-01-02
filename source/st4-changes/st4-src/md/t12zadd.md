@@ -130,3 +130,33 @@ Added 1 January 2027. "Standard teaching" means usual practice that we did not t
 - **Mehta 2017.** Mehta C, et al. Percutaneous tracheostomy. Ann Card Anaesth 2017;20:S19-S25. [Open](https://doi.org/10.4103/0971-9784.197793). Read: open full text, searched for the points used.
 
 Added 1 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Airway: the last exam points
+
+- **Tracheostomy level.** Between the second and fourth tracheal rings. Higher risks a subglottic stenosis, and lower risks the innominate artery (standard teaching).
+- **Where inhaled particles land.** Over 5 micrometres: the throat and large airways. 2 to 5: the central and small airways. Under 2: the alveoli ([Darquenne 2020](https://doi.org/10.1089/jamp.2020.29029.cd)). Obstructed lungs catch 2 to 3 times more ([Kim 2021](https://doi.org/10.1089/jamp.2021.29036.csk)). Breathe slowly and hold.
+- **Resistance.** It goes up with the fourth power as the radius falls, so a small loss of width matters. Plethysmography measures airway resistance directly, but adds little to spirometry for most patients ([Kaminsky 2012](https://doi.org/10.4187/respcare.01411)). Retained sputum beyond a stenosis causes pneumonia.
+- **Measure before you cut.** From the cords to the top of the stenosis, its length, and from its lower end to the carina, with a rigid scope and CT. The cricoid decides the operation. Half the trachea is the usual adult limit for resection, less after radiation or with a stiff neck.
+- **ECMO for a blocked airway.** Use venovenous ECMO before induction if you cannot be sure to ventilate. It has been done for a tumour blocking the only main bronchus after pneumonectomy ([Fiorelli 2024](https://doi.org/10.1111/1759-7714.15456)).
+- **Endoscopic tools.** Laser, electrocautery and argon act at once. Cryotherapy and brachytherapy act late ([Guibert 2016](https://doi.org/10.21037/jtd.2016.11.49)). Keep the oxygen under 40% for heat.
+- **Mitomycin C.** Usually 0.4 mg/mL on a swab for a few minutes. In one study 73% stayed free of symptoms against 35% ([Di Felice 2023](https://doi.org/10.1097/LBR.0000000000000933)). A meta-analysis found 52% needed more than one procedure, and called for better trials ([Russo 2026](https://doi.org/10.1177/00034894261449765)).
+- **TB stenosis.** Narrowing stays in up to 90% of patients with airway TB despite drugs ([Pathak 2016](https://doi.org/10.21037/jtd.2016.12.75)). Operate only when the disease is inactive. Dilate first, and resect or do a sleeve if it returns.
+- **Who heals badly.** Diabetes, steroids, long resection, obesity, earlier surgery, a tracheostomy, and laryngeal release. Complications follow about 20% of resections, half of them at the join, and these raise the risk of death 13-fold ([Auchincloss 2016](https://doi.org/10.3978/j.issn.2072-1439.2016.01.86)).
+- **Vocal cords.** Look at them before, and after extubation. A bruised nerve may recover over months. Inject the cord early if the patient cannot cough.
+- **Sputum.** A tired cough with a new suture line is a real danger. Physiotherapy, bedside bronchoscopy for suction, and a mini-tracheostomy.
+- **Sleeve lobectomy after chemoradiation.** Complications were similar with and without it (37 against 33%) ([Gómez-Caro 2012](https://doi.org/10.1093/ejcts/ezr184)). If the join fails or the margin is positive, completion pneumonectomy is the way out, at a much higher risk.
+
+**References for this section**
+
+- **Auchincloss 2016.** Auchincloss HG, et al. Complications after tracheal resection and reconstruction: prevention and treatment. J Thorac Dis 2016;8:S160-7. [Open](https://doi.org/10.3978/j.issn.2072-1439.2016.01.86). Read: abstract.
+- **Darquenne 2020.** Darquenne C. Deposition Mechanisms. J Aerosol Med Pulm Drug Deliv 2020;33:181-185. [Open](https://doi.org/10.1089/jamp.2020.29029.cd). Read: abstract.
+- **Di Felice 2023.** Di Felice C, et al. Use of Mitomycin-C in Laryngotracheal Stenosis: A Focused Clinical Review. J Bronchology Interv Pulmonol 2023;30:223-231. [Open](https://doi.org/10.1097/LBR.0000000000000933). Read: abstract.
+- **Fiorelli 2024.** Fiorelli A, et al. ECMO support for endoscopic resection of postpneumonectomy critical central airway obstruction. Thorac Cancer 2024;15:2514-2516. [Open](https://doi.org/10.1111/1759-7714.15456). Read: abstract.
+- **Guibert 2016.** Guibert N, et al. Techniques of endoscopic airway tumor treatment. J Thorac Dis 2016;8:3343-3360. [Open](https://doi.org/10.21037/jtd.2016.11.49). Read: abstract.
+- **Gómez-Caro 2012.** Gómez-Caro A, et al. Sleeve lobectomy after induction chemoradiotherapy. Eur J Cardiothorac Surg 2012;41:1052-8. [Open](https://doi.org/10.1093/ejcts/ezr184). Read: abstract.
+- **Kaminsky 2012.** Kaminsky DA. What does airway resistance tell us about lung function? Respir Care 2012;57:85-96; discussion 96-9. [Open](https://doi.org/10.4187/respcare.01411). Read: abstract.
+- **Kim 2021.** Kim CS. Physiological Factors Affecting Lung Deposition. J Aerosol Med Pulm Drug Deliv 2021;34:147-154. [Open](https://doi.org/10.1089/jamp.2021.29036.csk). Read: abstract.
+- **Pathak 2016.** Pathak V, et al. Tracheobronchial tuberculosis. J Thorac Dis 2016;8:3818-3825. [Open](https://doi.org/10.21037/jtd.2016.12.75). Read: abstract.
+- **Russo 2026.** Russo E, et al. Mitomycin C in the Endoscopic Treatment of Airway Stenosis: A Systematic Review and a Meta-Analysis. Ann Otol Rhinol Laryngol 2026;135:760-772. [Open](https://doi.org/10.1177/00034894261449765). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

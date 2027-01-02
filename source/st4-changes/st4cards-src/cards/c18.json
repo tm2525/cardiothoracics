@@ -1461,5 +1461,26 @@
   "sec": "Rhythm and pacing: small print",
   "src": "Standard teaching",
   "tag": "advanced"
+ },
+ {
+  "q": "Name five causes of loss of pacing capture after surgery.",
+  "a": "Moved lead, rising threshold, loose or broken wire, flat battery, high potassium or acidosis.",
+  "sec": "Myectomy, pacing faults and resynchronisation: the last exam points",
+  "src": "Sabbagh 2020 (abstract); standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "LEAP-Block and OptimPacing (2026): main result?",
+  "a": "Left bundle pacing beat right ventricular pacing in AV block: hazard ratios 0.37 and 0.41.\nDriven by heart failure, not survival.",
+  "sec": "Left bundle or right ventricular pacing: LEAP-Block and OptimPacing",
+  "src": "Li 2026, Qian 2026 (abstracts)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Why can right ventricular pacing harm the heart?",
+  "a": "The left ventricle beats out of step. With a high pacing burden some hearts fail.",
+  "sec": "Left bundle or right ventricular pacing: LEAP-Block and OptimPacing",
+  "src": "Li 2026 (abstract); standard teaching",
+  "tag": "advanced"
  }
 ]

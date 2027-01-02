@@ -1076,5 +1076,19 @@
   "sec": "A mediastinal mass at the clinic: questions, signs, bloods, and newer myasthenia drugs",
   "src": "Standard teaching",
   "tag": "advanced"
+ },
+ {
+  "q": "QMG score: items, range, and what does it measure?",
+  "a": "13 items, each 0 to 3, total 0 to 39. Strength on the day.",
+  "sec": "Mediastinum: the last exam points",
+  "src": "Standard teaching; Benatar 2012 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Pleural deposits from thymoma: still operate?",
+  "a": "In selected patients: chemotherapy, then complete removal of the mass and deposits.",
+  "sec": "Mediastinum: the last exam points",
+  "src": "Shapiro 2014 (abstract)",
+  "tag": "advanced"
  }
 ]

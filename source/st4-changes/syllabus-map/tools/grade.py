@@ -28,7 +28,7 @@ for l in open(sys.argv[1]):
     p,rx=l.rsplit(' | ',1); G[cur].append((p,rx))
 out={}
 for n,P in G.items():
-    tg=res.MAP[n][:6]; C=[{j for j,(p,rx) in enumerate(P) if cnt(rx,full(t))} for t in tg]; base=set().union(*C[:3]); got=set().union(*C)
+    tg=res.MAP[n][:7]; C=[{j for j,(p,rx) in enumerate(P) if cnt(rx,full(t))} for t in tg]; base=set().union(*C[:3]); got=set().union(*C)
     H={k:{j for j,(p,rx) in enumerate(P) if cnt(rx,t)} for k,t in SK.items()}
     add=[]
     while not AFT and len(tg)+len(add)<7:

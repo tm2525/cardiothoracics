@@ -11,6 +11,6 @@ for i,l in enumerate(m):
         if n in A:
             done.add(n); new=[x for x in A[n] if x!='=']
             cur=new if '=' in A[n] else cur+[x for x in new if x not in cur]
-            if len(cur)>6: print('OVER5',n,cur)
+            if len(cur)>7: print('OVER5',n,cur)
     m[i]=h+' '+' '.join(cur)+(' ~'+rx if rx else '')
 print('missing',set(A)-done); open('/tmp/w/map.txt','w').write('\n'.join(m))

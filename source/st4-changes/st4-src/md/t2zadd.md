@@ -83,3 +83,31 @@ The 42-chapter build gives the weights (Checked 28 December 2026: Brunelli, Ann 
 - **Thomas 2017.** Thomas DC, et al. Validating the Thoracic Revised Cardiac Risk Index Following Lung Resection. Ann Thorac Surg 2017;104:389-394. [Open](https://doi.org/10.1016/j.athoracsur.2017.02.006). Read: abstract.
 
 Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Lung cancer: the last exam points
+
+- **Brain imaging.** Brain MRI for stage III, and CT or MRI for stage II, before treatment meant to cure. In clinical stage IA the yield was 1.3% ([Vernon 2016](https://doi.org/10.1016/j.jtho.2016.06.003)), so routine scanning is not needed there. Any nerve symptom changes that.
+- **EGFR: who needs the test?** Everyone with a non-squamous cancer that may have drugs before or after surgery. Osimertinib for three years after resection raised five-year survival from 78 to 88% (ADAURA, hazard ratio 0.49) ([Tsuboi 2023](https://doi.org/10.1056/NEJMoa2304594)).
+- **Operating after induction.** Expect scar (fibrosis) around the artery and nodes, especially after immunotherapy. Get control of the main pulmonary artery early. Surgery was harder, with more conversions, but drains and stay were the same as with surgery first ([Tian 2026](https://doi.org/10.3389/fsurg.2026.1881043)).
+- **N2 in 2026.** The AATS document has 13 consensus statements on who can be resected, chemoimmunotherapy, restaging, and the safety of surgery after it ([Linden 2026](https://doi.org/10.1016/j.jtcvs.2026.03.622)). We read the abstract only.
+- **When a targeted drug stops working.** On the older EGFR drugs the cancer grows after a median of 10 to 14 months ([Wu 2018](https://doi.org/10.1186/s12943-018-0777-1)). Biopsy again or send ctDNA. A negative ctDNA does not exclude a mutation, so follow it with tissue. Look for change to small cell cancer.
+- **Supraclavicular node.** This is N3, and the easiest tissue to take. A core biopsy under ultrasound gave diagnosis and gene results with no complications in one small series ([Wang 2021](https://doi.org/10.3389/fmed.2021.803500)). Feel the neck in every patient.
+- **Paraneoplastic clues.** High calcium: squamous, from a hormone like PTH. Low sodium (SIADH) and Cushing syndrome: small cell. Treat the tumour and the salt level together ([Efthymiou 2018](https://doi.org/10.1007/s42000-018-0046-0)). Limb weakness that improves with use is Lambert-Eaton.
+- **Variant bronchi.** A tracheal bronchus supplies the right upper lobe from the trachea or carina. In one series 14 accessory cardiac bronchi were found in 17,500 patients ([Ghaye 2001](https://doi.org/10.1148/radiographics.21.1.g01ja06105)). See it on CT first: it can be missed in the specimen, or blocked by the tracheal tube.
+- **Air embolism after lung biopsy.** Rare. In 97 reported cases 15 died ([Pietersen 2022](https://doi.org/10.1177/20584601221096680)). Sudden stroke, chest pain or arrest. Give 100% oxygen, lay flat, do not sit up, and call for hyperbaric oxygen.
+- **Intrapericardial pneumonectomy.** Open the pericardium when a tumour reaches the hilum. It gives a longer, cleaner length of artery and veins. Close or patch the hole on the right, or the heart can herniate. Keyhole reports are small: 6 patients in two centres ([Batıhan 2024](https://doi.org/10.1186/s13019-024-03270-0)).
+
+**References for this section**
+
+- **Batıhan 2024.** Batıhan G, et al. A case series of VATS intrapericardial pneumonectomy: a bi-centric experience. J Cardiothorac Surg 2024;19:696. [Open](https://doi.org/10.1186/s13019-024-03270-0). Read: abstract.
+- **Efthymiou 2018.** Efthymiou C, et al. Endocrine paraneoplastic syndromes in lung cancer. Hormones (Athens) 2018;17:351-358. [Open](https://doi.org/10.1007/s42000-018-0046-0). Read: abstract.
+- **Ghaye 2001.** Ghaye B, et al. Congenital bronchial abnormalities revisited. Radiographics 2001;21:105-19. [Open](https://doi.org/10.1148/radiographics.21.1.g01ja06105). Read: abstract.
+- **Linden 2026.** Linden PA, et al. The 2026 American Association for Thoracic Surgery Expert Consensus Document: Evaluation and management of N2+ non-small cell lung cancer. J Thorac Cardiovasc Surg 2026;172:450-466.e2. [Open](https://doi.org/10.1016/j.jtcvs.2026.03.622). Read: abstract.
+- **Pietersen 2022.** Pietersen PI, et al. Systemic air embolism following computed-tomography-guided transthoracic needle biopsy of lung lesion - a systematic search of case reports and case series. Acta Radiol Open 2022;11:20584601221096680. [Open](https://doi.org/10.1177/20584601221096680). Read: abstract.
+- **Tian 2026.** Tian Z, et al. Will neoadjuvant chemoimmunotherapy complicate subsequent surgery compared with adjuvant chemoimmunotherapy? Front Surg 2026;13:1881043. [Open](https://doi.org/10.3389/fsurg.2026.1881043). Read: abstract.
+- **Tsuboi 2023.** Tsuboi M, et al. Overall Survival with Osimertinib in Resected EGFR-Mutated NSCLC. N Engl J Med 2023;389:137-147. [Open](https://doi.org/10.1056/NEJMoa2304594). Read: abstract.
+- **Vernon 2016.** Vernon J, et al. Comprehensive Clinical Staging for Resectable Lung Cancer: Clinicopathological Correlations and the Role of Brain MRI. J Thorac Oncol 2016;11:1970-1975. [Open](https://doi.org/10.1016/j.jtho.2016.06.003). Read: abstract.
+- **Wang 2021.** Wang T, et al. Performance of Ultrasound-Guided Core Biopsy Driven by FDG-avid Supraclavicular Lymph Nodes in Patients With Suspected Lung Cancer. Front Med (Lausanne) 2021;8:803500. [Open](https://doi.org/10.3389/fmed.2021.803500). Read: abstract.
+- **Wu 2018.** Wu SG, et al. Management of acquired resistance to EGFR TKI-targeted therapy in advanced non-small cell lung cancer. Mol Cancer 2018;17:38. [Open](https://doi.org/10.1186/s12943-018-0777-1). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

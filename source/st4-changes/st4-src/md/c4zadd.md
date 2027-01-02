@@ -663,3 +663,23 @@ Added 2 January 2027. "Standard teaching" means usual practice that we did not t
 - **Machii 2024.** Machii Y, et al. A Case of Acute Right Coronary Artery Ostial Obstruction Six Days After Surgical Aortic Valve Replacement Requiring Emergent Coronary Artery Bypass Grafting. Cureus 2024;16:e63612. [Open](https://doi.org/10.7759/cureus.63612). Read: abstract.
 
 Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Valve surgery: the last exam points
+
+- **The murmur of mitral regurgitation.** Pansystolic, loudest at the apex, to the axilla. An anterior jet from a posterior leaflet is heard at the base. In acute severe regurgitation it can be short and soft (standard teaching).
+- **Risk scores.** EuroSCORE II and the STS score for left-sided surgery; [TRI-SCORE](#c2/c2--tri-score-calculator) for isolated tricuspid surgery. They miss frailty, a porcelain aorta, liver disease and a hostile chest, so the heart team adds these.
+- **PISA in one line.** Flow equals 2πr² times the aliasing velocity. Divide by peak regurgitant velocity to get the orifice area (EROA). It fails with eccentric jets, two jets, a non-round hole, or a jet lasting only part of systole. See [thresholds for mitral regurgitation](#c1/c1--thresholds-mitral-regurgitation).
+- **Mitral replacement and LVOT obstruction.** A high-profile tissue valve puts a strut in the outflow tract. Risk is highest with a small, hypertrophied ventricle and a kept anterior leaflet. Do not oversize; turn the struts to straddle the outflow tract; choose a low-profile or mechanical valve; split or remove the anterior leaflet but keep the chords (standard teaching). Look at the outflow tract on echo before closing.
+- **Tricuspid ring during mitral surgery.** Repair severe regurgitation. For moderate regurgitation, or mild with an annulus of 40 mm or more, the trial of 401 patients showed fewer events at two years (3.9 against 10.2%), nearly all from less progression, at the price of more pacemakers (14.1 against 2.5%) ([Gammie 2022](https://doi.org/10.1056/NEJMoa2115961)). The [2025 European guideline](#c2/c2--ctsn-trial-concomitant-tricuspid-annuloplasty-during-surgery-for-degen) no longer uses the annulus size alone.
+- **How long repairs last.** In 840 degenerative repairs, 5.9% were reoperated by 20 years. Freedom from severe recurrence was 90.7%, and from moderate or severe 69.2% ([David 2013](https://doi.org/10.1161/CIRCULATIONAHA.112.000699)). So echo follow-up is for life.
+- **Volume counts.** Surgeons with more mitral work repair more valves and have better durability and survival ([Chikwe 2017](https://doi.org/10.1016/j.jacc.2017.02.026)). Refer a complex valve to them.
+- **Drugs after TAVI.** One antiplatelet, usually aspirin. Adding clopidogrel for three months caused more bleeding with no fewer clots ([Brouwer 2020](https://doi.org/10.1056/NEJMoa2017815)). If there is another reason for an anticoagulant, give that alone (standard teaching).
+
+**References for this section**
+
+- **Brouwer 2020.** Brouwer J, et al. Aspirin with or without Clopidogrel after Transcatheter Aortic-Valve Implantation. N Engl J Med 2020;383:1447-1457. [Open](https://doi.org/10.1056/NEJMoa2017815). Read: abstract.
+- **Chikwe 2017.** Chikwe J, et al. Relation of Mitral Valve Surgery Volume to Repair Rate, Durability, and Survival. J Am Coll Cardiol 2017. [Open](https://doi.org/10.1016/j.jacc.2017.02.026). Read: abstract.
+- **David 2013.** David TE, et al. Late outcomes of mitral valve repair for mitral regurgitation due to degenerative disease. Circulation 2013;127:1485-92. [Open](https://doi.org/10.1161/CIRCULATIONAHA.112.000699). Read: abstract.
+- **Gammie 2022.** Gammie JS, et al. Concomitant Tricuspid Repair in Patients with Degenerative Mitral Regurgitation. N Engl J Med 2022;386:327-339. [Open](https://doi.org/10.1056/NEJMoa2115961). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

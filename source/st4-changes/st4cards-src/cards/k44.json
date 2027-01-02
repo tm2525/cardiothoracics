@@ -278,5 +278,26 @@
   "sec": "Critical care: shock types, tissue damage and infection in one place",
   "src": "Dark 2025 (abstract)",
   "tag": "advanced"
+ },
+ {
+  "q": "DIPNECH: tumorlet or carcinoid?",
+  "a": "Under 5 mm is a tumorlet, 5 mm or more a carcinoid.",
+  "sec": "Basic science: the last exam points",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Fever and a big spleen a year after valve surgery, cultures negative. What do you ask for?",
+  "a": "Mycobacterial cultures, for Mycobacterium chimaera from a heater-cooler. About 45% died in a pooled series.",
+  "sec": "Basic science: the last exam points",
+  "src": "Wetzstein 2023 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Immunonutrition before cancer surgery: benefit?",
+  "a": "Fewer infections (relative risk 0.58). No change in deaths.",
+  "sec": "Basic science: the last exam points",
+  "src": "Buzquurz 2020 (abstract)",
+  "tag": "advanced"
  }
 ]

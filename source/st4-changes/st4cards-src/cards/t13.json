@@ -810,5 +810,26 @@
   "sec": "Chest wall and diaphragm: anatomy and movement to draw",
   "src": "Standard teaching",
   "tag": "advanced"
+ },
+ {
+  "q": "Two CT signs of a ruptured diaphragm?",
+  "a": "Collar sign: organ pinched at the tear.\nDependent viscera sign: organ lying against the back ribs.",
+  "sec": "Chest wall and diaphragm: the last exam points",
+  "src": "Panda 2014, Bergin 2001 (abstracts)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Hiatus hernia types I to IV?",
+  "a": "I sliding. II beside the oesophagus. III both. IV another organ as well.",
+  "sec": "Chest wall and diaphragm: the last exam points",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Who gains most from diaphragm plication?",
+  "a": "Patients with paradoxical movement on the sniff test: FEV1 up about 27%.",
+  "sec": "Chest wall and diaphragm: the last exam points",
+  "src": "Patel 2021 (abstract)",
+  "tag": "advanced"
  }
 ]

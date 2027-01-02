@@ -1286,5 +1286,26 @@
   "sec": "Cardiac arrest on the thoracic ward, and coughing blood",
   "src": "Wand 2018 (abstract)",
   "tag": "advanced"
+ },
+ {
+  "q": "N2 spread by lobe: where do you look first?",
+  "a": "Right upper: stations 2 and 4. Left upper: 5 and 6. Lower lobes: 7, then 8 and 9.\nSkip spread is common (35% of N2 in one series).",
+  "sec": "Lung surgery around the operation: the last exam points",
+  "src": "Kawano 2008 (abstract); standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Warfarin for AF before lobectomy: bridge or not?",
+  "a": "Not. BRIDGE: clots 0.4 against 0.3%, major bleeding 1.3 against 3.2% with bridging.",
+  "sec": "Lung surgery around the operation: the last exam points",
+  "src": "Douketis 2015 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "BTS 2015 nodule growth: which doubling time needs action?",
+  "a": "Under 400 days.",
+  "sec": "Lung surgery around the operation: the last exam points",
+  "src": "Callister 2016 (review of the guideline); standard teaching",
+  "tag": "advanced"
  }
 ]

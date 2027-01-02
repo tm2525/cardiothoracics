@@ -908,5 +908,19 @@
   "sec": "Tracheostomy, part 3: aftercare, the blocked or lost tube, and removal",
   "src": "Mehta 2017",
   "tag": "advanced"
+ },
+ {
+  "q": "Which size of inhaled particle reaches the alveoli?",
+  "a": "Under 2 micrometres. 2 to 5 lands in the small airways, over 5 in the throat and large airways.",
+  "sec": "Airway: the last exam points",
+  "src": "Darquenne 2020 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Complications after tracheal resection: how often, and why do they matter?",
+  "a": "About 20%, half at the join. An anastomotic problem raises death 13-fold.",
+  "sec": "Airway: the last exam points",
+  "src": "Auchincloss 2016 (abstract)",
+  "tag": "advanced"
  }
 ]

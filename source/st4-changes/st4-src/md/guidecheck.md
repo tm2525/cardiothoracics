@@ -302,7 +302,7 @@ A short search for what had changed since 23 December, and for trials the notes 
 | ROMA | Still not reported | Cardiac 5 |
 | NICE NG208, TAVI update | Still in progress; date now "TBC" | Cardiac 4 |
 | EuroSCORE 3 | No full publication found | Cheat sheet, scores |
-| ASYM (ablation for asymptomatic AF, JAMA Cardiology, 16 December 2026) and EMPAVR (empagliflozin after TAVI, 2 December 2026) | Seen as titles only; not added. Updated 30 December 2026: EMPAVR now added from a news report; ASYM still not read | Cardiac 20 (EMPAVR) |
+| ASYM (ablation for asymptomatic AF, JAMA Cardiology, 16 December 2026) and EMPAVR (empagliflozin after TAVI, 2 December 2026) | Seen as titles only; not added. Updated 30 December 2026: EMPAVR now added from a news report; ASYM was read on 2 January 2027 | Cardiac 20 (EMPAVR) |
 
 This was a targeted search. It was not a full repeat of the 15 December review.
 
@@ -389,6 +389,25 @@ STS 2026 postoperative AF (full table); AATS 2026 atrial functional MR, chest wa
 This was a targeted search, not a full review. No consultant has checked these changes.
 
 Source: each document is cited in the section named.
+
+## Update check, 2 January 2027
+
+Tobin sent a list of trials and guideline pages. Each was looked up again.
+
+| Item | Status on 2 January 2027 | Where |
+|---|---|---|
+| PEITHO-3 ([Lancet, December 2026](https://doi.org/10.1016/S0140-6736(26)02412-8)) | **New.** Abstract read. Low-dose alteplase did not meet its end point | [Cardiac 16](#c16/c16--reduced-dose-alteplase-for-intermediate-risk-pe-peitho-3) |
+| LEAP-Block ([JAMA 2026](https://doi.org/10.1001/jama.2026.18146)) and OptimPacing ([NEJM 2026](https://doi.org/10.1056/NEJMoa2612972)) | **New.** Abstracts read. Left bundle pacing beat right ventricular pacing | [Cardiac 18](#c18/c18--left-bundle-or-right-ventricular-pacing-leap-block-and-optimpacing) |
+| ASYM ([JAMA Cardiology, December 2026](https://doi.org/10.1001/jamacardio.2026.5737)) | **Now read** (abstract). It was listed above as not read | [Cardiac 7](#c7/c7--ablation-for-af-without-symptoms-the-asym-trial) |
+| AATS 2026, matching donor and recipient lung size ([consensus](https://doi.org/10.1016/j.jtcvs.2026.03.620)) | **Now read** (abstract). Ratio 0.8 to 1.2 | [Thoracic 14](#t14/t14--emphysema-and-bullae-the-last-exam-points) |
+| EuroSCORE 3 | Still in development, no formula published ([euroscore.org](https://www.euroscore.org/)). Keep using EuroSCORE II | Cheat sheet, scores |
+| KDIGO acute kidney injury | Still a draft ([KDIGO](https://kdigo.org/guidelines/acute-kidney-injury/)). The 2012 guideline stands | ICU tab |
+| NICE heart valve guideline, TAVI update | In progress, no date. It will look at cost at low and intermediate risk ([NICE](https://www.nice.org.uk/guidance/indevelopment/gid-ng10457)) | Cardiac 4 |
+| BTS lung nodules | Draft; comments closed in December 2026. The 2015 guideline stands | Thoracic 2 |
+| ESC guidelines | 2026: heart failure, heart and kidney disease, cardiac rehabilitation, and the definition of infarction. Planned for 2027: acute coronary syndromes, cardiomyopathy, obesity, **pulmonary embolism** and syncope ([ESC](https://www.escardio.org/Guidelines)) | Cardiac 16 when published |
+| STS and AATS documents | The 2026 ones on these lists are already in the notes, apart from the lung size document above | As listed in the earlier checks |
+
+A targeted search, not a full review. No consultant has checked these changes.
 
 ## ICU tab check, 1 January 2027
 The ICU tab was compared with the ACTACC documents and with newer intensive care and cardiac anaesthesia guidance. The full list of changes, with links, is in the ICU tab, Module 25, section 3. The notes carry the same points in Cardiac 17, "Intensive care update, 1 January 2027".
