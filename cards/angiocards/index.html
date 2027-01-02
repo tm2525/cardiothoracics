@@ -246,6 +246,7 @@ var FG=null,fgErr=false;
 function loadFigs(){fgErr=false;fetch('figs.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){FG=j;if(cur&&view==='study')figs();if(VC)renderCase(true)}).catch(function(){fgErr=true;if(cur&&view==='study')figs()})}
 function fig(x,cap){var a=FG[x[0]],ix=x[1]||a.map(function(_,i){return i}),d=document.createElement('figure');d.className='fg';
  d.innerHTML='<div class="fs'+(ix.length===1?' one':'')+'">'+ix.map(function(i){var f=a[i];return '<div>'+f[0]+(cap&&f[1]?'<small><b>'+esc(f[1])+'</b>'+(cap==='t'?'':esc(f[2].slice(f[1].length).trim()))+'</small>':'')+'</div>'}).join('')+'</div>';
+ if(!cap)d.querySelectorAll('.hint').forEach(function(v){v.remove()});
  if(!cap)d.querySelectorAll('svg').forEach(function(v){v.setAttribute('aria-label','Drawing for this question')});
  d.onclick=function(e){e.stopPropagation();$('#zs').innerHTML='';$('#zs').appendChild(d.querySelector('.fs').cloneNode(true));$('#zoom').hidden=false};return d}
 function figs(){var qf=$('#qf'),af=$('#af');if(!cur||!af)return;qf.innerHTML='';af.innerHTML='';if(!cur[8])return;var pic=cur[7]==='picture';
