@@ -159,5 +159,47 @@
   "sec": "Computers, AI and greener surgery",
   "src": "Rizan 2020 (abstract)",
   "tag": "professional"
+ },
+ {
+  "q": "Does laminar flow cut surgical infection?",
+  "a": "No difference in deep infection after hip or knee replacement, or in abdominal and open vascular surgery. Heart surgery was not tested.",
+  "sec": "Theatre habits that prevent infection and fire",
+  "src": "Bischoff 2017 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Alcohol skin prep and diathermy: what two things lower the fire risk?",
+  "a": "No pooling, and time to dry. Even after 3 minutes, tests still lit in 10% without pooling and 27% with it.",
+  "sec": "Theatre habits that prevent infection and fire",
+  "src": "Jones 2017 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "STARRT-AKI: does starting dialysis early save lives?",
+  "a": "No. No fewer deaths at 90 days, and more survivors still on dialysis.\nStart for potassium, acid, fluid or uraemia that drugs cannot control.",
+  "sec": "Liver, kidney and stomach: three questions before and after surgery",
+  "src": "Bagshaw 2020 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "TRALI type I and type II: the difference.",
+  "a": "Type I: no ARDS risk factor.\nType II: a risk factor or mild ARDS, but stable breathing for the 12 hours before transfusion.",
+  "sec": "Blood: two lung reactions, special units and cancer",
+  "src": "Vlaar 2019 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Chest and abdomen both injured: what misleads the surgeon about which to open first?",
+  "a": "Misleading chest drain output, and pressure that stays low because the wrong cavity was opened.",
+  "sec": "Theatre and emergency: last points that come up",
+  "src": "Asensio 2002 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Signs of propofol infusion syndrome.",
+  "a": "Unexplained metabolic acidosis, ECG change, high potassium, muscle breakdown, heart failure.\nStop propofol and consider early filtration.",
+  "sec": "Theatre and emergency: last points that come up",
+  "src": "Hemphill 2019 (abstract)",
+  "tag": "advanced"
  }
 ]

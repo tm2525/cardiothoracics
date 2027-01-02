@@ -1,0 +1,4 @@
+4 = c14/pharmacokinetics k13/heparin k4/heparin-and-act c17/small-drug k4/tranexamic c14/bypass-and-heart
+191 = t17/tuberculosis t1/tuberculosis t17/lung-abscess t17/non-tuberculous k44/pneumonia-for k44/critical-care
+247 = k45/examining-a-chest k26/performance t5/a-mediastinal k6/nice-ng122-key t9/superior-sulcus t2/fitness-for-lung-resection-the
+495 = k13/inotropes k13/antiarrhythmics k13/haemostatic k13/analgesia t17/bronchodilator k45/theatre-and-emergency

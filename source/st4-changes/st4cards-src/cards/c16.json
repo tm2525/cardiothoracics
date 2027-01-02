@@ -971,5 +971,19 @@
   "sec": "Operating on a cardiac tumour, and what comes back",
   "src": "Blackmon 2008 (abstract)",
   "tag": "advanced"
+ },
+ {
+  "q": "Shock hours after draining 1.5 litres from the pericardium, echo now shows a poor ventricle, no fluid. Name it and the prevention.",
+  "a": "Pericardial decompression syndrome.\nTake off only enough to restore pressure, then drain slowly and watch closely.",
+  "sec": "Pericardium: signs, layers and the traps after drainage",
+  "src": "Amro 2021 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Four reasons pulsus paradoxus may be missing in real tamponade.",
+  "a": "Aortic regurgitation\nAtrial septal defect\nSevere left ventricular failure\nVentilation, or clot behind one chamber",
+  "sec": "Pericardium: signs, layers and the traps after drainage",
+  "src": "Standard teaching",
+  "tag": "advanced"
  }
 ]

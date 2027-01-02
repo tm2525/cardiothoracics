@@ -1,0 +1,100 @@
+167 k44/closing-capacity k44/breathing-equations
+168 k44/clotting-as c17/inherited-and k4/viscoelastic
+169 k44/breathing-equations
+171 k45/liver-kidney
+172 k44/critical-care em2/chylothorax
+174 t9/thoracic-anatomy t19/thoracic-outlet-syndrome-tsra
+175 t18/oesophageal-function k22/pericardium
+176 t13/chest-wall-and-diaphragm t9/surgical-access
+178 t17/hydatid t17/actinomycosis k44/pneumonia-for
+179 c15/ecmo-and em2/respiratory-failure
+180 t14/copd-at t14/endobronchial
+184 t5/pulmonary-carcinoid
+185 t14/copd-at
+186 k45/liver-kidney c5/antithrombotic
+187 t17/cardiac-arrest-on k45/blood-two c17/concentrates
+188 k44/painkillers-after
+189 k44/antibiotics-how
+190 k44/muscle-relaxants em1/hypoxia
+191 t17/non-tuberculous k44/pneumonia-for k44/antibiotics-how
+192 k11/thoracic-infection
+194 k45/theatre-habits em1/airway-fire
+198 t1/mediastinal-staging
+199 g5/growing t19/thoracic-outlet-syndrome-tsra
+200 t17/chronic-pain k44/painkillers-after
+201 k44/painkillers-after
+202 t17/cardiac-arrest-on
+203 em1/hypoxia
+204 k43/aster
+206 k6/tnm-9-n
+207 c10/eacts-2024-perioperative-medication-guideline-part-2
+208 k45/liver-kidney
+212 t1/pet-ct-preparing
+216 t18/oesophageal-function
+217 t17/cardiac-arrest-on c17/sts-expert
+218 t2/risk-scores k5/cardiac k26/lung-resection-risk-cardiac
+219 t2/risk-scores k7/chylothorax k26/oesophagus
+223 em2/surgical-emphysema
+224 k45/blood-two
+225 t2/risk-scores t16/eras
+226 t6/care-near t6/nice-ng122-palliative
+228 t11/chest-drain-insertion
+229 t11/chest-drain-insertion
+231 em2/surgical-emphysema
+232 t13/chest-wall-and-diaphragm t17/chronic-pain
+239 t5/paraneoplastic t1/work-up
+242 t1/multiple-primary
+246 c10/reading-the-chest-x-ray-after-cardiac-and-thoracic-surgery-part-4
+249 k21/5-
+250 t2/risk-scores k5/high-risk
+254 t1/lung-nodule-to-resection-teaching-slide-deck-part-1
+255 em1/central-airway
+263 t11/bts-pleural-disease-guideline-2023-investigation k45/solitary
+265 t11/bts-pleural-disease-guideline-2023-pleural-malignancy t11/when-the-fluid
+266 k43/mist1
+267 t11/malignant
+268 k18/haemothorax t15/haemothorax
+269 em2/chylothorax t11/when-the-fluid
+270 t11/when-the-fluid t11/fluid-from
+271 k7/pneumothorax-bts-2023-against t17/early-blood
+272 t17/air-leak
+273 t11/filling
+274 t11/when-the-fluid t1/reading-the-staging-ct
+276 k20/8- t17/pain-relief
+280 t17/pneumonectomy-the t11/mars
+282 t13/chest-wall-and-diaphragm t9/surgical-access
+284 t7/uk-bone
+286 t13/viva-case-pectus
+289 t13/soft-tissue-sarcoma-uk-guidelines-2024-part-2
+290 t11/filling t13/chest-wall-reconstruction-materials c17/deep-sternal-wound-infection-debridement
+291 t13/chest-wall-and-diaphragm t7/flail
+293 t2/risk-scores
+295 t9/surgical-access
+296 t9/esmo-2025
+301 t13/chest-wall-and-diaphragm t13/diaphragmatic-hernia
+302 t13/paralysis
+303 t13/chest-wall-and-diaphragm
+315 t15/thoracic-trauma-rib
+316 t14/lung-volume-reduction-eacts
+317 t14/copd-at
+319 t14/lung-volume-reduction-eacts
+320 t14/lung-volume-reduction-eacts t17/bronchodilator
+321 k5/smoking
+322 t14/lung-volume-reduction-eacts
+324 t14/copd-at k43/celeb
+325 t14/copd-at
+326 t14/copd-at
+334 c16/pericardium-signs
+336 c16/tamponade-against
+339 c16/pericardium-signs
+340 c16/pericardium-signs
+342 c16/pericardium-signs
+343 c16/pericardium-signs
+348 k14/tamponade
+353 t9/thoracic-anatomy
+355 t19/sarcoidosis
+356 t5/a-mediastinal
+357 t5/a-mediastinal
+363 t5/a-mediastinal
+364 t5/a-mediastinal
+365 t5/a-mediastinal t5/anterior

@@ -1,0 +1,185 @@
+@ 260
+Sleeve indications | sleeve
+Sleeve sutures, tension | tension|release
+Pneumonectomy intrapericardial | intrapericardial
+Carinal resection | carinal
+Pancoast trimodal | Pancoast|superior sulcus
+Left atrium, SVC | atri|SVC
+Vertebra | vertebra
+Chest wall en bloc | en bloc
+Double sleeve PA | double sleeve|pulmonary artery sleeve|arterioplasty
+@ 262
+Fluid turnover Starling | Starling|ml/kg|turnover
+Negative pressure | (negative|cm ?H2O|cmH2O)
+Lymph stomata | stomata
+Parietal innervation | intercostal nerve|phrenic
+Recesses | recess|costophrenic
+Blood supply | bronchial arter|systemic
+Embryology/mesothelial cells | mesotheli
+Pulmonary ligament | ligament
+@ 263
+Mesothelioma types | epithelioid
+Empyema stages | exudative|fibrinopurulent
+TB pleuritis ADA | adenosine|ADA
+Rheumatoid glucose | rheumatoid
+Asbestos plaques | plaque
+Malignant effusion LENT | LENT
+Benign asbestos effusion, diffuse thickening | diffuse pleural|benign asbestos
+SFT | solitary fibrous
+@ 264
+Primary vs secondary | secondary
+Recurrence rate | recurr
+BTS 2023 conservative | conservative
+Ambulatory | ambulatory
+Tension | tension
+Surgery indications pilots, divers | pilot|diver
+Catamenial | catamenial
+BHD, LAM | Birt|LAM|lymphangioleio
+@ 265
+Light's values | 0\.6
+Transudate causes | heart failure|cirrhosis
+pH 7.2 | 7\.2
+Cytology yield | cytolog
+Talc vs IPC trials | TIME|AMPLE|IPC
+LENT/PROMISE | LENT|PROMISE
+Trapped lung | trapped|non-?expand
+Thoracoscopy | thoracoscop
+@ 266
+pH 7.2 | 7\.2
+Stages | stage
+MIST2 tPA DNase | MIST2|tPA|alteplase
+RAPID | RAPID
+Organisms | strep
+Antibiotic length | week
+VATS vs open | VATS
+MIST-3 | MIST.?3
+@ 267
+Asbestos types latency | latency|asbestos
+Histology prognosis | sarcomatoid
+MARS2 | MARS.?2
+CheckMate 743 | 743
+BAP1, CDKN2A | BAP1
+Staging TNM9 | TNM
+Talc vs VATS-PP MesoVATS | MesoVATS|partial pleurectomy
+Coroner and compensation | coroner|compensat
+Pemetrexed pembro BEAT | bevacizumab|IND.?227|BEAT
+@ 268
+Definition haematocrit 50% | haematocrit
+1500 ml/200 ml/h | 1,?500
+Retained haemothorax VATS within days | retained
+tPA retained | tPA|alteplase|fibrinoly
+Massive transfusion | massive (transfusion|haemorrhage)|transfus
+Anticoagulated, spontaneous causes | anticoag|spontaneous
+Empyema risk | empyema
+Drain size | 28|32|F
+@ 269
+Thoracic duct course T5 | T5
+Triglyceride 110 mg/1.24 | 1\.24|110
+Diet MCT | MCT|medium.chain
+Octreotide | octreotide
+Threshold 1 L/day | 1,?000 ?ml|1 litre|1 L|litre
+Ligation at hiatus | T8|T10|hiatus|above the diaphragm
+Embolisation | embolis
+Pseudochylothorax | pseudochyl|cholesterol
+Lymphoma, trauma causes | lymphoma
+@ 270
+Oesophageal perforation effusion amylase | amylase
+Pancreatitis effusion | pancreat
+Subphrenic abscess | subphrenic
+Descending mediastinitis | descending
+Liver hydrothorax | hydrothorax
+Cardiac surgery effusion | CABG|heart surgery|cardiac surgery
+Meigs | Meigs
+Spine/aorta leak | aort
+@ 271
+Talc dose 4 g | 4 ?g
+Talc poudrage TAPPS | TAPPS|poudrage
+IPC | indwelling
+Autologous blood patch | blood patch
+VATS bullectomy pleurectomy | pleurectomy|abrasion
+Trapped lung | trapped|non-?expand
+Talc ARDS graded | graded|ARDS
+Ambulatory | ambulatory
+@ 272
+Recurrence after VATS | recurr
+Redo surgery | redo|repeat|second operation
+Prolonged leak day 5 | prolonged air leak|air leak
+Blood patch | blood patch
+Valves | valve
+Empyema failed → open | decortication|thoracotomy
+Trapped lung | trapped
+Window | window|Eloesser
+@ 273
+Ribs resected which | first rib|ribs
+Muscle options blood supply | thoracodorsal|latissimus
+Omentum | oment
+Serratus | serratus
+Eloesser | Eloesser|window
+Clagett | Clagett
+Plombage | plombage
+Space filling calc timing | space
+@ 274
+Ultrasound signs | sliding
+CT split pleura | split pleura
+Mediastinal, nodular thickening >1cm | 1 ?cm|nodular|circumferential
+Supine deep sulcus | deep sulcus
+Hounsfield blood | Hounsfield|HU
+PET | PET
+Meniscus volume | meniscus|200 ml
+Loculation septation | sept|locul
+@ 276
+Drain removal | remov
+Pain | pain
+Air leak | air leak
+Bleeding return threshold | bleed
+RPO | re-?expansion
+Recurrence advice flying | fly
+VTE | thrombo|LMWH|VTE
+Physio | physio
+@ 277
+Ports set-up | port
+Bullectomy staple | stapl
+Apical pleurectomy | pleurectomy
+Talc poudrage | poudrage|talc
+Biopsy pleura number | biops
+Recurrence VATS vs open | recurr
+Anaesthetic DLT | double.lumen|one.lung|single lung
+Frozen | frozen
+@ 279
+Stage choice | stage
+Plane between cortex & visceral | plane|peel|cortex
+Conversion | conver
+Air leaks | air leak
+Diaphragm free | diaphragm
+Timing 2-3 w | week|early
+Drains | drain
+Bleeding/mortality | mortality|bleed
+TB specifics | TB|tubercul
+@ 280
+Extrapleural pneumonectomy | extrapleural pneumonectomy|EPP
+Extended pleurectomy decortication | pleurectomy.decortication|P/?D
+MARS2 numbers | MARS
+Aspergilloma cavernostomy | cavernostom|aspergilloma
+Diaphragm/pericardium patch | patch|PTFE
+Fibrothorax calcified | calcif
+Flap fill | flap
+Complications AF, fistula | fistula|atrial fib
+@ 282
+True, false, floating ribs | floating
+Intercostal order VAN | vein.{0,20}artery
+Intercostal muscles | external intercostal|innermost
+Internal thoracic artery course | internal (thoracic|mammary)
+Muscle nerve supply | long thoracic|thoracodorsal
+Breathing mechanics | pump.handle|bucket
+Sternum joints angle | angle|manubri
+Outlet | first rib|scalene
+@ 283
+Chondrosarcoma commonest malignant | chondrosarcoma
+Ewing/Askin | Ewing|Askin
+Fibrous dysplasia, osteochondroma | fibrous dysplasia
+Plasmacytoma | plasmacytoma
+Sternoclavicular infection | sternoclavicular
+Poland | Poland
+Tietze costochondritis | Tietze|costochond
+Radiation necrosis/sarcoma | radiation|radionecrosis
+Actino/TB | TB|actinomyc

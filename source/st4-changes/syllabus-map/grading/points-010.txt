@@ -1,0 +1,274 @@
+@ 167
+Alveolar gas equation | alveolar gas
+Oxyhaemoglobin curve shifts, P50 | P50|right shift|curve
+Shunt and dead space | dead space
+Hypoxic vasoconstriction | hypoxic (pulmonary )?vasoconstriction
+West zones | zone 1|West
+CO2 carriage Haldane | Haldane|bicarbonate
+Control of breathing chemoreceptors | chemorecept
+Closing capacity, FRC | closing capacity|functional residual
+Compliance, surfactant | complian|surfactant
+Work of breathing | work of breathing|resistance
+@ 168
+Cell-based model of clotting | initiation|amplification|propagation|tissue factor
+Platelet adhesion aggregation vWF GPIb | adhes|glycoprotein|GP
+Natural anticoagulants: antithrombin protein C | antithrombin|protein C
+Fibrinolysis plasmin | fibrinolys|plasmin
+TEG/ROTEM interpretation | TEG|ROTEM|FIBTEM
+PT, APTT tests | APTT
+DIC | DIC|disseminated
+Hypothermia, acidosis effect | hypotherm|acid
+Massive transfusion ratios | 1:1|ratio
+@ 169
+Henderson-Hasselbalch | Henderson
+Anion gap with albumin | anion gap
+Strong ion/Stewart | Stewart|strong ion
+Compensation rules | compensat
+Lactate types A, B | type B|lactate
+Hyperchloraemic | chlor
+Base excess | base excess
+Renal tubular/buffers | buffer
+Resp acidosis permissive | permissive|respiratory acidosis
+@ 170
+Ebb and flow | ebb
+Cortisol ACTH ADH catechol | cortisol
+Insulin resistance | insulin
+Nitrogen loss | nitrogen|protein
+Cytokine IL-6 CRP | IL-6|CRP|cytokine
+Fluid retention | sodium|ADH|aldosterone
+ERAS attenuates | enhanced recovery|epidural|minimally
+Sick euthyroid | thyroid
+Glucose target | glucose
+@ 171
+GFR autoregulation | autoregul|GFR
+RAAS | renin|angiotensin
+AKI KDIGO | KDIGO
+RRT indications/modes | haemofiltr|renal replacement|dialysis
+Liver function; Child-Pugh in cardiac surgery | Child|MELD
+Hepatic blood supply | portal|hepatic artery
+Swallow, gastric acid | swallow|peristal
+Mesenteric ischaemia | mesenteric|gut
+Ileus, stress ulcer prophylaxis | ulcer|ileus|pseudo-obstruction
+Jaundice | bilirubin|jaundice
+@ 172
+Requirements kcal/kg protein g/kg | kcal|g/kg
+Enteral early v PN | enteral
+Refeeding | refeed
+Screening MUST, albumin | MUST|screen|album
+Immunonutrition preop, 7-14 days | immunonutr|7 to 14|preoperative nutrit
+Chyle leak diet | chyl|medium.chain
+Routes: jejunostomy, NG | jejun|nasogastric|post-pyloric
+Glucose control | glucose|insulin
+Oesophagectomy/ critical | oesophag|critical
+@ 173
+Bronchial divisions, distances carina to RUL 1.5-2, left 5 | 5 cm|2 cm|1.5 cm
+Segments numbers | segment
+Hilar arrangement | hilum|hilar
+Bronchial arteries | bronchial arter
+Lymph nodes stations | station|node
+Fissures, accessory lobes | fissure|azygos lobe
+Pulmonary artery variation | pulmonary artery.{0,80}(branch|varia)|ascending
+Vein variation: common trunk, middle lobe vein | middle lobe vein|common trunk
+Pulmonary ligament / nerve vagus phrenic | ligament|phrenic
+@ 174
+Thoracic inlet borders, scalenes | scalen
+Brachial plexus T1 and Horner | Horner|stellate
+Thoracic duct course | thoracic duct
+Recurrent nerves course L/R | recurrent
+Trachea blood supply lateral | inferior thyroid|lateral
+Mediastinal compartments ITMIG | compartment
+Azygos vein | azygos
+Phrenic | phrenic
+Sympathetic chain | sympathetic
+Thoracic outlet syndrome | outlet
+@ 175
+Length 25 cm and narrowings | 25 cm|15 cm|narrow
+Blood supply segmental | inferior thyroid|segmental|left gastric
+No serosa, layers | serosa|mucosa
+Lymphatic submucosal spread | lymph
+Nerve Auerbach | Auerbach|myenteric
+LOS mechanism | sphincter
+Relations: aorta crossing, left atrium | left atrium|aort
+Weak points Killian | Killian
+Thoracic duct relation | thoracic duct
+@ 176
+Diaphragm openings T8 T10 T12 | T8|T10|T12
+Phrenic distribution and incision | phrenic
+Blood supply | inferior phrenic|musculophrenic|pericardiacophrenic
+Intercostal bundle order | vein, artery|intercostal
+Lat dorsi, serratus supply thoracodorsal, long thoracic | thoracodorsal|long thoracic
+Muscles of respiration | accessory|external intercostal|inspirat
+Embryology septum transversum | septum transversum|embryo
+Internal mammary | internal (thoracic|mammary)
+@ 177
+Phases | inflamm
+Collagen I/III, tensile strength 80% | tensile|collagen
+Factors impairing: steroids, smoking, diabetes | smok|diabet|steroid
+Bronchial stump healing | bronch|stump
+Bone healing sternum | stern|bone
+Secondary intention, NPWT | vacuum|negative pressure|secondary
+Keloid | keloid|hypertroph
+SIRS mediators | cytokine|interleukin|TNF
+Radiation effect | radi
+@ 178
+Abscess treatment drain/ surgery indications | abscess
+TB surgery indications | surgery|resection
+NTM | avium|non-tubercul
+Aspergilloma types | aspergill
+Bronchiectasis | bronchiect
+Hydatid | hydatid
+Pneumonia CURB-65 | CURB
+Actino/nocardia | actinomy|nocardia
+Massive haemoptysis embolisation | embolis
+MDR TB, BPaLM | BPaL|MDR|resistan
+@ 179
+Berlin/global definition | Berlin|global definition
+Lung protective 6 mL/kg plateau 30 | 6 mL/kg
+Prone PROSEVA | prone
+ECMO CESAR, EOLIA | EOLIA|CESAR
+Postpneumonectomy ARDS mortality | pneumonectomy
+Steroids | steroid|dexameth
+Conservative fluids | fluid
+Driving pressure 15 | driving pressure
+Neuromuscular block | neuromuscular|cisatrac|paralys
+@ 180
+Centrilobular v panacinar, A1AT | centrilobular|panlobular|panacinar
+Loss of recoil, airway collapse | recoil
+Hyperinflation dynamic | hyperinfl
+DLCO reduction | DLCO|diffus
+GOLD classification | GOLD
+CT quantification, heterogeneity | heterogen
+Protease antiprotease | protease|elastase
+Pulm hypertension | pulmonary hypertens
+Collateral ventilation | collateral
+@ 181
+UIP, NSIP pattern | UIP|honeycomb
+Antifibrotics | nintedanib|pirfenidone
+Biopsy VATS risk; mortality 1.7/16% | biops
+Cryobiopsy | cryobiops
+MDT | MDT|multidisciplin
+Transplant referral | transplant
+Lung cancer in ILD, acute exacerbation after resection | exacerbation
+DLCO cutoff | DLCO|diffus
+Hypersensitivity, sarcoid, CTD | sarcoid|hypersens
+@ 182
+SIADH, Cushing, hypercalcaemia | SIADH|hyponatr
+Lambert-Eaton | Lambert
+HPOA clubbing | osteoarthropathy|clubbing
+Rheumatoid lung | rheumatoid
+Vasculitis GPA | granulomatosis|vascul
+Sarcoid | sarcoid
+Cystic fibrosis systemic | cystic fibrosis
+Hepatopulmonary, hepatic hydrothorax | hepat
+HIV, immunosuppression | HIV|immunosupp
+@ 184
+Hamartoma popcorn | popcorn|hamartoma
+Carcinoid typical v atypical mitoses | carcinoid
+Adenoid cystic, mucoepidermoid | adenoid cystic
+WHO classification adenocarcinoma lepidic | lepidic|adenocarcinoma in situ
+IHC TTF-1 p40 | TTF-1|p40
+Molecular EGFR ALK | EGFR
+LCNEC/SCLC | large cell neuroendocrine|small cell
+Papilloma, granular cell | papillom
+Sclerosing pneumocytoma, others | pneumocytoma
+DIPNECH | DIPNECH|tumorlet
+@ 185
+SABA LABA LAMA | LAMA
+Inhaled steroid & eosinophils | eosinophil
+Side effects | tremor|tachycard|hypokal
+Theophylline, magnesium | theophyll|aminophyll|magnesium
+Periop use | surgery|operat|perioper
+Mechanism cAMP/M3 | cAMP|muscarin|receptor
+Anaphylaxis/bronchospasm in theatre | bronchospasm
+Dose nebulised salbutamol | 5 mg|2.5 mg
+Dupilumab/ensifentrine | dupilumab|ensifentrine
+@ 186
+PPI mechanism H+/K+ | proton|H\+
+H2 | H2
+Stress ulcer prophylaxis trials REVISE/SUP-ICU | REVISE|SUP-ICU|stress
+Interaction clopidogrel | clopidogrel
+Side effects C diff, low Mg, fracture | difficile|magnes
+Anastomotic stricture/ oesophagectomy | anastomo|oesophag
+Dose GI bleed | 80 mg|8 mg
+DAPT co-prescription | antiplatelet|aspirin
+@ 187
+TXA mechanism lysine | lysine
+TXA dose thoracic | 1 g|mg/kg
+Seizure | seizure
+Aprotinin | aprotinin
+Topical: fibrin sealant, patch | sealant|fibrin|topical
+Desmopressin | desmopressin
+PCC/ FFP/ vit K | prothrombin|vitamin K
+Haemoptysis nebulised TXA | nebulis|haemoptysis
+Intrapleural TXA | pleural
+@ 188
+WHO ladder/multimodal | ladder|multimodal|step
+Opioid conversions | morphine|oxycodone
+NSAID risk, pleurodesis | NSAID|ibuprofen
+Gabapentinoid evidence | gabapentin|pregabalin
+Ketamine, lidocaine infusion | ketamine|lidocaine
+Naloxone | naloxone
+Renal dose | renal|eGFR
+Antiemetics | ondansetron|cyclizine
+Chronic/neuropathic | neuropath|amitript
+@ 189
+Classes and mechanism | cell wall|ribosom|beta-lactam
+Pharmacodynamics time v conc dependent | time above|concentration|peak
+Vancomycin levels AUC | AUC|trough|level
+Resistance MRSA ESBL CPE | ESBL|carbapenem
+Stewardship | stewardship|narrow|de-escalat
+Allergy cross-reactivity | allerg
+Toxicity aminoglycoside | ototox|nephrotox
+Penetration to bone/pleura | pleural|penetrat|bone
+C. difficile | difficile
+@ 190
+Max doses lidocaine 3/7 | mg/kg
+Toxicity & intralipid | lipid|Intralipid
+Mechanism sodium channel | sodium channel
+Induction agents | propofol|etomidate
+Muscle relaxants, suxamethonium, sugammadex | rocuronium|sugammadex|suxameth
+Volatile & HPV | volatile|sevoflurane
+Malignant hyperthermia | malignant hyperthermia
+One lung | one.lung
+TIVA | TIVA|intravenous
+@ 191
+Pneumonia organisms | Streptococcus pneumon|pneumococ
+Hospital acquired Gram neg | Pseudomonas|Klebsiella
+Empyema organisms | anaerob|milleri|anginosus
+TB features staining | Ziehl|acid.fast
+NTM species | avium|abscessus
+Fungal | aspergill|candida
+Viral CMV/PCP | CMV|Pneumocystis|influenza
+Immunocompromised | immun
+Testing PCR culture | PCR|culture|GeneXpert
+@ 192
+Staph aureus, coag neg | aureus|epidermidis
+Gram-negative leg/ sternal | Gram-negative|Gram negative
+Classification superficial, deep, organ | superficial|organ
+Classification of mediastinitis | El Oakley|Oakley|type
+M chimaera | chimaera
+Risk factors | obes|diabet|smok
+MRSA decolonise mupirocin | mupirocin|decolon
+Necrotising | necrotis
+Biofilm | biofilm
+@ 193
+Timing within 60 min | 60 min|30 min
+Redose 4h | 4 h|redos|repeat
+Duration <24/48h | 24 h|48 h
+MRSA teicoplanin/vanc | teicoplanin|vancomycin
+Allergy | allerg
+Weight dose | 120 kg|3 g|weight
+Lung resection | lung|thoracic
+Endocarditis prophylaxis dental | dental|endocard
+Topical gentamicin sponge | sponge|topical
+@ 194
+Chlorhexidine alcohol v iodine | chlorhex
+Hair clippers | clip|shav
+Warmth, oxygen, glucose | warm|temperature|glucose
+Laminar flow | laminar|airflow|ventilat
+Checklist, traffic | traffic|door|checklist
+Gloves, drapes | glove|drape
+Fire risk alcohol | fire
+Sterilisation v disinfection | sterilis|autoclave
+Suture triclosan | triclosan
+Dressing negative pressure | negative pressure|dressing

@@ -1,0 +1,179 @@
+@ 429
+Small volume, drips ml/kg | ml/kg
+Heart rate dependent output | rate
+High O2 use, FRC | FRC|functional residual|oxygen (use|consumption|demand)
+Fetal Hb | fetal haemoglobin|HbF
+Immature kidney | kidney|renal
+Hypoglycaemia, calcium | glucose|hypoglyc
+Temp loss | temperature|heat
+Airway narrow | airway
+NEC | NEC|necroti
+@ 430
+3 shunts | foramen
+Ductus venosus | venosus
+Sats UA 60 UV 80 | (60|65|70|80) ?%
+Duct prostaglandin closure | prostaglandin
+PVR falls 6 w | week
+PPHN | persistent pulmonary hypertension|PPHN
+RV dominance | right ventric
+Duct-dependent lists | duct.dependent
+@ 431
+Qp:Qs formula | Qp
+Mixed venous formula | (3|three).{0,20}(SVC|IVC)|mixed venous
+Thresholds 1.5 | 1\.5
+Worked example | example|=
+Oximetry step up % | step.?up|step
+CMR shunt | CMR|phase
+Effective flow | effective
+PVR/SVR ratio | Wood|resistance
+@ 432
+PVR formula Wood units | Wood
+Indexed thresholds | 6|8
+Vasoreactivity nitric | nitric|reactiv
+Eisenmenger | Eisenmenger
+Heath Edwards | Heath
+High altitude, Down early | Down
+Band timing | month
+Crisis treat | crisis|crises
+@ 433
+Fewer myofibrils | myofibril|contractile
+SR calcium | sarcoplasmic|calcium
+Afterload sensitive | afterload
+Glucose metabolism | glucose|lactate
+Tolerates ischaemia | ischaem
+Fewer beta reserve | beta|catechol
+Cardioplegia in neonates | cardiopleg
+Diastolic stiff | stiff|complian|relax
+@ 434
+Prime volume haemodilution | prime
+Flow 150 ml/kg | ml/kg/min|L/min/m
+DHCA times 30-40 | min
+ACP neonates flow | (antegrade|regional|selective).{0,30}perfus
+pH stat | pH.stat
+MUF | ultrafiltrat
+NIRS | NIRS|near.infrared
+Boston circulatory arrest trial | Boston
+Haematocrit trial | haematocrit|hematocrit
+@ 435
+Loop day 23 | loop
+AV cushions | cushion
+Atrial septum primum secundum | primum
+Conotruncal neural crest | neural crest|conotrunc
+Arches 4, 6 | (fourth|4th|sixth|6th)
+SVC from cardinal | cardinal
+Pulm veins | pulmonary vein
+DiGeorge | 22q|DiGeorge
+@ 436
+ALCAPA | ALCAPA|anomalous.{0,30}pulmonary artery
+AAOCA intramural | intramural
+LAD across RVOT TOF | (RVOT|infundib|across)
+TGA Leiden | Leiden|1LCx|Yacoub
+Fistula | fistula
+RVDCC | RV.dependent
+Single coronary | single
+Takeuchi | Takeuchi|reimplant|translocat
+@ 437
+MBTS size | 3\.5|3 mm|4 mm
+Sano | Sano
+Central/Waterston/Potts | Waterston|Potts
+Complication thrombosis, overshunt | thrombos|block
+Takedown | take.?down|divide
+Ductal stent | stent
+Femoral access cut | femoral
+Duct side | right.{0,40}(innominate|side)
+@ 438
+Situs solitus inversus isomerism | isomerism
+AV concordance | concordan
+VA connections | (arterial|ventriculo)
+Morph RV features | moderator
+Morph LV | septal (surface|attach)|smooth
+Van Praagh S,D,S | Van Praagh|SDS|S,D,S
+Anderson | Anderson|segmental
+Tricuspid follows | atrioventricular valve|tricuspid
+@ 439
+mWHO | WHO
+Anticoag pregn warfarin 5 mg | warfarin
+CPB pregnancy flows fetal loss | fetal (loss|death)|bypass
+Delivery | caesarean|delivery
+Growth valve/prosthetic mismatch | grow
+Marfan root 45 | 45 ?mm
+PAH avoid | pulmonary (arterial )?hypertension
+Peripartum | peripartum
+Weight failure to thrive | thrive|weight
+@ 440
+Prostin doses | nanogram|ng|microgram
+Prostin apnoea | apnoea
+Milrinone | milrinone
+Adrenaline | adrenaline
+iNO | nitric|sildenafil
+Ibuprofen duct | ibuprofen|indomet|paracetamol
+Diuretic | furosemide
+Captopril | captopril|ACE
+Heparin/aspirin shunt | aspirin|heparin
+@ 441
+Cyanosis hyperoxia test | hyperoxia
+Prostaglandin start | prostaglandin
+Duct dep systemic | duct.dependent
+Heart failure baby | fail
+Antenatal detection, pulse ox | pulse ox|antenatal|fetal
+MDT network | MDT|network
+Timing ages | month|week
+Genetic | genetic|22q|syndrome
+CXR classic | boot|egg|snowman
+@ 442
+NICOR/NCHDA | NICOR|NCHDA|NCARDRS
+PRAiS2 | PRAiS
+30 day survival 98% | 98|97
+Centres number | centres
+Norwood survival | Norwood
+Morbidity | morbid|complication
+VLAD | VLAD|funnel
+Re-interventions | re-?intervent|reoperat
+@ 443
+Residual lesions | residual
+PR after TOF, PVR criteria | pulmonary (regurg|valve)
+Coarct hypertension | hypertension
+Fontan liver PLE | protein.losing|PLE|liver
+Arrhythmia scar | arrhythm
+Endocarditis | endocarditis
+TGA coronary/neo root | neo.?aort|coronar
+Sudden death | sudden
+Neurodev | neurodev
+Transition | transition|transfer
+@ 444
+Rashkind | septostomy|Rashkind
+Balloon PV | pulmonary (valvuloplasty|valvotomy|valve)
+ASD device rims | rim
+PDA device, Piccolo | duct
+VSD device | VSD|ventricular septal
+Coarct stent ages | stent
+PPVI melody | Melody|percutaneous pulmonary|transcatheter pulmonary
+Hybrid | hybrid
+Complications erosion | erosion|embolis
+@ 445
+ECMO indications | ECMO
+Berlin Heart | Berlin|EXCOR
+Survival | surviv
+Weights | kg
+Neuro bleeding | stroke|bleed
+Single ventricle | single.ventricle|Fontan
+Impella children | Impella
+Wean | wean
+@ 446
+Indications | indicat|refer
+PVR limits | PVR|Wood
+Sensitised homograft | sensitis|HLA
+ABO incompatible infant | ABO
+Waiting VAD | Berlin|VAD|assist
+Survival 20 y | surviv|median
+Fontan failing | Fontan
+Cardiomyopathy | cardiomyopathy
+@ 447
+RACHS-1 | RACHS
+STAT categories | STAT
+Aristotle | Aristotle
+PRAiS2 | PRAiS
+Comorbid prematurity | prematur|weight
+ACHD score | ACHS|adult
+Calibration use | funnel|calibrat|VLAD
+Norwood category 5 | 5

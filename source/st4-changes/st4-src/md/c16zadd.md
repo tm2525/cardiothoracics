@@ -95,3 +95,32 @@ Added 21 November 2026 after auditing all 54 FRCS Atlas chapters against this si
 - **Tyebally 2020.** Tyebally S, et al. Cardiac Tumors: JACC CardioOncology State-of-the-Art Review. JACC CardioOncol 2020;2:293-311. [Open](https://doi.org/10.1016/j.jaccao.2020.05.009). Read: open full text, searched for the points used.
 
 Added 1 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Pericardium: signs, layers and the traps after drainage
+**Layers (standard teaching)**
+- Tough **fibrous** sac outside. Thin **serous** layer inside: one sheet on the sac, one on the heart. 15 to 50 ml of fluid between them.
+- **Blood:** pericardiacophrenic artery, beside the phrenic nerve. Keep both: it also feeds the nerve.
+- **Pain** from the sac goes along the phrenic nerve to the trapezius ridge, which is nearly unique to pericarditis.
+
+**At the bedside (standard teaching)**
+- **Pericarditis:** sharp, better sitting forward. Rub at the left lower edge, leaning forward, breath held out.
+- **Tamponade:** high JVP with **lost y descent**, fast heart, pulsus over 10 mmHg. Quiet heart sounds are often missing.
+- **Constriction:** high JVP with **steep y descent**, rises on breathing in (Kussmaul), **knock** just after the second sound, ascites more than ankle swelling.
+- **Ewart sign:** dull patch with bronchial breathing below the left scapula, from a big effusion on the lung.
+- **No pulsus in spite of tamponade:** aortic regurgitation, atrial septal defect, severe left ventricular failure, ventilator, clot behind one chamber.
+
+**After the fluid comes out**
+- **Decompression syndrome:** rare. Pressure drops, lungs fill or a ventricle fails hours after a large drain. In reviewed cases the ejection fraction averaged 56% before and 30% after ([Amro 2021](https://doi.org/10.2174/1573403X16666200607184501)).
+- **So:** take only enough to restore pressure, then let the rest out slowly. Watch in high dependency. Inotropes and time; most hearts recover if the patient gets through.
+
+**Constriction surgery in one breath**
+- Left ventricle first, then right, then the veins. If the right is freed first the lungs flood.
+- If the thin layer on the heart is what squeezes, cut it in a grid (**waffle**) instead of peeling it.
+
+**Heart out of its sac:** after pneumonectomy inside the pericardium. Right side: twisted veins, neck veins full, shock. Left side: squeezed ventricle, ischaemia or fast rhythm. X-ray shows the heart in the wrong place. Operated side up, and open again.
+
+**References for this section**
+
+- **Amro 2021.** Amro A, et al. A Comprehensive Systemic Literature Review of Pericardial Decompression Syndrome: Often Unrecognized and Potentially Fatal Syndrome. Curr Cardiol Rev 2021;17:101-110. [Open](https://doi.org/10.2174/1573403X16666200607184501). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

@@ -1,0 +1,53 @@
+4 c14/bypass-and-heart
+6 c14/bypass-and-heart
+8 c14/bypass-and-heart
+9 c14/bypass-and-heart
+12 c14/bypass-and-heart
+16 c14/bypass-and-heart
+17 c14/bypass-and-heart
+23 c14/bypass-and-heart
+27 c14/bypass-and-heart
+28 c14/bypass-and-heart
+30 c14/bypass-and-heart
+31 c14/bypass-and-heart
+60 c18/rhythm-and-pacing
+63 c18/rhythm-and-pacing
+81 c18/rhythm-and-pacing
+95 c18/rhythm-and-pacing
+96 k45/theatre-and-emergency
+115 c20/aortic-valve-through
+154 c18/rhythm-and-pacing
+159 c18/rhythm-and-pacing
+182 t1/tuberculosis t11/fluid-from
+191 k44/critical-care t1/tuberculosis
+208 k45/theatre-and-emergency t5/paraneoplastic
+215 k44/breathing-equations
+224 k45/blood-two
+239 t1/pet-ct-preparing
+247 t5/a-mediastinal k6/nice-ng122-key t9/superior-sulcus
+267 t11/mesothelioma-first t11/mesothelioma-surgical t11/mesothelioma-guidelines
+268 k7/empyema-drainage
+304 t13/diaphragm-pacing
+329 t7/atrial k44/painkillers-after k44/pneumonia-for
+374 t2/carinal
+380 t5/pulmonary-carcinoid t19/interstitial-lung-disease-tsra
+399 t19/interstitial-lung-disease-for
+401 c17/inotropes
+414 t14/keeping
+417 t14/keeping
+418 t14/keeping
+419 t14/keeping
+420 t14/keeping
+432 g8/lung-vessels
+433 g8/lung-vessels
+437 g8/palliative
+453 g8/lung-vessels
+459 g8/lung-vessels
+462 c15/ecmo-and
+483 g8/lung-vessels
+493 c19/surface
+495 k45/theatre-and-emergency
+513 k45/theatre-and-emergency
+522 k45/theatre-and-emergency
+528 k45/theatre-and-emergency
+533 k45/theatre-and-emergency

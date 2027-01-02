@@ -1,0 +1,288 @@
+@ 195
+Stages exudative fibrinopurulent organising | fibrinopurulent|stage
+RAPID score | RAPID
+pH 7.2, glucose, LDH | 7\.2
+MIST2 tPA DNase | DNase|MIST
+Size of drain | 1[0-4]F|14 ?F|small.bore
+Surgery timing VATS | VATS|decorticat
+Antibiotics duration | weeks
+Organism | anaerob|strep
+Rib resection/ open window | rib resection|window|Eloesser
+Nutrition/VTE | nutrit|thromboprophyl
+@ 196
+Posterolateral steps, 5th space | fifth|5th
+Muscle sparing | sparing|spare
+Positioning nerves | brachial|axilla|pad
+Counting ribs, scapula | scapula
+Rib spreading, shingling | spreader|shingl|divid
+Closure pericostal/intracostal | pericostal|intracostal
+Anterior, axillary | axillary|anterior
+Long thoracic nerve | long thoracic|serratus
+Emergency | emergency
+@ 197
+Landmarks, xiphoid & suprasternal | suprasternal|notch
+Interclavicular ligament, innominate vein | innominate|interclav
+Wire closure number & weight | wire
+Wax | wax
+Lung deflate | ventilat|deflat
+Instability predictors | obes|instab|dehisc
+Mini partial | partial|mini
+Plates | plate
+Sternal precautions/healing | weeks|heal
+@ 198
+Clamshell indications | clamshell
+Sternum division & mammary ligation | mammary
+Hemiclamshell | hemiclamshell
+Thoracoabdominal | thoracoabdominal
+Trap door / Dartevelle / Grunenwald | Dartevelle|transcervical|trap.?door
+Trauma | trauma
+Anterior mediastinotomy Chamberlain | Chamberlain|mediastinotomy
+Sternal malunion issue | malunion|overrid|nonunion|non-union
+VATS alternative | VATS
+@ 199
+Chronic post-thoracotomy pain definition incidence | 3 months|three months|%
+Treatment options | gabapentin|pregabalin|lidocaine|nerve block
+Lung hernia | hernia
+Shoulder dysfunction | shoulder
+Sternal non union | non-union|nonunion|stern
+Scar keloid | keloid|scar
+Scoliosis, kids | scolio
+Port-site recurrence | port.site|seeding
+Prevention | prevent|paraverteb
+@ 200
+Comparison of blocks paravertebral v epidural | epidural
+ESP, serratus plane | erector|serratus
+Paracetamol, NSAID, opioid doses | paracetamol
+Liposomal bupivacaine/ cryoablation | liposomal|cryo
+Side effects hypotension, retention | hypotens|retention
+PCA | PCA
+PROSPECT guidance | PROSPECT
+Chronic pain link | chronic
+Intercostal catheter | intercostal
+@ 201
+Anatomy of paravertebral space | transverse process|costotransverse|parietal pleura
+Level and dose | T[3-7]|mL
+Contraindications anticoag timings | anticoag|LMWH|12 h
+Complications epidural haematoma | haematoma|abscess
+Failure rate | fail
+Test dose, LA toxicity | toxic|max
+Hypotension | hypotens|blood pressure
+PCA settings | PCA|lockout
+TOPIC2 trial | TOPIC
+@ 202
+Rigid indications | rigid
+Flexible steps/segments | segment
+Complications | bleed|pneumothorax
+EBUS, radial/navigation | EBUS|navigat
+Insert rigid technique | tongue|epiglottis|bevel
+Foreign body | foreign
+Bleed control: cold saline, adrenaline | adrenaline|saline|tranexam
+Sedation/anticoag | clopidogrel|sedat|anticoag
+Post op sputum | sputum|toilet
+@ 203
+Jet ventilation: Sanders, high frequency | jet|Sanders
+Apnoeic oxygenation, CO2 rise | apnoe
+Spontaneous assisted | spontaneous
+Barotrauma, outflow | barotrauma|outflow
+Laser FiO2 under 40, fire | 40%|fire
+ECMO standby | ECMO
+TIVA | TIVA|propofol|intravenous
+Monitoring CO2 | carbon dioxide|capnog|CO2|transcut
+@ 204
+ACCP/ESTS guideline indication to stage | 3 cm|central|N1|PET
+EBUS sens vs med ASTER | ASTER|sensitiv
+MEDIASTrial | MEDIAST
+Number nodes min 3 stations | three (station|node)|3 (station|node)|station
+Left upper: station 5/6 | station 5|aortopulmonary|5 and 6
+Lymphoma core | lymphoma
+Restaging | restag
+EUS reaching 8, 9 | EUS
+Complication rate | complicat|morbidity
+@ 205
+Steps incision, pretracheal plane | pretracheal
+Stations reached | 2R|4R|station
+Innominate artery/ SVC injury steps | innominate|major bleed|pack
+Recurrent nerve left | recurrent
+Contra: tracheostomy, goitre, SVCO redo | contraind|SVC|goitre
+Oesophageal injury, pneumothorax | oesophag|pneumothorax
+Extended, VAMLA | extended|VAMLA|video
+Mortality | mortality|0\.\d+%
+Aspirate before biopsy | aspirat|needle
+@ 206
+IASLC map boundaries | IASLC|boundar
+N category N2a/b 9th | N2a
+ITMIG | compartment|ITMIG
+Left vs right border trachea | left (lateral )?(border|wall)|midline
+Aortopulmonary window ligament | ligament
+Normal size 10 mm short axis | 10 mm|short.axis
+Skip metastasis, lobe specific | lobe.specific|skip
+Thoracic duct, nerve relations | recurrent|vagus|phrenic
+@ 207
+Performance status | ECOG|performance
+Clubbing, Horner, SVCO | Horner|clubbing
+Exercise capacity stairs, shuttle, 6MWT | shuttle|stair
+Cachexia/nutrition, BMI | weight loss|BMI|nutrit
+Comorbid cardiac risk | cardiac
+Smoke history pack years | pack
+Frailty/ CGA | frail
+VO2max thresholds | VO
+Medications anticoag | anticoag|antiplatelet
+@ 208
+Anaemia <130, iron | 130|ferritin|iron
+Coag platelet threshold | platelet
+U&E eGFR | eGFR|creatin|renal
+LFT, Ca for mets | calcium|liver
+ABG PaO2/PaCO2 | PaCO|blood gas
+Group and save | group and|cross.?match
+HbA1c | HbA1c
+Sodium SIADH | sodium
+Shelf-life validity | month|week|valid
+@ 209
+Systematic CXR reading | order|systematic|ABCDE
+Lobar collapse signs | collapse|sail
+Pneumothorax/tension | pneumothorax
+Lines and tubes | tube|line
+ECG ischaemia AF | ST |ischaem|fibrillation
+Pericarditis, PE ECG | S1Q3|pericarditis
+Post pneumonectomy filling | pneumonectomy|fluid level
+Effusion | effusion
+Widened mediastinum | mediastin
+@ 210
+Windows lung/mediastinal | window
+Nodule features, Fleischner/BTS volume doubling | doubling|Brock|BTS
+Ground-glass | ground.glass
+Fissure/ vascular invasion T3/T4 | invasion|invade
+Emphysema | emphysema
+Interstitial patterns | honeycomb|UIP
+Contrast, PE protocol | contrast
+Node size | 10 mm
+Adrenal and liver | adrenal
+@ 212
+SUV meaning | SUV
+False positive: TB, sarcoid | false.positive|granulom|sarcoid
+False negative: carcinoid, small, lepidic | false.negative|carcinoid
+Sens/spec for N2 | sensitiv
+Brain not seen | brain
+Unexpected mets 10% | metast
+FDG prep glucose | glucose|diabet
+Timing; restaging | restag|response|weeks
+DOTATATE | DOTA|gallium
+@ 213
+Obstructive v restrictive ratio 0.7 | 0\.7|LLN
+DLCO, KCO | KCO|DLCO
+ppo formulas 19 segments | 19|segment
+Flow-volume loop fixed v variable | loop|variable
+TLC, RV plethysmography | plethysmo|residual volume|RV
+Bronchodilator reversibility | reversib|bronchodilat
+Quality repeatability | repeatab|quality|effort
+Z score | z.score|LLN
+CPET thresholds | VO|CPET|10 mL
+@ 214
+Use for ppo function | ppo|predicted|split|quantitative
+PE probability when renal/pregnancy | pregnan|renal|contrast
+CTEPH screening | CTEPH|thromboembol
+Mismatch | mismatch
+Technetium, xenon, krypton | technet|xenon|krypton
+SPECT | SPECT
+LVRS heterogeneity | volume reduction|heterogen
+Comparison with CT calc | CT
+@ 215
+Steps | step|first
+Aa gradient | gradient
+P/F ratio | P/F|PaO
+Anion gap | anion
+Lactate | lactate
+Mixed disorders | mixed
+Venous v arterial | venous
+CO, MetHb | carboxy|methaem
+Chronic compensate HCO3 | compensat
+@ 216
+Manometry Chicago types achalasia | Chicago|type II
+pH study DeMeester 14.72 | DeMeester|pH
+Impedance | impedance
+Barium | barium|bird
+DES, jackhammer | jackhammer|spasm
+Endoscopy first | endoscop
+Lyon consensus AET 6% | Lyon|acid exposure|6%
+FLIP | FLIP|planimetry
+Before fundoplication | fundoplic
+@ 217
+Rhythm shockable v non doses | adrenaline|1 mg
+4H 4T | hypoxia|4 ?Hs|revers
+Post thoracic surgery specifics: haemorrhage, herniation | herniat|bleed
+CALS | CALS|resternotomy
+Open massage thoracotomy | open.chest|thoracotomy|internal
+Amiodarone 300 | 300 mg
+Post arrest care TTM | temperature|post-resus
+ECPR | ECPR|ECMO
+DNACPR, ReSPECT | DNACPR|ReSPECT
+@ 218
+Thoracoscore | Thoracoscore
+ppoFEV1 ppoDLCO | ppo
+ThRCRI | ThRCRI|RCRI
+Eurolung | Eurolung
+NICE/BTS 30% cut-offs | 30%|40%
+VO2max 10/15/20 | 10 mL|15 mL|20 mL
+Mortality by operation | mortality
+RESECT-90 | RESECT
+Shared decision | shared|accept|discuss
+@ 219
+Air leak prolonged >5-7 days | air leak
+AF 10-20% | fibrillation
+Pneumonia / sputum | pneumonia
+Bleeding | bleed
+BPF | fistula
+Mortality by extent | mortality
+Lobar torsion | torsion
+Chylothorax | chyl
+Nerve injury | recurrent|phrenic|nerve
+Clavien / TMM classification | Clavien|TM&M|grade
+@ 220
+Physio, mini-trach | physio|mini.?trach
+Bronchoscopy toilet | bronchoscop
+NIV/HFNO evidence post-resection | NIV|non-invasive|high.flow
+Causes | pain|cause|atelect
+ARDS after resect | ARDS
+Oxygen target | target|88|94
+Intubate criteria | intubat
+Stump concern with NIV | stump
+Tracheostomy | tracheostom
+@ 221
+Incidence & timing day 2-3 | day 2|days|%
+Risk factors | age|pneumonectomy|risk
+Prevention beta continue/amiodarone/Mg | prophyla|prevent
+Rate v rhythm | rate control|rhythm
+Amiodarone toxicity pneumonectomy | toxicity|amiodarone
+Anticoag when 48 h CHA2DS2 | 48|CHA
+Correct K/Mg | potassium|magnes
+Unstable: DC | cardiover
+Look for cause | sepsis|embol|cause
+@ 223
+Wound infection rate/ thoracotomy | infect
+Seroma | seroma
+Dehiscence chest wall | dehisc
+VAC | vacuum|negative pressure
+Port site/drain site | drain site|port|drain
+Debride & flap | debrid|flap
+Surgical emphysema | emphysema
+Lung hernia | hernia
+@ 224
+Hb trigger 70-75-80 | 70|75|80
+Massive haemorrhage ratio | 1:1|major haemorrh|massive
+Reactions: TRALI, TACO | TRALI
+Immunomodulation cancer recurrence | recurren|immunomod|cancer
+Platelet triggers | platelet
+Irradiated, CMV neg | irradiat|CMV
+JW | Jehovah|refus
+Single unit | single.unit|one unit
+Cell salvage malignancy | salvage
+@ 225
+Prehabilitation evidence | prehab
+ACBT, incentive spirometry | incentive|breathing exerc
+Early mobilisation day 0/1 | mobilis|walk|early
+Pulmonary rehab | pulmonary rehab
+Smoking cessation | smok
+Post op exercise QoL | quality of life|exercise
+Shoulder exercises | shoulder
+Nutrition | nutrit
+ERAS guideline | enhanced recovery|ERAS

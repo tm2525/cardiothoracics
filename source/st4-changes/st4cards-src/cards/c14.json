@@ -3225,5 +3225,19 @@
   "sec": "Two problems on bypass: high potassium and a torn coronary sinus",
   "src": "Heath 2014 (abstract); standard teaching",
   "tag": "advanced"
+ },
+ {
+  "q": "Oxygen use of the heart: beating and full, against stopped and cold.",
+  "a": "About 9 ml against about 0.3 ml per 100 g a minute. Stopping the heart does most of it (about 1 when warm).",
+  "sec": "Bypass and heart protection: short answers to common follow-up questions",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Does off-pump CABG prevent later loss of memory and thinking?",
+  "a": "No. At 5 years 50.4% had declined in both groups (low-risk patients).",
+  "sec": "Bypass and heart protection: short answers to common follow-up questions",
+  "src": "van Dijk 2007 (abstract)",
+  "tag": "advanced"
  }
 ]

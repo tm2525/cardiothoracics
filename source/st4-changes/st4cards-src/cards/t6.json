@@ -698,5 +698,12 @@
   "sec": "AATS 2026 early-stage NSCLC consensus: every statement (read in full, 30 December 2026)",
   "src": "AATS 2026 consensus (Kidane, JTCVS 2026;172:1432), full text",
   "tag": "guideline"
+ },
+ {
+  "q": "The four groups of just-in-case drugs at the end of life.",
+  "a": "Opioid (morphine)\nSedative (midazolam)\nAntiemetic (haloperidol or levomepromazine)\nDrug for secretions (glycopyrronium or hyoscine butylbromide)",
+  "sec": "Care near the end of life in lung cancer",
+  "src": "UK standard practice",
+  "tag": "advanced"
  }
 ]

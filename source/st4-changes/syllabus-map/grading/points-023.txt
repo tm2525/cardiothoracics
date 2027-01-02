@@ -1,0 +1,140 @@
+@ 518
+Contusion | contusion
+Blunt cardiac ECG troponin | troponin
+Aortic | aort
+Diaphragm | diaphragm
+Tracheobronchial persistent leak | persistent|leak
+Oesophagus | oesoph
+Simple pneumo ventilated drain | pneumothorax
+CT | CT
+Scapula first rib force | first rib|scapula
+Traumatic VSD/valve | valve|septal
+@ 519
+Cardiac box | box
+RV commonest | right ventric
+eFAST pericard window | window|FAST
+Transmediastinal GSW | transmediast
+Stable CTA | CT
+Explore which incision | sternotomy
+Lung tractotomy | tractotomy
+Thoracoabdominal | thoracoabdominal|diaphragm
+Survival stab vs gun | stab
+Foreign body impaled leave | impal|leave.{0,30}(knife|place)|remove.{0,20}(knife|object)
+@ 521
+Broad complex unstable DC | cardioversion
+VF shocks | VF|ventricular fibrillation
+Brady atropine pace | atropine
+Epicardial wires | wire|epicardial
+AF rate rhythm | atrial fibrillation|AF
+Amiodarone 300 | 300
+Torsades Mg | magnesium
+Adenosine | adenosine
+Commotio/blunt | blunt|commotio
+K Mg correct | potassium
+@ 522
+CXR signs list | (apical cap|mediastinum)
+8 cm | 8 ?cm
+CTA | CT
+Grades SVS | grade|SVS
+BP control esmolol | esmolol|labetalol|beta
+Differential dissection, spine | dissect|spin|sternal
+TOE | TOE
+False: supine AP | supine
+@ 526
+Two large bore | (large.?bore|16|14)
+Arterial right radial in aortic | right radial
+IO | intraosseous
+CVC above/below injuries | subclavian|femoral|(side|above|below)
+ETCO2, TOE | TOE|CO2
+Level 1 infuse | rapid|infus
+Urine temp | urine|temperature
+Femoral for ECMO early | femoral
+@ 528
+EAST thresholds 1500 / 200 | 1,?500
+Left anterolateral | anterolateral
+Where posterolat for lung | posterolateral
+Thoracoabd | thoracoabdominal|laparotomy
+Which first chest or belly | (first|abdom)
+Damage control pack | damage control|pack
+REBOA | REBOA
+Hilum twist | twist|hilar
+@ 529
+4 steps | sternum|Gigli
+Indications time 10/15 | (10|15) min
+Landmark fifth | 5th|fifth|4th|fourth
+Internal mammary tie | internal (thoracic|mammary)
+Release tamponade | pericard
+Clamp aorta/hilum | clamp
+Survival rates | surviv|%
+Nontherapeutic when stop | futil|stop|not
+@ 530
+Landmarks xiphoid notch | xiphoid|notch
+Indicate central anterior | stab|anterior|cardiac
+Cannot reach descending | descending|posterior
+Neck extension | neck|extend
+Saw, wax | saw|wax
+Closure wires | wire
+Redo sternotomy | redo|re-?stern|femoral
+Complication infect | infect|dehisc
+@ 531
+Finger occlusion | finger
+Foley careful | Foley|balloon
+Pledgeted beneath coronary | pledget
+Staples | stapl
+CPB when coronary | bypass
+Posterior wound lift | posterior|lift
+VSD late echo | echo
+Atrial clamp | clamp
+Adenosine | adenosine
+@ 532
+Tractotomy | tractotomy
+Nonanatomic | wedge|non-?anatom
+Pneumonectomy mortality | pneumonectomy
+Hilar clamp twist | twist|clamp
+Bronchus repair end-end | (repair|anastomos)
+Intubate beyond / lung isolation | beyond|single.lumen|double.lumen|isolat
+Air embolism | air embol
+Bronchoscopy level 2.5 cm carina | bronchoscop
+Flap cover | flap|cover
+@ 533
+Indications flail fail | flail
+Which ribs 3-10 | (3|4|three).{0,20}(10|8|ribs)
+Within 72h | 72|48|early
+Trials | trial
+Plates | plate
+Analgesia blocks | epidural|block|paravertebral
+Scoring elderly | (65|elderly|age|score)
+Ventilate | ventilat
+Non union | non-?union
+Posterior under scapula not | scapula|posterior
+@ 534
+VATS within 3-7 d | VATS
+Second drain not | second
+tPA | tPA|alteplase|fibrinoly
+Volume 300-500 | (300|500)
+Empyema decort | empyema|decort
+Antibiotic | antibiot
+CT | CT
+Trapped/fibrothorax | trapped|fibrothorax
+@ 535
+24 h primary repair layers | (two|2|three).{0,15}layer|primary
+Debride, myotomy extend | myotomy|extend|debrid
+Flap buttress | flap|buttress
+T tube | T.tube
+Divert exclusion | diver|exclu
+Approach right upper left lower | right
+Stent | stent
+Feeding jej | jejunost|feeding
+CT swallow dx | swallow|contrast
+Mortality delays | mortality|delay
+@ 536
+Grades | grade
+TEVAR preferred | TEVAR|endovascular
+Delay with BP control | delay
+Isthmus | isthmus
+Open clamp-sew vs LHB | left heart bypass|clamp
+Spinal risk | parapleg|spinal
+LSA cover | subclavian
+Young pts graft sizes | young|siz
+Follow-up | follow|surveill
+Heparin with TBI | heparin

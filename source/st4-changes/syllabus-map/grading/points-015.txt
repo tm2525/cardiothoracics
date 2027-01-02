@@ -1,0 +1,179 @@
+@ 316
+Recoil and hyperinflation | recoil
+Centri panlobular | panlobular|panacinar
+Alpha-1 | alpha.?1
+Dynamic hyperinflation | dynamic hyperinfl|air.?trapping
+DLCO down | DLCO|TLCO|gas transfer
+Pulmonary hypertension | pulmonary hypertension
+Diaphragm flat | diaphragm
+Collateral ventilation | collateral
+@ 317
+Prevalence UK | million
+GOLD groups | GOLD
+Deaths | death
+Screening spirom | spirometr
+Occupational/biomass | occupation|biomass|pollution
+Vaccines | vaccin
+BODE | BODE
+Cost/inequality | depriv|inequal|cost
+@ 318
+Varenicline | varenicline
+NRT | nicotine
+Bupropion | bupropion
+Cytisine | cytisin
+VBA | very brief|ask
+E-cigs | e-cig|vap
+Surgery timing 4w | week
+LTOT fire | oxygen
+Effect on cancer complications | complication|risk
+@ 319
+RV TLC thresholds | RV
+DLCO 20 | 20 ?%
+CT heterogeneous | heterogen
+Perfusion | perfusion
+6MWT | 6MWT|walk|shuttle
+Fissure integrity Chartis | Chartis|fissure
+Echo PASP | PASP|pulmonary (artery )?pressure|pulmonary hypertension
+ABG PaCO2 | PaCO2|PaCO₂|CO2
+@ 320
+LAMA LABA | LAMA
+ICS eos | eosinophil
+LTOT criteria 7.3 | 7\.3
+Pulm rehab | rehabilitation
+NIV home | home (NIV|non-invasive)|non-?invasive
+Biologic dupilumab | dupilumab|biologic
+Roflumilast azithro | azithromycin|roflumilast
+LVR, tx | valve|transplant
+@ 321
+NETT high risk | 20 ?%
+Upper lobe low exercise | upper.lobe
+BODE | BODE
+Smoking stop | smok
+Rehab | rehab
+MDT | MDT
+Contra: giant, bronchiectasis, PH | pulmonary hypertension|bronchiectas
+Nodule combos | nodule|cancer
+@ 322
+NETT deaths | 7\.9|90-day|90 day
+Subgroup | subgroup|upper.lobe
+LVRS technique 20-30% | (20|30) ?(%|to|–)
+Unilateral VATS | unilateral
+CELEB | CELEB
+SOFIT/others fissure | fissure
+Buttress | buttress|pericardial strip
+Durability | 5.year|five.year|long.term
+Approaches sternotomy | sternotomy
+@ 324
+LIBERATE | LIBERATE
+TRANSFORM/STELVIO | STELVIO|TRANSFORM
+Collateral vent Chartis | Chartis
+Pneumothorax rate 27% | pneumothorax
+Zephyr vs Spiration | Zephyr|Spiration|EMPROVE
+Volume loss | volume|atelect
+Revision/removal | remov|revis
+CELEB | CELEB
+@ 325
+Coils RENEW | RENEW|coil
+Vapour STEP-UP | STEP-?UP|vapour|vapor
+Sealant AeriSeal | AeriSeal|sealant|foam
+TLD Airflow | targeted lung denervation|denervation|AIRFLOW
+Rheoplasty | rheoplast
+Independent of CV | collateral
+Inflammation complication | inflamm|pneumonia
+NICE status | NICE
+@ 326
+mMRC | mMRC|MRC
+Barrel, tracheal tug | barrel|hyper.?inflat
+Pursed lips | pursed
+Cor pulmonale | cor pulmonale|ankle|JVP
+Cachexia BMI | BMI|cachex
+Exacerbation counts | exacerbation
+Clubbing = cancer | club
+CAT | CAT
+@ 329
+Air leak prolonged 90% in NETT | 90 ?%|air leak
+Avoid suction | suction
+Extubate early | extubat
+Epidural | epidural|paravertebral
+Pneumonia | pneumonia
+Arrhythmia | arrhythm|fibrillation
+Ambulatory drain | ambulatory|Heimlich|flutter
+Surgical emphysema cut | (subcutaneous|surgical) emphysema
+Steroids | steroid
+@ 331
+Giant bulla >30% | (30|one third|a third)
+Indications | indicat|operate|when
+Vanishing lung | vanishing
+Brompton/Monaldi | Monaldi|Brompton
+Staple buttress | buttress|stapl
+Not drain a bulla | (mistak|not.{0,30}drain|drain.{0,30}bulla)
+Cancer in bulla | cancer
+Pleurodesis | pleurodesis|pleurectomy
+SSP mortality | secondary
+@ 334
+Sinuses | oblique
+Transverse sinus | transverse
+Phrenic | phrenic
+15-50 ml | (15|20|50).{0,10}ml
+Layers fibrous, serous | serous
+Blood pericardiacophrenic | pericardiacophrenic
+Ligaments sternal | ligament
+Vein of Marshall / recess | recess|Marshall
+@ 335
+Causes viral TB etc | TB|tubercul
+Uraemic | uraem
+Malignant lung breast | malignan|cancer
+Dressler/PCIS | post.?cardiac|Dressler
+Colchicine trial | colchicine
+IL-1 rilonacept | rilonacept|anakinra
+Cyst | cyst
+Absence congenital | absen
+Myocarditis | myocard
+@ 336
+Equalisation | equal
+Kussmaul vs pulsus | Kussmaul
+Ventricular interdependence | interdepend|septal bounce
+Square root | square root|dip
+Effusive constrictive | effusive
+Beck | Beck
+Regional post op tamponade | regional|localised|clot
+Restrictive vs constrict BNP | restrictive
+Anaesthetic caution | (induction|ketamine|positive pressure)
+@ 337
+RA collapse | collapse
+IVC | IVC
+Resp variation 25/40 | 25 ?%|30 ?%|40 ?%
+CT thickness 4 mm | 4 ?mm
+Annulus reversus e' | annulus reversus|e′|e'|medial
+CMR LGE | CMR|MRI
+Hepatic vein expiratory | hepatic vein
+TOE clot post op | TOE
+@ 338
+Approaches | subxiphoid|apical
+Echo guide | echo
+Complications % | %|perforat
+Aspirate test agitated saline | agitated|saline
+Drain leave until <30ml | (25|30|50) ?ml
+Dissection contra | dissection
+Decompression syndrome | decompression
+Clotting | INR|platelet|anticoag
+@ 339
+Subxiphoid steps | subxiphoid
+VATS/pleural window | VATS|thoracoscop|pleural window
+Recurrence rates | recurr
+Biopsy | biops
+Anaesthesia | anaesth|drape
+Size 4 cm | cm
+Phrenic | phrenic
+Malignant sclerosant/bleo | bleomycin|cisplatin|sclero|instil
+Decompression | decompression
+@ 340
+Extent phrenic-phrenic+diaphragm | phrenic
+Order LV before RV | (left ventricle|LV).{0,60}(first|before)
+Waffle | waffle
+CPB | bypass
+Mortality cause radiation | radiat
+CUSA, calcium | calci
+TR | tricuspid
+Low output after | low output
+Results | surviv|mortality

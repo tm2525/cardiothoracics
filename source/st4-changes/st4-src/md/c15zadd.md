@@ -2493,3 +2493,36 @@ Added 2 January 2027. "Standard teaching" means usual practice that we did not t
 - **Razumov 2025.** Razumov A, et al. Outcomes after SynCardia® temporary total artificial heart implantation: A 20-year single-center experience in 196 patients. Artif Organs 2025;49:266-275. [Open](https://doi.org/10.1111/aor.14860). Read: abstract.
 
 Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## ECMO and resynchronisation: numbers to have ready
+**Lungs only (VV)**
+- Common triggers in trials: P/F under 50 mmHg for 3 hours, under 80 for 6 hours, or pH under 7.25 with high CO2 for 6 hours, in spite of prone position and good ventilation (EOLIA rules, standard teaching).
+- Ring early: ventilated under 7 days, a cause that can get better.
+- **RESP score:** built on 2,355 patients of whom 57% went home. Age, immune state, days ventilated, cause, brain, muscle relaxant and others ([Schmidt 2014](https://doi.org/10.1164/rccm.201311-2023OC)).
+
+**Heart (VA)**
+- **SAVE score:** 3,846 patients, 42% went home. Worse: kidney failure, long ventilation, failed organs, arrest before ECMO, low pulse pressure, low bicarbonate ([Schmidt 2015](https://doi.org/10.1093/eurheartj/ehv194)).
+- Scores are for groups. They should not decide for one patient.
+
+**Resynchronisation**
+- Best candidate: sinus rhythm, **left bundle branch block, QRS 150 ms or more**, LVEF 35% or less, on full drugs (standard teaching).
+- **MADIT-CRT** took people with mild or no symptoms: death or heart failure event 17.2% with CRT-D against 25.3% with ICD alone. The gain was in heart failure events, and in QRS 150 or more ([Moss 2009](https://doi.org/10.1056/NEJMoa0906431)).
+- **CARE-HF** took sicker people (813 patients): deaths 20% against 30% on drugs alone ([Cleland 2005](https://doi.org/10.1056/NEJMoa050496)).
+- **Poor response:** wrong lead place, AF with too few paced beats, scar, narrow QRS. Check these before calling it failed.
+- **Surgeon's turn:** the vein cannot take the lead, or the chest is open anyway. Lateral wall, away from scar and the phrenic nerve. Test the threshold. Steroid-eluting, and leave a spare.
+
+**Heart-lung transplant details**
+- **Who:** both organs beyond repair, mostly Eisenmenger that cannot be closed or lung hypertension with a failing left heart. Most lung hypertension now gets lungs alone.
+- **Domino:** the recipient's own good heart goes to someone else. In pooled reports 35% of those given the domino heart had died by about 3 years ([Maynes 2020](https://doi.org/10.21037/acs.2019.12.02)). Now rare.
+
+**Old operation to recognise:** Batista cut a wedge out of a dilated ventricle. Too many early failures, and it was dropped (standard teaching).
+
+**References for this section**
+
+- **Cleland 2005.** Cleland JG, et al. The effect of cardiac resynchronization on morbidity and mortality in heart failure. N Engl J Med 2005;352:1539-49. [Open](https://doi.org/10.1056/NEJMoa050496). Read: abstract.
+- **Maynes 2020.** Maynes EJ, et al. Domino heart transplant following heart-lung transplantation: a systematic review and meta-analysis. Ann Cardiothorac Surg 2020;9:20-28. [Open](https://doi.org/10.21037/acs.2019.12.02). Read: abstract.
+- **Moss 2009.** Moss AJ, et al. Cardiac-resynchronization therapy for the prevention of heart-failure events. N Engl J Med 2009;361:1329-38. [Open](https://doi.org/10.1056/NEJMoa0906431). Read: abstract.
+- **Schmidt 2014.** Schmidt M, et al. Predicting survival after extracorporeal membrane oxygenation for severe acute respiratory failure. The Respiratory Extracorporeal Membrane Oxygenation Survival Prediction (RESP) score. Am J Respir Crit Care Med 2014;189:1374-82. [Open](https://doi.org/10.1164/rccm.201311-2023OC). Read: abstract.
+- **Schmidt 2015.** Schmidt M, et al. Predicting survival after ECMO for refractory cardiogenic shock: the survival after veno-arterial-ECMO (SAVE)-score. Eur Heart J 2015;36:2246-56. [Open](https://doi.org/10.1093/eurheartj/ehv194). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

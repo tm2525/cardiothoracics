@@ -1,0 +1,166 @@
+@ 342
+After intrapericardial pneumonectomy | pneumonectomy
+Right vs left sign | right
+ECG, X-ray | X-ray|ECG
+Turn position | turn|side up
+Patch | patch
+Mortality | mortality|die
+Congenital absence | absen
+Differential | tamponade|bleed
+@ 343
+Pain relief leaning | leaning
+Rub | rub
+Beck | Beck
+Pulsus 10 | 10 ?mm
+Kussmaul, knock | knock
+Ascites > oedema | ascites
+TB, cancer history | TB|cancer
+Ewart | Ewart|JVP
+@ 348
+Triage score | triage|score
+Emergency, no delay | emergen|urgent
+Anticoag reversal | anticoag|reverse
+Chronic effusion >20 mm | 20 ?mm
+Dissection surgery | dissection
+Post op re-explore | re-?open|re-?explor|resternotomy
+Purulent open | purul
+Malignant window | malignan|window
+@ 352
+Right always closes | right
+Left big or none | left
+Goretex PTFE fenestrate | fenestrat|PTFE|Gore
+Bovine | bovine
+Lax to avoid tamponade | tight|loose|lax|tension
+Diaphragm side | diaphragm
+Phrenic | phrenic
+Infection | infect
+@ 353
+ITMIG compartments | compartment
+Contents each | thymus
+Nerves recurrent vagus | recurrent|vagus
+Thoracic duct | thoracic duct
+Azygos | azygos
+Fascia spread planes descending | fascia|retropharyng|danger
+Old 4 compartments | superior
+Cysts by compartment | cyst|neurogenic
+@ 354
+Bronchogenic, duplication | bronchogenic
+Pericardial cyst | pericardial cyst
+Germ cell AFP | AFP
+Lymphoma | lymphoma
+Neurogenic dumbbell | dumbbell|neurogenic
+Thymoma | thymoma
+Descending mediastinitis | descending|mediastinitis
+Castleman | Castleman
+Fibrosing mediastinitis | fibrosing
+@ 355
+MG 30% | (30|35|40) ?%|third
+Pure red cell | red cell
+Good's | Good
+SIADH etc | SIADH
+Lambert-Eaton | Lambert|LEMS
+Sarcoid | sarcoid
+Lymphoma HIV | HIV
+Mediastinal goitre thyroid | thyro
+@ 356
+AChR MuSK LRP4 | MuSK
+Repetitive, SFEMG | single.fib
+AFP HCG LDH | HCG
+CT MRI chemical shift | chemical shift
+PET | PET
+Ice pack, edrophonium | ice
+Calcium/PTH | PTH|parathyr
+FVC 20 ml/kg | FVC|vital capacity
+@ 357
+MGTX | MGTX
+Age <65 AChR+ | (60|65|50)
+MuSK no | MuSK
+Pyridostigmine | pyridostigmine
+IVIG PLEX | IVIG|plasma exchange
+FcRn, complement | efgartigimod|FcRn|eculizumab
+Steroid start worsen | steroid
+Crisis, drug avoid | aminoglycoside|avoid
+Remission rate | remission
+Leventhal predictor | pyridostigmine.{0,40}750|FVC|vital capacity
+@ 358
+Masaoka | Masaoka
+TNM 9 thymic | TNM
+WHO types | B3|AB
+MGFA | MGFA
+Completeness R0 | R0|complete
+Survival by stage | surviv
+Adjuvant RT | radiother|PORT
+QMG score | QMG
+@ 359
+Typical thymoma <= remove without biopsy | without.{0,20}biops|no biops
+Pericardial cyst watch | pericardial cyst
+Chemical shift hyperplasia | chemical shift|hyperplasia
+Lymphoma biopsy | lymphoma
+High AFP treat | AFP
+Asymptomatic small thymic cysts 30 HU | HU|cyst
+Teratoma resects | teratoma
+Seeding pleura | seed|spill
+@ 360
+Thymoma PORT | radiother
+Chemo CAP | cisplatin|CAP
+Germ cell BEP then resect | BEP|residual
+Small cell CONVERT | CONVERT|twice.daily
+ES immunotherapy | atezolizumab|durvalumab
+PCI | prophylactic cranial|PCI
+Octreotide/sunitinib | sunitinib|lenvatinib|octreotide
+ADRIATIC | ADRIATIC
+@ 361
+Extended transsternal MGTX | sternotomy|transsternal
+VATS sides | left|right
+Robotic results | robot
+Phrenic safe | phrenic
+Innominate vein | innominate
+Horns | horn
+MG prep | IVIG|pyridostig|optimis
+Remission | remission
+No-touch capsule | capsule|touch
+@ 362
+Cervical approach most | cervical|neck
+Sternotomy when | sternotomy
+Airway plan | airway
+Nerve recurrent | recurrent
+Posterior mediastinal blood supply | (inferior thyroid|blood supply)
+Tracheomalacia | malacia
+TFT, avoid iodine | iodine|thyrotox
+Calcium parathyroid | calcium|parathyr
+@ 363
+SVC sign | SVC
+Myasthenia fatigue | fatig
+Testicular exam | testic|testis|testes
+B symptoms | night sweats|B symptoms|weight
+Lie flat breathless | flat|orthopn
+Hoarse | hoarse
+Horner | Horner
+Nodes | node
+@ 364
+Compartments | compartment
+Fat, fluid, calcium | fat
+Invasion signs | invas|invad
+Chemical shift | chemical shift
+PET SUV | PET
+Silhouette sign/hilum overlay | silhouette|hilum overlay
+SVC collateral | SVC|collateral
+Pleural drop | pleural
+@ 365
+MGTX age | MGTX|65
+Crisis risk | crisis
+Anaesth airway mass risk >50% | 50 ?%|flat|airway
+Unresectable features | unresect|invad
+Induction biops | induction
+VATS size limit | cm
+Ocular MG | ocular
+Optimise before | optimis|IVIG
+@ 366
+Crisis features | crisis
+Phrenic palsy | phrenic
+Resp function measure | FVC|vital capacity
+Bleeding innom | bleed|innominate
+Restart pyridostigmine | pyridostigmine
+Drugs avoid | avoid
+Recurrent nerve, chyle | chyl|recurrent
+Follow up recurrence | follow|recurr

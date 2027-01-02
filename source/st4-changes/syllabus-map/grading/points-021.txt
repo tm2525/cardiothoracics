@@ -1,0 +1,158 @@
+@ 474
+AS neonate critical | critical|neonat
+Ross in child | Ross
+Konno | Konno
+Subaortic membrane | subaortic|membrane
+Supravalvar Williams | Williams|supravalv
+MV repair first, annulus | repair
+Supra-annular replacement/Melody | supra-?annular|Melody
+Shone | Shone
+Autograft dilate | dilat|reoperat
+Ring/homograft RVOT | homograft|conduit
+@ 475
+Balloon vs surgical | balloon
+Commissurotomy to 1 mm | commissur
+LV adequacy | (borderline|adequa|Rhodes|LV size)
+Outcome reint | reintervent|reoperat
+AR result | regurg
+Inflow occlusion/CPB | bypass
+Neonate duct prostin | prostaglandin
+Gradient | gradient|mmHg
+@ 476
+Balloon first choice | balloon
+Dysplastic Noonan | Noonan|dysplas
+Transannular | transannular
+Infundibular suicide RV | infundib
+Critical PS neonate | critical|neonat
+Late PR | regurg
+Gradient thresholds | mmHg
+Beta blocker | beta|propranolol|esmolol
+@ 477
+Septal leaflet displacement 8 mm/m2 | 8 ?mm
+Cone | cone
+Carpentier types | Carpentier
+Starnes | Starnes
+WPW | accessory|Wolff|WPW
+GOSE | GOSE|Celermajer
+Bidir Glenn 1.5 | Glenn|one.and.a.half
+Neonate | neonat
+Plication, maze | plicat|maze
+Atrial shunt | atrial septal|PFO
+@ 478
+4 features | overrid
+Spell management | spell
+Repair age 3-6 m | month
+Transannular vs sparing | transannular
+LAD | LAD|anterior descending|coronary
+RV/LV ratio | 0\.[5-9]|ratio|RV pressure
+Shunt palliate | shunt|stent
+JET, restrictive RV | JET|junctional|restrictive
+PVR later | pulmonary valve replacement
+Absent PV | absent pulmonary
+@ 479
+Criteria mean PA | 15|PVR
+Extracardiac vs lateral | extracardiac|lateral tunnel
+Fenestration | fenestrat
+Age | age|years
+Failing PLE plastic bronch | plastic bronch|protein
+Anticoag | warfarin|aspirin|anticoag
+Survival 30 y | surviv
+Liver | liver|FALD
+Arrhythmia conversion | arrhythm|conver
+@ 480
+Homograft/Contegra/Hancock | Contegra
+Life by size | size|mm|years
+Indicate replace | (indicat|gradient|RV pressure|volume)
+Percutaneous | percutaneous|transcatheter|Melody
+Endocarditis | endocard
+Sternal reentry | re-?entry|adheren|sternum
+Coronary compress test | compress
+Oversize | oversiz|z
+@ 481
+Rastelli A B C | Rastelli
+Timing 3-6 m Down | Down
+One, two, Australian patch | two.patch|Australian|modified single
+Cleft | cleft
+LVOT | LVOT|outflow
+Unbalanced | unbalanced
+LAVV regurg reop | regurg
+Conduction | conduct|block|sinus
+PH crisis | hypertens|crisis
+@ 483
+Types A B C | type B|type (A|C)
+22q | 22q|DiGeorge
+Prostaglandin | prostaglandin
+Repair direct patch aug | patch|direct
+Cannul dual | cannul
+LVOTO | LVOT|outflow|subaortic
+Yasui | Yasui
+Left bronchus compress | bronch
+Calcium irradiated blood | calcium|irradiat
+@ 484
+Types | supracardiac
+Obstructed emergency | obstruct
+No prostaglandin | prostaglandin
+Sutureless | sutureless
+Anastomosis wide LA | anastomos
+Post PVS | stenosis
+PH crisis | crisis|hypertens
+Coronary sinus cut-back | coronary sinus
+Scimitar | scimitar
+@ 485
+Timing 2-4 wk | week
+Coronary patterns | coronar
+Lecompte | Lecompte
+Septostomy | septostomy
+LV retrain | train
+Late neoaortic | neo.?aort
+PA stenosis | pulmonary (artery )?stenosis|supravalv
+Atrial switch history | Senning|Mustard
+Survival | surviv|mortality
+@ 486
+TGA VSD LVOTO | LVOT|outflow
+VSD enlarge | enlarg
+Baffle | baffle|tunnel
+Conduit | conduit
+REV Nikaidoh | Nikaidoh|REV
+Late LVOTO conduit fail | reoperat|late
+Contraindic: small RV, straddling | straddl|small
+ccTGA | corrected|congenitally
+@ 487
+DKS arch | Damus|DKS|aort
+Atrial septectomy | septectomy
+Shunt Sano | Sano
+SVR results | SVR|Single Ventricle
+Hybrid | hybrid
+Interstage monitor | interstage
+Sat 75-85 | (75|80)
+Mortality | surviv|mortality
+Coronary kink | coronar
+Recoarct | recoarct|arch obstruct
+@ 488
+Types Collett/Van Praagh | Collett|Van Praagh
+Valve regurg | regurg
+Calcium 22q | 22q|DiGeorge
+Timing neonate | neonat|week
+Conduit | conduit|homograft
+VSD close | VSD
+IAA assoc | interrupt
+PH crisis | crisis|hypertens
+@ 489
+50% rule, types | subpulmon
+Taussig-Bing | Taussig
+Remote VSD | remote|non-?committed
+Baffle + Conduit | tunnel|baffle
+Switch | switch
+LVOTO late | outflow|LVOT
+Coronary | coronar
+Uni path | Fontan|single.ventricle|univentric
+@ 490
+Unifocalisation | unifocal
+Midline single stage | single.stage|one.stage|midline
+RVPA conduit / Mee central shunt | central shunt|conduit
+VSD close RV ratio | RV.{0,15}(LV|pressure)|ratio
+Imaging angio/CT | angiogra|CT
+MAPCA dual supply | dual|native
+Stanford results | Stanford|surviv
+Genetics 22q | 22q
+Late stenoses stent | stenos|stent

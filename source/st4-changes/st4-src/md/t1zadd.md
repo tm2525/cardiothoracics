@@ -1046,3 +1046,34 @@ Added 20 November 2026 after comparing the FRCS Atlas HTML builds (53-chapter me
 - **Zhang 2016.** Zhang J, et al. White light, autofluorescence and narrow-band imaging bronchoscopy for diagnosing airway pre-cancerous and early cancer lesions: a systematic review and meta-analysis. J Thorac Dis 2016;8:3205-3216. [Open](https://doi.org/10.21037/jtd.2016.11.61). Read: abstract.
 
 Added 1 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## PET-CT: preparing, and the traps
+**Before the scan** ([Boellaard 2015](https://doi.org/10.1007/s00259-014-2961-x))
+- Fast at least 4 hours. Check glucose on arrival: aim for about 4 to 7 mmol/L. Insulin drives tracer into muscle, and high sugar competes with it.
+- Scan at about 60 minutes. Compare SUVs only between scans done the same way.
+
+**Falsely hot (standard teaching)**
+- Infection, TB, sarcoid, granuloma, fresh surgery or radiotherapy, talc pleurodesis (can stay hot for years), brown fat, G-CSF bone marrow.
+- **Talc trap:** hot, **dense** pleural lumps after pleurodesis. The CT density gives it away.
+
+**Falsely cold**
+- Under about 8 mm, ground-glass, lepidic adenocarcinoma, mucinous tumours, typical carcinoid, high glucose.
+- **Brain:** always hot, so PET cannot clear it. Use MRI.
+
+**What to do with a hot node or spot**
+- **Never refuse an operation on a hot spot alone.** Prove it with tissue.
+- After chemoimmunotherapy, hot nodes may be inflammation. Sample again.
+- **Wait** about 2 to 3 weeks after chemotherapy and about 12 weeks after radiotherapy.
+
+**Carcinoid**
+- **Gallium-68 DOTATATE** sticks to somatostatin receptors, which most carcinoids carry. It can also pick patients for lutetium-177 treatment ([Jaykel 2020](https://doi.org/10.21037/jtd-2019-cptn-09)).
+- Typical ones light up with DOTATATE and little with FDG; atypical ones lean the other way. Using both helps tell them apart ([Lococo 2014](https://doi.org/10.1967/s002449910111)).
+- **Many tiny nodules plus carcinoid in a woman with cough or "asthma":** think DIPNECH.
+
+**References for this section**
+
+- **Boellaard 2015.** Boellaard R, et al. FDG PET/CT: EANM procedure guidelines for tumour imaging: version 2.0. Eur J Nucl Med Mol Imaging 2015;42:328-54. [Open](https://doi.org/10.1007/s00259-014-2961-x). Read: open full text, searched for the points used.
+- **Jaykel 2020.** Jaykel TJ, et al. Thoracic positron emission tomography: 18F-fluorodeoxyglucose and beyond. J Thorac Dis 2020;12:6978-6991. [Open](https://doi.org/10.21037/jtd-2019-cptn-09). Read: abstract.
+- **Lococo 2014.** Lococo F, et al. Which is the best strategy for diagnosing bronchial carcinoid tumours? The role of dual tracer PET/CT scan. Hell J Nucl Med 2014;17:7-9. [Open](https://doi.org/10.1967/s002449910111). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

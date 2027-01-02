@@ -1272,5 +1272,19 @@
   "sec": "Early blood pleurodesis for an air leak after VATS: a randomised trial (2026)",
   "src": "Dittberner, EJCTS 2026 (ezag235); abstract only",
   "tag": "trial"
+ },
+ {
+  "q": "Sudden collapse on turning after pneumonectomy inside the pericardium. What is it, and what do you do?",
+  "a": "The heart has herniated through the gap. Turn operated side up, reopen at once, put the heart back and patch the hole.",
+  "sec": "Cardiac arrest on the thoracic ward, and coughing blood",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Nebulised tranexamic acid for small haemoptysis: trial result?",
+  "a": "Stopped within 5 days in 96% v 50% with placebo. Not for massive bleeding.",
+  "sec": "Cardiac arrest on the thoracic ward, and coughing blood",
+  "src": "Wand 2018 (abstract)",
+  "tag": "advanced"
  }
 ]

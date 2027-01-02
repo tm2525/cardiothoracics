@@ -803,5 +803,26 @@
   "sec": "From fetus to newborn: the flow figures and the switch",
   "src": "Ostadal 1999 (abstract); standard teaching",
   "tag": "advanced"
+ },
+ {
+  "q": "Fallot with absent pulmonary valve: why is the baby breathless, and which position helps?",
+  "a": "Very large pulmonary arteries press on the airways.\nFace down (prone) takes the weight off.",
+  "sec": "Congenital surgery: the small print examiners like",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Yasui operation: for which hearts?",
+  "a": "Two good ventricles, a ventricular septal defect, and interrupted arch or aortic atresia with a very small left outlet.",
+  "sec": "Congenital surgery: the small print examiners like",
+  "src": "Greene 2023 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Three rules in a baby's thoracotomy to protect the growing chest.",
+  "a": "Spare latissimus and serratus\nDo not pull ribs tight together\nKeep below the future breast",
+  "sec": "Growing up after heart surgery: brain, chest wall and moving to adult care",
+  "src": "Jaureguizar 1985 (abstract); standard teaching",
+  "tag": "advanced"
  }
 ]

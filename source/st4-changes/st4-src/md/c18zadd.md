@@ -147,3 +147,37 @@ Added 1 January 2027. "Standard teaching" means usual practice that we did not t
 - **Sun 2021.** Sun D, et al. Transapical Septal Myectomy for Hypertrophic Cardiomyopathy With Midventricular Obstruction. Ann Thorac Surg 2021;111:836-844. [Open](https://doi.org/10.1016/j.athoracsur.2020.05.182). Read: abstract.
 
 Added 1 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Rhythm and pacing: small print
+**Blood supply**
+- **Sinus node:** right coronary in about 60%, circumflex in the rest. **AV node:** the artery that gives the posterior descending (right in 80 to 90%). So inferior infarct gives a block that usually goes; anterior infarct block means a big infarct and often stays (standard teaching).
+
+**Wolff-Parkinson-White**
+- Short PR, slurred start, wide QRS. An extra path joins atrium and ventricle.
+- **AF with this path is an emergency:** fast, wide, irregular. **No** AV node blockers (adenosine, verapamil, digoxin, beta-blocker). Shock if unstable, procainamide or ibutilide where you have them.
+- Cure is ablation. Look for Ebstein.
+
+**Temporary wires stop capturing** ([Waqanivavalagi 2024](https://doi.org/10.1186/s13019-024-02619-9))
+- **Spikes, no beat.** Look at the patient first: pulse and pressure trace.
+- Turn output to **maximum**, rate up, check every connection and the battery. Change the box.
+- **Swap the poles.** If only one wire works, use it as the negative with a skin stitch or needle as the positive.
+- Look for potassium, acid, ischaemia. Still nothing in a dependent patient: pace through the skin, isoprenaline or adrenaline, and call for a transvenous wire.
+- **Undersensing:** spikes fall on the T wave and can start VF. Make the box **more** sensitive (lower number). **Oversensing:** pauses, no spikes. Make it less sensitive (higher number).
+
+**Permanent device trouble (standard teaching)**
+- **Pocket haematoma: never put a needle in.** Reopen only if tense, painful or growing.
+- **Twiddler:** patient turns the box and winds the lead out. **Broken lead:** high resistance. **Worn insulation:** low resistance.
+- **After ablation surgery:** test that the line blocks, going in (no signal) and out (pacing inside does not spread).
+
+**MUGA scan**
+- Labelled red cells, gated to the ECG. Very repeatable ejection fraction, so it was used to follow chemotherapy. Echo and MRI have mostly replaced it: no valves, and radiation.
+
+**Is angiogram-based flow as good as a pressure wire?**
+- FAVOR III Europe: at a year 6.7% with QFR had an event, 4.2% with FFR. It did **not** pass ([Andersen 2024](https://doi.org/10.1016/S0140-6736%2824%2902175-5)). Use the wire when it matters.
+
+**References for this section**
+
+- **Andersen 2024.** Andersen BK, et al. Quantitative flow ratio versus fractional flow reserve for coronary revascularisation guidance (FAVOR III Europe): a multicentre, randomised, non-inferiority trial. Lancet 2024;404:1835-1846. [Open](https://doi.org/10.1016/S0140-6736%2824%2902175-5). Read: abstract.
+- **Waqanivavalagi 2024.** Waqanivavalagi SWFR. Temporary pacing following cardiac surgery - a reference guide for surgical teams. J Cardiothorac Surg 2024;19:115. [Open](https://doi.org/10.1186/s13019-024-02619-9). Read: open full text, searched for the points used.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

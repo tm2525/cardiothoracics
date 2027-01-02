@@ -40,3 +40,25 @@ Added 2 January 2027. "Standard teaching" means usual practice that we did not t
 - **Makkar 2025.** Makkar RR, et al. Transcatheter aortic valve implantation with the Trilogy valve for symptomatic native aortic regurgitation (ALIGN-AR): a pivotal, multicentre, single-arm, investigational device exemption study. Lancet 2025;406:2757-2771. [Open](https://doi.org/10.1016/S0140-6736%2825%2902215-9). Read: abstract.
 
 Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Aortic valve through the right chest: who suits it, and the traps
+**CT first, always** ([Van Praet 2020](https://doi.org/10.1111/jocs.14756))
+- **Usual rules (standard teaching):** at the level of the pulmonary artery, more than half the ascending aorta lies to the **right** of the sternal edge; the aorta is under about 10 cm from the skin; and it leans more than 45 degrees.
+- Look at the groin vessels too: clean arteries of 6 mm or more.
+- 3D planning picks the rib space. In one comparison it went with less drainage and a shorter stay, though clamp time was about 8 minutes longer and outcome at 24 months was the same ([Li 2026](https://doi.org/10.12809/hkmj2513691)).
+
+**Say no, or think twice (standard teaching):** chest radiotherapy or scarring, very deep chest, calcified aorta, poor lungs, other surgery needed, redo with a patent right-sided graft.
+
+**Steps and traps (standard teaching)**
+- 5 to 6 cm cut in the 2nd or 3rd space. The **right internal thoracic** vessels are at the edge: tie them, or they bleed later. Check every rib space at the end.
+- Groin bypass with vacuum. Vent through the right upper vein.
+- **Put the pacing wire on before the clamp comes off.** The heart is empty, still and in view. Later you cannot reach it, and a full heart tears.
+- De-air with care: you cannot lift the apex. CO2 and TOE.
+- **Turn to sternotomy** early if the view is bad, the root bleeds or the aorta tears.
+
+**References for this section**
+
+- **Li 2026.** Li W, et al. Computed tomography angiography with three-dimensional reconstruction for planning aortic valve replacement via right anterior mini-thoracotomy. Hong Kong Med J 2026;32:425-432. [Open](https://doi.org/10.12809/hkmj2513691). Read: abstract.
+- **Van Praet 2020.** Van Praet KM, et al. Minimally invasive surgical aortic valve replacement: The RALT approach. J Card Surg 2020;35:2341-2346. [Open](https://doi.org/10.1111/jocs.14756). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

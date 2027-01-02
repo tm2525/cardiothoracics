@@ -550,3 +550,65 @@ Day 3 after Ivor Lewis oesophagectomy: milky right effusion, 1,400 mL a day, tri
 - **Mendes 2026.** Mendes I, et al. Hepatic Hydrothorax: A Comprehensive Approach to Diagnosis and Management. GE Port J Gastroenterol 2026;33:396-407. [Open](https://doi.org/10.1159/000550982). Read: abstract.
 
 Added 1 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## When the fluid comes from somewhere else, and X-ray signs of pleural trouble
+**Look below the diaphragm and beyond the chest (standard teaching unless linked)**
+- **Torn oesophagus:** left more often, low pH, **high amylase (from saliva)**, food or mixed germs. CT with swallowed contrast today, not tomorrow.
+- **Pancreatitis:** usually left, very high amylase. A duct can leak up into the chest and fill it again and again. Chest trouble ranges from fluid and lung injury to cysts in the mediastinum and vessel damage ([Kumar 2019](https://doi.org/10.1002/jgh3.12099)). Treat the pancreas.
+- **Abscess under the diaphragm:** raised, still diaphragm with a small clear effusion, swinging fever, shoulder-tip pain, recent belly surgery. CT, then drain the abscess, not just the chest.
+- **Cirrhosis:** right-sided clear fluid, sometimes with no ascites to see.
+- **Ovary (Meigs):** a benign ovarian tumour, ascites and effusion, more often right. Most of the fluid is an **exudate** by protein, so do not take that as cancer by itself ([Krenke 2015](https://doi.org/10.1097/MD.0000000000002114)). It goes when the tumour goes.
+- **Yellow nail syndrome:** slow yellow nails, swollen legs, chest disease. In 41 patients: effusion 46%, bronchiectasis 44%, leg swelling 63% ([Maldonado 2008](https://doi.org/10.1378/chest.08-0137)).
+- **Kidney:** urine in the chest after blockage or surgery. Fluid creatinine is higher than blood.
+- **Aorta:** new left effusion with chest or back pain may be a leaking aneurysm or dissection. **CT before the needle.**
+- **After heart surgery:** early and bloody, or late and lymphocyte-rich. Most settle; drain if breathless.
+
+**X-ray and CT signs**
+- Fluid blunts the side angle only after about 200 ml. Lying flat it is just a grey haze.
+- **Air when lying flat:** a deep, dark side angle (deep sulcus), sharp heart border, or a double diaphragm.
+- **Blood on CT:** about 35 to 70 HU. Water is near 0. Chyle can look like water or even less.
+- **Empyema or lung abscess?** Empyema is lens-shaped, squeezes the lung and splits the pleura into two bright layers. An abscess is round with a thick, ragged wall.
+- **Cancer signs:** thickening over 1 cm, lumpy, all the way round, or on the mediastinal side.
+
+**Chyle leak: does octreotide work?**
+- In 18 studies of chyle leak after neck, chest and belly surgery (343 patients), about 21% of those managed without surgery at first still needed it. Somatostatin-type drugs went with better results ([Lloyd-Davies 2026](https://doi.org/10.3390/cancers18233751)). Small, unrandomised studies.
+- Usual dose 100 micrograms under the skin three times a day (standard teaching). Watch glucose, gallbladder and slow pulse.
+
+**References for this section**
+
+- **Krenke 2015.** Krenke R, et al. Pleural Effusion in Meigs' Syndrome-Transudate or Exudate?: Systematic Review of the Literature. Medicine (Baltimore) 2015;94:e2114. [Open](https://doi.org/10.1097/MD.0000000000002114). Read: abstract.
+- **Kumar 2019.** Kumar P, et al. Thoracic complications of pancreatitis. JGH Open 2019;3:71-79. [Open](https://doi.org/10.1002/jgh3.12099). Read: abstract.
+- **Lloyd-Davies 2026.** Lloyd-Davies C, et al. Chyle Leak Conservative and Medical Management: Systematic Review and Meta-Analysis of Outcomes Following Iatrogenic Injury. Cancers (Basel) 2026;18. [Open](https://doi.org/10.3390/cancers18233751). Read: abstract.
+- **Maldonado 2008.** Maldonado F, et al. Yellow nail syndrome: analysis of 41 consecutive patients. Chest 2008;134:375-381. [Open](https://doi.org/10.1378/chest.08-0137). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Filling a space in the chest: muscle, omentum and ribs
+**Three rules first (standard teaching):** infection drained, no cancer left, leak closed. Then fill the space. A flap over pus fails.
+
+**What you can move, and what feeds it (standard teaching)**
+- **Latissimus dorsi:** thoracodorsal artery. Biggest. **A standard thoracotomy may already have cut it**, so ask for the old operation note.
+- **Serratus anterior:** lateral thoracic and a thoracodorsal branch. First choice to cover a stump. Cost: winged scapula.
+- **Pectoralis major:** thoracoacromial artery. For the top of the chest and the sternum.
+- **Intercostal muscle:** its own bundle. Lift it **before** the rib spreader crushes it. Thin, good for stumps.
+- **Rectus abdominis:** superior epigastric, from the internal thoracic. **Lost if that artery was used for a CABG.**
+- **Omentum:** gastroepiploic vessels. Best in dirty or radiated fields, and it brings new vessels. Cost: opening the belly, hernia.
+- **Free flap:** when the local ones are gone.
+
+**Thoracoplasty**
+- Take ribs out (not their lining) so the chest wall falls in on the space. Leave the first rib if you can, to keep the shoulder and neck steady.
+- Today it is rare: for a space that muscle alone cannot fill. Pairing it with muscle means fewer ribs: about 7.5 after pneumonectomy and 3.6 after lobectomy in one series, with 3 deaths in 20 in the pneumonectomy group ([Krassas 2010](https://doi.org/10.1016/j.ejcts.2009.11.049)).
+- One French centre treated 90 post-pneumonectomy empyemas with an open window, then thoracoplasty in 59: 5% died after thoracoplasty and infection was controlled in 91.5% ([Hysi 2011](https://doi.org/10.1016/j.athoracsur.2011.07.004)).
+- Late cost: bent spine, stiff shoulder, smaller lungs.
+
+**Other ways to shut a space**
+- **Clagett:** open, clean, fill with antibiotic fluid, close. **Eloesser window:** a skin-lined hole, for weeks or for good. **Vacuum dressing** through a window speeds cleaning, but never lay it straight on the heart or a great vessel.
+- **Plombage:** old TB treatment, with plastic balls or wax packed outside the pleura. Still seen in old patients as round rings at the top of the lung. Late infection, bleeding or wandering: take it out.
+- **Small space after upper lobectomy:** pleural tent, air in the belly, or a phrenic block. Most need nothing.
+
+**References for this section**
+
+- **Hysi 2011.** Hysi I, et al. Open window thoracostomy and thoracoplasty to manage 90 postpneumonectomy empyemas. Ann Thorac Surg 2011;92:1833-9. [Open](https://doi.org/10.1016/j.athoracsur.2011.07.004). Read: abstract.
+- **Krassas 2010.** Krassas A, et al. Current indications and results for thoracoplasty and intrathoracic muscle transposition. Eur J Cardiothorac Surg 2010;37:1215-20. [Open](https://doi.org/10.1016/j.ejcts.2009.11.049). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

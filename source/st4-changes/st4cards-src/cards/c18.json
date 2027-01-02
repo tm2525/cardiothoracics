@@ -1447,5 +1447,19 @@
   "sec": "Myectomy away from the outflow: midventricular and apical",
   "src": "Nguyen 2020 (abstract)",
   "tag": "advanced"
+ },
+ {
+  "q": "Temporary pacing spikes but no beat: first four actions.",
+  "a": "Check pulse. Output to maximum. Check connections, battery and box. Swap the poles.\nThen pace through the skin and give isoprenaline or adrenaline.",
+  "sec": "Rhythm and pacing: small print",
+  "src": "Waqanivavalagi 2024 (full text); standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Fast, wide, irregular rhythm in Wolff-Parkinson-White. Which drugs are dangerous?",
+  "a": "AV node blockers: adenosine, verapamil, digoxin, beta-blockers.\nShock if unstable.",
+  "sec": "Rhythm and pacing: small print",
+  "src": "Standard teaching",
+  "tag": "advanced"
  }
 ]

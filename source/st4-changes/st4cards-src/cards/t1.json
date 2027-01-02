@@ -1496,5 +1496,12 @@
   "sec": "Finding and sampling the lesion by bronchoscope: light, navigation and robots",
   "src": "Zhang 2016 (abstract)",
   "tag": "advanced"
+ },
+ {
+  "q": "Name four causes of a falsely cold FDG PET in lung cancer work-up.",
+  "a": "Small size (under about 8 mm)\nGround-glass or lepidic adenocarcinoma\nMucinous tumour\nTypical carcinoid (also high glucose)",
+  "sec": "PET-CT: preparing, and the traps",
+  "src": "Standard teaching",
+  "tag": "advanced"
  }
 ]

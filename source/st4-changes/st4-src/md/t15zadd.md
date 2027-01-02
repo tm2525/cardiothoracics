@@ -240,3 +240,34 @@ A 29-year-old man arrives 12 minutes after one stab wound in the left 4th space 
 - **Yoon 2018.** Yoon B, et al. Management of Bullet Emboli to the Heart and Great Vessels. Mil Med 2018;183:e307-e313. [Open](https://doi.org/10.1093/milmed/usx191). Read: abstract.
 
 Added 1 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Chest trauma: access, blows to the heart and balloon in the aorta
+**Access and monitoring (standard teaching)**
+- Two wide, short cannulas (14 or 16 G). No vein in 90 seconds: needle **into bone**: upper arm is best for chest cases as it drains above the diaphragm.
+- **Put lines where the blood can get to the heart.** Belly or pelvis bleeding: above the diaphragm. Torn SVC or subclavian: a leg, or the other side.
+- **Possible aortic tear:** pressure line in the **right** arm.
+- **Before the anaesthetic:** the patient in tamponade or severe bleeding may arrest on induction. Prepare and drape first, surgeon scrubbed.
+- Watch end-tidal CO2: a sudden drop means lost output or an air embolus.
+- Urine, temperature, calcium. Warm everything.
+
+**Blow to the chest and sudden collapse: commotio cordis**
+- A small blow over the heart just before the T wave peaks sets off ventricular fibrillation. The heart is normal.
+- 434 published cases, over 90% male. With CPR and a defibrillator more than half now survive ([Dickey 2026](https://doi.org/10.1161/JAHA.125.045115)).
+- **Different from a bruised heart:** that needs real force, and gives ECG change, raised troponin, rhythm trouble or poor movement on echo. Normal ECG **and** troponin: unlikely. Otherwise monitor for 24 hours.
+
+**Balloon in the aorta (REBOA)**
+- UK trial, 90 patients, balloon in the emergency department plus usual care: deaths at 90 days 54% against 42%. It may do harm ([Jansen 2023](https://doi.org/10.1001/jama.2023.20850)).
+- **Never** for bleeding **above** the balloon: chest wound, aortic tear, tamponade. Open the chest instead.
+
+**Chest and belly both bleeding: which first?**
+- Go where the blood is: drain output, FAST scan, film. Be ready to change.
+- Chest drain pouring or fluid round the heart: chest first. Quiet drain and a full belly: belly first, with the chest draped.
+
+**An object sticking out:** leave it in. Cut it short if you must. Take it out in theatre with the chest open and control ready.
+
+**References for this section**
+
+- **Dickey 2026.** Dickey GJ, et al. Revisiting Commotio Cordis: Novel Insight Into Clinical Variability, Diagnosis, Epidemiology, and Prevention. J Am Heart Assoc 2026;15:e045115. [Open](https://doi.org/10.1161/JAHA.125.045115). Read: abstract.
+- **Jansen 2023.** Jansen JO, et al. Emergency Department Resuscitative Endovascular Balloon Occlusion of the Aorta in Trauma Patients With Exsanguinating Hemorrhage: The UK-REBOA Randomized Clinical Trial. JAMA 2023;330:1862-1871. [Open](https://doi.org/10.1001/jama.2023.20850). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
