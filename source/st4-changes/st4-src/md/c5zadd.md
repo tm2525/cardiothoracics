@@ -1253,3 +1253,44 @@ The Atlas draft says the 2024 ESC chronic coronary syndromes guideline makes PCI
 - **Pfisterer 2003.** Pfisterer M. Right ventricular involvement in myocardial infarction and cardiogenic shock. Lancet 2003;362:392-4. [Open](https://doi.org/10.1016/S0140-6736%2803%2914028-7). Read: abstract.
 
 Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Difficult coronary targets: endarterectomy, deep arteries and a failing mammary graft
+**Endarterectomy: the last resort for a solid artery**
+- **Use it when** a large area needs blood and there is no soft place to sew. Avoid it in the left anterior descending if a distal target exists (standard teaching).
+- **Open:** long cut, lift the core under direct vision, feather the far end, close with a long vein patch or the mammary laid on. **Closed:** short cut, gentle traction, and the core slides out; it may snap and leave a flap (standard teaching).
+- **Price:** pooled data from 16 studies gave more deaths (risk ratio 1.84), infarction (1.99) and stroke (1.37) ([Hon 2026](https://doi.org/10.1093/icvts/ivag091)). Another pooled analysis found no difference in 5-year survival. Its closed technique was linked with higher 30-day mortality ([Zhang 2024](https://doi.org/10.1177/02676591221147418)). The patients also had worse disease, so the technique is not all to blame.
+- **Afterwards:** the bare wall clots easily. Most give aspirin and a second antiplatelet drug once bleeding stops (standard teaching).
+
+**Artery you cannot see**
+- Follow the vein beside it, feel for plaque, find it distally and trace it back, or use an epicardial ultrasound probe. An artery in a yellow groove of fat or pale streak of muscle is under it (standard teaching).
+- **If you enter the right ventricle** while digging for the left anterior descending: close the hole from the outside with fine pledgeted sutures passed under the artery, not over it (standard teaching).
+
+**Mammary graft not delivering**
+- Causes: spasm, dissection, twist, tension, poor anastomosis, competitive flow, or a narrow subclavian artery.
+- **Act on** a flow under about 20 mL/min with a pulsatility index over 5, ST change or a stiff anterior wall. Redo the join or add a vein graft to the same artery straight away (standard teaching).
+- **Coronary-subclavian steal:** a left subclavian narrowing of 75% or more pulls blood backwards up the mammary when the left arm works ([Cua 2017](https://doi.org/10.1016/j.jjcc.2017.02.012)). **Measure both arm pressures before surgery.** Treat with a subclavian stent before or after.
+
+**References for this section**
+
+- **Cua 2017.** Cua B, et al. Review of coronary subclavian steal syndrome. J Cardiol 2017;70:432-437. [Open](https://doi.org/10.1016/j.jjcc.2017.02.012). Read: abstract.
+- **Hon 2026.** Hon JJ, et al. Short-Term Outcomes of Coronary Endarterectomy as an Adjunct to Coronary Artery Bypass Grafting: A Systematic Review and Meta-Analysis of Over 100 000 Patients. Interdiscip Cardiovasc Thorac Surg 2026;41. [Open](https://doi.org/10.1093/icvts/ivag091). Read: abstract.
+- **Zhang 2024.** Zhang W, et al. Outcomes of coronary artery bypass grafting with coronary endarterectomy: A systematic review and meta-analysis of recent studies. Perfusion 2024;39:489-498. [Open](https://doi.org/10.1177/02676591221147418). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Converting an off-pump case, small-incision results, and second revascularisation
+- **Conversion is dangerous when it is late.** Observed deaths against expected were 1.4 for a planned change, 1.6 for poor view and **2.7 for instability** ([Keeling 2017](https://doi.org/10.1016/j.athoracsur.2017.03.032)).
+- **Who converts:** older age, ejection fraction under 35%, balloon pump before surgery, recent heart failure, more diseased arteries, urgent surgery. Plan those on pump ([Keeling 2017](https://doi.org/10.1016/j.athoracsur.2017.03.032)).
+- **Trials with over 9% conversion mostly showed no benefit from off-pump surgery**; teams with low rates did better ([Urso 2012](https://doi.org/10.1093/icvts/ivr071)).
+- **Decide early:** ST change, pressure that needs rising doses, or a new mitral leak when the heart is lifted means put the heart down, then cannulate calmly (standard teaching).
+- **Small-incision mammary to left anterior descending:** in one series, 97.5% of grafts checked soon after surgery were open, and 93.6% of those studied later. Late angiography was done in only 78 patients ([Kofidis 2009](https://doi.org/10.1510/icvts.2009.213900)).
+- **Redo surgery or stents?** In one centre's 2,191 patients, 5-year survival was 79.5% with redo surgery and 75.3% with stents. After adjustment the method mattered little; the patient's condition mattered more ([Brener 2006](https://doi.org/10.1093/eurheartj/ehi646)). **Stents first** if the mammary to the left anterior descending is open and targets suit. **Redo surgery** if that artery is unprotected, several grafts have failed or stents cannot reach (standard teaching).
+
+**References for this section**
+
+- **Brener 2006.** Brener SJ, et al. Predictors of revascularization method and long-term outcome of percutaneous coronary intervention or repeat coronary bypass surgery in patients with multivessel coronary disease and previous coronary bypass surgery. Eur Heart J 2006;27:413-8. [Open](https://doi.org/10.1093/eurheartj/ehi646). Read: abstract.
+- **Keeling 2017.** Keeling B, et al. Conversion From Off-Pump Coronary Artery Bypass Grafting to On-Pump Coronary Artery Bypass Grafting. Ann Thorac Surg 2017;104:1267-1274. [Open](https://doi.org/10.1016/j.athoracsur.2017.03.032). Read: abstract.
+- **Kofidis 2009.** Kofidis T, et al. Long-term follow-up after minimal invasive direct coronary artery bypass grafting procedure: a multi-factorial retrospective analysis at 1000 patient-years. Interact Cardiovasc Thorac Surg 2009;9:990-4. [Open](https://doi.org/10.1510/icvts.2009.213900). Read: abstract.
+- **Urso 2012.** Urso S, et al. Impact of off-pump to on-pump conversion rate on post-operative results in patients undergoing off-pump coronary artery bypass. Interact Cardiovasc Thorac Surg 2012;14:188-93. [Open](https://doi.org/10.1093/icvts/ivr071). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

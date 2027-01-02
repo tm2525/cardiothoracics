@@ -1,0 +1,155 @@
+@ 64
+Extubation criteria and fast-track | extubat|fast.track
+Chest drain output thresholds for re-exploration | re-?explor|re-?open.{0,60}mL|mL.{0,40}(hour|h\b).{0,80}(explor|theatre)
+Low cardiac output: cause and order of treatment | low (cardiac )?output|cardiac index
+AF after surgery prevention and treatment | amiodarone|atrial fibrillation
+Renal injury KDIGO and dialysis trigger | KDIGO|kidney injury|renal replacement
+Glucose target | glucose
+Arrest: CALS, external 1 min, reopen within 5 min | CALS|5 min|resternotomy
+Antiplatelet, statin restart | aspirin|antiplatelet
+VTE prophylaxis | thromboprophyl|VTE|LMWH|enoxaparin
+Delirium | delirium
+@ 65
+Graft failure recognition and early angiography | angiogra
+Graft spasm and treatment | spasm|nitroglycerin|diltiazem|verapamil
+Perioperative MI definition troponin multiple | 10 ?×|35 ?×|troponin
+Mediastinitis rate and mammary use | mediastinitis|deep sternal
+Stroke rate | stroke
+Leg wound | leg wound|harvest site|saphen
+Mortality figure | mortality
+Late vein graft disease | graft disease|patency
+@ 66
+Anatomy and saphenous nerve | saphenous nerve
+Open, bridging, endoscopic | bridging|endoscopic
+No-touch technique evidence | no.touch
+Distension pressure and endothelial damage | distension|pressure
+Storage solution | saline|storage|solution|heparinised blood
+Reversal and valves | revers|valves
+Alternatives short saphenous, arm | short saphenous|cephalic
+Unsuitable vein: varicose, size | varicos|diameter|3.5 mm
+Wound complications | infection|wound
+@ 67
+Course and branches, distance from sternum | 1.5 cm|lateral to the stern|sternal edge
+Phrenic nerve proximity at top | phrenic
+Skeletonised v pedicled, ART subanalysis | skeletonis
+Bilateral and sternal infection, diabetes | bilateral
+Injury: dissection, haematoma, free graft | dissect|free graft|haematoma
+Papaverine, spasm | papaverine
+Subclavian stenosis and steal | subclavian
+Flow check | flow
+Hypoperfusion syndrome | hypoperfusion
+@ 68
+Allen test and Doppler | Allen
+Contraindications: recent radial cath, AKI/dialysis, hand dominance | dialysis|catheter|dominan
+Superficial radial nerve, lateral cutaneous nerve | radial nerve|cutaneous nerve
+Target stenosis over 70 to 90 | 70%|90%|stenosis
+Spasm prophylaxis calcium blocker | diltiazem|calcium|amlodipine|verapamil
+RADIAL trial results | RADIAL|Gaudino
+Endoscopic harvest | endoscopic
+Compartment syndrome hand ischaemia | compartment|ischaemia
+@ 71
+Side clamp v single clamp and stroke | side.?(biting )?clamp|partial clamp|single.clamp
+No-touch aorta/Heartstring | Heartstring|no.touch|anaortic
+Epiaortic scan | epiaortic
+Punch size 4 mm and 5-0/6-0 | 6-0|5-0|punch
+Graft length, lie and kinking | kink|length
+Site and angle on the aorta for right, left grafts | angle|cobra|orient
+Composite Y/T graft | composite|T.graft|Y.graft
+Proximal first or last | proximal
+@ 72
+Arteriotomy site, length | arteriotomy
+7-0, 8-0 suture | 7-0|8-0
+Heel/toe and parachute technique | heel|toe
+Sequential | sequential
+Endarterectomy | endarterectomy
+Transit time flow: PI, flow | pulsatility|transit|PI\b
+Intramyocardial LAD and RV entry | intramyocard
+Coronary shunt | shunt
+Diffuse disease patch | patch|diffuse
+@ 73
+Indications three-vessel, left main, diabetes | left main|diabet
+Order of grafting and cardioplegia delivery | order|cardiopleg
+Target temperature, cannulation | cannul|°C
+De-airing and weaning | de-?air|wean
+Flow measurement | flow
+Complete revascularisation | complete revasc|incomplete
+Mortality 1-2% | mortality
+Protecting patent mammary | mammary
+Diagonal/OM/PDA target choice | diagonal|marginal|posterior descending
+@ 74
+Stabiliser, positioning haemodynamics | stabilis|octopus|deep pericardial
+Order: LAD first | LAD
+Shunt | shunt
+Heparin dose, ACT | heparin|ACT\b
+Conversion rate, mortality | conver
+Trials ROOBY, CORONARY, GOPCABE | ROOBY|GOPCABE|CORONARY
+Who benefits: calcified aorta, high risk | calcif|porcelain
+Graft patency worse | patency
+@ 75
+Left anterior thoracotomy 4th/5th space | thoracotomy|intercostal
+LIMA-LAD patency | patency
+Hybrid and evidence | hybrid
+Selection / exclusions | contraind|BMI|lung|select
+TECAB/robotic | robot|TECAB
+Peripheral bypass standby | peripheral|femoral
+Learning curve | learning
+Pain/ recovery | pain|recover
+@ 76
+Mortality figures and reasons | mortality
+Patent LIMA management: clamp, leave, cold | LIMA|mammary
+CT planning | CT\b
+Old vein graft no touch/ embolism | embol|no.touch
+Retrograde cardioplegia | retrograde
+PCI v redo | PCI
+Alternative approach left thoracotomy | thoracotomy
+Peripheral cannulation | femoral|axillary|peripheral
+Target: late LAD vein graft stenosis | vein graft
+@ 77
+VSD timing and mortality STS 42.9, GERAADA | timing|7 days|delay
+VSD infarct exclusion v Daggett v percutaneous | exclusion|Daggett|percutaneous
+Papillary muscle rupture posteromedial, replace v repair | posteromedial|papillary
+Free wall rupture subacute, patch glue | glue|patch|sutureless
+IABP or ECMO bridging | balloon|ECMO
+Echo diagnosis step up | step.?up|echo
+RV dysfunction posterior VSD predicts death | right ventric
+Concomitant CABG | CABG|graft
+@ 78
+Mechanism: tethering, annular dilation | tether|Carpentier
+Severity EROA/ RVol | EROA|regurgitant volume
+CTSN severe repair v replace: recurrence | CTSN|recurren
+CTSN moderate | moderate
+Papillary approximation/ sling | papillary
+STICH SVR volume | STICH
+Dor technique sizing | Dor|endoventric|patch
+Indications aneurysm | arrhythm|thrombo|heart failure
+Viability | viab
+COAPT, MITRA-FR, MATTERHORN | COAPT|MITRA|MATTERHORN
+@ 79
+Fibrous skeleton, aortomitral continuity | continuity|trigone
+Koch triangle and AV node | Koch
+Aortic root: sinuses, STJ, interleaflet triangle | interleaflet|sinotubular
+Mitral leaflets, scallops, chords, papillary blood supply | papillary|P2|scallop
+Tricuspid leaflets and RCA/AV node relations | tricuspid
+Coronary sinus, circumflex near annulus | circumflex
+Bicuspid valve types Sievers | Sievers|bicuspid
+RV infundibulum, moderator band | moderator|infundib
+Anomalies cleft, parachute, Ebstein | Ebstein|cleft|parachute
+@ 80
+Opening/closing timing in cardiac cycle | isovolum
+Gradient flow relation Bernoulli | Bernoulli|4V|gradient
+Gorlin / continuity equation | Gorlin|continuity equation
+Coaptation height, effective height | coaptation|effective height
+Laplace | LaPlace|Laplace
+Preload afterload changes AS MR AR MS loops | loop
+Sinuses vortices | vortic|sinus
+Mitral annulus saddle | saddle
+@ 81
+SA, AV node blood supply | nodal artery|blood supply|right coronary
+Bundle of His position at membranous septum | membranous
+Action potential phases | phase 0|phase 4|sodium
+Block types and pacing indications | Mobitz|second-degree|complete heart block
+Mechanism re-entry, automaticity | re-?entry|automaticity
+WPW | WPW|accessory
+Long QT, Brugada | QT|Brugada
+Postop block rate and PPM timing | 7 days|permanent pace
+Pacing modes | DDD|VVI

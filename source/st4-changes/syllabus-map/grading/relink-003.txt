@@ -1,0 +1,29 @@
+120 g6/systemic-venous c6/eacts-sts-2024-aortic-guideline-1-grading
+121 c6/left-subclavian
+122 c6/open-thoracoabdominal
+123 c6/marfan-criteria c6/american-guideline-acc-aha-2022-aortitis c6/acute-aortic-syndromes-frcs
+124 c6/american-guideline-2022-acc-aha-aaa-screening
+126 c6/open-thoracoabdominal k42/got
+127 c6/eacts-2026-iatrogenic-aortic-dissection-consensus-1
+128 c6/left-subclavian t15/blunt-thoracic
+129 = k2/descending c6/open-thoracoabdominal c6/american-guideline-2022-acc-aha-thoracoabdominal k37/aorta-descending c6/eacts-sts-2024-aortic-guideline-part-4
+131 c6/left-subclavian c6/eacts-sts-2024-aortic-guideline-part-3
+132 c6/left-subclavian
+133 c6/open-thoracoabdominal c6/endoleak
+134 k42/instead c6/esc-2024-aortic-guidelines-acute-aortic-syndromes-part-2
+136 c6/marfan-criteria k5/high-risk
+137 c9/american-guideline-acc-aha-2022-aortic-imaging c6/endoleak
+138 k27/type-a c6/reading-the-ct-in-acute-type-a-dissection-part-2
+139 c6/endoleak
+140 c9/eacts-sts-2024-aortic-guideline-diagnostic
+141 c6/open-thoracoabdominal
+142 c6/open-thoracoabdominal
+143 c6/open-thoracoabdominal
+146 c6/aats-2021
+147 c9/early-complications
+148 c6/american-guideline-2022-acc-aha-surgery-for-root
+149 c6/marfan-criteria c6/american-guideline-2022-acc-aha-surgery-for-root
+155 c18/hypertrophic-obstructive-cardiomyopathy-part-2 c18/hypertrophic-obstructive-cardiomyopathy-part-3
+156 c18/esc-2022 c13/arrhythmias
+162 c16/acute-pulmonary-embolism
+166 c7/stand-alone

@@ -229,3 +229,31 @@ Added 20 November 2026 after comparing the FRCS Atlas HTML builds (Master Update
 - **Wyler von Ballmoos 2024.** Wyler von Ballmoos MC, et al. The Society of Thoracic Surgeons 2023 Clinical Practice Guidelines for the Surgical Treatment of Atrial Fibrillation. Ann Thorac Surg 2024;118:291-310. [Open](https://doi.org/10.1016/j.athoracsur.2024.01.007). Read: abstract.
 
 Added 1 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Surgery for ventricular tachycardia
+- **Who:** drug-resistant ventricular tachycardia after infarction, when catheter ablation has failed or the patient needs an aneurysm repair or grafts anyway (standard teaching).
+- **Why it works:** slow conduction through the border between scar and muscle sustains the circuit. Cut it out or freeze it.
+- **Steps:** open the aneurysm, strip the white inner scar (subendocardial resection), freeze the edge in overlapping rings, especially near the mitral annulus and papillary muscles, then rebuild the ventricle with a patch. Graft what can be grafted (standard teaching).
+- **Results:** in a series of 64 patients with an aneurysm and this rhythm, 23 had linear ablation at surgery. Tachycardia came back in 17.4% of them straight after surgery and 23.8% by last follow-up. Early deaths were 8.7% with ablation and 4.9% without, not significantly different ([Liu 2020](https://doi.org/10.14503/THIJ-18-6615)).
+- **Most still need a defibrillator** (standard teaching).
+- **Electrical storm:** sedate, correct potassium and magnesium, give a beta-blocker and amiodarone, look for ischaemia, and bring in mechanical support or catheter ablation early (standard teaching).
+
+**References for this section**
+
+- **Liu 2020.** Liu C, et al. Surgical Endoepicardial Linear Ablation for Ventricular Tachycardia With Postinfarction Left Ventricular Aneurysm. Tex Heart Inst J 2020;47:194-201. [Open](https://doi.org/10.14503/THIJ-18-6615). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Stand-alone thoracoscopic ablation: FAST and CASA-AF
+- **FAST, long follow-up:** at a mean of 7 years the arrhythmia had come back in 56% after thoracoscopic surgery and 87% after catheter ablation, with fewer repeat ablations (13% v 49%). Death, stroke and heart attack combined were no different (15% v 16%). Pacemaker in 10% v 5%, not significant ([Castellá 2019](https://doi.org/10.1093/europace/euy325)).
+- **CASA-AF, long-standing persistent disease:** freedom from arrhythmia at 12 months was **no better** with surgery (26% v 28%). Serious harm within 30 days was 15% v 10%. Surgery cost more and gave fewer quality-adjusted life years ([Haldar 2020](https://doi.org/10.1093/eurheartj/ehaa658)). At 3 years the two were still equal ([Boyalla 2024](https://doi.org/10.1016/j.hrthm.2024.05.022)).
+- **Viva answer:** catheter first. Offer thoracoscopic or hybrid ablation after a failed catheter ablation or for patients who choose it, through an AF team. Close the appendage at the same time.
+- **Harm to mention:** conversion to sternotomy, phrenic palsy, pacemaker, stroke, and late fistula between atrium and oesophagus (standard teaching).
+
+**References for this section**
+
+- **Boyalla 2024.** Boyalla V, et al. Long-term clinical outcomes and cost-effectiveness of catheter vs thoracoscopic surgical ablation in long-standing persistent atrial fibrillation using continuous cardiac monitoring: CASA-AF randomized controlled trial. Heart Rhythm 2024;21:1562-1569. [Open](https://doi.org/10.1016/j.hrthm.2024.05.022). Read: abstract.
+- **Castellá 2019.** Castellá M, et al. Thoracoscopic vs. catheter ablation for atrial fibrillation: long-term follow-up of the FAST randomized trial. Europace 2019;21:746-753. [Open](https://doi.org/10.1093/europace/euy325). Read: abstract.
+- **Haldar 2020.** Haldar S, et al. Catheter ablation vs. thoracoscopic surgical ablation in long-standing persistent atrial fibrillation: CASA-AF randomized controlled trial. Eur Heart J 2020;41:4471-4480. [Open](https://doi.org/10.1093/eurheartj/ehaa658). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
