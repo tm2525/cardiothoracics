@@ -1,0 +1,207 @@
+@ 226
+Stent for malignant airway block | stent
+Rapid access radiotherapy or brachytherapy | brachytherapy|palliative radiotherapy
+SVC obstruction | SVC obstruction|superior vena cava
+Indwelling pleural catheter | indwelling pleural
+Breathlessness drugs, morphine | (morphine|opioid).{0,60}breath|breathless.{0,80}(morphine|opioid)
+Early palliative care trial | early palliative|palliative care
+Anticipatory medicines at end of life | anticipatory|midazolam
+Performance status | performance status
+@ 227
+Indications | indication|why.{0,20}tracheostomy|weaning
+Timing trial TracMan | TracMan|early tracheostomy
+Percutaneous vs surgical | percutaneous
+Level, 2nd to 4th rings | (2nd|second|3rd|third).{0,30}ring
+Blocked tube red flag steps | inner (tube|cannula)
+Innominate fistula | innominate
+Decannulation | decannul
+Stenosis late | stenosis
+@ 228
+Indications | indication|biops
+Sedation limits doses | midazolam|lidocaine|lignocaine
+Segmental anatomy | segment
+Bleeding control | adrenaline|cold saline
+Anticoagulant stop | clopidogrel|anticoag
+BAL technique | lavage
+Oxygen, contraindications | hypox|contraindic
+Diagnostic yield central vs peripheral | yield|sensitivit
+@ 229
+Ultrasound guided | ultrasound
+Light's criteria | Light
+Volume limit, RPO | 1\.5 ?(L|litre)|re-?expansion
+pH | pH
+Cytology sensitivity | cytolog
+Complications | pneumothorax
+Clotting limits | INR|platelet|anticoag
+Tube sizes, triangle of safety | triangle
+@ 230
+Triangle of safety | triangle
+Seldinger vs blunt | Seldinger
+Size choice | 12F|small.bore|F drain|Fr
+Consent and ultrasound | ultrasound
+Never trocar | trocar
+Over the rib | (above|upper border|over).{0,30}rib
+Re-expansion oedema | re-?expansion
+Position confirm X-ray | X-ray
+@ 231
+Swing and bubbling | swing
+Never clamp bubbling | clamp
+Suction value | suction
+When to remove: volume | (ml|mL).{0,30}(day|24)
+Digital | digital
+Flutter valve | Heimlich|flutter|ambulatory
+Surgical emphysema | surgical emphysema
+Blocked drain | block
+@ 232
+Lateral position pressure points | axilla|pressure (area|point)|brachial
+Latissimus, serratus | latissimus
+Auscultation triangle | auscultation
+Fifth space count ribs | fifth|5th
+Muscle sparing | muscle.sparing
+Intercostal nerve protection | intercostal (nerve|bundle)
+Pericostal closure | pericostal|closure|close
+Rib fracture avoid/shingle | rib
+@ 233
+Triangulation/port positions | triangulat|port
+Anterior approach | anterior approach|Copenhagen|utility
+Uniportal | uniportal
+Robotic arms | robot
+Trial VIOLET | VIOLET
+Conversion for bleeding | conver
+Contraindications | contraindic|adhesion
+Specimen bag | bag
+@ 239
+Symptoms and paraneoplastic | paraneoplast|SIADH|hypercalc
+TNM9 N2a N2b | N2b
+PET & brain MRI | brain MRI|MRI brain
+EBUS | EBUS
+Molecular testing | EGFR
+Stage treatment | stage I|stage III
+Screening trial | NELSON|screening
+Fitness triple | fitness|risk
+@ 240
+CheckMate 816 | 816
+KEYNOTE-671 | 671
+ADAURA | ADAURA
+ALINA | ALINA
+PACIFIC | PACIFIC
+Adjuvant cisplatin LACE | LACE|cisplatin
+NADIM | NADIM|AEGEAN
+Surgical difficulties after induction | fibro|difficult|after induction
+@ 241
+LCSG 821 | LCSG|Ginsberg
+JCOG0802 | 0802
+CALGB 140503 | 140503
+5y survival by stage | (5.year|five.year) survival
+VIOLET | VIOLET
+Mortality | 30.day mortality|90.day
+SABR vs surgery | SABR|STARS|SBRT
+Nodal dissection Z0030 | Z0030|nodal dissection
+@ 242
+Follow-up schedule CT | (6|six).{0,10}month.{0,60}CT|CT.{0,60}month
+IFCT-0302 | IFCT|0302
+Local recurrence treat | local recurrence|recurr
+Brain relapse | brain
+Re-biopsy molecular | re-?biops|new biopsy|ctDNA
+Second primary rate | second primar
+Oligo SABR | oligo
+Completion | completion
+@ 244
+Timing and clinical signs | drop|fluid level|cough
+Right side risk | right
+Immediate drain, good side up | (operated|affected) side down|good side
+Bronchoscopy assess stump | stump
+Resuture with flap | flap
+Open window, Clagett | Clagett|window|Eloesser
+VAC | vacuum|VAC|negative pressure
+Mortality | mortality|die
+@ 245
+Martini-Melamed | Martini
+Completion pneumonectomy risk | completion pneumonectomy
+Criteria metastasectomy | primary (controlled|under control)|controlled
+PulMiCC | PulMiCC
+International registry prognostic | registry|disease.free interval
+Sublobar | segment|wedge
+SABR, ablation | SABR|ablation
+Repeat metastasectomy | repeat|again
+@ 246
+Dehiscence of anastomosis | dehisc
+Bronchovascular fistula | bronchovascular|fistula
+Post-pneumonectomy oedema | pneumonectomy (oedema|edema)|post-?pneumonectomy
+Cardiac herniation | herniat
+Torsion | torsion
+Chylothorax | chyl
+Stenosis of join | stenosis|strictur
+Post-pneumonectomy syndrome | pneumonectomy syndrome
+@ 247
+Horner, Pancoast | Horner|Pancoast
+Clubbing HPOA | clubbing|HPOA
+Hoarseness | hoarse
+SVC signs | SVC
+Nodes supraclavicular | supraclavicular
+Performance status | performance status
+Smoking pack-years | pack
+Red flag referral NG12 | NG12|two.week|suspected
+@ 248
+ppoFEV1 calc | ppo
+DLCO | DLCO|TLCO
+CT description | spicul|CT
+Immunostain TTF1 p40 | p40
+Calcium, sodium | calcium|sodium
+Shuttle CPET | CPET|shuttle
+Perfusion scan | perfusion
+Adrenal nodule | adrenal
+@ 249
+Segmental anatomy | segment
+Sites of tumour re carina distance | carina
+Submucosal vs exophytic | submucosa|exophytic|endobronchial
+Extrinsic compression | extrinsic
+Carcinoid look | cherry|vascular|carcinoid
+Autofluorescence | autofluor|narrow
+Stump length | stump
+Anatomic variants | variant|tracheal bronchus
+@ 250
+ppo thresholds | 60 ?%|40 ?%|30 ?%
+VO2 10, 20 | VO2|VO₂
+ThRCRI | ThRCRI|cardiac risk
+ILD | interstitial|ILD
+LVRS overlap | LVR|lung volume reduction|emphysema
+Frailty | frail
+RESECT-90 | RESECT
+High risk alternative SABR | SABR
+@ 252
+CT guided biopsy, pneumothorax rate | CT.guided
+Navigation robotic bronchoscopy | navigat|robotic bronch
+EBUS radial | radial
+Surgical wedge biopsy for ILD | interstitial
+Cryobiopsy | cryobiops
+Air embolism | air embol
+Frozen section | frozen
+Seeding | seeding|tract
+@ 254
+Frozen section | frozen
+Margin 2 cm | margin
+Node stations | station
+Node number minimum | (3|three).{0,30}(N2|mediastinal|station)
+Uncertain R | R\(?un|uncertain
+Pleural lavage cytology | lavage cytolog|washings
+Unexpected N2 | unexpected
+Visceral pleural invasion | visceral pleura
+@ 255
+Laser YAG | YAG|laser
+Fire FiO2 | FiO2|0\.4|40%
+APC, cryo, diathermy | cryo
+Silicone vs metal | silicone
+Y stent | Y.stent|carina
+Stent complications | migrat|granulation
+Brachy/PDT | brachytherapy|photodynamic
+Patient choice: patent distal | distal|beyond
+@ 256
+Order of division | (vein|artery).{0,60}(then|first|bronchus)
+Fissure first/last | fissure
+Upper lobe dangers | truncus|posterior ascending|A2
+Segment intersegmental plane | intersegmental|ICG|indocyanine
+Bronchus stapling reinflate | reinflat|re-?inflat
+Node dissection | node
+JCOG0802 | 0802
+Torsion middle lobe fix | torsion|fix.{0,30}middle

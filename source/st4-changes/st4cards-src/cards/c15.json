@@ -4338,5 +4338,12 @@
   "sec": "Total artificial heart: when, and what to quote",
   "src": "Razumov 2025 (abstract)",
   "tag": "advanced"
+ },
+ {
+  "q": "MADIT-CRT: who was studied and what fell?",
+  "a": "Mild or no symptoms, LVEF ≤ 30%, QRS ≥ 130 ms.\nDeath or heart failure event 17.2% v 25.3%, driven by fewer heart failure events.",
+  "sec": "ECMO and resynchronisation: numbers to have ready",
+  "src": "Moss 2009 (abstract)",
+  "tag": "advanced"
  }
 ]

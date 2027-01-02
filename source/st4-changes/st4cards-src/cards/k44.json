@@ -180,5 +180,103 @@
   "sec": "Closing capacity and the chemoreceptors",
   "src": "Wahba 1996 (abstract); standard teaching",
   "tag": "advanced"
+ },
+ {
+  "q": "Write the alveolar gas equation and work it out on air at sea level.",
+  "a": "PAO2 = FiO2 × (atmospheric − water vapour pressure) − PaCO2 ÷ 0.8\n0.21 × (101 − 6.3) − 5.3 ÷ 0.8 = about 13 kPa",
+  "sec": "Breathing equations you may be asked to write down",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Ventilator alarm: peak pressure high, plateau normal. What does that mean?",
+  "a": "A resistance problem: kinked tube, sputum plug or bronchospasm.\nIf the plateau is high too, the lung or chest is stiff: collapse, oedema, one-lung intubation or tension pneumothorax.",
+  "sec": "Breathing equations you may be asked to write down",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Name the three stages of the cell-based model of clotting.",
+  "a": "Initiation (tissue-factor-bearing cell)\nAmplification (platelets, V and VIII switched on)\nPropagation (thrombin burst on platelets)",
+  "sec": "Clotting as it happens in the body, the tests, and DIC",
+  "src": "Hoffman 2001 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Patient with a long APTT but a history of clots, not bleeding. Likely cause and heparin problem?",
+  "a": "Lupus anticoagulant (antiphospholipid syndrome).\nAPTT and ACT mislead, so follow heparin with anti-Xa.",
+  "sec": "Clotting as it happens in the body, the tests, and DIC",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "CURB-65: the five items and the death rate at a score of 3.",
+  "a": "Confusion, Urea > 7 mmol/L, Respiratory rate ≥ 30, Blood pressure < 90 systolic or ≤ 60 diastolic, age ≥ 65.\nScore 3: 17%",
+  "sec": "Pneumonia for the surgeon, and breathing support after lung surgery",
+  "src": "Lim 2003 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Non-invasive ventilation for respiratory failure after lung resection: what did the trial show?",
+  "a": "48 patients. Intubation 20.8% v 50%, death 12.5% v 37.5%. Small, so quote it with care.",
+  "sec": "Pneumonia for the surgeon, and breathing support after lung surgery",
+  "src": "Auriant 2001 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Which antibiotic should never be used for pneumonia because surfactant inactivates it?",
+  "a": "Daptomycin",
+  "sec": "Antibiotics: how they kill, and how they harm",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Vancomycin for serious MRSA: what exposure target does the 2020 guideline use?",
+  "a": "AUC/MIC 400 to 600, assuming an MIC of 1 mg/L",
+  "sec": "Antibiotics: how they kill, and how they harm",
+  "src": "Rybak 2020 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "TOPIC-2: paravertebral or epidural for thoracotomy. Chronic pain at 6 months?",
+  "a": "22% paravertebral v 16% epidural, not a proven difference (RR 1.32, 0.93 to 1.86).\nLess low blood pressure and itch with paravertebral, more urinary retention.",
+  "sec": "Painkillers after chest surgery: doses in the body, traps and trials",
+  "src": "Shelley 2026 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Opioid overdose on the ward: naloxone dose and the main trap.",
+  "a": "100 to 200 micrograms IV, repeated in small steps.\nIt wears off before the opioid, so the patient can stop breathing again.",
+  "sec": "Painkillers after chest surgery: doses in the body, traps and trials",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Name the phases of hypoxic pulmonary vasoconstriction and why it matters when a lung is collapsed twice.",
+  "a": "A fast first phase, then a second after about an hour that takes hours to reverse, so the lung still shunts blood away when air returns.",
+  "sec": "Muscle relaxants, one-lung blood flow and malignant hyperthermia",
+  "src": "Lumb 2015 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "First sign of malignant hyperthermia, and the drug.",
+  "a": "Unexplained rise in end-tidal CO2 (fever is late).\nDantrolene 2.5 mg/kg, then 1 mg/kg repeats.",
+  "sec": "Muscle relaxants, one-lung blood flow and malignant hyperthermia",
+  "src": "Hopkins 2021; doses standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Coronary perfusion pressure of the left ventricle: the sum, and two things that lower it.",
+  "a": "Aortic diastolic pressure − left ventricular end-diastolic pressure.\nFast heart rate shortens the time. Low diastolic pressure or a high filling pressure lowers the push.",
+  "sec": "Critical care: shock types, tissue damage and infection in one place",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "ADAPT-Sepsis: what did daily procalcitonin do?",
+  "a": "Cut antibiotics by about 0.9 days, with deaths not worse than usual care within the preset limit. CRP did not shorten treatment.",
+  "sec": "Critical care: shock types, tissue damage and infection in one place",
+  "src": "Dark 2025 (abstract)",
+  "tag": "advanced"
  }
 ]

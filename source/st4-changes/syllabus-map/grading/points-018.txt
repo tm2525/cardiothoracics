@@ -1,0 +1,212 @@
+@ 403
+VO2 <12/14 | 14
+PVR limits | PVR|Wood
+BMI 35 | BMI
+Cancer waits | cancer|malignan
+HbA1c | diabet|HbA1c
+eGFR 30 | GFR
+Age 70 | 70
+Urgent listing UK | urgent
+Psychosocial | psychosocial|adherence
+Infections HIV | HIV
+@ 404
+ILD refer | fibrosis|ILD
+COPD BODE 7 | BODE
+CF FEV1 | cystic fibrosis
+PAH | pulmonary arterial hypertension|PAH
+Absolute contraind | contraindic|absolute
+Single vs double | bilateral|double|single
+Heart-lung | heart.lung
+ECMO bridge | ECMO|bridge
+CAS/UK super urgent | urgent
+@ 405
+VV P/F 80 pH 7.25 | 7\.25|80 ?mm
+EOLIA | EOLIA|CESAR
+VA shock | VA
+ECLS SHOCK trial | ECLS.SHOCK
+Contraind | contraindic
+RESP / SAVE | SAVE|RESP
+Duration of ventilation 7 | 7 days|ventilat
+ECPR | ECPR
+UK centres referral | referr|centre
+@ 406
+INTERMACS | INTERMACS
+MOMENTUM | MOMENTUM
+RV failure prediction | RV|right ventric
+BTT, DT, UK | bridge
+AR fix | aortic regurg|AR
+Body size, LVEDD | LVEDD|body surface|cavity
+Contraind | contraindic
+REMATCH | REMATCH
+@ 407
+Preconditions reversible | precondition|reversible
+Reflex tests | reflex|pupil
+Apnoea PaCO2 6.5 | 6\.65|6\.5|6\.0
+Two doctors five years | (five|5).{0,10}years|two doctors
+Hormones T3 vasopressin | vasopressin
+Lung protective | tidal
+ABO size match | size
+PHM predicted heart mass | predicted heart mass
+Donor contraind | contraindic|hepatitis|cancer
+@ 408
+PGD | graft dysfunction
+RV failure iNO | nitric oxide
+Denervated isoprenaline | isoprenaline|denervat
+CMV | CMV|valganciclovir
+Biopsy timeline | biops
+CAV | vasculopathy
+BOS CLAD | CLAD|bronchiolitis obliterans
+PTLD | PTLD|lymphoprolif
+PJP | co-?trimoxazole|pneumocystis
+@ 409
+Heart median survival 12 | (12|13|14).{0,20}year|median
+Lung median 6 | (6|7)(\.\d)? ?years|median
+1 y 85-90 | (1|one).year
+Causes of death | cause.{0,20}death|died
+DCD comparable | DCD
+CF best | cystic fibrosis
+QoL | quality of life
+UK data | UK|NHSBT
+@ 410
+LBBB QRS 150 | LBBB|left bundle
+LVEF 35 | 35 ?%
+MADIT-CRT CARE-HF | CARE-HF|MADIT
+AF node ablate | ablat
+Conduction system pacing | conduction.system|left bundle branch (area )?pacing|His
+Upgrade | upgrade|BUDAPEST
+Nonresponders | non-?respon
+Lead place | lateral
+@ 414
+PGD heart criteria | graft dysfunction
+Bronchial dehiscence | dehisc
+Vein kink | vein
+Hyperacute | hyperacute
+Renal fail | renal|kidney
+Infect | infect
+RV failure | right (heart|ventric)|RV
+Phrenic | phrenic
+Bleeding | bleed
+@ 416
+RIJ approach | jugular
+Bites number | (4|5|five|four).{0,20}(pieces|samples|biops|bites)
+Septum | sept
+TR | tricuspid
+Perforation rate | perforat
+Gene expression AlloMap | AlloMap|gene expression
+Grading | 1R|2R
+cfDNA | cell-free|cfDNA
+@ 417
+Order cardio then abdominal | abdominal
+Heparin | heparin
+Cardioplegia Custodiol litres | litre|ml/kg|cardiopleg
+Pneumoplegia prostaglandin | prostaglandin|Perfadex
+Retrograde flush | retrograde
+Inflate lungs 50% | inflat
+Ischaemic time 4 | (4|four) ?h|ischaemic time
+Inspect palp CAD | inspect|palpat
+LA cuff share | cuff
+DCD | DCD
+@ 418
+OCS heart | OCS
+TA-NRP | NRP
+EVLP criteria P/F 400 | EVLP|ex vivo
+Toronto vs Lund | Toronto|Lund
+NOVEL/INSPIRE trial | INSPIRE|DEVELOP|NOVEL
+Lactate | lactate
+Cold 10 degree storage | 10 ?°C|10°
+Hypothermic oxygenated XVIVO heart | XVIVO|hypothermic
+@ 419
+Order anastomosis | left atri
+Bicaval vs biatrial | biatrial
+SVC | SVC
+Size mismatch | mismatch|size
+De-airing | de-?air|vent
+LVAD explant | LVAD
+Congenital | congenital|Fontan
+Crossclamp reperfuse | reperfus
+@ 420
+Clamshell | clamshell
+Bronchus first, telescoping | telescop
+LA cuff | atrial cuff|cuff
+PA | pulmonary artery
+ECMO vs CPB | ECMO
+Controlled reperfuse | reperfus
+Bronch length short 1-2 rings | ring
+Size reduction lobar | lobar|size
+Order worse lung first | (worse|poorer|less perfus|first)
+@ 421
+Indications Eisenmenger | Eisenmenger
+Tracheal anastomosis | trache
+Phrenic preserve windows | phrenic
+Bicaval/RA | caval|right atri
+Domino | domino
+Numbers outcomes | surviv|year
+Bleeding collaterals | collateral|bleed
+Vagus recurrent | vagus|recurrent
+@ 422
+STICH | STICH
+STICHES 10 y | 10.year|ten.year|STICHES
+REVIVED | REVIVED
+Viability | viab
+IABP/protected MCS | balloon pump|IABP|Impella
+Graft choices | internal (thoracic|mammary)
+HF 2026 guide | 2026
+SVR not | ventricular reconstruct|ventricular restor
+@ 423
+Dor steps | Dor
+STICH H2 | STICH
+Linear | linear
+Patch Fontan stitch | patch
+Arrhythmia | arrhythm|VT
+Size volume 70 ml/m2 residual | (60|70) ?(ml|mL)
+Batista | Batista
+Thrombus | thrombus
+MR | mitral
+@ 424
+COAPT | COAPT
+MITRA-FR | MITRA-FR
+RESHAPE | RESHAPE
+CTSN severe ring vs replace recurrence | 32|58|CTSN|recurren
+Undersize ring | undersi
+Tethering criteria | tent|tether
+Papillary procedure | papillary
+CTSN moderate | moderate
+@ 425
+Femoral VA distal perfusion | distal perfusion|reperfusion
+Sizes F | F\b|Fr
+Dual lumen | dual.lumen|Avalon|double.lumen
+Central | central
+Axillary | axillary
+Harlequin | Harlequin|differential|Mixed
+LV vent | LV (vent|distension)|unload|distens
+Neck child | carotid
+@ 426
+Thoracotomy LV lateral | thoracotomy|lateral
+Threshold test | threshold
+Two leads / steroid | steroid|two leads
+When CS fails | coronary sinus|fail
+VATS/robotic | VATS|robot|thoracoscop
+Avoid phrenic | phrenic
+At cardiac surgery | (at the same|during|time of).{0,40}(surgery|operation)
+Outcome | surviv|outcome|respon
+@ 427
+CentriMag cannul | CentriMag
+Impella types | Impella
+DanGer | DanGer
+IABP SHOCK II | SHOCK II|IABP
+TandemHeart | TandemHeart
+RV Protek | ProtekDuo|RP
+Anticoag | heparin|anticoag
+Complications limb haemolysis | haemolysis
+Weaning | wean
+@ 428
+HM3 sites | HeartMate
+Apical coring | apical|core
+Outflow graft right of sternum | outflow
+MOMENTUM | MOMENTUM
+Driveline | driveline
+RV fail | right (heart|ventric)|RV
+ARIES aspirin | ARIES|aspirin
+AI, TR, PFO deals | PFO|foramen
+Pump thrombosis | thrombos
+MAP | MAP|blood pressure

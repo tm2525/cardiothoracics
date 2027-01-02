@@ -915,5 +915,33 @@
   "sec": "Heart-lung transplant: who still needs it, and the operation",
   "src": "Heart-lung technique",
   "tag": "advanced"
+ },
+ {
+  "q": "BODE index: what are the four parts?",
+  "a": "BMI, airflow Obstruction (FEV1), Dyspnoea (mMRC), Exercise (6-minute walk)",
+  "sec": "COPD at the bedside: scores, signs, and the valve trials",
+  "src": "Celli 2004 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Endobronchial valves: pneumothorax rate to quote in consent.",
+  "a": "18% in STELVIO and 29.2% in TRANSFORM, mostly early. Keep in hospital with a drain to hand.",
+  "sec": "COPD at the bedside: scores, signs, and the valve trials",
+  "src": "Klooster 2015, Kemp 2017 (abstracts)",
+  "tag": "advanced"
+ },
+ {
+  "q": "HOPE donor heart trial: main figures.",
+  "a": "Main outcome 44% lower but P = 0.059. Early graft dysfunction 11% v 28%.",
+  "sec": "Keeping donor hearts and lungs alive: cold, less cold, and warm",
+  "src": "Rega 2024 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Toronto and Lund ex vivo lung perfusion: two differences.",
+  "a": "Toronto: part flow, no red cells, closed left atrium.\nLund: full flow, red cells, open atrium.",
+  "sec": "Keeping donor hearts and lungs alive: cold, less cold, and warm",
+  "src": "Standard teaching",
+  "tag": "advanced"
  }
 ]

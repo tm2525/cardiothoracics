@@ -1258,5 +1258,19 @@
   "sec": "Pain relief after oesophagectomy: PROSPECT 2026",
   "src": "PROSPECT 2026, Eur J Anaesthesiol; abstract only",
   "tag": "guideline"
+ },
+ {
+  "q": "Lyon 2.0: which endoscopy findings prove reflux disease?",
+  "a": "LA grade B, C or D oesophagitis, biopsy-proven Barrett's, or peptic stricture",
+  "sec": "Oesophageal function tests: the two current rulebooks",
+  "src": "Gyawali 2024 (full text)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Chicago v4: outflow obstruction on manometry. What else is needed before treatment?",
+  "a": "Symptoms plus a supporting test: barium with tablet or FLIP. Rule out tumour, hernia, tight wrap and opioids.",
+  "sec": "Oesophageal function tests: the two current rulebooks",
+  "src": "Yadlapati 2021 (full text)",
+  "tag": "advanced"
  }
 ]

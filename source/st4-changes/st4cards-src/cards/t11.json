@@ -1083,5 +1083,33 @@
   "sec": "Fluid from the liver: hepatic hydrothorax",
   "src": "Standard teaching; Mendes 2026 (abstract)",
   "tag": "advanced"
+ },
+ {
+  "q": "A postoperative left effusion with very high amylase: the two causes and how to split them.",
+  "a": "Oesophageal leak (salivary amylase, low pH, food or mixed germs) or pancreatitis (raised blood lipase, belly pain).\nCT with swallowed contrast.",
+  "sec": "When the fluid comes from somewhere else, and X-ray signs of pleural trouble",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Lying-flat chest X-ray: signs of a pneumothorax.",
+  "a": "Deep dark costophrenic angle (deep sulcus), very sharp heart border, double diaphragm outline",
+  "sec": "When the fluid comes from somewhere else, and X-ray signs of pleural trouble",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Name four muscle flaps for the chest and the vessel for each.",
+  "a": "Latissimus: thoracodorsal\nSerratus: lateral thoracic and thoracodorsal branch\nPectoralis major: thoracoacromial\nRectus: superior epigastric (lost if the internal thoracic was used)",
+  "sec": "Filling a space in the chest: muscle, omentum and ribs",
+  "src": "Standard teaching",
+  "tag": "advanced"
+ },
+ {
+  "q": "Old patient, round ring shadows at the lung apex after TB surgery in the 1950s. What is it?",
+  "a": "Plombage: plastic balls packed outside the pleura. Remove if infected, bleeding or moving.",
+  "sec": "Filling a space in the chest: muscle, omentum and ribs",
+  "src": "Standard teaching",
+  "tag": "advanced"
  }
 ]

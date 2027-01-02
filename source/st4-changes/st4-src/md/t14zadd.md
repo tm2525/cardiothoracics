@@ -197,3 +197,66 @@ Added 1 January 2027. "Standard teaching" means usual practice that we did not t
 - **Toyoda 2014.** Toyoda Y, et al. Heart-lung transplantation: adult indications and outcomes. J Thorac Dis 2014;6:1138-42. [Open](https://doi.org/10.3978/j.issn.2072-1439.2014.06.01). Read: abstract.
 
 Added 1 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## COPD at the bedside: scores, signs, and the valve trials
+**Breathlessness (mMRC, standard teaching):** 0 hard exercise only; 1 hurrying or hills; 2 slower than others of the same age; 3 stops after about 100 m; 4 too breathless to leave the house or dress.
+
+**BODE** ([Celli 2004](https://doi.org/10.1056/NEJMoa021322))
+- **B**MI, airflow **O**bstruction (FEV1), **D**yspnoea (mMRC), **E**xercise (6-minute walk). 0 to 10.
+- Each point raised the risk of death by 34%. It predicted better than FEV1 alone (0.74 against 0.65).
+- Used in listing for lung transplant.
+
+**Signs (standard teaching)**
+- Barrel chest, pursed lips, leaning on the arms, short trachea above the sternum, chest stuck full, liver pushed down, quiet breath sounds.
+- **One side quieter:** pneumothorax or giant bulla. CT before a drain if you are unsure.
+- **Right heart strain (cor pulmonale):** high JVP, ankle swelling, loud second sound. Lung volume reduction becomes risky: get an echo.
+- **Clubbing is not COPD.** Look for cancer, fibrosis or bronchiectasis.
+- **Flapping hands, drowsy:** high carbon dioxide.
+- **Ask each time:** flare-ups and admissions in the last year, weight loss (BMI under 20 to 21 is a bad sign), and the CAT symptom score.
+- Offer flu, pneumococcal, COVID and RSV vaccines by local schedule.
+
+**Valves, when no air leaks between the lobes**
+- **STELVIO:** FEV1 up 140 ml and walk up 74 m against usual care at 6 months. Pneumothorax 18%; valves removed in 15% and replaced in 12% ([Klooster 2015](https://doi.org/10.1056/NEJMoa1507807)).
+- **TRANSFORM:** 56.3% against 3.2% met the FEV1 target at 6 months, walk 78.7 m better. Pneumothorax 29.2% ([Kemp 2017](https://doi.org/10.1164/rccm.201707-1327OC)).
+- **Say in consent:** up to about 3 in 10 get a pneumothorax, mostly in the first days, so keep them in hospital and have a drain ready.
+
+**Newer, for bronchitis not emphysema:** rheoplasty uses short electrical pulses to clear mucus cells. 30 patients, better symptom scores at 6 and 12 months, no control arm ([Valipour 2020](https://doi.org/10.1164/rccm.201908-1546OC)). Research use.
+
+**References for this section**
+
+- **Celli 2004.** Celli BR, et al. The body-mass index, airflow obstruction, dyspnea, and exercise capacity index in chronic obstructive pulmonary disease. N Engl J Med 2004;350:1005-12. [Open](https://doi.org/10.1056/NEJMoa021322). Read: abstract.
+- **Kemp 2017.** Kemp SV, et al. A Multicenter Randomized Controlled Trial of Zephyr Endobronchial Valve Treatment in Heterogeneous Emphysema (TRANSFORM). Am J Respir Crit Care Med 2017;196:1535-1543. [Open](https://doi.org/10.1164/rccm.201707-1327OC). Read: abstract.
+- **Klooster 2015.** Klooster K, et al. Endobronchial Valves for Emphysema without Interlobar Collateral Ventilation. N Engl J Med 2015;373:2325-35. [Open](https://doi.org/10.1056/NEJMoa1507807). Read: abstract.
+- **Valipour 2020.** Valipour A, et al. Bronchial Rheoplasty for Treatment of Chronic Bronchitis. Twelve-Month Results from a Multicenter Clinical Trial. Am J Respir Crit Care Med 2020;202:681-689. [Open](https://doi.org/10.1164/rccm.201908-1546OC). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Keeping donor hearts and lungs alive: cold, less cold, and warm
+**Lungs**
+- **Ice (about 4°C):** the old standard. Aim under about 6 to 8 hours.
+- **10°C storage:** kept lung cells' power supply healthier than ice in the laboratory, and the first 5 patients all lived to 30 days ([Ali 2021](https://doi.org/10.1126/scitranslmed.abf7601)). In 13 patients whose lungs were kept over 15 hours in a cooled box at about 7°C, 4 had severe early graft failure but none still had it at 72 hours ([Novysedlak 2024](https://doi.org/10.1016/j.healun.2024.02.006)). It can turn a night transplant into a day one. Not yet proven by a large trial in the papers read here.
+- **Warm perfusion on a rig (EVLP):** to test and rescue doubtful lungs. Toronto: part flow, no red cells, closed left atrium. Lund: full flow, with red cells, open atrium. Portable: pulsing, with red cells (standard teaching).
+- In the first clinical trial, 20 high-risk lungs went in after 4 hours on the rig. Graft dysfunction at 72 hours: 15% against 30% in controls, not significant ([Cypel 2011](https://doi.org/10.1056/NEJMoa1014597)).
+- **Accept when:** good oxygen uptake, stable pressures and compliance, clear X-ray, dry airway.
+
+**Hearts**
+- **Ice:** best under 4 hours.
+- **Cold, with oxygen pumped through (HOPE):** 204 patients. Main outcome 44% lower, but just short of significance. Early graft failure **11% against 28%** ([Rega 2024](https://doi.org/10.1016/S0140-6736%2824%2901078-X)).
+- **Warm and beating (OCS):** for hearts given after circulatory death, and long trips. Watch lactate.
+- **Blood flow restarted in the donor (NRP):** lets you test the heart in place. Brain vessels are clamped. Ethical rules differ by country.
+
+**Sewing it in: what trips people up**
+- **Too big or small:** match by predicted heart mass, and avoid a small heart into a man with high lung pressure.
+- **Old VAD:** longer operation, sticky, more bleeding and more vasoplegia. Cut out the whole driveline.
+- **Congenital:** ask for extra length of cava, arch and lung artery.
+- **Kinked veins** in lungs: one-sided wet lung and low saturation. TOE in theatre, and fix it **now**.
+- **Before letting blood in:** steroid, de-air, leak out the first blood, low pressure at first.
+
+**References for this section**
+
+- **Ali 2021.** Ali A, et al. Static lung storage at 10°C maintains mitochondrial health and preserves donor organ function. Sci Transl Med 2021;13:eabf7601. [Open](https://doi.org/10.1126/scitranslmed.abf7601). Read: abstract.
+- **Cypel 2011.** Cypel M, et al. Normothermic ex vivo lung perfusion in clinical lung transplantation. N Engl J Med 2011;364:1431-40. [Open](https://doi.org/10.1056/NEJMoa1014597). Read: abstract.
+- **Novysedlak 2024.** Novysedlak R, et al. Extended ischemic time (>15 hours) using controlled hypothermic storage in lung transplantation: A multicenter experience. J Heart Lung Transplant 2024;43:999-1004. [Open](https://doi.org/10.1016/j.healun.2024.02.006). Read: abstract.
+- **Rega 2024.** Rega F, et al. Hypothermic oxygenated perfusion of the donor heart in heart transplantation: the short-term outcome from a randomised, controlled, open-label, multicentre clinical trial. Lancet 2024;404:670-682. [Open](https://doi.org/10.1016/S0140-6736%2824%2901078-X). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

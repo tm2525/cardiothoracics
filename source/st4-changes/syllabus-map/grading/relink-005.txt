@@ -1,0 +1,76 @@
+371 t2/carinal t12/airway-surgery
+372 k44/breathing-equations em1/acute-stridor
+374 t12/tracheal-tumours
+375 t12/tracheal-tumours t12/central-airway
+376 em1/central
+380 t12/tracheal-tumours t4/nice-treatment
+384 t12/endoscopic
+398 c15/endomyocardial
+399 em2/respiratory-failure k5/spirometry
+400 c15/ishlt-2024-candidate-guideline-task-force-ii-part-3 c15/endomyocardial
+401 t19/interstitial-lung-disease-for
+
+404 t14/uk-lung
+405 c15/ecmo-and c15/cardiogenic-shock-and
+406 c15/ishlt-2023-durable-mcs-guidelines-part-2
+407 c15/ishlt-2022-heart-transplant-recipient-guideline-part-1
+408 c15/heart-transplantation
+409 t14/uk-lung
+410 c15/ecmo-and c18/esc-2026-heart-failure-guideline-full-text-part-2b
+416 c15/ishlt-2022-heart-transplant-recipient-guideline-part-5
+421 c15/ecmo-and
+422 k21/1-
+423 c15/ecmo-and
+427 c15/mechanical-circulatory
+429 g5/neonatal
+430 g8/congenital-principles
+431 g5/pulmonary-vascular
+436 g11/pulmonary-atresia-with-intact
+439 g5/growing
+440 g9/patent
+441 g5/duct-dependent g5/congenital-surgery
+443 g5/growing
+445 c15/ishlt-2023-mcs-guideline-total
+447 k10/congenital-stat
+449 g5/duct-dependent
+451 g5/echocardiography
+454 g13/paediatric-cardiac-intensive-care-additions
+455 g9/patent g13/paediatric-cardiac-intensive-care-tsra
+457 g11/ebstein
+459 g5/growing
+464 g9/ductus-and
+466 g9/ductus-and
+469 g5/congenital-surgery
+471 g13/paediatric-cardiac-intensive-care-tsra
+475 g10/congenital-mitral
+476 g3/adult
+477 g6/ebstein
+478 g5/congenital-surgery
+479 g12/single-ventricle-and-fontan-physiology-part-2
+480 g5/congenital-surgery c3/pulmonary-valve-replacement
+483 g5/congenital-surgery
+484 g5/duct-dependent
+492 = k3/output k44/matching c17/renal t17/metabolic c17/nutrition k44/critical-care
+493 t9/thoracic-anatomy
+494 k44/critical-care
+496 k44/critical-care k44/antibiotics-how
+498 c17/gastrointestinal
+499 c17/patient-blood c17/concentrates
+500 c10/cardiac-arrest
+506 c15/mechanical-circulatory
+507 c15/cardiogenic-shock-and
+514 em2/cardiac-tamponade
+515 t15/chest-trauma
+516 t15/thoracic-trauma-further
+517 t15/nice t10/thoracic
+518 t15/penetrating
+519 t15/lung em2/cardiac-tamponade
+521 t15/chest-trauma
+522 c6/acute-aortic-syndromes-frcs
+526 t15/chest-trauma
+528 t15/chest-trauma em2/cardiac-tamponade
+530 k21/1-
+531 em2/cardiac-tamponade
+532 em1/tracheobronchial
+534 t11/bts-pleural-disease-guideline-2023-pleural-infection
+403 k9/heart-nhsbt

@@ -1271,3 +1271,48 @@ Added 2 January 2027. "Standard teaching" means usual practice that we did not t
 - **Smith 2022.** Smith SP, et al. A Reproducible and Effective Technique for Coronary Sinus Injury Repair. Innovations (Phila) 2022;17:37-41. [Open](https://doi.org/10.1177/15569845211060350). Read: abstract.
 
 Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.
+
+## Bypass and heart protection: short answers to common follow-up questions
+**What goes in the prime?**
+- Balanced crystalloid, heparin, sometimes albumin or mannitol. Mannitol pulls water out and mops up radicals in theory. In patients with weak kidneys a trial found **no kidney benefit**, and sodium dipped more ([Sköld 2026](https://doi.org/10.1177/02676591251344857)).
+- Large cannula, small pressure drop: aim for under 100 mmHg across the arterial cannula. Higher means jets and broken red cells (standard teaching).
+
+**Is pulsing flow better?**
+- Pooled small trials suggest better kidney numbers and shorter stays, but no fewer deaths ([Abdelraouf 2025](https://doi.org/10.1371/journal.pone.0333495)) ([Yan 2025](https://doi.org/10.1016/j.heliyon.2025.e41630)). Trials vary a lot. More blood damage is the worry. Not routine.
+
+**Does bypass cause memory loss?**
+- Causes: small clots and air from the aorta, low flow, inflammation, and the patient's own vessel disease.
+- **Off-pump does not solve it:** at 5 years 50.4% in both groups had declined ([van Dijk 2007](https://doi.org/10.1001/jama.297.7.701)).
+
+**Does gas anaesthesia protect the heart?**
+- No fewer deaths at 1 year: 2.8% with volatile gas, 3.0% with intravenous, in 5,400 patients ([Landoni 2019](https://doi.org/10.1056/NEJMoa1816476)).
+
+**How much oxygen does the heart use? (standard teaching, ml per 100 g a minute)**
+- Beating and full about 9. Beating and empty about 5 to 6. Fibrillating and empty about 6. **Stopped and warm about 1. Stopped and cold about 0.3.**
+- **So stopping it does most of the work**, and cold adds a little.
+- **Ice slush on the heart** can freeze the left phrenic nerve. Use a pad or leave it out.
+- Keep infusion pressure modest. Swollen vessel lining and water in the muscle make a stiff heart.
+
+**Low pressure on bypass: say it in order**
+1. Check the number: line kinked, radial reading low after warming?
+2. Flow right? Return, reservoir, aortic clamp, dissection.
+3. Then resistance: vasopressor in small doses. Think of anaphylaxis, sepsis, cardioplegia just given, too much gas.
+
+**Cell saver**
+- Gives back washed red cells only. **Platelets and clotting factors are lost**, so after a few litres replace them.
+- Do not suck up topical clotting agents, pus, or bowel content.
+
+**Sticky things on the suture line**
+- **Fibrin glue:** for oozing, on a dry field. **Gelatin with thrombin:** works on wet tissue. **Glutaraldehyde glue:** strong but can kill tissue and nerves, and cause late false aneurysm. **Never** as a substitute for a stitch.
+
+**ACT:** check before going on, soon after, then every 30 minutes, and after every dose.
+
+**References for this section**
+
+- **Abdelraouf 2025.** Abdelraouf MR, et al. The impact of pulsatile vs. non-pulsatile perfusion in patients undergoing cardiopulmonary bypass: A comprehensive systematic review and meta-analysis of 33 randomized controlled trials. PLoS One 2025;20:e0333495. [Open](https://doi.org/10.1371/journal.pone.0333495). Read: abstract.
+- **Landoni 2019.** Landoni G, et al. Volatile Anesthetics versus Total Intravenous Anesthesia for Cardiac Surgery. N Engl J Med 2019;380:1214-1225. [Open](https://doi.org/10.1056/NEJMoa1816476). Read: abstract.
+- **Sköld 2026.** Sköld A, et al. No benefit of adding mannitol to cardiopulmonary bypass priming solution assessing cystatin C. A randomized clinical trial. Perfusion 2026;41:155-164. [Open](https://doi.org/10.1177/02676591251344857). Read: abstract.
+- **van Dijk 2007.** van Dijk D, et al. Cognitive and cardiac outcomes 5 years after off-pump vs on-pump coronary artery bypass graft surgery. JAMA 2007;297:701-8. [Open](https://doi.org/10.1001/jama.297.7.701). Read: abstract.
+- **Yan 2025.** Yan W, et al. Effects of pulsatile flow on postoperative recovery in adult cardiac surgery with cardiopulmonary bypass: A systematic review and meta-analysis of randomized controlled trials. Heliyon 2025;11:e41630. [Open](https://doi.org/10.1016/j.heliyon.2025.e41630). Read: abstract.
+
+Added 2 January 2027. "Standard teaching" means usual practice that we did not trace to a paper. "Abstract" means the full paper was not opened. Not checked by a consultant.

@@ -817,5 +817,19 @@
   "sec": "Less common chest and heart trauma: balloon, bullet, blow",
   "src": "Cha 1993 (abstract)",
   "tag": "advanced"
+ },
+ {
+  "q": "UK-REBOA trial: result in trauma with severe bleeding.",
+  "a": "Deaths at 90 days 54% with the balloon v 42% without. No benefit and possible harm.",
+  "sec": "Chest trauma: access, blows to the heart and balloon in the aorta",
+  "src": "Jansen 2023 (abstract)",
+  "tag": "advanced"
+ },
+ {
+  "q": "Young player hit by a ball over the heart collapses. Mechanism and treatment?",
+  "a": "Commotio cordis: blow just before the T wave peak causes ventricular fibrillation in a normal heart.\nCPR and defibrillate at once.",
+  "sec": "Chest trauma: access, blows to the heart and balloon in the aorta",
+  "src": "Dickey 2026 (abstract)",
+  "tag": "advanced"
  }
 ]

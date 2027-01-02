@@ -63,7 +63,7 @@ The UK cardiothoracic surgery syllabus, version 2, August 2026, set against this
 
 - **A link means there is a section on it**, not that it is enough to pass on. No consultant has checked this match.
 - **Added now** marks lines that had nothing proper before this check. They are on two new pages: [basic science](#k44/k44--top) and [at the bedside](#k45/k45--top).
-- **Every line is being graded for consultant depth, ten at a time.** For each one we list about 8 points an FRCS examiner could ask, search the linked notes for them, then add better links or write what is missing. {DONE} That is our own check, by key words and reading, not an exam board's.
+- **Every line has been graded for consultant depth, in groups of ten.** For each one we listed about 8 points an FRCS examiner could ask, searched the linked notes for them, then added better links or wrote what was missing. {DONE} That is our own check, by key words and reading, not an exam board's.
 - **Deeper** marks lines that link to one of the {len(NS)} sections written or rewritten this way.
 - **New 2026** marks lines the syllabus itself marks as new or changed in this version.
 - **Critical** and **index** mark the critical conditions and index procedures.

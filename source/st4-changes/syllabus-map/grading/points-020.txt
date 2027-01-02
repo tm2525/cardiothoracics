@@ -1,0 +1,206 @@
+@ 448
+Compress 15:2 | 15:2
+4 J/kg | 4 ?J
+Adrenaline 10 mcg/kg | 10 ?(microgram|mcg|µg)
+Weight formula | (age|weight)
+Amiodarone 5 | 5 ?mg
+ECPR | ECPR|ECMO
+5 rescue breaths | (5|five).{0,15}breaths
+Sternal reopening | re-?stern|re-?open
+Shunt block | shunt
+Hypoxia main cause | hypox
+@ 449
+Femoral pulses | femoral
+Differential sats pre post | pre.?duct|differential
+Feeding, sweat | feed|sweat
+Murmur types | murmur
+Liver | liver|hepat
+Clubbing, cyanosis | cyanos|club
+Syndromes | Down|syndrome
+Scars thoracotomy | scar
+Innocent murmur | innocent
+@ 450
+Hb neonate 140-200 | haemoglobin
+Obs normal HR BP | heart rate
+Blood volume 80-90 | 80|90
+Creat low | creatinine
+Lactate | lactate
+Glucose | glucose
+Platelet, clotting neonate | platelet|clotting|PT|APTT
+Urine output | urine
+@ 451
+Saturations normal chamber | 75|70
+Step-up % | step
+Qp:Qs | Qp
+PVRi | PVR|resistance
+Gradients | gradient
+RV/LV pressure ratio | ratio
+Fontan pressures | mean|Fontan|Glenn
+Angio views | LAO|view
+@ 452
+Subcostal first | subcostal
+Suprasternal arch | suprasternal
+VSD en face | short.axis
+TAPVD signs | TAPV|pulmonary vein
+Z scores | Z.?score
+RV pressure est TR | TR|tricuspid regurg
+Bubble | bubble|contrast
+Fetal echo | fetal
+TOE intraop | TOE|transoesoph
+@ 453
+LCOS 6-12h | (6|9|12).{0,20}h
+PHT crisis | crisis
+Extubate early | extubat
+Vent single ventricle | single.ventricle|Glenn|Qp
+Chest open | open (chest|stern)
+Peritoneal dialysis | peritoneal
+Sedation | sedat|fentanyl|morphine
+Feeding | feed|nutrit
+NIRS | NIRS
+@ 454
+Balanced circ | (Qp|balanc)
+JET | JET|junctional ectopic
+LCOS | low cardiac output|LCOS
+PH crisis | crisis|hypertens
+Fontan care fluids | Fontan
+Adult arrhythmia | arrhythm|atrial
+Chylothorax | chyl
+RV failure | right ventric|RV
+Residual lesion find | residual
+@ 455
+PH crisis tx | crisis|crises
+JET tx | junctional ectopic|JET
+Block | heart block|AV block
+Diaphragm palsy | phrenic|diaphragm
+Chylothorax | chyl
+NEC | NEC|necroti
+AKI | renal|AKI|peritoneal
+Shunt thrombosis | shunt
+Vocal cord | vocal|recurrent
+Brain | seizure|stroke|neuro
+@ 457
+JET | junctional ectopic|JET
+Cooling 34-35, amiodarone | cool|34
+SVT adenosine | adenosine
+Post Fontan atrial flutter | flutter|intra-?atrial|Fontan
+TOF VT QRS 180 | 180
+Pacing AVB 7 days | (7|10|seven) days|permanent
+Lead epicardial in children | epicardial
+WPW Ebstein | Ebstein|accessory
+@ 459
+Left post lat 4th space | 4th|fourth|3rd|third
+Spare muscles | muscle.spar|serratus|latissimus
+Side by arch | right arch|side|opposite
+Redo | redo|re-?entry|resternotomy
+Sternal infection | infect
+Scoliosis | scolio
+Thymus remove | thym
+Extrapleural duct | extrapleural|retropleural
+@ 461
+Cannula sizes by weight | (F|Fr)\b|size
+Bicaval right angle | bicaval|right.angle
+Flow per kg | ml/kg
+Left SVC | left SVC|left superior
+Prime blood | prime
+Vent | vent
+Arch via graft innominate | innominate|graft
+Deep cool arrest | arrest|cool
+Femoral min 15-20 kg | femoral
+@ 462
+Carotid ligate vs recon | carotid
+RIJ | jugular
+Flow 100-150 | ml/kg
+Central chest | chest|central
+LV decompress septostomy | septostomy|decompress|vent
+Anti-Xa | anti-?Xa|heparin
+Brain bleed | intracranial|haemorrhage|bleed
+Shunt leave open | shunt
+Weaning | wean
+@ 464
+Ligation clip | clip|ligat
+Recurrent nerve | recurrent
+Wrong vessel ligate | (wrong|mistak|left pulmonary artery)
+Preterm medical | ibuprofen|paracetamol|indomet
+Adult calcified | calcif|adult
+Device | device
+Residual | residual
+Trial expectant BeNeDuctus | BeNeDuctus|expectant
+Endocarditis | endocard
+@ 465
+Types | sinus venosus
+Close indicate Qp>1.5 | 1\.5
+Patch vs direct | patch
+Warden | Warden
+Device rim 5mm | rim
+PAH no | Wood|pulmonary hypertension|PVR
+Cannulation bicaval | caval|bicaval
+AF maze | maze|AF
+Complication IVC to LA | IVC
+@ 466
+Types | perimembranous
+Conduction inferior rim | conduct|bundle|His
+Patch technique | patch
+Indicate timing 3-6 m | month
+AR prolapse | prolaps|aortic regurg
+Muscular/hybrid/band | band|muscular|apical
+Detach TV | detach|tricuspid
+Residual >? | residual
+Block <1-2% | block
+Eisenmenger | Eisenmenger|PVR
+@ 467
+Extended E-E | extended
+Subclavian flap | subclavian flap
+Clamp time spinal | paraplegi|spinal
+Recoarct rate | recoarct
+Paradoxical HTN | paradoxical|hypertens
+Stent older | stent
+Hypoplastic arch sternotomy | arch
+Gradients >20 | 20
+Nerves chyle | recurrent|chyl
+Bicuspid, berry | bicuspid|berry|intracran
+@ 468
+Trusler rule | Trusler
+Target pressure | (half|third|30|50)
+Sat target | satur
+Indications | swiss|muscular|single
+Migration | migrat
+Debanding | deband|remov
+Bilateral bands hybrid | bilateral
+LV train TGA | train|retrain
+@ 469
+Types Mori | type (I|1)
+Association IAA | interrupt
+Patch sandwich | patch
+Early PVR | pulmonary hypertension|PVR|Eisenmenger
+Coronary origin | coronar
+RPA aortic origin | right pulmonary artery
+Dx CT | CT|echo
+Trunk difference | trunc
+@ 470
+Double arch | double
+Right arch LSA lig | ligament
+Kommerell | Kommerell
+PA sling complete rings | sling
+Innominate compress | innominate
+Divide smaller arch | (smaller|non-?dominant|lesser|left arch)
+Slide tracheoplasty | slide
+Persisting malacia | malacia
+Barium/CT | CT|barium
+@ 471
+BT shunt | Blalock
+Glenn prerequisites | Glenn|cavopulmonary
+Sano vs BT SVR trial | SVR|Single Ventricle Reconstruction|Sano
+Size | 3\.5|mm
+Kawashima/hemifontan | hemi-?Fontan|Kawashima
+Overcirc | over.?(circ|shunt|flow)|steal
+Aspirin | aspirin|heparin
+Sats goal | satur
+@ 473
+Primum | primum
+Cleft closure | cleft
+Coronary sinus suture side | coronary sinus
+LVOTO gooseneck | goose|LVOT
+Reop left AV valve | left (atrioventricular|AV) valve|reoperat
+Age | year|age
+Patch pericard | patch
+Block | conduct|block|bundle

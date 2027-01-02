@@ -1,0 +1,194 @@
+@ 284
+CT bone detail calcification | calcif|rings and arcs
+MRI soft tissue, vessels, nerve | MRI
+PET for grade, mets | PET
+Bone scan | bone scan|bone scintigraphy
+Alk phos, myeloma screen | myeloma|electrophoresis
+Vascular map CT angiogram | angiogra
+Sarcoma MDT referral | MDT
+Chest CT for lung mets | lung metast
+@ 285
+Core first 14G | core
+Plan along resection line | (line|track|tract).{0,60}(excis|incision|resect)
+Excision small lesion <2 cm | (2|3|5) ?cm
+Who does it: sarcoma centre | sarcoma (centre|unit|MDT)
+Accuracy | accura|diagnos
+Avoid haematoma/drain | haematoma
+Molecular tests FISH | FISH|molecular
+Not through pleura | pleura
+@ 286
+Haller index | Haller
+Nuss steps | Nuss
+Ravitch | Ravitch
+Bar removal 2-3 y | (2|two|3|three).{0,20}years
+Complications bar flip, perforation | displace|perforat|flip
+Metal allergy | nickel|allerg
+Cardiac compression echo, CPET | compression
+Carinatum brace | brac
+Vacuum bell | vacuum bell
+Marfan screening | Marfan
+Cryoablation | cryo
+@ 287
+Margins 4 cm | 4 ?cm
+Partial vs total sternectomy | sternectom
+Keep manubrium | manubri
+Reconstruct need | reconstruct|rigid
+Flap | pectoralis|flap
+Metastasis breast | breast
+Radiation osteonecrosis | radiation|radionecrosis|radiotherapy
+Flail/vent after | ventilat|flail
+@ 288
+When: size >5cm, >4 ribs | 5 ?cm
+Under scapula | scapula
+PTFE vs polypropylene | polypropylene|PTFE
+Methylmethacrylate sandwich | methyl ?methacrylate|cement
+Titanium | titanium
+Biologic | biologic|acellular
+Infection rate/removal | infect
+3D printed | 3D
+@ 289
+Re-resection margins | margin
+Radiation after | radiotherapy|radiation
+Desmoid wait | desmoid
+Flap reuse/plan | flap
+Sternal redo plates | plate|rewir
+Pectus recurrence | pectus|recurrent
+Imaging follow up | surveill|follow
+Survival | surviv
+@ 290
+Lat dorsi pedicle | thoracodorsal
+Pec major | thoracoacromial|pectoralis
+Rectus loss if LIMA | rectus
+Omentum | oment
+Free flap | free flap
+Serratus | serratus
+VAC bridging | VAC|negative pressure|vacuum
+Radiated field | radiat|irradiat
+@ 291
+Painful fast growing mass | grow|pain
+Hernia of lung cough | lung hernia|hernia
+Flail paradox | paradox|flail
+Poland | Poland
+Scoliosis/kyphosis | scolio|kypho
+Winged scapula | wing
+Costochondritis | costochond|Tietze
+TOS tests | Roos|thoracic outlet
+@ 293
+ppoFEV1 | ppo
+Flail risk vent | ventilat
+Nutrition, smoking | nutrit|smok
+Radiated | radiat|irradiat
+Frail/performance | frail|performance status
+Shared aims palliation | palliat
+Plastic surgeon | plastic
+Mortality | mortality
+@ 295
+Wide margin | margin
+One rib above and below | rib.{0,30}(above|below)
+Skin, biopsy tract | biops
+Internal mammary/vessel control | (internal (thoracic|mammary))|vessel
+Entry away | enter|away
+Prosthesis | mesh|patch|PTFE
+Skeletal repair, leave post | scapula
+Survival chondrosarcoma | surviv
+Pain epidural | epidural|block
+@ 296
+En bloc vs extrapleural | en bloc|extrapleural
+T3 N0 survival | T3
+Ribs count | rib
+Margins R0 | R0|margin
+Pancoast | superior sulcus|Pancoast
+Reconstruct posteriorly not needed | reconstruct
+Induction chemoRT | induction|chemoradi
+Hybrid VATS | VATS|hybrid
+@ 301
+Phrenic C3-5 | C3
+Openings T8 T10 T12 | T8
+Arterial supply | phrenic arter|blood supply
+Phrenic branches incision | (radial|circumferential|peripher)
+Embryology septum transversum | septum transversum
+Contribution to breathing 70% | (60|70|75|two thirds)
+Crura, arcuate | crura|crus|arcuate
+Bochdalek, Morgagni | Morgagni
+@ 302
+Bochdalek Morgagni | Morgagni
+Primary tumours sarcoma lipoma | lipoma|sarcoma
+Secondary mesothelioma/ovary | ovar|mesotheli
+Eventration vs paralysis | eventrat
+Hiatal types | type (I|1)|paraoesoph
+Endometriosis porous | endometrio|porous
+Traumatic | trauma
+Causes palsy | cardiac surgery|zoster|neuralgic
+@ 303
+Sniff test | sniff
+US thickening | thicken
+Supine VC fall | supine
+CT | CT
+Phrenic conduction | conduction|EMG
+SNIP MIP | inspiratory pressure|SNIP|Pdi
+MRI | MRI
+CXR raised | raised|elevat
+@ 304
+Orthopnoea/supine | supine|orthopn
+VC reductions 25% | 25|30|50
+Paradox | paradox
+Sleep hypovent | sleep|night
+Infant | infant|child|baby
+Bilat vent | bilateral
+Compress lung, shift | shift|compress|mediastin
+Plication improves | plication
+@ 305
+Approach thoracic/abdo | thorac|abdom
+Margins | margin
+Incision avoids nerve | nerve|circumferential
+Direct closure size | direct|primary
+Nonabsorbable suture | non-?absorb|interrupted|prolene|suture
+Adjacent liver | liver
+Level of reinsertion | (reattach|re-?insert|lower|higher)
+Plication tips | plicat
+@ 306
+PTFE 2 mm | 2 ?mm|PTFE
+Tension | tight|taut|tension
+Mesh vs biologic | biologic|porcine|bovine
+Muscle flap | latissimus|flap
+Fixing around ribs | rib
+Dehiscence herniation | dehisc|herniat
+Infection | infect
+Position level | level|rib
+@ 307
+Patch rupture | dehisc|rupture|hernia
+Liver/gastric torsion | liver|stomach|gastric
+Effusion | effusion|drain
+Atelectasis | collapse|atelect|pneumonia
+Pain | pain
+Paralysis | paraly|paralys
+Infection | infect
+Ileus decompress tube | nasogastric|ileus|distens
+@ 308
+Needs intact nerve | intact|conduction
+High spinal C1-2 | C1|C2|C3|spinal
+CCHS | central hypoventilation|hypoventilation
+Sites cervical/thoracic/intramuscular | intramuscular|cervical
+Conditioning | condition|train|weeks
+ALS harm trial | ALS|motor neurone|DiPALS
+Failures airway obstruction | obstruct|sleep
+Vent wean | wean|ventilat
+@ 311
+Wait 6-12 mo | (6|12|9).{0,15}month
+Symptoms not X-ray | symptom
+Exclude tumour | tumour|mediastin
+Plication results | improve|FVC|FEV
+Obesity contraindication | obes|BMI
+Nerve repair | nerve (repair|graft|reconstruct)|neurolysis
+Child ventilator dependent timing | child|infant|baby|ventilat
+Approach | VATS|open|laparosc
+@ 315
+Left commoner | left
+CT signs collar, dependent viscera | collar|dependent
+Missed penetrating thoracoabdominal | thoracoabdominal|penetrat
+NG tube in chest | nasogastric|NG
+Laparoscopy | laparosc
+Acute abdominal, late chest | late|chronic|delayed
+Repair suture | non-?absorb|suture
+AAST grade | AAST|grade
+Strangulation | strangul

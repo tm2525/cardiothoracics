@@ -1,0 +1,190 @@
+@ 371
+Trachea length, rings | (18|16|20|22).{0,10}rings
+Blood supply lateral segmental | inferior thyroid|lateral
+Cricoid complete ring | cricoid
+Innominate crosses | innominate
+Recurrent nerves groove | recurrent
+Right main shorter/steeper | right main
+Bronchial segments | segment
+Bronchial artery supply | bronchial arter
+Larynx cords muscles | cord|posterior cricoarytenoid|cricothyroid
+@ 372
+Cilia mucus | cilia
+Resistance Poiseuille | Poiseuille|fourth power
+Laminar turbulence heliox | heliox|turbul
+Humidify | humid
+Cough | cough
+Dead space | dead space
+Immunity IgA | IgA
+Surfactant/deposit | particle|µm|micron
+@ 373
+Flow volume fixed vs variable | fixed
+Extrathoracic insp | extrathoracic|inspirat
+Critical diameter stridor 5 mm | 5 ?mm|8 ?mm
+FEV1/PEF Empey | Empey|PEF|peak flow
+Dynamic airway collapse | collapse
+Post obstructive pneumonia | pneumonia
+Exertional at 50% | 50 ?%|exert
+Plethysmography | plethysm|resistance
+@ 374
+Normal carina | carina
+Tumour types | exophytic|submucos
+Tracheomalacia criteria >50% | malacia
+Papilloma | papillom
+Stenosis grade Cotton-Myer | Myer
+Measure distances from cords | (distance|measure).{0,60}(cord|cricoid|carina)
+TB, Wegener | Wegener|granulomatosis|tubercul
+Amyloid, TPO | amyloid|osteochondro
+@ 375
+Post intubation | intubat
+Idiopathic subglottic | idiopathic
+GPA | granulomatosis with|GPA|Wegener
+Adenoid cystic | adenoid cystic
+SCC | squamous
+Relapsing polychondritis | polychondritis
+Vascular ring | vascular ring
+Papillomatosis HPV | HPV|papillomat
+Malacia | malacia
+Goitre | goitre
+@ 376
+Stridor phase | inspiratory
+Don't sedate/lie | sedat|flat|sit
+Heliox | heliox
+Adrenaline neb/dex | adrenaline
+Rigid bronch plan | rigid
+Front of neck | front.of.neck|cricothyro
+CT only if safe | CT
+ECMO | ECMO|ECLS
+@ 378
+Length limit half/ 4-5 cm | (4|5|half|50 ?%)
+Release Montgomery suprahyoid | suprahyoid
+Hilar release pericardial | (hilar|pericardi)
+Blood supply preserve | lateral|blood supply
+Cross field ventilation | cross.field
+Sutures absorbable | PDS|Vicryl|absorbable
+Chin stitch | chin
+Approach cervical vs thoracotomy | sternotomy|thoracotomy
+Subglottic Pearson | Pearson|subglottic|cricotracheal
+Complication granul dehisc | dehisc|granulat
+@ 380
+Adenoid cystic PORT | radiother
+SCC systemic | chemo|immunother
+Bevacizumab papilloma | bevacizumab
+Brachy | brachy
+Steroids/rituximab GPA | rituximab|steroid
+Mitomycin | mitomycin
+Carcinoid endobronchial | carcinoid
+TB | TB
+@ 381
+Core out rigid | core|rigid
+Laser | laser
+Silicone vs metal | silicone
+Y stent | Y
+Benign avoid metal | benign
+Migration, granulation | migrat
+Fire | fire|FiO2
+Balloon | balloon
+Distal patent | distal|beyond
+@ 382
+Early dehisc signs | emphysema|dehisc
+Graded management | (T.tube|T-tube|stent|re-?explor)
+Flap cover | flap|muscle|oment
+Granulation tx | granulat
+Restenosis | stenosis|strictur
+Laryngeal oedema | oedema
+Innominate fistula | innominate|fistula
+Risk factors length, diabetes | diabet|tension|length
+@ 383
+Causes tube cuff, tumour | cuff
+Malignant stent both | stent
+Nutrition gastrostomy | gastrostomy|jejunostomy|nutrit
+Repair single-stage resection | resect
+Muscle interposed | muscle|interpos
+Wean vent first | wean|ventilat
+Diagnosis bronch + methylene blue | bronchoscop|contrast
+Perforation iatrogenic | iatrogenic|perforat
+@ 384
+Simple web dilat vs resection | dilat|web
+Length thresholds | cm
+Chest 2025 guideline | guideline
+Recurrent failure → resection | recurr|fail
+Comorbid T tube | T.tube
+Carcinoid endo vs surgery | carcinoid
+Malacia trial stent | malacia
+MDT | MDT|team
+@ 388
+Exclude steroids | steroid
+Ventilator dependent not | ventilat
+Length | length|cm
+Cords function | cord
+Previous tracheostomy, inflam | inflam
+Radiated | radiat|radiother
+Diabetes obese | diabet|obes
+Extent CT | CT
+@ 389
+Chin stitch days | chin
+Extubate in theatre | extubat
+Bronch before discharge | bronchoscop
+Aspiration swallow | swallow|aspirat
+Heliox, steroids, neb | heliox|steroid|nebul
+Voice nerve | voice|recurrent
+Suction clearing | sputum|suction|secretion
+No re-tube blindly | re-?intubat|tracheostomy
+@ 396
+Wait 4-6 mo | month
+Success rate lower | %
+Releases | release
+Stent/T tube alternative | T.tube|stent
+Cause restenosis | tension|ischaem|infect
+Imaging | CT|bronchoscop
+Transplant / homograft | allograft|homograft|transplant
+Sleeve fail → completion pneumonectomy | completion
+@ 398
+HFrEF cutoffs | 40 ?%
+Ischaemic, dilated, hypertrophic | dilated
+Toxic chemo alcohol | alcohol|anthracycline|chemo
+Myocarditis | myocarditis
+Infiltrative amyloid | amyloid|sarcoid
+Tachycardiomyopathy | tachycard
+Peripartum | peripartum
+Right HF/ congenital | congenital|right heart|right ventric
+Genetic | genetic|titin|LMNA
+@ 399
+Type I II | type (I|1|2|II)
+ARDS definition | Berlin|ARDS
+COPD | COPD
+ILD | fibrosis|ILD
+CF | cystic fibrosis
+PE PH | pulmonary hypertension|embol
+Neuromusc | neuromusc|diaphragm
+Causes postop | post.?operat|resection
+@ 400
+HLA class I/II | class (I|1)
+PRA cPRA | PRA
+DSA | DSA|donor.specific
+Crossmatch virtual | virtual
+Hyperacute | hyperacute
+Signal T cell | T.?cell
+AMR complement C4d | C4d
+Blood groups ABO | ABO
+Desens | desensit|plasma exchange|IVIG
+@ 401
+Four pillars | SGLT2
+ARNI washout 36 h | 36 ?h
+MRA K | spironolactone|eplerenone
+Ivabradine | ivabradine
+Iron | iron
+Pulm vasodilators | sildenafil|bosentan
+Antifibrotics | pirfenidone|nintedanib
+Inotropes | milrinone|dobutamine|levosimendan
+CFTR | ivacaftor|CFTR|elexacaftor
+@ 402
+Tacro levels | tacrolimus
+MMF | mycophenolate
+Induction basiliximab ATG | basiliximab
+ISHLT grade | 2R|3R
+Rejection tx steroid dose | methylprednisolone
+AMR | antibody.mediated|AMR
+Lung A B | A2|A grade
+Side effects | nephro|renal
+CAV, mTOR | everolimus|sirolimus
