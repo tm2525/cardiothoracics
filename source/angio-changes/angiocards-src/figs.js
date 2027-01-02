@@ -1,0 +1,5 @@
+// Copy the Anatomy page drawings into figs.json. Run make.py first, then: node figs.js, then make.py --cards
+const{chromium}=require('playwright'),fs=require('fs'),path=require('path');
+(async()=>{const b=await chromium.launch(),p=await b.newPage();const k='// ---------- pages, saved state, start',h=fs.readFileSync(path.join(__dirname,'../claude-copy/angio-reading-system.html'),'utf8');await p.setContent(h.replace(k,()=>'window.D=D;'+k));await p.waitForTimeout(500);
+const n=await p.evaluate(()=>Object.fromEntries(['dom','anom','eye','leadseye','cond','terrb'].map(k=>{const d=document.createElement('div');d.innerHTML=D[k]();return[k,[...d.querySelectorAll('figure')].map(f=>{const c=f.querySelector('figcaption');return[f.querySelector('svg').outerHTML,c.querySelector('b').textContent,c.textContent.trim(),f.classList.contains('wide')?'wide':'']})]})));
+await b.close();const f=path.join(__dirname,'figs.json'),o=JSON.parse(fs.readFileSync(f));for(const k in n){console.log(k,o[k].length,'->',n[k].length);o[k]=n[k]}fs.writeFileSync(f,JSON.stringify(o))})()
